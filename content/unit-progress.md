@@ -25,17 +25,17 @@
 
 ## C. Arrival and reporting
 
-- [todo] arrival-and-reporting-01 (5 sections): Customs Act s.12, Customs Act s.26, Customs Act s.27, Customs Act s.28, Customs Act s.29
-- [todo] arrival-and-reporting-02 (5 sections): Customs Act s.32, Customs Act s.44, Customs Act s.45, Customs Act s.46, Customs Act s.47
-- [todo] arrival-and-reporting-03 (5 sections): Customs Act s.48, Customs Act s.49, Customs Act s.50, Customs Act s.51, Customs Act s.52
-- [todo] arrival-and-reporting-04 (5 sections): Customs Act s.53, Customs Act s.54, Customs Act s.55, Customs Act s.56, Customs Act s.57
-- [todo] arrival-and-reporting-05 (5 sections): Customs Act s.57A, Customs Act s.57B, Customs Act s.58, Customs Act s.59, Customs Act s.60
-- [todo] arrival-and-reporting-06 (5 sections): Customs Act s.61, Customs Regulations reg.14A, Customs Regulations reg.14B, Customs Regulations reg.20, Customs Regulations reg.21
-- [todo] arrival-and-reporting-07 (5 sections): Customs Regulations reg.22, Customs Regulations reg.23, Customs Regulations reg.24, Customs Regulations reg.25, Customs Regulations reg.26
-- [todo] arrival-and-reporting-08 (5 sections): Customs Regulations reg.32, Customs Regulations reg.34, Customs Regulations reg.35, Customs Regulations reg.35A, Customs Regulations reg.35B
-- [todo] arrival-and-reporting-09 (5 sections): Customs Regulations reg.36, Customs Regulations reg.37, Customs Regulations reg.78, Customs Regulations reg.79, Customs Regulations reg.80
-- [todo] arrival-and-reporting-10 (5 sections): Customs Regulations reg.81, Customs Regulations reg.82, Customs Regulations reg.83, Customs Regulations reg.84, Customs Regulations reg.85
-- [todo] arrival-and-reporting-11 (4 sections): Customs Regulations reg.86, Customs Regulations reg.87, Customs Regulations reg.88, Customs Regulations reg.89
+- [done] arrival-and-reporting-01 (5 sections): Customs Act s.12, Customs Act s.26, Customs Act s.27, Customs Act s.28, Customs Act s.29
+- [done] arrival-and-reporting-02 (5 sections): Customs Act s.32, Customs Act s.44, Customs Act s.45, Customs Act s.46, Customs Act s.47
+- [done] arrival-and-reporting-03 (5 sections): Customs Act s.48, Customs Act s.49, Customs Act s.50, Customs Act s.51, Customs Act s.52
+- [done] arrival-and-reporting-04 (5 sections): Customs Act s.53, Customs Act s.54, Customs Act s.55, Customs Act s.56, Customs Act s.57
+- [done] arrival-and-reporting-05 (5 sections): Customs Act s.57A, Customs Act s.57B, Customs Act s.58, Customs Act s.59, Customs Act s.60
+- [done] arrival-and-reporting-06 (5 sections): Customs Act s.61, Customs Regulations reg.14A, Customs Regulations reg.14B, Customs Regulations reg.20, Customs Regulations reg.21
+- [done] arrival-and-reporting-07 (5 sections): Customs Regulations reg.22, Customs Regulations reg.23, Customs Regulations reg.24, Customs Regulations reg.25, Customs Regulations reg.26
+- [done] arrival-and-reporting-08 (5 sections): Customs Regulations reg.32, Customs Regulations reg.34, Customs Regulations reg.35, Customs Regulations reg.35A, Customs Regulations reg.35B
+- [done] arrival-and-reporting-09 (5 sections): Customs Regulations reg.36, Customs Regulations reg.37, Customs Regulations reg.78, Customs Regulations reg.79, Customs Regulations reg.80
+- [done] arrival-and-reporting-10 (5 sections): Customs Regulations reg.81, Customs Regulations reg.82, Customs Regulations reg.83, Customs Regulations reg.84, Customs Regulations reg.85
+- [done] arrival-and-reporting-11 (4 sections): Customs Regulations reg.86, Customs Regulations reg.87, Customs Regulations reg.88, Customs Regulations reg.89
 
 ## D. Declaration and clearance
 
