@@ -1,0 +1,1299 @@
+# Headings Needing Manual Review
+
+Headings that `scripts/build-section-index.js` could not parse with certainty are listed below with their file, line number, and raw text.
+
+- **customs-act.txt** (line 1): `01.10.2026`
+- **customs-act.txt** (line 91): `PART V: REPORT OF AIRCRAFT AND SHIPS AND IMPORT OF GOODS`
+- **customs-act.txt** (line 251): `150.`
+- **customs-act.txt** (line 273): `164.`
+- **customs-act.txt** (line 951): `2150-1° of the Code Civil Mauricien to retain possession of the goods until the debt`
+- **customs-act.txt** (line 963): `14B . Interest on late payment of unpaid duty, excise duty and taxes`
+- **customs-act.txt** (line 1832): `part of the month from the date of the original validation of the bill of entry`
+- **customs-act.txt** (line 2220): `PART V: REPORT OF AIRCRAFT AND SHIPS AND IMPORT OF GOODS`
+- **customs-act.txt** (line 2245): `1989.`
+- **customs-act.txt** (line 2808): `71A.Accounting of goods removed from bonded warehouse`
+- **customs-act.txt** (line 2890): `part of any warehouse and shall have power to examine the goods therein and, for`
+- **customs-act.txt** (line 3507): `119B . Fees and charges leviable by agent`
+- **customs-act.txt** (line 4222): `150.`
+- **customs-act.txt** (line 4618): `164.`
+- **customs-act.txt** (line 4698): `Part I of the First Schedule to the Customs Tariff Act.`
+- **customs-act.txt** (line 4703): `22.03 Beer made from malt.`
+- **customs-act.txt** (line 4704): `22.04 Wine of fresh grapes, including fortified wines; grape must other than that of`
+- **customs-act.txt** (line 4706): `22.05 Vermouth and other wine of fresh grapes flavoured with plants or aromatic`
+- **customs-act.txt** (line 4708): `22.06 Other fermented beverages (for example, cider, perry, mead); mixtures of fermented`
+- **customs-act.txt** (line 4711): `22.07 Undenatured ethyl alcohol of an alcoholic strength by volume of 80% vol or higher;`
+- **customs-act.txt** (line 4713): `22.08 Undenatured ethyl alcohol of an alcoholic strength by volume of less than 80% vol;`
+- **customs-act.txt** (line 4715): `24.01 Unmanufactured tobacco; tobacco refuse.`
+- **customs-act.txt** (line 4716): `24.02 Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes.`
+- **customs-act.txt** (line 4717): `24.03 Other manufactured tobacco and manufactured tobacco substitutes; "homogenised"`
+- **customs-act.txt** (line 4719): `36.01 Propellent powders.`
+- **customs-act.txt** (line 4720): `36.02 Prepared explosives, other than propellent powders.`
+- **customs-act.txt** (line 4721): `36.03 Safety fuses; detonating fuses; percussion or detonating caps; igniters; electric`
+- **customs-act.txt** (line 4723): `71.13 Articles or jewellery and parts thereof, of precious metal or of metal clad with`
+- **customs-act.txt** (line 4727): `71.15 Other articles of precious metal or of metal clad with precious metal.`
+- **customs-act.txt** (line 4728): `71.16 Articles of natural or cultured pearls, precious or semi-precious stones (natural,`
+- **customs-act.txt** (line 4731): `89.03 Yachts and other vessels for pleasure or sports; rowing boats and canoes.`
+- **customs-act.txt** (line 4732): `89.06 Other vessels, including warships and life-boats other than rowing boats.`
+- **customs-act.txt** (line 4733): `91.13 Watch straps watch bands and watch bracelets, and parts thereof of precious metal`
+- **customs-act.txt** (line 4735): `93.01 Military weapons, other than revolvers, pistols and the arms of heading No. 93.07.`
+- **customs-act.txt** (line 4736): `93.02 Revolvers and pistols, other than those of heading No. 93.03 or 93.04.`
+- **customs-act.txt** (line 4739): `93.05 Parts and accessories of articles of headings Nos. 93.01 to 93.04.`
+- **customs-act.txt** (line 4740): `93.06 Bombs, grenades, torpedoes, mines, missiles, and similar munitions of war and parts`
+- **customs-act.txt** (line 4743): `93.07 Swords, cutlasses, bayonets, lances and, similar arms and parts thereof and`
+- **customs-act.txt** (line 4748): `94.03 Other furniture and parts thereof.`
+- **customs-act.txt** (line 5497): `part of the month from the date of the validation to the date of payment.`
+- **customs-act.txt** (line 7139): `61.`
+- **customs-act.txt** (line 7596): `Part XII which is`
+- **customs-act.txt** (line 8722): `94.01 and 94.03`
+- **customs-act.txt** (line 8734): `Schedule ”.`
+- **customs-regulations.txt** (line 1): `01.10.2026`
+- **customs-regulations.txt** (line 189): `15.00 hours`
+- **customs-regulations.txt** (line 226): `15.30 hours`
+- **customs-regulations.txt** (line 233): `15.30 hours`
+- **customs-regulations.txt** (line 1047): `35A.Sale of goods under section 61, 77, or 144 of the Act`
+- **customs-regulations.txt** (line 1266): `45A.Obligations of proprietor or occupier of bonded warehouse`
+- **customs-regulations.txt** (line 1318): `49. revoked by GN 184/2016`
+- **customs-regulations.txt** (line 1320): `50. revoked by GN 184/2016`
+- **customs-regulations.txt** (line 1362): `55A.Deficit during the process of bottling of imported spirits, alcoholic`
+- **customs-regulations.txt** (line 1431): `61A.Customs-Approved Storeroom`
+- **customs-regulations.txt** (line 1575): `Schedule all the cargo carried in the aircraft or ship, and shall furnish such copies of`
+- **customs-regulations.txt** (line 1581): `74A.Import from and export to Agalega, Rodrigues or St Brandon`
+- **customs-regulations.txt** (line 1908): `Schedule, of the operator representing sales to –`
+- **customs-regulations.txt** (line 1952): `93A.Transitional provisions`
+- **customs-regulations.txt** (line 2140): `14.30 hours 11.00 hours unless the`
+- **customs-regulations.txt** (line 2770): `Schedule”`
+- **customs-regulations.txt** (line 2844): `Schedule.`
+- **customs-regulations.txt** (line 3423): `Schedule the Second Schedule to these regulations.`
+- **customs-regulations.txt** (line 3436): `Schedule –`
+- **customs-regulations.txt** (line 3476): `Schedule.`
+- **customs-regulations.txt** (line 3479): `Schedule.`
+- **customs-regulations.txt** (line 3485): `Schedule.`
+- **excise-act.txt** (line 1): `01.10.2026`
+- **excise-act.txt** (line 219): `Schedule;`
+- **excise-act.txt** (line 278): `Schedule;`
+- **excise-act.txt** (line 463): `Schedule;`
+- **excise-act.txt** (line 465): `Schedule to the Customs Tariff Act or item 3, 20, 26, 60 or 87 of Part IA of the First`
+- **excise-act.txt** (line 466): `Schedule;`
+- **excise-act.txt** (line 472): `8704.22.51, 8704.23.31, 8704.23.41, 8704.31.61, 8704.32.31 or 8704.32.41; or`
+- **excise-act.txt** (line 633): `Schedule, where they are for home consumption.`
+- **excise-act.txt** (line 749): `Schedule;`
+- **excise-act.txt** (line 956): `Schedule, on submission of a certificate of character issued by the Director of Public`
+- **excise-act.txt** (line 1000): `Schedule –`
+- **excise-act.txt** (line 1863): `Schedule.`
+- **excise-act.txt** (line 1886): `58. -`
+- **excise-act.txt** (line 1887): `59. -`
+- **excise-act.txt** (line 1923): `04.02 Milk and cream, concentrated or`
+- **excise-act.txt** (line 1929): `0402.99.10 --- In liquid form containing sugar Kg Specific 15 cents per gram`
+- **excise-act.txt** (line 1932): `0402.99.90 --- Other Kg Specific 0`
+- **excise-act.txt** (line 1936): `04.03 Yogurt; buttermilk, curdled milk`
+- **excise-act.txt** (line 1951): `0403.20.10 --- In liquid form containing sugar kg Specific 15 cents per gram`
+- **excise-act.txt** (line 1954): `0403.20.90 --- Other kg Specific 0%`
+- **excise-act.txt** (line 1959): `0403.90.10 --- In liquid form containing sugar Kg Specific 15 cents per gram`
+- **excise-act.txt** (line 1962): `0403.90.90 --- Other Kg Specific 0`
+- **excise-act.txt** (line 1965): `16.04 Prepared or preserved fish; caviar`
+- **excise-act.txt** (line 1969): `1604.31.00 -- Caviar Kg Ad valorem 30%`
+- **excise-act.txt** (line 1972): `1604.32.00 -- Caviar substitutes Kg Ad valorem 30%`
+- **excise-act.txt** (line 1979): `17.02 Other sugars, including chemically`
+- **excise-act.txt** (line 1992): `1702.11.10 --- Syrup Kg Specific`
+- **excise-act.txt** (line 1997): `1702.19.10 --- Syrup Kg Specific`
+- **excise-act.txt** (line 2006): `1702.20.10 --- Syrup Kg Specific`
+- **excise-act.txt** (line 2014): `1702.30.10 --- Syrup Kg Specific`
+- **excise-act.txt** (line 2022): `1702.40.10 --- Syrup Kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2027): `1702.50.10 --- Syrup Kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2039): `1702.60.10 --- Syrup Kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2047): `1702.90.10 --- Syrup Kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2052): `17.04 Sugar confectionery (including`
+- **excise-act.txt** (line 2056): `1704.90.10 --- White chocolate kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2063): `18.06 Chocolate and other food`
+- **excise-act.txt** (line 2071): `1806.20.10 --- Containing sugar kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2074): `1806.20.90 --- Other kg Specific 0`
+- **excise-act.txt** (line 2079): `1806.31.10 --- Containing sugar kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2082): `1806.31.90 --- Other kg Specific 0`
+- **excise-act.txt** (line 2090): `1806.32.10 --- Containing sugar kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2093): `1806.32.90 --- Other kg Specific 0`
+- **excise-act.txt** (line 2098): `1806.90.91 ---- Containing sugar kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2101): `1806.90.99 ---- Other kg Specific 0`
+- **excise-act.txt** (line 2105): `20.09 Fruit or nut juices (including grape`
+- **excise-act.txt** (line 2113): `2009.11.00 -- Frozen L Specific 15 cents per gram`
+- **excise-act.txt** (line 2121): `2009.12.00 -- Not frozen, of a Brix value not L Specific 15 cents per gram`
+- **excise-act.txt** (line 2125): `2009.19.00 -- Other L Specific 15 cents per gram`
+- **excise-act.txt** (line 2131): `2009.21.00 -- Of a Brix value not exceeding 20 L Specific 15 cents per gram`
+- **excise-act.txt** (line 2135): `2009.29.00 -- Other L Specific 15 cents per gram`
+- **excise-act.txt** (line 2141): `2009.31.00 -- Of a Brix value not exceeding 20 L Specific`
+- **excise-act.txt** (line 2145): `2009.39.00 -- Other L Specific 15 cents per gram`
+- **excise-act.txt** (line 2154): `2009.41.00 -- Of a Brix value not exceeding 20 L Specific`
+- **excise-act.txt** (line 2158): `2009.49.00 -- Other L Specific`
+- **excise-act.txt** (line 2162): `2009.50.00 - Tomato juice L Specific`
+- **excise-act.txt** (line 2169): `2009.61.10 --- Grape juice and grape must for L Specific 0`
+- **excise-act.txt** (line 2173): `2009.61.90 --- Other L Specific`
+- **excise-act.txt** (line 2181): `2009.69.10 --- Grape juice and grape must for L Specific 0`
+- **excise-act.txt** (line 2185): `2009.69.90 --- Other L Specific`
+- **excise-act.txt** (line 2190): `2009.71.00 -- Of a Brix value not exceeding 20 L Specific`
+- **excise-act.txt** (line 2194): `2009.79.00 -- Other L Specific`
+- **excise-act.txt** (line 2205): `2009.81.00 -- Cranberry (Vaccinium L Specific`
+- **excise-act.txt** (line 2210): `2009.89.00 -- Other L Specific`
+- **excise-act.txt** (line 2214): `2009.90.00 - Mixtures of juices L Specific`
+- **excise-act.txt** (line 2220): `2105.00.10 --- Containing sugar kg Specific 15 cents per gram`
+- **excise-act.txt** (line 2223): `2105.00.90 --- Other kg Specific 0`
+- **excise-act.txt** (line 2226): `21.06 Food preparations not elsewhere`
+- **excise-act.txt** (line 2234): `2106.90.60 --- Syrup Kg Specific`
+- **excise-act.txt** (line 2238): `2106.90.70 --- Concentrate for dilution into Kg Specific`
+- **excise-act.txt** (line 2241): `22.01 Waters, including natural or`
+- **excise-act.txt** (line 2250): `2201.10.12 ---- In plant-based bottles L Specific 0%`
+- **excise-act.txt** (line 2252): `2201.10.19 ---- Other L Specific 0%`
+- **excise-act.txt** (line 2259): `2201.10.22 ---- In plant-based bottles L Specific 0%`
+- **excise-act.txt** (line 2261): `2201.10.29 ---- Other L Specific 0%`
+- **excise-act.txt** (line 2265): `2201.90.92 ---- In plant-based bottles L Specific 0%`
+- **excise-act.txt** (line 2267): `2201.90.99 ---- Other L Specific 0%`
+- **excise-act.txt** (line 2269): `22.02 Waters, including mineral waters`
+- **excise-act.txt** (line 2274): `20.09.`
+- **excise-act.txt** (line 2289): `2202.10.12 ---- In plant-based bottles L Specific`
+- **excise-act.txt** (line 2293): `2202.10.13 ---- In can L Specific`
+- **excise-act.txt** (line 2298): `2202.10.19 ---- Other L Specific`
+- **excise-act.txt** (line 2303): `2202.10.91 ---- Fruit drinks L Specific`
+- **excise-act.txt** (line 2307): `2202.10.99 ---- Other L Specific 15 cents per gram`
+- **excise-act.txt** (line 2317): `2202.91.10 --- In can L Specific`
+- **excise-act.txt** (line 2322): `2202.91.90 --- Other L Specific`
+- **excise-act.txt** (line 2327): `2202.99.10 --- Soya milk L Specific`
+- **excise-act.txt** (line 2331): `2202.99.20 --- Aloe vera drinks L Specific`
+- **excise-act.txt** (line 2335): `2202.99.30 --- Beverages of milk obtained L Specific`
+- **excise-act.txt** (line 2337): `08.02 gram of sugar`
+- **excise-act.txt** (line 2339): `2202.99.40 --- Oat milk L Specific`
+- **excise-act.txt** (line 2343): `2202.99.50 --- Rice milk L Specific`
+- **excise-act.txt** (line 2351): `2202.99.60 --- Other plant-based L Specific`
+- **excise-act.txt** (line 2355): `2202.99.70 --- Other beverages of milk, tea, L Specific`
+- **excise-act.txt** (line 2359): `2202.99.90 --- Other L Specific`
+- **excise-act.txt** (line 2362): `22.03 Beer made from malt:`
+- **excise-act.txt** (line 2366): `2203.00.11 ---- In can L Specific Rs 58.10`
+- **excise-act.txt** (line 2370): `2203.00.19 ---- Other L Specific Rs 58.10 per litre`
+- **excise-act.txt** (line 2375): `2203.00.91 ---- In can L Specific Rs 80.65 per litre`
+- **excise-act.txt** (line 2379): `2203.00.99 ---- Other L Specific Rs 80.65 per litre`
+- **excise-act.txt** (line 2386): `22.04 Wine of fresh grapes, including`
+- **excise-act.txt** (line 2391): `2204.10.10 --- Champagne L Specific Rs 1,352.80 per`
+- **excise-act.txt** (line 2396): `2204.10.91 ---- Of an alcoholic strength of not L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2401): `2204.10.92 ---- Other, of an alcoholic strength L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2407): `2204.10.93 ---- Of an alcoholic strength L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2413): `2204.10.99 ---- Other, of an alcoholic strength L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2427): `2204.21.11 ---- Obtained by mixing spirits of L Specific Rs 337.45 per litre`
+- **excise-act.txt** (line 2431): `2204.21.12 ---- Obtained by mixing spirits of L Specific Rs 337.45 per litre`
+- **excise-act.txt** (line 2435): `2204.21.13 ---- Other, in can L Specific Rs 337.45 per litre`
+- **excise-act.txt** (line 2439): `2204.21.19 ---- Other L Specific Rs 337.45 per litre`
+- **excise-act.txt** (line 2444): `2204.21.91 ---- Obtained by mixing spirits of L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2452): `2204.21.92 ---- Other, of an alcoholic strength L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2458): `2204.21.93 ---- Other, of an alcoholic strength L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2464): `2204.21.94 ---- Other, of an alcoholic strength L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2470): `2204.21.99 ---- Other, of an alcoholic strength L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2477): `2204.22.10 --- Obtained by mixing spirits of L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2482): `2204.22.91 ---- Of an alcoholic strength of not L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2491): `2204.22.92 ---- Other, of an alcoholic strength L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2497): `2204.22.93 ---- Of an alcoholic strength L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2503): `2204.22.99 ---- Other, of an alcoholic strength Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2510): `2204.29.11 ---- Of an alcoholic strength of not L Specific Rs 116.60 per litre`
+- **excise-act.txt** (line 2515): `2204.29.19 ---- Of an alcoholic strength L Specific Rs 162.15 per litre`
+- **excise-act.txt** (line 2525): `2204.29.21 ---- Obtained by mixing spirits of L Specific Rs 337.45 per litre`
+- **excise-act.txt** (line 2529): `2204.29.29 ---- Other L Specific Rs 337.45 per litre`
+- **excise-act.txt** (line 2533): `2204.29.30 --- Grape must with fermentation L Specific Rs 202.60 per litre`
+- **excise-act.txt** (line 2538): `2204.29.91 ---- Obtained by mixing spirits of L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2542): `2204.29.92 ---- Other, of an alcoholic strength L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2548): `2204.29.93 ---- Other, of an alcoholic strength L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2554): `2204.29.94 ---- Other, of an alcoholic strength L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2564): `2204.29.99 ---- Other, of an alcoholic strength L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2568): `22.05 Vermouth and other wine of fresh`
+- **excise-act.txt** (line 2575): `2205.10.91 ---- Of an alcoholic strength of not L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2580): `2205.10.92 ---- Other, of an alcoholic strength L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2586): `2205.10.93 ---- Of an alcoholic strength L Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2596): `2205.10.99 ---- Other, of an alcoholic strength Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2603): `2205.90.11 ---- Of an alcoholic strength of not L Specific Rs 116.60 per litre`
+- **excise-act.txt** (line 2608): `2205.90.19 ---- Of an alcoholic strength Specific Rs 162.15 per litre`
+- **excise-act.txt** (line 2614): `2205.90.91 ---- Of an alcoholic strength of not L Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2623): `2205.90.92 ---- Other, of an alcoholic strength Specific Rs 204.60 per litre`
+- **excise-act.txt** (line 2629): `2205.90.93 ---- Of an alcoholic strength Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2635): `2205.90.99 ---- Other, of an alcoholic strength Specific Rs 284.10 per litre`
+- **excise-act.txt** (line 2639): `22.06 Other fermented beverages (for`
+- **excise-act.txt** (line 2649): `2206.00.11 ---- Of an alcoholic strength of not L Specific Rs 34.10 per litre`
+- **excise-act.txt** (line 2654): `2206.00.12 ---- Other, of an alcoholic strength L Specific Rs 34.10 per litre`
+- **excise-act.txt** (line 2664): `2206.00.13 ---- Of an alcoholic strength L Specific Rs 47.05 per litre`
+- **excise-act.txt** (line 2670): `2206.00.19 ---- Other, of an alcoholic strength L Specific Rs 47.05 per litre`
+- **excise-act.txt** (line 2676): `2206.00.21 ---- Obtained by mixing spirits of L Specific Rs 100.80 per litre`
+- **excise-act.txt** (line 2680): `2206.00.29 ---- Other L Specific Rs 100.80 per litre`
+- **excise-act.txt** (line 2685): `2206.00.31 ---- In can L Specific Rs 47.05 per litre`
+- **excise-act.txt** (line 2689): `2206.00.39 ---- Other L Specific Rs 47.05 per litre`
+- **excise-act.txt** (line 2698): `2206.00.41 ---- Of an alcoholic strength not L Specific Rs 58.10 per litre`
+- **excise-act.txt** (line 2702): `2206.00.42 ---- Other, of an alcoholic strength L Specific Rs 58.10 per litre`
+- **excise-act.txt** (line 2706): `2206.00.43 ---- Of an alcoholic strength L Specific Rs 80.65 per litre`
+- **excise-act.txt** (line 2710): `2206.00.49 ---- Other L Specific Rs 80.65 per litre`
+- **excise-act.txt** (line 2715): `2206.00.51 ---- In can L Specific Rs 64 per litre plus`
+- **excise-act.txt** (line 2719): `2206.00.59 ---- Other L Specific Rs 64 per litre`
+- **excise-act.txt** (line 2725): `2206.00.61 ---- Made wine, of an alcoholic L Specific Rs 72.60 per litre`
+- **excise-act.txt** (line 2735): `2206.00.62 ---- Other made wine, of an L Specific Rs 72.60 per litre`
+- **excise-act.txt** (line 2737): `1.2 per cent of alcohol by volume litre`
+- **excise-act.txt** (line 2741): `2206.00.63 ---- Made wine, of an alcoholic L Specific Rs 100.80 per litre`
+- **excise-act.txt** (line 2747): `2206.00.64 ---- Other made wine, of an L Specific Rs 100.80 per litre`
+- **excise-act.txt** (line 2753): `2206.00.65 ---- Fortified made wine L Specific Rs 156.70 per litre`
+- **excise-act.txt** (line 2757): `2206.00.66 ---- Fortified made wine obtained L Specific Rs 156.70 per litre`
+- **excise-act.txt** (line 2763): `2206.00.71 ---- Island wine, of an alcoholic L Specific Rs 34.10 per litre`
+- **excise-act.txt** (line 2773): `2206.00.72 ---- Other Island wine, of an L Specific Rs 34.10 per litre`
+- **excise-act.txt** (line 2775): `1.2 per cent of alcohol by volume litre`
+- **excise-act.txt** (line 2779): `2206.00.73 ---- Island wine, of an alcoholic L Specific Rs 47.05 per litre`
+- **excise-act.txt** (line 2785): `2206.00.74 ---- Other Island wine, of an L Specific Rs 47.05 per litre`
+- **excise-act.txt** (line 2791): `2206.00.75 ---- Fortified Island wine L Specific Rs 100.80 per litre`
+- **excise-act.txt** (line 2795): `2206.00.76 ---- Fortified island wine obtained L Specific Rs 100.80 per litre`
+- **excise-act.txt** (line 2801): `2206.00.81 ---- Admixed wine, of an alcoholic L Specific Rs 88 per litre plus`
+- **excise-act.txt** (line 2811): `2206.00.82 ---- Other admixed wine, of an L Specific Rs 88 per litre`
+- **excise-act.txt** (line 2813): `1.2 per cent of alcohol by volume litre`
+- **excise-act.txt** (line 2817): `2206.00.83 ---- Admixed wine, of an alcoholic L Specific Rs 122.60 per litre`
+- **excise-act.txt** (line 2823): `2206.00.84 ---- Other admixed wine, of an L Specific Rs 122.60 per litre`
+- **excise-act.txt** (line 2829): `2206.00.85 ---- Fortified admixed Wine L Specific Rs 183.90 per litre`
+- **excise-act.txt** (line 2833): `2206.00.86 ---- Fortified admixed wine L Specific Rs 183.90 per litre`
+- **excise-act.txt** (line 2838): `2206.00.91 ---- Wine, of an alcoholic strength L Specific Rs 146.30 per litre`
+- **excise-act.txt** (line 2848): `2206.00.92 ---- Other wine, of an alcoholic L Specific Rs 146.30 per litre`
+- **excise-act.txt** (line 2854): `2206.00.93 ---- Wine, of an alcoholic strength L Specific Rs 202.60 per litre`
+- **excise-act.txt** (line 2860): `2206.00.94 ---- Other wine, of an alcoholic L Specific Rs 202.60 per litre`
+- **excise-act.txt** (line 2866): `2206.00.95 ---- Other, in can L Specific Rs 202.60 per litre`
+- **excise-act.txt** (line 2870): `2206.00.99 ---- Other L Specific Rs 202.60 per litre`
+- **excise-act.txt** (line 2873): `22.07 Undenatured ethyl alcohol of an`
+- **excise-act.txt** (line 2885): `2207.10.10 --- Alcohol for use as input in the L Specific 0`
+- **excise-act.txt** (line 2888): `2207.10.20 --- Alcohol for use as input in the L Specific 0`
+- **excise-act.txt** (line 2891): `2207.10.30 --- Alcohol for use as input in the L Specific 0`
+- **excise-act.txt** (line 2894): `2207.10.40 --- Alcohol for use as input in the L Specific 0`
+- **excise-act.txt** (line 2898): `2207.10.50 --- Alcohol for use as input in the L Specific 0`
+- **excise-act.txt** (line 2901): `2207.10.90 --- Other L Specific 0`
+- **excise-act.txt** (line 2906): `2207.20.10 --- Aviation spirit L Specific 0`
+- **excise-act.txt** (line 2913): `2207.20.20 --- Denatured alcohol (heating and L Specific 0`
+- **excise-act.txt** (line 2916): `2207.20.30 --- Denatured alcohol (power L Specific 0`
+- **excise-act.txt** (line 2919): `2207.20.90 --- Other L Specific 0`
+- **excise-act.txt** (line 2922): `22.08 Undenatured ethyl alcohol of an`
+- **excise-act.txt** (line 2930): `2208.20.11 ---- In bulk for bottling purposes L Specific Rs 1,692.50 per`
+- **excise-act.txt** (line 2934): `2208.20.19 ---- Other L Specific`
+- **excise-act.txt** (line 2944): `2208.20.21 ---- In bulk for bottling purposes L Specific`
+- **excise-act.txt** (line 2949): `2208.20.22 ---- Blended Brandy obtained by L Specific`
+- **excise-act.txt** (line 2954): `2208.20.29 ---- Other L Specific`
+- **excise-act.txt** (line 2959): `2208.20.90 --- Other L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 2964): `2208.30.10 --- In bulk for bottling purposes L Specific Rs 1,692.50 per`
+- **excise-act.txt** (line 2968): `2208.30.90 --- Other L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 2979): `2208.40.10 --- Agricultural rum L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 2983): `2208.40.20 --- Island recipe rum L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 2987): `2208.40.30 --- Spirits obtained by redistilling L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 2993): `2208.40.40 --- Spirits obtained by L Specific`
+- **excise-act.txt** (line 2998): `2208.40.90 --- Other L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 3004): `2208.50.11 ---- Distilled gin obtained by L Specific`
+- **excise-act.txt** (line 3008): `2208.50.19 ---- Other L Specific`
+- **excise-act.txt** (line 3017): `2208.50.21 ---- London gin obtained by mixing L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 3021): `2208.50.29 ---- Other L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 3026): `2208.50.91 ---- Obtained by mixing spirits of L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3030): `2208.50.99 ---- Other L Specific`
+- **excise-act.txt** (line 3039): `2208.60.11 ---- In bulk for bottling purposes L Specific Rs 1,692.50 per`
+- **excise-act.txt** (line 3046): `2208.60.19 ---- Other L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3049): `2208.60.20 --- Vodka produced from alcohol L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 3053): `2208.60.30 --- Vodka obtained by mixing L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3055): `2208.60.19 or 2208.60.90 with litre alcohol`
+- **excise-act.txt** (line 3058): `2208.60.90 --- Other L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3066): `2208.70.11 ---- In can L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 3070): `2208.70.19 ---- Other L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 3074): `2208.70.90 --- Other L Specific Rs 876.15 per litre`
+- **excise-act.txt** (line 3084): `2208.90.11 ---- In bulk for bottling purposes L Specific Rs 1,692.50 per`
+- **excise-act.txt** (line 3088): `2208.90.12 ---- Eau de vie obtained from spirits L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3092): `2208.90.19 ---- Other L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3097): `2208.90.21 ---- In can L Specific Rs 75.75 per litre`
+- **excise-act.txt** (line 3101): `2208.90.22 ---- Spirit cooler obtained by L Specific Rs 75.75 per litre`
+- **excise-act.txt** (line 3105): `2208.90.23 ---- Spirit cooler obtained by L Specific Rs 75.75 per litre`
+- **excise-act.txt** (line 3109): `2208.90.29 ---- Other L Specific Rs 75.75 per litre`
+- **excise-act.txt** (line 3118): `2208.90.31 ---- In bulk for bottling purposes L Specific Rs 1,692.50 per`
+- **excise-act.txt** (line 3122): `2208.90.39 ---- Other L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3127): `2208.90.61 ---- Obtained by mixing spirits of L Specific At the rate`
+- **excise-act.txt** (line 3135): `2208.90.69 ---- Other L Specific At the rate`
+- **excise-act.txt** (line 3144): `2208.90.91 ---- Obtained by mixing spirits of L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3148): `2208.90.92 ---- Obtained by mixing spirits of L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3157): `2208.90.93 ---- Other, in can L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3162): `2208.90.99 ---- Other L Specific Rs 2,705.70 per`
+- **excise-act.txt** (line 3165): `24.01 Unmanufactured tobacco; tobacco`
+- **excise-act.txt** (line 3167): `2401.10.00 - Tobacco, not stemmed/stripped Kg Ad valorem 0%`
+- **excise-act.txt** (line 3171): `2401.20.00 - Tobacco, partly or wholly Kg Ad valorem 0%`
+- **excise-act.txt** (line 3174): `2401.30.00 - Tobacco refuse Kg Ad valorem 0%`
+- **excise-act.txt** (line 3181): `24.02 Cigars, cheroots, cigarillos and`
+- **excise-act.txt** (line 3187): `2402.10.10 --- Cigarillos Kg Specific Rs 16,611 per`
+- **excise-act.txt** (line 3191): `2402.10.90 --- Other Kg Specific Rs 28,447 per kg`
+- **excise-act.txt** (line 3194): `2402.20.00 - Cigarettes containing tobacco Kg Specific Rs 8,237 per`
+- **excise-act.txt** (line 3199): `2402.90.10 --- Cigarillos Kg Specific Rs 16,611 per`
+- **excise-act.txt** (line 3203): `2402.90.90 --- Other Kg Specific Rs 8,237 per`
+- **excise-act.txt** (line 3206): `24.03 Other manufactured tobacco and`
+- **excise-act.txt** (line 3218): `2403.11.00 -- Water pipe tobacco specified in Kg Ad valorem 230%`
+- **excise-act.txt** (line 3222): `2403.19.10 --- Cut cigarette rag Kg Ad valorem 230%`
+- **excise-act.txt** (line 3225): `2403.19.90 --- Other Kg Ad valorem 230%`
+- **excise-act.txt** (line 3229): `2403.91.00 -- "Homogenised" or Kg Ad valorem 230%`
+- **excise-act.txt** (line 3236): `2403.99.00 -- Other Kg Ad valorem 230%`
+- **excise-act.txt** (line 3240): `24.04 Products containing tobacco,`
+- **excise-act.txt** (line 3250): `2404.11.00 -- Containing tobacco or kg Ad valorem 230%`
+- **excise-act.txt** (line 3253): `2404.12.00 -- Other, containing nicotine kg Ad valorem 230%`
+- **excise-act.txt** (line 3257): `2404.19.10 --- Containing tobacco substitutes kg Ad valorem 230%`
+- **excise-act.txt** (line 3264): `2404.19.90 --- Containing nicotine substitutes kg Ad valorem 230%`
+- **excise-act.txt** (line 3268): `2404.99.00 -- Other kg Ad valorem 230%`
+- **excise-act.txt** (line 3271): `2710.19.11 ---- Aviation spirit L Specific 0`
+- **excise-act.txt** (line 3275): `2710.19.19 ---- Other (Mogas) L Specific Rs 9.87 per litre`
+- **excise-act.txt** (line 3278): `2710.19.20 --- Spirit type jet fuel L Specific 0`
+- **excise-act.txt** (line 3283): `2710.19.31 ---- Jet fuel L Specific 0`
+- **excise-act.txt** (line 3286): `2710.19.39 ---- Other L Specific 0`
+- **excise-act.txt** (line 3294): `2710.19.50 --- Gas oils L Specific Rs 4.22 per litre`
+- **excise-act.txt** (line 3298): `2710.19.61 ---- Marine Residual Fuel Oil for L Specific 0`
+- **excise-act.txt** (line 3302): `2710.19.69 ---- Other L Specific 0`
+- **excise-act.txt** (line 3305): `27.11 Petroleum gases and other gaseous`
+- **excise-act.txt** (line 3309): `2711.13.10 ---In bulk for filling of cylinders Kg Specific 0`
+- **excise-act.txt** (line 3312): `2711.13.20 ---In cylinders not exceeding 12 kg Kg Specific 0`
+- **excise-act.txt** (line 3314): `2711.13.90 --- Other Kg Specific 0`
+- **excise-act.txt** (line 3320): `28.49 Carbides, whether or not`
+- **excise-act.txt** (line 3323): `2849.10.10 --- For fruit ripening Kg Ad valorem 15%`
+- **excise-act.txt** (line 3326): `36.04 Fireworks, signalling flares, rain`
+- **excise-act.txt** (line 3329): `3604.10.00 - Fireworks Kg Ad valorem 30%`
+- **excise-act.txt** (line 3333): `3604.90.10 --- Firecrackers and the like Kg Ad valorem 30%`
+- **excise-act.txt** (line 3336): `38.08 Insecticides, rodenticides,`
+- **excise-act.txt** (line 3349): `3808.91.30 --- For agricultural purposes, other Kg Ad valorem 15%`
+- **excise-act.txt** (line 3355): `3808.93.10 --- Herbicides, other than bio- Kg Ad valorem 15%`
+- **excise-act.txt** (line 3358): `3808.93.20 --- Fruit ripening regulators Kg Ad valorem 15%`
+- **excise-act.txt** (line 3361): `38.24 Prepared binders for foundry`
+- **excise-act.txt** (line 3373): `3824.99.50 --- Fruit ripening preparations Kg Ad valorem 15%`
+- **excise-act.txt** (line 3377): `3824.99.91 ---- Fusel Oil kg Ad valorem 0%`
+- **excise-act.txt** (line 3381): `39.23 Articles for the conveyance or`
+- **excise-act.txt** (line 3387): `3923.30.10 --- Plastic bottles containing goods U Specific Rs 2 per unit`
+- **excise-act.txt** (line 3400): `48.13 Cigarette paper, whether or not cut`
+- **excise-act.txt** (line 3403): `4813.10.00 -In the form of booklets or tubes Kg Ad valorem 30%`
+- **excise-act.txt** (line 3406): `4813.20.00 -In rolls of a width not exceeding 5 Kg Ad valorem 30%`
+- **excise-act.txt** (line 3409): `84.07 Spark-ignition reciprocating or`
+- **excise-act.txt** (line 3418): `8407.21.10 --- Not exceeding 25 horsepower U Ad valorem 0%`
+- **excise-act.txt** (line 3421): `8407.21.20 --- Exceeding 25 horsepower but U Ad valorem 0%`
+- **excise-act.txt** (line 3426): `8407.21.91 ----Using non-fossil fuel U Ad valorem 0%`
+- **excise-act.txt** (line 3429): `8407.21.99 ----Other U Ad valorem 50%`
+- **excise-act.txt** (line 3432): `84.08 Compression-ignition internal`
+- **excise-act.txt** (line 3437): `8408.10.11 ---- Not exceeding 25 horsepower U Ad valorem 0%`
+- **excise-act.txt** (line 3444): `8408.10.12 ---- Exceeding 25 horsepower but U Ad valorem 0%`
+- **excise-act.txt** (line 3448): `8408.10.13 ---- Exceeding 150 horsepower U Ad valorem 0%`
+- **excise-act.txt** (line 3451): `8408.10.19 ---- Other U Ad valorem 50%`
+- **excise-act.txt** (line 3454): `8408.10.90 --- Other U Ad valorem 0%`
+- **excise-act.txt** (line 3457): `84.19 Machinery, plant or laboratory`
+- **excise-act.txt** (line 3481): `8419.11.10 --- Of the household type U Ad valorem 15%`
+- **excise-act.txt** (line 3484): `85.16 Electric instantaneous or storage`
+- **excise-act.txt** (line 3500): `8516.10.90 --- Other U Ad valorem 15%`
+- **excise-act.txt** (line 3508): `87.02 Motor vehicles for the transport of`
+- **excise-act.txt** (line 3517): `8702.10.21 ---- Semi-low floor buses of a U Ad valorem 0%`
+- **excise-act.txt** (line 3520): `8702.10.29 ---- Other U Ad valorem 0%`
+- **excise-act.txt** (line 3523): `8702.10.30 --- Second-hand buses operating U Ad valorem 0%`
+- **excise-act.txt** (line 3528): `8702.10.91 ---- New U Ad valorem 20%`
+- **excise-act.txt** (line 3535): `8702.10.99 ---- Second-hand U Ad valorem 20%`
+- **excise-act.txt** (line 3545): `8702.20.11 ---- Semi-low floor buses of a U Ad valorem 0%`
+- **excise-act.txt** (line 3549): `8702.20.19 ---- Other U Ad valorem 0%`
+- **excise-act.txt** (line 3552): `8702.20.20 --- Second-hand buses operating U Ad valorem 0%`
+- **excise-act.txt** (line 3558): `8702.20.91 ---- New, other than those capable U Ad valorem 15%`
+- **excise-act.txt** (line 3565): `8702.20.92 ---- New, capable of being charged U Ad valorem 10%`
+- **excise-act.txt** (line 3568): `8702.20.93 ---- Second-hand, other than those U Ad valorem 15%`
+- **excise-act.txt** (line 3572): `8702.20.94 ---- Second-hand, capable of being U Ad valorem 10%`
+- **excise-act.txt** (line 3582): `8702.30.11 ---- Semi-low floor buses of a U Ad valorem 0%`
+- **excise-act.txt** (line 3585): `8702.30.19 ---- Other U Ad valorem 0%`
+- **excise-act.txt** (line 3588): `8702.30.20 --- Second-hand buses operating U Ad valorem 0%`
+- **excise-act.txt** (line 3597): `8702.30.91 ---- New, other than those capable U Ad valorem 15%`
+- **excise-act.txt** (line 3600): `8702.30.92 ---- New, capable of being charged U Ad valorem 10%`
+- **excise-act.txt** (line 3603): `8702.30.93 ---- Second-hand, other than those U Ad valorem 15%`
+- **excise-act.txt** (line 3607): `8702.30.94 ---- Second-hand, capable of being U Ad valorem 10%`
+- **excise-act.txt** (line 3615): `8702.40.11 ---- Semi-low floor buses of a U Ad valorem 0%`
+- **excise-act.txt** (line 3618): `8702.40.19 ---- Other U Ad valorem 0%`
+- **excise-act.txt** (line 3625): `8702.40.20 --- Second-hand buses operating U Ad valorem 0%`
+- **excise-act.txt** (line 3630): `8702.40.91 ---- New, of a power rating not U Ad valorem 5%`
+- **excise-act.txt** (line 3633): `8702.40.92 ---- New, of a power rating U Ad valorem 5%`
+- **excise-act.txt** (line 3636): `8702.40.93 ---- Second-hand, of a power rating U Ad valorem 5%`
+- **excise-act.txt** (line 3639): `8702.40.99 ---- Second-hand, of a power rating U Ad valorem 5%`
+- **excise-act.txt** (line 3646): `8702.90.21 ---- Semi-low floor buses of a U Ad valorem 0%`
+- **excise-act.txt** (line 3653): `8702.90.29 ---- Other U Ad valorem 0%`
+- **excise-act.txt** (line 3656): `8702.90.30 --- Second-hand buses operating U Ad valorem 0%`
+- **excise-act.txt** (line 3661): `8702.90.91 ---- New U Ad valorem 20%`
+- **excise-act.txt** (line 3664): `8702.90.99 ---- Second-hand U Ad valorem 20%`
+- **excise-act.txt** (line 3667): `87.03 Motor cars and other motor`
+- **excise-act.txt** (line 3680): `8703.10.11 ---- Electrically operated U Ad valorem 0%`
+- **excise-act.txt** (line 3684): `8703.10.12 ---- With both an internal U Ad valorem 0%`
+- **excise-act.txt** (line 3687): `8703.10.19 ---- Other U Ad valorem 30%`
+- **excise-act.txt** (line 3691): `8703.10.91 ---- Electrically operated U Ad valorem 0%`
+- **excise-act.txt** (line 3695): `8703.10.92 ---- With both an internal U Ad valorem 0%`
+- **excise-act.txt** (line 3698): `8703.10.99 ---- Other U Ad valorem 30%`
+- **excise-act.txt** (line 3710): `8703.21.11 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3713): `8703.21.14 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 3717): `8703.21.15 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 3726): `8703.21.19 ---- Other U Ad valorem 45%`
+- **excise-act.txt** (line 3730): `8703.21.91 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3733): `8703.21.94 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 3737): `8703.21.95 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 3750): `8703.21.99 ---- Other U Ad valorem 45%`
+- **excise-act.txt** (line 3757): `8703.22.11 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3761): `8703.22.13 ---- Of a cylinder capacity not U Ad valorem 55%`
+- **excise-act.txt** (line 3765): `8703.22.14 ---- Equipped with an electric boost U Ad valorem 35%`
+- **excise-act.txt** (line 3772): `8703.22.19 ---- Other U Ad valorem 55%`
+- **excise-act.txt** (line 3780): `8703.22.91 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3784): `8703.22.93 ---- Of a cylinder capacity not U Ad valorem 55%`
+- **excise-act.txt** (line 3788): `8703.22.94 ---- Equipped with an electric boost U Ad valorem 35%`
+- **excise-act.txt** (line 3795): `8703.22.99 ---- Other U Ad valorem 55%`
+- **excise-act.txt** (line 3802): `8703.23.11 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3810): `8703.23.13 ---- Of a cylinder capacity not U Ad valorem 55%`
+- **excise-act.txt** (line 3814): `8703.23.14 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 3818): `8703.23.15 ---- Of a cylinder capacity not U Ad valorem 35%`
+- **excise-act.txt** (line 3827): `8703.23.16 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 3837): `8703.23.17 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 3850): `8703.23.19 ---- Other U Ad valorem 100%`
+- **excise-act.txt** (line 3855): `8703.23.91 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3859): `8703.23.93 ---- Of a cylinder capacity not U Ad valorem 55%`
+- **excise-act.txt** (line 3863): `8703.23.94 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 3867): `8703.23.95 ---- Of a cylinder capacity not U Ad valorem 35%`
+- **excise-act.txt** (line 3876): `8703.23.96 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 3890): `8703.23.97 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 3899): `8703.23.99 ---- Other U Ad valorem 100%`
+- **excise-act.txt** (line 3905): `8703.24.11 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3909): `8703.24.13 ---- Equipped with an electric boost U Ad valorem 75%`
+- **excise-act.txt** (line 3916): `8703.24.19 ---- Other U Ad valorem 100%`
+- **excise-act.txt** (line 3924): `8703.24.91 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3928): `8703.24.93 ---- Equipped with an electric boost U Ad valorem 75%`
+- **excise-act.txt** (line 3935): `8703.24.99 ---- Other U Ad valorem 100%`
+- **excise-act.txt** (line 3945): `8703.31.11 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3952): `8703.31.14 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 3956): `8703.31.15 ---- Of a cylinder capacity U Ad valorem 45%`
+- **excise-act.txt** (line 3960): `8703.31.16 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 3964): `8703.31.17 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 3975): `8703.31.18 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 3984): `8703.31.19 ---- Other U Ad valorem 55%`
+- **excise-act.txt** (line 3992): `8703.31.91 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 3995): `8703.31.94 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 3999): `8703.31.95 ---- Of a cylinder capacity U Ad valorem 45%`
+- **excise-act.txt** (line 4003): `8703.31.96 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4007): `8703.31.97 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4018): `8703.31.98 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4031): `8703.31.99 ---- Other U Ad valorem 55%`
+- **excise-act.txt** (line 4038): `8703.32.11 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 4042): `8703.32.13 ---- Of a cylinder capacity not U Ad valorem 55%`
+- **excise-act.txt** (line 4046): `8703.32.14 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4050): `8703.32.15 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4065): `8703.32.16 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4077): `8703.32.17 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4086): `8703.32.19 ---- Other U Ad valorem 100%`
+- **excise-act.txt** (line 4094): `8703.32.91 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 4098): `8703.32.93 ---- Of a cylinder capacity not U Ad valorem 55%`
+- **excise-act.txt** (line 4102): `8703.32.94 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4106): `8703.32.95 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4117): `8703.32.96 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4131): `8703.32.97 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4140): `8703.32.99 ---- Other U Ad valorem 100%`
+- **excise-act.txt** (line 4146): `8703.33.11 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 4150): `8703.33.13 ---- Equipped with an electric boost U Ad valorem 75%`
+- **excise-act.txt** (line 4157): `8703.33.19 ---- Other U Ad valorem 100%`
+- **excise-act.txt** (line 4165): `8703.33.91 ---- Ambulances and hearses U Ad valorem 0%`
+- **excise-act.txt** (line 4169): `8703.33.93 ---- Equipped with an electric boost U Ad valorem 75%`
+- **excise-act.txt** (line 4176): `8703.33.99 ---- Other U Ad valorem 100%`
+- **excise-act.txt** (line 4187): `8703.40.11 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 4195): `8703.40.12 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4199): `8703.40.13 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4203): `8703.40.14 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4207): `8703.40.15 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4211): `8703.40.16 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4215): `8703.40.91 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 4219): `8703.40.92 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4223): `8703.40.93 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4227): `8703.40.94 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4235): `8703.40.95 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4239): `8703.40.96 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4251): `8703.50.11 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 4255): `8703.50.12 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4259): `8703.50.13 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4263): `8703.50.14 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4271): `8703.50.15 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4275): `8703.50.16 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4279): `8703.50.91 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 4283): `8703.50.92 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4287): `8703.50.93 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4291): `8703.50.94 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4295): `8703.50.95 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4299): `8703.50.96 ---- Of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4314): `8703.60.11 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 4318): `8703.60.12 ---- Of a cylinder capacity U Ad valorem 15%`
+- **excise-act.txt** (line 4322): `8703.60.13 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4326): `8703.60.14 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4330): `8703.60.15 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4334): `8703.60.16 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4343): `8703.60.91 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 4347): `8703.60.92 ---- Of a cylinder capacity U Ad valorem 15%`
+- **excise-act.txt** (line 4351): `8703.60.93 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4355): `8703.60.94 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4359): `8703.60.95 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4363): `8703.60.96 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4379): `8703.70.11 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 4383): `8703.70.12 ---- Of a cylinder capacity U Ad valorem 15%`
+- **excise-act.txt** (line 4387): `8703.70.13 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4391): `8703.70.14 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4395): `8703.70.15 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4399): `8703.70.16 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4404): `8703.70.91 ---- Of a cylinder capacity not U Ad valorem 0%`
+- **excise-act.txt** (line 4408): `8703.70.92 ---- Of a cylinder capacity U Ad valorem 15%`
+- **excise-act.txt** (line 4412): `8703.70.93 ---- Of a cylinder capacity U Ad valorem 25%`
+- **excise-act.txt** (line 4420): `8703.70.94 ---- Of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 4424): `8703.70.95 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4428): `8703.70.96 ---- Of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4435): `8703.80.11 ---- Of a power rating not U Ad valorem 15%`
+- **excise-act.txt** (line 4439): `8703.80.12 ---- Of a power rating exceeding U Ad valorem 25%`
+- **excise-act.txt** (line 4442): `8703.80.14 ---- Three-wheeled mobility scooter U Ad valorem 0%`
+- **excise-act.txt** (line 4446): `8703.80.15 ---- Three-wheeled mobility scooter U Ad valorem 15%`
+- **excise-act.txt** (line 4455): `8703.80.91 ---- Of a power rating not U Ad valorem 15%`
+- **excise-act.txt** (line 4459): `8703.80.92 ---- Of a power rating exceeding U Ad valorem 25%`
+- **excise-act.txt** (line 4462): `8703.80.94 ---- Three-wheeled mobility scooter U Ad valorem 0%`
+- **excise-act.txt** (line 4466): `8703.80.95 ---- Three-wheeled mobility scooter U Ad valorem 15%`
+- **excise-act.txt** (line 4488): `8703.90.21 ---- Of a cylinder capacity not U Ad Valorem 0%`
+- **excise-act.txt** (line 4492): `8703.90.22 ---- Of a cylinder capacity U Ad Valorem 15%`
+- **excise-act.txt** (line 4496): `8703.90.23 ---- Of a cylinder capacity U Ad Valorem 25%`
+- **excise-act.txt** (line 4500): `8703.90.24 ---- Of a cylinder capacity U Ad Valorem 35%`
+- **excise-act.txt** (line 4504): `8703.90.25 ---- Of a cylinder capacity U Ad Valorem 55%`
+- **excise-act.txt** (line 4508): `8703.90.26 ---- Of a cylinder capacity U Ad Valorem 55%`
+- **excise-act.txt** (line 4517): `8703.90.31 ---- Of a cylinder capacity not U Ad Valorem 0%`
+- **excise-act.txt** (line 4525): `8703.90.32 ---- Of a cylinder capacity U Ad Valorem 15%`
+- **excise-act.txt** (line 4529): `8703.90.33 ---- Of a cylinder capacity U Ad Valorem 25%`
+- **excise-act.txt** (line 4533): `8703.90.34 ---- Of a cylinder capacity U Ad Valorem 35%`
+- **excise-act.txt** (line 4537): `8703.90.35 ---- Of a cylinder capacity U Ad Valorem 55%`
+- **excise-act.txt** (line 4541): `8703.90.36 ---- Of a cylinder capacity U Ad Valorem 55%`
+- **excise-act.txt** (line 4551): `8703.90.41 ---- Of a cylinder capacity not U Ad Valorem 0%`
+- **excise-act.txt** (line 4555): `8703.90.42 ---- Of a cylinder capacity U Ad Valorem 25%`
+- **excise-act.txt** (line 4559): `8703.90.43 ---- Of a cylinder capacity U Ad Valorem 35%`
+- **excise-act.txt** (line 4567): `8703.90.44 ---- Of a cylinder capacity U Ad Valorem 55%`
+- **excise-act.txt** (line 4571): `8703.90.45 ---- Of a cylinder capacity U Ad Valorem 75%`
+- **excise-act.txt** (line 4575): `8703.90.46 ---- Of a cylinder capacity U Ad Valorem 75%`
+- **excise-act.txt** (line 4585): `8703.90.51 ---- Of a cylinder capacity not U Ad Valorem 0%`
+- **excise-act.txt** (line 4589): `8703.90.52 ---- Of a cylinder capacity U Ad Valorem 25%`
+- **excise-act.txt** (line 4593): `8703.90.53 ---- Of a cylinder capacity U Ad Valorem 35%`
+- **excise-act.txt** (line 4597): `8703.90.54 ---- Of a cylinder capacity U Ad Valorem 55%`
+- **excise-act.txt** (line 4605): `8703.90.55 ---- Of a cylinder capacity U Ad Valorem 75%`
+- **excise-act.txt** (line 4609): `8703.90.56 ---- Of a cylinder capacity U Ad Valorem 75%`
+- **excise-act.txt** (line 4612): `87.04 Motor vehicles for the transport of`
+- **excise-act.txt** (line 4620): `8704.21.11 ---- New, with single space cabin U Ad valorem 10%`
+- **excise-act.txt** (line 4624): `8704.21.12 ---- New, with single space cabin U Ad valorem 5%`
+- **excise-act.txt** (line 4635): `8704.21.13 ---- New, with double space cabin U Ad valorem 30%`
+- **excise-act.txt** (line 4638): `8704.21.14 ---- New, with double space cabin U Ad valorem 20%`
+- **excise-act.txt** (line 4645): `8704.21.15 ---- Second-hand, with single space U Ad valorem 10%`
+- **excise-act.txt** (line 4648): `8704.21.16 ---- Second-hand, with single space U Ad valorem 5%`
+- **excise-act.txt** (line 4655): `8704.21.17 ---- Second-hand, with double U Ad valorem 30%`
+- **excise-act.txt** (line 4658): `8704.21.18 ---- Second-hand, with double U Ad valorem 20%`
+- **excise-act.txt** (line 4672): `8704.21.21 ---- New U Ad valorem 10%`
+- **excise-act.txt** (line 4676): `8704.21.22 ---- New, imported in completely U Ad valorem 0%`
+- **excise-act.txt** (line 4680): `8704.21.25 ---- New, refrigerated lorries U Ad valorem 0%`
+- **excise-act.txt** (line 4683): `8704.21.26 ---- Second-hand, refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 4687): `8704.21.29 ---- Second-hand U Ad valorem 10%`
+- **excise-act.txt** (line 4692): `8704.21.31 ---- Vans with no bench or anchor U Ad valorem 10%`
+- **excise-act.txt** (line 4705): `8704.21.32 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4709): `8704.21.33 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4713): `8704.21.34 ---- Other, of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4717): `8704.21.35 ---- Other, of a cylinder capacity U Ad valorem 100%`
+- **excise-act.txt** (line 4723): `8704.21.41 ---- Vans with no bench or anchor U Ad valorem 10%`
+- **excise-act.txt** (line 4732): `8704.21.42 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4736): `8704.21.43 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4744): `8704.21.44 ---- Other, of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4748): `8704.21.45 ---- Other, of a cylinder capacity U Ad valorem 100%`
+- **excise-act.txt** (line 4755): `8704.21.51 ---- For motor vehicles of HS U Ad valorem 5%`
+- **excise-act.txt** (line 4759): `8704.21.52 ---- For motor vehicles of HS U Ad valorem 10%`
+- **excise-act.txt** (line 4761): `8704.21.21, 8704.21.29, importation`
+- **excise-act.txt** (line 4762): `8704.21.31 and 8704.21.41`
+- **excise-act.txt** (line 4763): `8704.21.53 ---- For motor vehicles of HS U Ad valorem 20%`
+- **excise-act.txt** (line 4767): `8704.21.54 ---- For motor vehicles of HS U Ad valorem 30%`
+- **excise-act.txt** (line 4770): `8704.21.55 ---- For motor vehicles of HS U Ad valorem 55%`
+- **excise-act.txt** (line 4772): `8704.21.42 and 8704.21.43 importation`
+- **excise-act.txt** (line 4774): `8704.21.56 ---- For motor vehicles of HS U Ad valorem 75%`
+- **excise-act.txt** (line 4781): `8704.21.57 ---- For motor vehicles of HS U Ad valorem 100%`
+- **excise-act.txt** (line 4786): `8704.21.61 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 4789): `8704.21.62 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 4797): `8704.22.11 ---- For motor vehicles of H.S. U Ad valorem 10%`
+- **excise-act.txt** (line 4801): `8704.22.19 ---- For motor vehicles of H.S. U Ad valorem 10%`
+- **excise-act.txt** (line 4809): `8704.22.41 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 4812): `8704.22.42 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 4816): `8704.22.51 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 4819): `8704.22.52 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 4824): `8704.22.91 ---- New U Ad valorem 10%`
+- **excise-act.txt** (line 4828): `8704.22.92 ---- New, imported in completely U Ad valorem 0%`
+- **excise-act.txt** (line 4833): `8704.22.99 ---- Second-hand U Ad valorem 10%`
+- **excise-act.txt** (line 4845): `8704.23.11 ---- For motor vehicles of H.S. U Ad valorem 10%`
+- **excise-act.txt** (line 4849): `8704.23.19 ---- For motor vehicles of H.S. U Ad valorem 10%`
+- **excise-act.txt** (line 4853): `8704.23.41 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 4856): `8704.23.42 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 4861): `8704.23.91 ---- New U Ad valorem 10%`
+- **excise-act.txt** (line 4865): `8704.23.92 ---- New, imported in completely U Ad valorem 0%`
+- **excise-act.txt** (line 4874): `8704.23.99 ---- Second-hand U Ad valorem 10%`
+- **excise-act.txt** (line 4884): `8704.31.12 ---- New, with single space cabin U Ad valorem 5%`
+- **excise-act.txt** (line 4891): `8704.31.13 ---- New, with double space cabin U Ad valorem 30%`
+- **excise-act.txt** (line 4894): `8704.31.14 ---- New, with double space cabin U Ad valorem 20%`
+- **excise-act.txt** (line 4905): `8704.31.15 ---- Second-hand, with single space U Ad valorem 10%`
+- **excise-act.txt** (line 4908): `8704.31.16 ---- Second-hand, with single space U Ad valorem 5%`
+- **excise-act.txt** (line 4915): `8704.31.17 ---- Second-hand, with double U Ad valorem 30%`
+- **excise-act.txt** (line 4918): `8704.31.18 ---- Second-hand, with double U Ad valorem 20%`
+- **excise-act.txt** (line 4928): `8704.31.21 ---- New U Ad valorem 10%`
+- **excise-act.txt** (line 4932): `8704.31.22 ---- New, imported in completely U Ad valorem 0%`
+- **excise-act.txt** (line 4941): `8704.31.29 ---- Second-hand U Ad valorem 10%`
+- **excise-act.txt** (line 4946): `8704.31.31 ---- Vans with no bench or anchor U Ad valorem 10%`
+- **excise-act.txt** (line 4955): `8704.31.32 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4959): `8704.31.33 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4963): `8704.31.34 ---- Other, of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4967): `8704.31.35 ---- Other, of a cylinder capacity U Ad valorem 100%`
+- **excise-act.txt** (line 4976): `8704.31.41 ---- Vans with no bench or anchor U Ad valorem 10%`
+- **excise-act.txt** (line 4985): `8704.31.42 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4989): `8704.31.43 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 4993): `8704.31.44 ---- Other, of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 4997): `8704.31.45 ---- Other, of a cylinder capacity U Ad valorem 100%`
+- **excise-act.txt** (line 5012): `8704.31.51 ---- For motor vehicles of HS U Ad valorem 5%`
+- **excise-act.txt** (line 5015): `8704.31.52 ---- For motor vehicles of HS U Ad valorem 10%`
+- **excise-act.txt** (line 5017): `8704.31.21, 8704.31.29, importation`
+- **excise-act.txt** (line 5018): `8704.31.31 and 8704.31.41`
+- **excise-act.txt** (line 5019): `8704.31.53 ---- For motor vehicles of HS U Ad valorem 20%`
+- **excise-act.txt** (line 5023): `8704.31.54 ---- For motor vehicles of HS U Ad valorem 30%`
+- **excise-act.txt** (line 5026): `8704.31.55 ---- For motor vehicles of HS U Ad valorem 55%`
+- **excise-act.txt** (line 5028): `8704.31.42 and 8704.31.43 importation`
+- **excise-act.txt** (line 5029): `8704.31.56 ---- For motor vehicles of HS U Ad valorem 75%`
+- **excise-act.txt** (line 5033): `8704.31.57 ---- For motor vehicles of HS U Ad valorem 100%`
+- **excise-act.txt** (line 5039): `8704.31.61 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 5046): `8704.31.62 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 5054): `8704.32.11 ---- For motor vehicles of HS Code U Ad valorem 10%`
+- **excise-act.txt** (line 5055): `8704.32.91 or value at`
+- **excise-act.txt** (line 5058): `8704.32.19 ---- For motor vehicles of HS Code U Ad valorem 10%`
+- **excise-act.txt** (line 5059): `8704.32.99 or value at`
+- **excise-act.txt** (line 5062): `8704.32.41 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 5065): `8704.32.42 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 5074): `8704.32.91 ---- New U Ad valorem 10%`
+- **excise-act.txt** (line 5078): `8704.32.92 ---- New, imported in completely U Ad valorem 0%`
+- **excise-act.txt** (line 5083): `8704.32.99 ---- Second-hand U Ad valorem 10%`
+- **excise-act.txt** (line 5094): `8704.41.11 ---- New, with single space cabin, U Ad valorem 5%`
+- **excise-act.txt** (line 5098): `8704.41.12 ---- New, with single space cabin, U Ad valorem 5%`
+- **excise-act.txt** (line 5106): `8704.41.13 ---- Second-hand, with single space U Ad valorem 5%`
+- **excise-act.txt** (line 5110): `8704.41.14 ---- Second-hand, with single space U Ad valorem 5%`
+- **excise-act.txt** (line 5114): `8704.41.15 ---- New, with double space cabin, U Ad valorem 20%`
+- **excise-act.txt** (line 5118): `8704.41.16 ---- New, with double space cabin, U Ad valorem 15%`
+- **excise-act.txt** (line 5122): `8704.41.17 ---- Second-hand, with double U Ad valorem 20%`
+- **excise-act.txt** (line 5127): `8704.41.18 ---- Second-hand, with double U Ad valorem 15%`
+- **excise-act.txt** (line 5137): `8704.41.21 ---- New U Ad valorem 5%`
+- **excise-act.txt** (line 5141): `8704.41.22 ---- Second-hand U Ad valorem 5%`
+- **excise-act.txt** (line 5144): `8704.41.23 ---- New, Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5147): `8704.41.24 ---- Second-hand, Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5152): `8704.41.31 ---- With no bench or anchor points U Ad valorem 5%`
+- **excise-act.txt** (line 5161): `8704.41.32 ---- Other, of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 5165): `8704.41.33 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 5169): `8704.41.34 ---- Other, of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 5176): `8704.41.35 ---- Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5181): `8704.41.41 ---- With no bench or anchor points U Ad valorem 5%`
+- **excise-act.txt** (line 5190): `8704.41.42 ---- Other, of a cylinder capacity U Ad valorem 35%`
+- **excise-act.txt** (line 5194): `8704.41.43 ---- Other, of a cylinder capacity U Ad valorem 55%`
+- **excise-act.txt** (line 5198): `8704.41.44 ---- Other, of a cylinder capacity U Ad valorem 75%`
+- **excise-act.txt** (line 5201): `8704.41.45 ---- Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5211): `8704.41.51 ---- For motor vehicles of HS U Ad valorem 5%`
+- **excise-act.txt** (line 5213): `8704.41.13, 8704.41.14, importation`
+- **excise-act.txt** (line 5214): `8704.41.21, 8704.41.22,`
+- **excise-act.txt** (line 5215): `8704.41.31 and 8704.41.41`
+- **excise-act.txt** (line 5216): `8704.41.52 ---- For motor vehicles of HS Code U Ad valorem 15%`
+- **excise-act.txt** (line 5217): `8704.41.16 and 8704.41.18 or value at`
+- **excise-act.txt** (line 5219): `8704.41.53 ---- For motor vehicles of HS Code U Ad valorem 20%`
+- **excise-act.txt** (line 5220): `8704.41.15 and 8704.41.17 or value at`
+- **excise-act.txt** (line 5222): `8704.41.54 ---- For motor vehicles of HS Code U Ad valorem 35%`
+- **excise-act.txt** (line 5223): `8704.41.32 and 8704.41.42 or value at`
+- **excise-act.txt** (line 5225): `8704.41.55 ---- For motor vehicles of HS Code U Ad valorem 55%`
+- **excise-act.txt** (line 5226): `8704.41.33 and 8704.41.43 or value at`
+- **excise-act.txt** (line 5228): `8704.41.56 ---- For motor vehicles of HS U Ad valorem 75%`
+- **excise-act.txt** (line 5234): `8704.42.10 --- Chassis for lorries fitted with U Ad valorem 5%`
+- **excise-act.txt** (line 5242): `8704.42.20 --- New motor vehicles U Ad valorem 5%`
+- **excise-act.txt** (line 5246): `8704.42.30 --- Second-hand motor vehicles U Ad valorem 5%`
+- **excise-act.txt** (line 5249): `8704.42.40 --- New, refrigerated vans U Ad valorem 0%`
+- **excise-act.txt** (line 5252): `8704.42.50 --- Second-hand, refrigerated vans U Ad valorem 0%`
+- **excise-act.txt** (line 5255): `8704.42.60 --- New, refrigerated lorries U Ad valorem 0%`
+- **excise-act.txt** (line 5258): `8704.42.70 --- Second-hand, refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5263): `8704.43.10 --- Chassis for lorries fitted with U Ad valorem 5%`
+- **excise-act.txt** (line 5267): `8704.43.20 --- New motor vehicles U Ad valorem 5%`
+- **excise-act.txt** (line 5271): `8704.43.30 --- Second-hand motor vehicles U Ad valorem 5%`
+- **excise-act.txt** (line 5274): `8704.43.40 --- New, refrigerated lorries U Ad valorem 0%`
+- **excise-act.txt** (line 5281): `8704.43.50 --- Second-hand, refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5292): `8704.51.11 ---- New, with single space cabin, U Ad valorem 5%`
+- **excise-act.txt** (line 5296): `8704.51.12 ---- New, with single space cabin, U Ad valorem 5%`
+- **excise-act.txt** (line 5300): `8704.51.13 ---- Second-hand, with single space U Ad valorem 5%`
+- **excise-act.txt** (line 5304): `8704.51.14 ---- Second-hand, with single space U Ad valorem 5%`
+- **excise-act.txt** (line 5312): `8704.51.15 ---- New, with double space cabin, U Ad valorem 20%`
+- **excise-act.txt** (line 5316): `8704.51.16 ---- New, with double space cabin, U Ad valorem 15%`
+- **excise-act.txt** (line 5320): `8704.51.17 ---- Second-hand, with double U Ad valorem 20%`
+- **excise-act.txt** (line 5325): `8704.51.18 ---- Second-hand, with double U Ad valorem 15%`
+- **excise-act.txt** (line 5331): `8704.51.21 ---- New U Ad valorem 5%`
+- **excise-act.txt** (line 5335): `8704.51.22 ---- Second-hand U Ad valorem 5%`
+- **excise-act.txt** (line 5338): `8704.51.23 ---- New, Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5345): `8704.51.24 ---- Second-hand, Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5350): `8704.51.31 ---- With no bench or anchor points U Ad valorem 5%`
+- **excise-act.txt** (line 5359): `8704.51.32 ---- Other, of an engine capacity U Ad valorem 35%`
+- **excise-act.txt** (line 5363): `8704.51.33 ---- Other, of an engine capacity U Ad valorem 55%`
+- **excise-act.txt** (line 5367): `8704.51.34 ---- Other, of an engine capacity U Ad valorem 75%`
+- **excise-act.txt** (line 5370): `8704.51.35 ---- Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5379): `8704.51.41 ---- With no bench or anchor points U Ad valorem 5%`
+- **excise-act.txt** (line 5388): `8704.51.42 ---- Other, of an engine capacity U Ad valorem 35%`
+- **excise-act.txt** (line 5392): `8704.51.43 ---- Other, of an engine capacity U Ad valorem 55%`
+- **excise-act.txt** (line 5396): `8704.51.44 ---- Other, of an engine capacity U Ad valorem 75%`
+- **excise-act.txt** (line 5399): `8704.51.45 ---- Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5409): `8704.51.51 ---- For motor vehicles of HS U Ad valorem 5%`
+- **excise-act.txt** (line 5411): `8704.51.13, 8704.51.14, importation`
+- **excise-act.txt** (line 5412): `8704.51.21, 8704.51.22,`
+- **excise-act.txt** (line 5413): `8704.51.31 and 8704.51.41`
+- **excise-act.txt** (line 5414): `8704.51.52 ---- For motor vehicles of HS Code U Ad valorem 15%`
+- **excise-act.txt** (line 5415): `8704.51.16 and 8704.51.18 or value at`
+- **excise-act.txt** (line 5417): `8704.51.53 ---- For motor vehicles of H. S. U Ad valorem 20%`
+- **excise-act.txt** (line 5420): `8704.51.54 ---- For motor vehicles of HS Code U Ad valorem 35%`
+- **excise-act.txt** (line 5421): `8704.51.32 and 8704.51.42 or value at`
+- **excise-act.txt** (line 5423): `8704.51.55 ---- For motor vehicles of HS Code U Ad valorem 55%`
+- **excise-act.txt** (line 5424): `8704.51.33 and 8704.51.43 or value at`
+- **excise-act.txt** (line 5426): `8704.51.56 ---- For motor vehicles of HS U Ad valorem 75%`
+- **excise-act.txt** (line 5435): `8704.52.10 --- Chassis for lorries fitted with U Ad valorem 5%`
+- **excise-act.txt** (line 5439): `8704.52.20 --- New motor vehicles U Ad valorem 5%`
+- **excise-act.txt** (line 5443): `8704.52.30 --- Second-hand motor vehicles U Ad valorem 5%`
+- **excise-act.txt** (line 5446): `8704.52.40 --- New, refrigerated vans U Ad valorem 0%`
+- **excise-act.txt** (line 5449): `8704.52.50 --- Second-hand, refrigerated vans U Ad valorem 0%`
+- **excise-act.txt** (line 5452): `8704.52.60 --- New, refrigerated lorries U Ad valorem 0%`
+- **excise-act.txt** (line 5455): `8704.52.70 --- Second-hand, refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5467): `8704.60.11 ---- New, with single space cabin, U Ad valorem 5%`
+- **excise-act.txt** (line 5471): `8704.60.12 ---- New, with single space cabin, U Ad valorem 5%`
+- **excise-act.txt** (line 5475): `8704.60.13 ---- New, with double space cabin, U Ad valorem 10%`
+- **excise-act.txt** (line 5479): `8704.60.14 ---- New, with double space cabin, U Ad valorem 15%`
+- **excise-act.txt** (line 5483): `8704.60.15 ---- Second-hand, with single space U Ad valorem 5%`
+- **excise-act.txt** (line 5487): `8704.60.16 ---- Second-hand, with single space U Ad valorem 5%`
+- **excise-act.txt** (line 5491): `8704.60.17 ---- Second-hand, with double U Ad valorem 10%`
+- **excise-act.txt** (line 5495): `8704.60.18 ---- Second-hand, with double U Ad valorem 15%`
+- **excise-act.txt** (line 5504): `8704.60.21 ---- New U Ad valorem 5%`
+- **excise-act.txt** (line 5508): `8704.60.22 ---- Second-hand U Ad valorem 5%`
+- **excise-act.txt** (line 5511): `8704.60.23 ---- New, Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5514): `8704.60.24 ---- Second-hand, Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5519): `8704.60.31 ---- With no bench or anchor points U Ad valorem 5%`
+- **excise-act.txt** (line 5533): `8704.60.32 ---- With no bench or anchor points U Ad valorem 5%`
+- **excise-act.txt** (line 5543): `8704.60.33 ---- Other, with a power rating not U Ad valorem 15%`
+- **excise-act.txt** (line 5547): `8704.60.34 ---- Other, with a power rating U Ad valorem 25%`
+- **excise-act.txt** (line 5550): `8704.60.35 ---- Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5555): `8704.60.41 ---- With no bench or anchor points U Ad valorem 5%`
+- **excise-act.txt** (line 5569): `8704.60.42 ---- With no bench or anchor points U Ad valorem 5%`
+- **excise-act.txt** (line 5579): `8704.60.43 ---- Other, with a power rating not U Ad valorem 15%`
+- **excise-act.txt** (line 5583): `8704.60.44 ---- Other, with a power rating U Ad valorem 25%`
+- **excise-act.txt** (line 5586): `8704.60.45 ---- Refrigerated U Ad valorem 0%`
+- **excise-act.txt** (line 5592): `8704.60.71 ---- For vehicles of HS Codes U Ad valorem 5%`
+- **excise-act.txt** (line 5597): `8704.60.12, 8704.60.16, or value at`
+- **excise-act.txt** (line 5598): `8704.60.21, 8704.60.22, importation`
+- **excise-act.txt** (line 5599): `8704.60.32 and 8704.60.42`
+- **excise-act.txt** (line 5601): `8704.60.72 ---- For vehicles of HS Codes U Ad valorem 5%`
+- **excise-act.txt** (line 5602): `8704.60.11, 8704.60.15, or value at`
+- **excise-act.txt** (line 5603): `8704.60.31 and 8704.60.41 importation`
+- **excise-act.txt** (line 5605): `8704.60.73 ---- For vehicles of HS Codes U Ad valorem 15%`
+- **excise-act.txt** (line 5606): `8704.60.14 and 8704.60.18 or value at`
+- **excise-act.txt** (line 5609): `8704.60.74 ---- For vehicles of HS Codes U Ad valorem 10%`
+- **excise-act.txt** (line 5610): `8704.60.13 and 8704.60.17 or value at`
+- **excise-act.txt** (line 5613): `8704.60.75 ---- For vehicles of HS Code U Ad valorem 25%`
+- **excise-act.txt** (line 5614): `8704.60.34 or value at`
+- **excise-act.txt** (line 5617): `8704.60.76 ---- For vehicles of HS Codes U Ad valorem 15%`
+- **excise-act.txt** (line 5618): `8704.60.33 and 8704.60.43 or value at`
+- **excise-act.txt** (line 5621): `8704.60.77 ---- For vehicles of HS Code U Ad valorem 25%`
+- **excise-act.txt** (line 5622): `8704.60.44 or value at`
+- **excise-act.txt** (line 5627): `8704.90.19 ---- Other U Ad valorem 10%`
+- **excise-act.txt** (line 5649): `8704.90.90 --- Second-hand U Ad valorem 10%`
+- **excise-act.txt** (line 5656): `87.06 Chassis fitted with engines, for the`
+- **excise-act.txt** (line 5658): `87.05:`
+- **excise-act.txt** (line 5661): `8706.00.11 ---- Electrically operated U Ad valorem 0%`
+- **excise-act.txt** (line 5665): `8706.00.12 ---- Of subheadings 8702.10.21 U Ad valorem 0%`
+- **excise-act.txt** (line 5669): `8706.00.19 ---- Other U Ad valorem 0%`
+- **excise-act.txt** (line 5674): `8706.00.21 ---- Electrically operated U Ad valorem 5%`
+- **excise-act.txt** (line 5678): `8706.00.22 ---- With both an internal U Ad valorem 5%`
+- **excise-act.txt** (line 5682): `8706.00.29 ---- Other U Ad valorem 10%`
+- **excise-act.txt** (line 5690): `8706.00.40 --- For motor vehicles of headings U Ad valorem 0%`
+- **excise-act.txt** (line 5691): `87.01 and 87.05 or value at`
+- **excise-act.txt** (line 5695): `8706.00.91 ---- Electrically operated U Ad valorem 15%`
+- **excise-act.txt** (line 5699): `8706.00.92 ---- With both an internal U Ad valorem 15%`
+- **excise-act.txt** (line 5703): `8706.00.99 ---- Other U Ad valorem 55%`
+- **excise-act.txt** (line 5706): `87.11 Motorcycles (including mopeds)`
+- **excise-act.txt** (line 5714): `8711.10.10 --- New U Ad valorem 0%`
+- **excise-act.txt** (line 5721): `8711.10.20 --- In completely knock down U Ad valorem 0%`
+- **excise-act.txt** (line 5726): `8711.10.90 --- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 5736): `8711.20.11 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 5739): `8711.20.12 ---- In completely knock down U Ad valorem 0%`
+- **excise-act.txt** (line 5744): `8711.20.19 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 5754): `8711.20.21 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 5757): `8711.20.22 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 5761): `8711.20.91 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 5764): `8711.20.92 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 5778): `8711.30.21 ---- New U Ad valorem 0%`
+- **excise-act.txt** (line 5781): `8711.30.22 ---- Second-hand U Ad valorem 0%`
+- **excise-act.txt** (line 5787): `8711.30.31 ---- New U Ad valorem 45%`
+- **excise-act.txt** (line 5790): `8711.30.32 ---- Second-hand U Ad valorem 45%`
+- **excise-act.txt** (line 5795): `8711.30.91 ---- New U Ad valorem 100%`
+- **excise-act.txt** (line 5798): `8711.30.92 ---- Second-hand U Ad valorem 100%`
+- **excise-act.txt** (line 5809): `8711.40.10 --- New U Ad valorem 100%`
+- **excise-act.txt** (line 5812): `8711.40.90 --- Second-hand U Ad valorem 100%`
+- **excise-act.txt** (line 5818): `8711.50.10 --- New U Ad valorem 100%`
+- **excise-act.txt** (line 5821): `8711.50.90 --- Second-hand U Ad valorem 100%`
+- **excise-act.txt** (line 5827): `8711.60.11 ---- Of a power rating not U Ad valorem 0%`
+- **excise-act.txt** (line 5835): `8711.60.12 ---- Of a power rating exceeding 6 U Ad valorem 0%`
+- **excise-act.txt** (line 5838): `8711.60.13 ---- Three-wheeled mobility scooter U Ad valorem 0%`
+- **excise-act.txt** (line 5842): `8711.60.14 ---- Three-wheeled mobility scooter U Ad valorem 0%`
+- **excise-act.txt** (line 5846): `8711.60.91 ---- Of a power rating not U Ad valorem 0%`
+- **excise-act.txt** (line 5850): `8711.60.92 ---- Of a power rating exceeding 6 U Ad valorem 0%`
+- **excise-act.txt** (line 5853): `8711.60.93 ---- Three-wheeled mobility scooter U Ad valorem 0%`
+- **excise-act.txt** (line 5857): `8711.60.94 ---- Three-wheeled mobility scooter U Ad valorem 0%`
+- **excise-act.txt** (line 5866): `8711.90.11 ---- With both an internal U Ad valorem 0%`
+- **excise-act.txt** (line 5869): `8711.90.19 ---- Other U Ad valorem 15%`
+- **excise-act.txt** (line 5874): `8711.90.91 ---- With both an internal U Ad valorem 0%`
+- **excise-act.txt** (line 5877): `8711.90.99 ---- Other U Ad valorem 15%`
+- **excise-act.txt** (line 5880): `89.03 Yachts and other vessels for`
+- **excise-act.txt** (line 5899): `8903.11.11 ---- Using non-fossil fuel U Ad valorem 0%`
+- **excise-act.txt** (line 5902): `8903.11.19 ---- Other U Ad valorem 50% on the value`
+- **excise-act.txt** (line 5909): `8903.19.11 ---- Using non-fossil fuel U Ad valorem 0%`
+- **excise-act.txt** (line 5912): `8903.19.19 ---- Other U Ad valorem 50% on the value`
+- **excise-act.txt** (line 5921): `8903.21.11 ---- Using non-fossil fuel U Ad valorem 0%`
+- **excise-act.txt** (line 5928): `8903.21.19 ---- Other U Ad valorem 50% on the value`
+- **excise-act.txt** (line 5936): `8903.22.11 ---- Using non-fossil fuel U Ad valorem 0%`
+- **excise-act.txt** (line 5939): `8903.22.19 ---- Other U Ad valorem 50% on the value`
+- **excise-act.txt** (line 5946): `8903.23.11 ---- Using non-fossil fuel U Ad valorem 0%`
+- **excise-act.txt** (line 5949): `8903.23.19 ---- Other U Ad valorem 50% on the value`
+- **excise-act.txt** (line 5966): `8903.93.11 ---- Using non-fossil fuel U Ad valorem 0%`
+- **excise-act.txt** (line 5969): `8903.93.19 ---- Other U Ad valorem 50% on the value`
+- **excise-act.txt** (line 5981): `8903.99.11 ----Using non-fossil fuel U Ad valorem 0%`
+- **excise-act.txt** (line 5984): `8903.99.19 ----Other U Ad valorem 50% on the value`
+- **excise-act.txt** (line 5987): `90.19 Mechano-therapy appliances;`
+- **excise-act.txt** (line 5997): `9019.10.10 --- Aqua spa hydromassage Kg Ad valorem 15%`
+- **excise-act.txt** (line 6000): `9019.10.20 --- Hydrotherapy spas Kg Ad valorem 15%`
+- **excise-act.txt** (line 6007): `9019.10.30 --- Hydrotherapy pool Kg Ad valorem 15%`
+- **excise-act.txt** (line 6010): `9019.10.40 --- Whirlpools, being massage Kg Ad valorem 15%`
+- **excise-act.txt** (line 6013): `9801.50.00 Relief consignments/aid imported Kg Ad valorem 0%`
+- **excise-act.txt** (line 6016): `9801.60.00 Other relief consignment/aid Kg Ad valorem 0%`
+- **excise-act.txt** (line 6033): `14.02.07)`
+- **excise-act.txt** (line 6055): `14.02.07)`
+- **excise-act.txt** (line 6057): `01.01.09)`
+- **excise-act.txt** (line 6059): `19.11.09)`
+- **excise-act.txt** (line 6061): `05.11.11)`
+- **excise-act.txt** (line 6070): `06.09.07)`
+- **excise-act.txt** (line 6076): `01.07.08)`
+- **excise-act.txt** (line 6082): `22.12.12)`
+- **excise-act.txt** (line 6086): `01.01.13) not more than 3`
+- **excise-act.txt** (line 6182): `03.01.2014)`
+- **excise-act.txt** (line 6211): `04.04.05]`
+- **excise-act.txt** (line 6273): `06.09.07)`
+- **excise-act.txt** (line 6293): `14.02.07) The exemption under this item shall be granted not more than once`
+- **excise-act.txt** (line 6297): `14.09.11)`
+- **excise-act.txt** (line 6300): `01.01.13)`
+- **excise-act.txt** (line 6302): `15.05.2023)`
+- **excise-act.txt** (line 6327): `14.02.07)`
+- **excise-act.txt** (line 6329): `07.08.2020)`
+- **excise-act.txt** (line 6330): `21. (Deleted by GN 182-2010 w.e.f.`
+- **excise-act.txt** (line 6334): `25.09.10)`
+- **excise-act.txt** (line 6335): `22. (Deleted by GN 182-2010 w.e.f.`
+- **excise-act.txt** (line 6336): `25.09.10)`
+- **excise-act.txt** (line 6343): `14.02.07)`
+- **excise-act.txt** (line 6345): `01.01.13)`
+- **excise-act.txt** (line 6349): `23A.`
+- **excise-act.txt** (line 6354): `14.02.07) Where the Director-General is satisfied that any of the 3 motor`
+- **excise-act.txt** (line 6360): `01.01.13) exemption for a replacement car.`
+- **excise-act.txt** (line 6363): `31.08.2024)`
+- **excise-act.txt** (line 6381): `14.02.07)`
+- **excise-act.txt** (line 6384): `01.01.13)`
+- **excise-act.txt** (line 6388): `27. (Amended by GN 125-2007 w.e.f.`
+- **excise-act.txt** (line 6389): `06.09.07)`
+- **excise-act.txt** (line 6391): `01.07.08)`
+- **excise-act.txt** (line 6393): `01.07.09)`
+- **excise-act.txt** (line 6395): `01.01.13)`
+- **excise-act.txt** (line 6402): `06.09.07)`
+- **excise-act.txt** (line 6406): `06.09.07)`
+- **excise-act.txt** (line 6408): `25.09.10)`
+- **excise-act.txt** (line 6413): `01.01.13)`
+- **excise-act.txt** (line 6415): `25.09.10)`
+- **excise-act.txt** (line 6417): `25.09.10)`
+- **excise-act.txt** (line 6419): `25.09.10)`
+- **excise-act.txt** (line 6421): `25.09.10)`
+- **excise-act.txt** (line 6426): `01.01.08)`
+- **excise-act.txt** (line 6436): `01.01.13)`
+- **excise-act.txt** (line 6439): `01.07.08)`
+- **excise-act.txt** (line 6441): `01.01.13)`
+- **excise-act.txt** (line 6456): `01.07.08)`
+- **excise-act.txt** (line 6460): `20.11.10)`
+- **excise-act.txt** (line 6463): `01.01.13)`
+- **excise-act.txt** (line 6468): `24.07.2017)`
+- **excise-act.txt** (line 6474): `13.08.26)`
+- **excise-act.txt** (line 6477): `01.07.08)`
+- **excise-act.txt** (line 6480): `20.11.10) accident and is a total loss, he may grant exemption before`
+- **excise-act.txt** (line 6484): `01.01.13)`
+- **excise-act.txt** (line 6491): `27.07.2024)`
+- **excise-act.txt** (line 6522): `01.07.08)`
+- **excise-act.txt** (line 6525): `01.01.13)`
+- **excise-act.txt** (line 6534): `20.12.08)`
+- **excise-act.txt** (line 6536): `01.01.13)`
+- **excise-act.txt** (line 6538): `20.12.08)`
+- **excise-act.txt** (line 6540): `01.01.13)`
+- **excise-act.txt** (line 6543): `20.12.08)`
+- **excise-act.txt** (line 6545): `01.07.09)`
+- **excise-act.txt** (line 6547): `01.01.13)`
+- **excise-act.txt** (line 6552): `01.07.09)`
+- **excise-act.txt** (line 6554): `01.01.13)`
+- **excise-act.txt** (line 6556): `01.07.09)`
+- **excise-act.txt** (line 6558): `01.01.13)`
+- **excise-act.txt** (line 6560): `01.07.09)`
+- **excise-act.txt** (line 6562): `01.01.13)`
+- **excise-act.txt** (line 6564): `01.01.13) .`
+- **excise-act.txt** (line 6574): `19.11.09)`
+- **excise-act.txt** (line 6579): `25.09.10)`
+- **excise-act.txt** (line 6585): `08.03.10)`
+- **excise-act.txt** (line 6588): `20.11.10)`
+- **excise-act.txt** (line 6592): `01.01.13)`
+- **excise-act.txt** (line 6598): `01.04.2021)`
+- **excise-act.txt** (line 6606): `05.11.11)`
+- **excise-act.txt** (line 6622): `16.06.12)`
+- **excise-act.txt** (line 6624): `01.01.13)`
+- **excise-act.txt** (line 6626): `16.06.12)`
+- **excise-act.txt** (line 6631): `01.01.13)`
+- **excise-act.txt** (line 6635): `28.05.15`
+- **excise-act.txt** (line 6639): `16.06.12) (a) it is shipped on or before 4 November 2011; or`
+- **excise-act.txt** (line 6644): `16.06.12) (a) it is shipped on or before 4 November 2011; or`
+- **excise-act.txt** (line 6649): `16.06.12) (a) it is shipped on or before 4 November 2011; or`
+- **excise-act.txt** (line 6654): `58. (Added by GN 2 - 2013 w.e.f.`
+- **excise-act.txt** (line 6655): `01.01.13)`
+- **excise-act.txt** (line 6657): `01.01.16)`
+- **excise-act.txt** (line 6664): `24.07.2017)`
+- **excise-act.txt** (line 6667): `01.12.2023)`
+- **excise-act.txt** (line 6674): `01.01.13) .`
+- **excise-act.txt** (line 6676): `01.01.16)`
+- **excise-act.txt** (line 6678): `01.01.13) .`
+- **excise-act.txt** (line 6680): `01.01.16)`
+- **excise-act.txt** (line 6682): `64.`
+- **excise-act.txt** (line 6684): `04.11.2013)`
+- **excise-act.txt** (line 6691): `13.06.2023)`
+- **excise-act.txt** (line 6693): `64A. (Added by GN 236 of 2017 w.e.f`
+- **excise-act.txt** (line 6694): `01.07.2017)`
+- **excise-act.txt** (line 6702): `13.06.2023)`
+- **excise-act.txt** (line 6703): `64B. (Added by GN 236 of 2017 w.e.f`
+- **excise-act.txt** (line 6704): `01.01.2016)`
+- **excise-act.txt** (line 6707): `13.06.2023)`
+- **excise-act.txt** (line 6710): `01.08.2013) August 2013;or`
+- **excise-act.txt** (line 6712): `Part II of the First Schedule to the Customs Tariff Act.`
+- **excise-act.txt** (line 6716): `20.12.2013)`
+- **excise-act.txt** (line 6722): `Part II of the First Schedule to the Customs Tariff Act.`
+- **excise-act.txt** (line 6728): `01.01.2016`
+- **excise-act.txt** (line 6765): `72.`
+- **excise-act.txt** (line 6785): `13.08.26) grant concession for a replacement motor vehicle.`
+- **excise-act.txt** (line 6809): `27.07.2024)`
+- **excise-act.txt** (line 6813): `13.08.26)`
+- **excise-act.txt** (line 6847): `73.`
+- **excise-act.txt** (line 6851): `74.`
+- **excise-act.txt** (line 6860): `75.`
+- **excise-act.txt** (line 6874): `76.`
+- **excise-act.txt** (line 6898): `30.07.16)`
+- **excise-act.txt** (line 6929): `78.`
+- **excise-act.txt** (line 6940): `24.07.2017)`
+- **excise-act.txt** (line 6962): `28.08.2017) Rs 2,000.`
+- **excise-act.txt** (line 6970): `15.06.2018)`
+- **excise-act.txt** (line 6971): `90. [ Any importer or manufacturer of`
+- **excise-act.txt** (line 6979): `02.05.19)]`
+- **excise-act.txt** (line 6988): `15.01.202`
+- **excise-act.txt** (line 7001): `01.07.202`
+- **excise-act.txt** (line 7003): `92.`
+- **excise-act.txt** (line 7025): `02.08.202`
+- **excise-act.txt** (line 7033): `02.08.202`
+- **excise-act.txt** (line 7125): `Schedule to the Customs Tariff Act on plastic bottles`
+- **excise-act.txt** (line 7167): `2202.10.91;`
+- **excise-act.txt** (line 7180): `2202.99.80;`
+- **excise-act.txt** (line 7182): `4818.20.10;`
+- **excise-act.txt** (line 7220): `05.06.20)`
+- **excise-act.txt** (line 7229): `05.06.20)`
+- **excise-act.txt** (line 7235): `2021.`
+- **excise-act.txt** (line 7248): `01.11.20)`
+- **excise-act.txt** (line 7257): `01.04.21)`
+- **excise-act.txt** (line 7265): `05.04.21)`
+- **excise-act.txt** (line 7273): `01.07.21)`
+- **excise-act.txt** (line 7280): `01.07.22)`
+- **excise-act.txt** (line 7287): `01.07.22)`
+- **excise-act.txt** (line 7294): `01.07.2023)`
+- **excise-act.txt** (line 7302): `01.11.20)`
+- **excise-act.txt** (line 7316): `01.04.21)`
+- **excise-act.txt** (line 7325): `05.04.21)`
+- **excise-act.txt** (line 7334): `01.07.21)`
+- **excise-act.txt** (line 7341): `01.07.22)`
+- **excise-act.txt** (line 7348): `01.07.22)`
+- **excise-act.txt** (line 7354): `01.07.2023)`
+- **excise-act.txt** (line 7494): `16.2.35 of Volume 1`
+- **excise-act.txt** (line 8154): `16.2.121(i) of loss, he may grant exemption for a replacement`
+- **excise-act.txt** (line 8170): `16.2.121(ii) of loss, he may grant exemption for a replacement`
+- **excise-act.txt** (line 8185): `16.2.165 of Volume 1 of`
+- **excise-act.txt** (line 8433): `24.`
+- **excise-act.txt** (line 8439): `08.07.22)`
+- **excise-act.txt** (line 8444): `01.01.2026)`
+- **excise-act.txt** (line 8630): `27.01 Coal; briquettes, ovoids and similar`
+- **excise-act.txt** (line 8634): `2701.11.00 -- Anthracite Kg Specific duty per 30 cents per kg`
+- **excise-act.txt** (line 8636): `2701.12.00 -- Bituminous coal Kg Specific duty per 30 cents per kg`
+- **excise-act.txt** (line 8638): `2701.19.00 -- Other coal Kg Specific duty per 30 cents per kg`
+- **excise-act.txt** (line 8640): `27.10 Petroleum oils and oils obtained`
+- **excise-act.txt** (line 8667): `2710.19.19 ---- Other (Mogas) L Specific duty per 0`
+- **excise-act.txt** (line 8671): `2710.19.31 ---- Jet fuel L Specific duty per 30 cents per`
+- **excise-act.txt** (line 8673): `2710.19.39 ---- Other L Specific duty per 30 cents per`
+- **excise-act.txt** (line 8675): `2710.19.50 --- Gas oils L Specific duty per 0`
+- **excise-act.txt** (line 8682): `2710.19.61 ---- Marine Residual Fuel Oil for L Specific duty per 0`
+- **excise-act.txt** (line 8684): `380 – 700) as per ISO 8217 Fuel`
+- **excise-act.txt** (line 8686): `2710.19.69 ---- Other L Specific duty per 30 cents per`
+- **excise-act.txt** (line 8688): `27.11 Petroleum gases and other gaseous`
+- **excise-act.txt** (line 8692): `2711.13.10 ---In bulk for filling of cylinders not Kg Specific duty per 30 cents per kg`
+- **excise-act.txt** (line 8694): `2711.13.20 ---In cylinders not exceeding 12 kg Kg Specific duty per 30 cents per kg`
+- **excise-act.txt** (line 8696): `2711.13.90 --- Other Kg Specific duty per 30 cents per kg`
+- **excise-act.txt** (line 8717): `8703.2111 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8722): `8703.2113 ---- Of a cylinder capacity not exceeding 550 cc "`
+- **excise-act.txt** (line 8723): `8703.2114 ---- Of a cylinder capacity not exceeding 550 cc in "`
+- **excise-act.txt** (line 8725): `8703.2115 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8730): `8703.2119 ---- Other (a) At the time the entry for the goods is validated`
+- **excise-act.txt** (line 8736): `8703.2191 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8737): `8703.2193 ---- Of a cylinder capacity not exceeding 550 cc "`
+- **excise-act.txt** (line 8742): `8703.2194 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8747): `8703.2199 ---- Other "`
+- **excise-act.txt** (line 8751): `8703.2211 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8752): `8703.2212 ---- Of a cylinder capacity not exceeding 1,250 cc "`
+- **excise-act.txt** (line 8753): `8703.2213 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8758): `8703.2219 ---- Other "`
+- **excise-act.txt** (line 8769): `8703.2292 ---- Of a cylinder capacity not exceeding 1,250 cc "`
+- **excise-act.txt** (line 8770): `8703.2293 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8775): `8703.2299 ---- Other "`
+- **excise-act.txt** (line 8783): `8703.2311 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8784): `8703.2312 ---- Of a cylinder capacity not exceeding 1,600 cc "`
+- **excise-act.txt** (line 8785): `8703.2313 ---- Of a cylinder capacity exceeding 1,600 cc but not "`
+- **excise-act.txt** (line 8787): `8703.2314 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8798): `8703.2316 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8807): `8703.2319 ---- Other "`
+- **excise-act.txt** (line 8809): `8703.2391 ---- Ambulances and hearses`
+- **excise-act.txt** (line 8810): `8703.2392 ---- Of a cylinder capacity not exceeding 1,600 cc "`
+- **excise-act.txt** (line 8811): `8703.2393 ---- Of a cylinder capacity exceeding 1,600 cc but not "`
+- **excise-act.txt** (line 8813): `8703.2394 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8828): `8703.2396 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8833): `8703.2399 ---- Other "`
+- **excise-act.txt** (line 8836): `8703.2411 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8837): `8703.2412 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8842): `8703.2419 ---- Other "`
+- **excise-act.txt** (line 8848): `8703.2491 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8849): `8703.2492 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8854): `8703.2499 ---- Other (a) At the time the entry for the goods is validated`
+- **excise-act.txt** (line 8870): `8703.3111 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8871): `8703.3112 ---- Of a cylinder capacity not exceeding 550 cc "`
+- **excise-act.txt** (line 8872): `8703.3113 ---- Of a cylinder capacity not exceeding 550 cc in "`
+- **excise-act.txt** (line 8874): `8703.3114 ---- Of a cylinder capacity exceeding 550 cc but not "`
+- **excise-act.txt** (line 8876): `8703.3115 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8881): `8703.3119 ---- Other (a) At the time the entry for the goods is validated`
+- **excise-act.txt** (line 8891): `8703.3191 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8892): `8703.3192 ---- Of a cylinder capacity not exceeding 550 cc "`
+- **excise-act.txt** (line 8893): `8703.3193 ---- Of a cylinder capacity exceeding 550 cc but not "`
+- **excise-act.txt** (line 8895): `8703.3194 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8900): `8703.3199 ---- Other "`
+- **excise-act.txt** (line 8904): `8703.3211 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8909): `8703.3212 ---- Of a cylinder capacity not exceeding 1,600 cc "`
+- **excise-act.txt** (line 8910): `8703.3213 ---- Of a cylinder capacity exceeding 1,600 cc but not "`
+- **excise-act.txt** (line 8918): `8703.3215 ---- Motor cars and motor vehicles principally designed for`
+- **excise-act.txt** (line 8924): `8703.3216 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8933): `8703.3219 ---- Other "`
+- **excise-act.txt** (line 8935): `8703.3291 ---- Ambulances and hearses`
+- **excise-act.txt** (line 8936): `8703.3292 ---- Of a cylinder capacity not exceeding 1,600 cc "`
+- **excise-act.txt** (line 8937): `8703.3293 ---- Of a cylinder capacity exceeding 1,600 cc but not "`
+- **excise-act.txt** (line 8945): `8703.3295 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8955): `8703.3296 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8960): `8703.3299 ---- Other "`
+- **excise-act.txt** (line 8963): `8703.3311 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8974): `8703.3319 ---- Other "`
+- **excise-act.txt** (line 8976): `8703.3391 ---- Ambulances and hearses "`
+- **excise-act.txt** (line 8977): `8703.3392 ---- Motor cars and motor vehicles principally designed for "`
+- **excise-act.txt** (line 8982): `8703.3399 ---- Other "`
+- **excise-act.txt** (line 8985): `8703.9091 ---- New, of a cylinder capacity not exceeding 1,600 cc "`
+- **excise-act.txt** (line 8986): `8703.9092 ---- New, of a cylinder capacity exceeding 1,600 cc but "`
+- **excise-act.txt** (line 8988): `8703.9093 ---- New, of a cylinder capacity exceeding 2,000 cc "`
+- **excise-act.txt** (line 8989): `8703.9094 ---- Used, of a cylinder capacity not exceeding 1,600 cc "`
+- **excise-act.txt** (line 8994): `8703.9095 ---- Used, of a cylinder capacity exceeding 1,600 cc but "`
+- **excise-act.txt** (line 8996): `8703.9096 ---- Used, of a cylinder capacity exceeding 2,000 cc "`
+- **excise-act.txt** (line 9031): `84.21 Centrifuges, including centrifugal dryers;`
+- **excise-act.txt** (line 9040): `8421.12.10 --- Of an Energy Efficiency Index of 76 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9043): `8421.12.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 9046): `84.22 Dish washing machines; machinery for`
+- **excise-act.txt** (line 9062): `8422.11.10 --- Of an Energy Efficiency Index of 62 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9065): `8422.11.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 9068): `84.50 Household or laundry-type washing`
+- **excise-act.txt** (line 9076): `85.16 Electric instantaneous or storage water`
+- **excise-act.txt** (line 9092): `8516.60.10 --- Other ovens using electricity or combined U Ad valorem or 25%`
+- **excise-act.txt** (line 9097): `8516.60.20 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 9100): `85.39 Electric filament or discharge lamps,`
+- **excise-act.txt** (line 9108): `8539.21.10 --- Of an Energy Efficiency Index of 0.8 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9111): `8539.21.20 --- Of an Energy Efficiency Index of 1.2 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9114): `8539.21.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 9119): `8539.22.10 --- Of an Energy Efficiency Index of 0.8 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9122): `8539.22.20 --- Of an Energy Efficiency Index of 1.2 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9125): `8539.22.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 9133): `8539.29.10 --- Of an Energy Efficiency Index of 0.8 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9136): `8539.29.20 --- Of an Energy Efficiency Index of 1.2 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9139): `8539.29.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 9145): `8539.31.10 --- Of an Energy Efficiency Index of 0.8 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9148): `8539.31.20 --- Of an Energy Efficiency Index of 1.2 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9151): `8539.31.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 9160): `8539.32.10 --- Of an Energy Efficiency Index of 0.8 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9163): `8539.32.20 --- Of an Energy Efficiency Index of 1.2 or U Ad valorem or 25%`
+- **excise-act.txt** (line 9166): `8539.32.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 9379): `8704.60.11, 8704.60.12, 8704.60.13, 8704.60.14, 8704.60.15,`
+- **excise-act.txt** (line 9380): `8704.60.16, 8704.60.17, 8704.60.18, 8704.60.21, 8704.60.22,`
+- **excise-act.txt** (line 9381): `8704.60.23, 8704.60.24, 8704.60.31, 8704.60.32, 8704.60.33,`
+- **excise-act.txt** (line 9382): `8704.60.34, 8704.60.35, 8704.60.41, 8704.60.42, 8704.60.43,`
+- **excise-act.txt** (line 9383): `8704.60.44, 8704.60.45, 8704.60.51, 8704.60.52, 8704.60.61 or`
+- **excise-act.txt** (line 9384): `8704.60.62`
+- **excise-act.txt** (line 9387): `8703.80.91`
+- **excise-act.txt** (line 9390): `8704.60.11, 8704.60.13, 8704.60.15, 8704.60.17, 8704.60.21,`
+- **excise-act.txt** (line 9391): `8704.60.22, 8704.60.23, 8704.60.24, 8704.60.31, 8704.60.33,`
+- **excise-act.txt** (line 9392): `8704.60.35, 8704.60.41, 8704.60.43, 8704.60.45, 8704.60.51,`
+- **excise-act.txt** (line 9393): `8704.60.52, 8704.60.61 or 8704.60.62`
+- **excise-act.txt** (line 10088): `3CA.`
+- **excise-act.txt** (line 10091): `3D.Technical Certification Committee`
+- **excise-act.txt** (line 10901): `Schedule;`
+- **excise-act.txt** (line 10904): `Part I of the First Schedule;`
+- **excise-act.txt** (line 10907): `Part I of the First Schedule;`
+- **excise-act.txt** (line 10910): `Part I of the First Schedule;`
+- **excise-act.txt** (line 10926): `Part I of the First Schedule;`
+- **excise-act.txt** (line 10929): `Part I of the First Schedule;`
+- **excise-act.txt** (line 10932): `Part I of the First Schedule;`
+- **excise-act.txt** (line 10935): `Part I of the First Schedule;`
+- **excise-act.txt** (line 10945): `2206.00.73, 2206.00.81, 2206.00.82, 2206.00.83, 2206.00.91 ”`
+- **excise-act.txt** (line 10969): `2203.00.91 and 2203.00.99 and their corresponding entries;`
+- **excise-act.txt** (line 10973): `2204.21.11, 2204.21.19, 2204.21.21,`
+- **excise-act.txt** (line 10975): `2204.29.99 and their corresponding entries;`
+- **excise-act.txt** (line 10980): `2205.90.90 and their corresponding entries;`
+- **excise-act.txt** (line 11006): `2402.20.00, 2402.90.10 and 2402.90.90 and their corresponding entries;`
+- **excise-act.txt** (line 11009): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11045): `3923.10.93, 3923.10.94, 3923.10.99 and their corresponding entries.`
+- **excise-act.txt** (line 11073): `Schedule, in Part I, by inserting the HS Code 3924.90.92 and its corresponding entries.`
+- **excise-act.txt** (line 11077): `8407.21.99 and their corresponding entries`
+- **excise-act.txt** (line 11080): `Schedule, in Part I, by inserting new H.S. Code 8408.10.13 and its corresponding entries`
+- **excise-act.txt** (line 11084): `8516.10.90 specified in the Schedule to these regulations;`
+- **excise-act.txt** (line 11117): `8704.90.19, 8704.90.90”`
+- **excise-act.txt** (line 11313): `8703.60.16`
+- **excise-act.txt** (line 11321): `8703.60.96`
+- **excise-act.txt** (line 11329): `8703.70.16`
+- **excise-act.txt** (line 11337): `8703.70.96`
+- **excise-act.txt** (line 11344): `Schedule, in Part I, by amending the corresponding entries of H.S. Code 8703.80.12`
+- **excise-act.txt** (line 11355): `Schedule, in Part I, by amending the corresponding entries of H.S. Code 8703.80.92`
+- **excise-act.txt** (line 11396): `8704.21.13, 8704.21.14, 8704.21.15, 8704.21.16 , 8704.21.17 and 8704.21.18;`
+- **excise-act.txt** (line 11414): `8704.21.57;`
+- **excise-act.txt** (line 11441): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11444): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11452): `Schedule to the Excise (Amendment of Schedule) Regulations 2023;`
+- **excise-act.txt** (line 11455): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11462): `8704.31.13, 8704.31.14, 8704.31.15, 8704.31.16, 8704.31.17 and 8704.31.18;`
+- **excise-act.txt** (line 11484): `8704.31.57;`
+- **excise-act.txt** (line 11503): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11527): `Schedule .`
+- **excise-act.txt** (line 11563): `Schedule .`
+- **excise-act.txt** (line 11591): `Schedule .`
+- **excise-act.txt** (line 11627): `Schedule .`
+- **excise-act.txt** (line 11694): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11697): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11705): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11708): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11711): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11754): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11761): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11764): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11767): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11774): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11781): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11784): `Part I of the First Schedule;`
+- **excise-act.txt** (line 11942): `09.02.08)`
+- **excise-act.txt** (line 11944): `01.01.13)`
+- **excise-act.txt** (line 11951): `Part A of Part IA of the First Schedule by deleting item 23A -`
+- **excise-act.txt** (line 12004): `27.07.2024)`
+- **excise-act.txt** (line 12015): `Part A of Part IA of the First Schedule by deleting item 24`
+- **excise-act.txt** (line 12036): `14.02.07)`
+- **excise-act.txt** (line 12040): `01.01.13) an accident and is a total loss, he may grant concession for a`
+- **excise-act.txt** (line 12074): `01.07.08)`
+- **excise-act.txt** (line 12076): `20.11.10)`
+- **excise-act.txt** (line 12514): `Part B by deleting the definition of “PRB Report 2016” –`
+- **excise-act.txt** (line 12520): `Part B by deleting the definition of “PRB Report 2021” –`
+- **excise-act.txt** (line 12526): `Part B by deleting the definition of “2013 EOAC Report” –`
+- **excise-act.txt** (line 12537): `Part IA of the First Schedule to the Act or any other`
+- **excise-act.txt** (line 12542): `Schedule, in Part IA, in Sub-part B, by deleting item 3 –`
+- **excise-act.txt** (line 12550): `Part IA of the First Schedule to the Act or any other`
+- **excise-act.txt** (line 12555): `Schedule, in Part IA, in Sub-part B, by deleting item 3 –`
+- **excise-act.txt** (line 12563): `Part IA of the First Schedule to the Act or any other`
+- **excise-act.txt** (line 12568): `Schedule, in Part IA, in Sub-part B, by deleting item 3 –`
+- **excise-act.txt** (line 12577): `Part IA of the First Schedule to the Act or any other`
+- **excise-act.txt** (line 12588): `Part IA of the First Schedule to the Act or any other`
+- **excise-act.txt** (line 12599): `Part IA of the First Schedule to the Act or any other`
+- **excise-act.txt** (line 12623): `Schedule, in Part IA, in Sub-part B, by deleting item 4 –`
+- **excise-act.txt** (line 12643): `Schedule, in Part IA, in Sub-part B, by deleting item 4 –`
+- **excise-act.txt** (line 12660): `Schedule, in Part IA, in Sub-part B, by deleting item 4 –`
+- **excise-act.txt** (line 12776): `Part B of Part IA of the First Schedule, by adding new item 20A.`
+- **excise-act.txt** (line 12791): `Part B of Part IA of the First Schedule, by deleting item 24 –`
+- **excise-act.txt** (line 12815): `13.06.23) (a) Chief Legal Adviser,`
+- **excise-act.txt** (line 12839): `13.06.23) Assistant Director`
+- **excise-act.txt** (line 12853): `13.06.23) (a)Legal Adviser,`
+- **excise-act.txt** (line 12887): `13.06.23) Senior Information Up to 200, 000 rupees of the excise duty`
+- **excise-act.txt** (line 12923): `13.06.23) who have never Up to 200, 000 rupees of the excise duty`
+- **excise-act.txt** (line 12959): `8415.81.90, which reads as follows -`
+- **excise-act.txt** (line 12961): `84.15 Air conditioning machines, comprising a`
+- **excise-act.txt** (line 12969): `8415.10.10 --- Single ducts or double ducts, of an U Ad valorem or 25%`
+- **excise-act.txt** (line 12972): `8415.10.20 --- Other, of a Seasonal Energy Efficiency U Ad valorem or 25%`
+- **excise-act.txt** (line 12975): `8415.10.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 12985): `8415.81.11 ---- Single ducts or double ducts, of an U Ad valorem or 25%`
+- **excise-act.txt** (line 12988): `8415.81.12 ---- Other, of a Seasonal Energy Efficiency U Ad valorem or 25%`
+- **excise-act.txt** (line 12991): `8415.81.19 ---- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 12994): `8415.81.90 --- Other U Ad valorem or 0%`
+- **excise-act.txt** (line 13010): `8450.20.19, 8450.20.20 and their corresponding entries;`
+- **excise-act.txt** (line 13013): `Schedule to the Act is amended –`
+- **excise-act.txt** (line 13033): `Part 1 by adding the new item ;`
+- **excise-act.txt** (line 13085): `Schedule by adding this new item.`
+- **excise-act.txt** (line 13440): `Schedule, in item R –`
+- **excise-act.txt** (line 13445): `Schedule, in item R –`
+- **excise-act.txt** (line 13482): `Schedule;`
+- **excise-act.txt** (line 13488): `Schedule.`
+- **excise-regulations.txt** (line 1): `01.10.2026`
+- **excise-regulations.txt** (line 114): `3. (1) (a) No person shall carry on any business specified in column 3 of Part I of the`
+- **excise-regulations.txt** (line 244): `Part II licence, no application for the transfer of the licence shall be entertained or`
+- **excise-regulations.txt** (line 250): `9. (1)`
+- **excise-regulations.txt** (line 270): `12. revoked by GN 01 of 2010`
+- **excise-regulations.txt** (line 271): `13. revoked by GN 01 of 2010`
+- **excise-regulations.txt** (line 272): `14. revoked by GN 01 of 2010`
+- **excise-regulations.txt** (line 273): `15. revoked by GN 01 of 2010`
+- **excise-regulations.txt** (line 274): `16. revoked by GN 01 of 2010`
+- **excise-regulations.txt** (line 303): `Schedule.`
+- **excise-regulations.txt** (line 309): `20. (1) Every fee payable under this regulation shall be paid in advance.`
+- **excise-regulations.txt** (line 312): `21. (1) No person shall —`
+- **excise-regulations.txt** (line 365): `28. (1) No person shall, on any premises to which a licence specified in column 1 of the`
+- **excise-regulations.txt** (line 418): `33. (1) No person shall remove a medicinal tincture or drug from a factory unless it is`
+- **excise-regulations.txt** (line 547): `47. revoked by GN 152 of 2016 .`
+- **excise-regulations.txt** (line 559): `49. (1) No vinegar or spirit vinegar shall contain —`
+- **excise-regulations.txt** (line 568): `50. (1) revoked by GN 01 of 2010`
+- **excise-regulations.txt** (line 580): `53. (1) Tobacco products removed from a factory may, with the Director-General's written`
+- **excise-regulations.txt** (line 584): `54. (1) A manufacturer who wishes to remove leaf tobacco from a tobacco warehouse shall`
+- **excise-regulations.txt** (line 631): `63. (1) Every person who intends to construct or import a still or to cause a still to be`
+- **excise-regulations.txt** (line 718): `76. (1) Where the report from the Chief Government Analyst shows that any sample taken`
+- **excise-regulations.txt** (line 768): `80A. (1) The Director-General may issue a certificate of age in respect of –`
+- **excise-regulations.txt** (line 835): `Schedule.`
+- **excise-regulations.txt** (line 858): `85. (1) Every distiller-bottler shall record in separate registers —`
+- **excise-regulations.txt** (line 904): `95. (1) Any person who requires alcohol for a purpose which is not otherwise specified in`
+- **excise-regulations.txt** (line 932): `99. (1) No person licensed to sell liquor, rum, local rum or compounded spirits for`
+- **excise-regulations.txt** (line 934): `18.`
+- **excise-regulations.txt** (line 971): `Schedule to the Customs Tariff Act, provided that the goods are not intended`
+- **excise-regulations.txt** (line 993): `22.05 and 22.06, and Heading 22.08 in containers holding more than 50 millilitres`
+- **excise-regulations.txt** (line 1065): `PART XXIAB – ALTERNATIVE MARKINGS`
+- **excise-regulations.txt** (line 1215): `Schedule.`
+- **excise-regulations.txt** (line 1225): `102. (1) No person shall use a preservative in the manufacture of rum, local rum or`
+- **excise-regulations.txt** (line 1239): `104. (1) Subject to paragraph (2), the Excise Regulations 1975 are repealed.`
+- **excise-regulations.txt** (line 1269): `2. (1) Retailer of liquor and alcoholic (a) Mondays to Saturdays (other than public`
+- **excise-regulations.txt** (line 1336): `Part A – APPLICATION TO DIRECTOR-GENERAL`
+- **excise-regulations.txt** (line 1375): `Part B – APPLICATION TO THE DIRECTOR-GENERAL`
+- **excise-regulations.txt** (line 1447): `1. (a) (a) On a public holiday Rs 550.00 per hour or part thereof`
+- **excise-regulations.txt** (line 1526): `2. and the sealed cap or in any other manner`
+- **excise-regulations.txt** (line 1528): `Part I of the First`
+- **excise-regulations.txt** (line 1530): `Schedule to the`
+- **excise-regulations.txt** (line 1541): `22.03 and 22.06 of (a) on the bottle or the can or any other type`
+- **excise-regulations.txt** (line 1542): `Part I of the First`
+- **excise-regulations.txt** (line 1544): `Schedule to the of packaging; or`
+- **excise-regulations.txt** (line 1556): `22.05 and 22.06 of`
+- **excise-regulations.txt** (line 1557): `Part I of the First (a) on the bottle or the can or any other type`
+- **excise-regulations.txt** (line 1558): `Schedule to the of packaging; or`
+- **excise-regulations.txt** (line 1593): `Schedule to the Excise Act which are imported in sealed containers to be put for sale as`
+- **excise-regulations.txt** (line 1968): `Schedule.”`
+- **excise-regulations.txt** (line 2178): `Part XXIA, new Part XXIAB`
+- **excise-regulations.txt** (line 2191): `Schedule” ;`
+- **excise-regulations.txt** (line 2207): `PART XXIB, new PART XXIC (Regulation 99F);`
+- **excise-regulations.txt** (line 2253): `Schedule to the Act.`
+- **excise-regulations.txt** (line 2255): `Schedule to the Act.`
+- **excise-regulations.txt** (line 2310): `Schedule);`
+- **excise-regulations.txt** (line 2313): `Schedule set out in the Schedule to G/N 265 of 2022.`
+- **excise-regulations.txt** (line 2351): `Schedule) by deleting the item “Manufacturer of carrier bags”.`
+- **excise-regulations.txt** (line 2440): `Schedule -`
+- **excise-regulations.txt** (line 2461): `Schedule to G/N 266 of 2022 ;`
+- **excise-regulations.txt** (line 2467): `1. (a) On a public holiday … Rs 500.00 per hour or part thereof`
+- **excise-regulations.txt** (line 2482): `Schedule -`
+- **excise-regulations.txt** (line 2504): `Schedule), by adding the following new item -`
+- **excise-regulations.txt** (line 2543): `Schedule to the Excise Act of Director-General may direct.`
+- **excise-regulations.txt** (line 2556): `Part I of the First Schedule`
+- **excise-regulations.txt** (line 2566): `22.03 and 22.06 of Part I of (a) on the bottle; or`
+- **excise-regulations.txt** (line 2574): `22.05 and 22.06 of Part I of number is visible –`

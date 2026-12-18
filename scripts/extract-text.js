@@ -2,7 +2,9 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = process.cwd();
-const PDF_DIR = path.join(ROOT, "sources/pdf");
+const PDF_DIR = fs.existsSync(path.join(ROOT, "sources/pdf"))
+  ? path.join(ROOT, "sources/pdf")
+  : path.join(ROOT, "pdf");
 const TEXT_DIR = path.join(ROOT, "sources/text");
 
 function identifyInstrument(titlePageText) {
