@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -47,7 +47,7 @@ Officer can:
 - Treat prohibited goods on a calling vessel or aircraft as unlawfully imported if they are omitted from the manifest or landed or transhipped in Mauritius without authority (s.65).
 
 Officer cannot:
-- Treat manifested prohibited goods consigned to a place outside Mauritius as unlawfully imported where they remain on board without being landed or transhipped, or are landed or transhipped by authority (s.65).
+- This section does not give a power to treat manifested prohibited goods consigned to a place outside Mauritius as unlawfully imported where they remain on board without being landed or transhipped, or are landed or transhipped by authority (s.65). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.66", "customs-act.txt" %}
 66. Restricted imports
@@ -66,7 +66,7 @@ Officer can:
 - Treat goods imported contrary to a specified condition or restriction under any enactment relating to import as prohibited imports (s.66).
 
 Officer cannot:
-- Treat restricted imports as prohibited imports under s.66 when they are imported in compliance with the specified conditions or restrictions (s.66).
+- This section does not give a power to treat restricted imports as prohibited imports under s.66 when they are imported in compliance with the specified conditions or restrictions (s.66). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.66A", "customs-act.txt" %}
 66A. Application for suspension of clearance of goods
@@ -134,7 +134,7 @@ Officer can:
 - Suspend clearance of imported or exported goods for 21 working days, detain goods on the local market, and notify and invite the right holder to apply within 21 working days where the Director-General has reason to believe an IP right is or is likely to be infringed (s.66A(1A)(a)).
 
 Officer cannot:
-- Keep goods suspended or detained under s.66A(1A) if no application is lodged within 21 working days; the Director-General must immediately waive the suspension and clear or release the goods (s.66A(1A)(b)(i)).
+- This section does not give a power to keep goods suspended or detained under s.66A(1A) if no application is lodged within 21 working days; the Director-General must immediately waive the suspension and clear or release the goods (s.66A(1A)(b)(i)). The law is silent here on whether another provision does.
 - Take own-initiative action under s.66A(1A) for an owner or authorised user who failed to lodge an application in 2 consecutive cases within 6 months, unless and until an application under s.66A(1) is lodged (s.66A(1A)(b)(ii)).
 
 {% law "Customs Act", "s.66B", "customs-act.txt" %}
@@ -160,7 +160,7 @@ Officer can:
 - Notify in writing the applicant, importer, exporter, or agent of the suspension of clearance once an application is granted (s.66B(3)).
 
 Officer cannot:
-- Grant an application where the applicant has failed to furnish adequate security under s.66A(4) (s.66B(2)).
+- This section does not give a power to grant an application where the applicant has failed to furnish adequate security under s.66A(4) (s.66B(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.66BA", "customs-act.txt" %}
 66BA. Public notice
@@ -178,7 +178,7 @@ Officer can:
 - Issue public notice of a granted IP application under s.66B(3) or an own-initiative action under s.66A(1A)(a) in the form and manner determined by the Director-General (s.66BA).
 
 Officer cannot:
-- Omit giving public notice after granting an application under s.66B(3) or deciding to act under s.66A(1A)(a) (s.66BA).
+- This section does not give a power to omit giving public notice after granting an application under s.66B(3) or deciding to act under s.66A(1A)(a) (s.66BA). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.65, prohibited goods consigned to a foreign place are exempt from being deemed unlawfully imported only if specified on the manifest and not landed or transhipped without authority.

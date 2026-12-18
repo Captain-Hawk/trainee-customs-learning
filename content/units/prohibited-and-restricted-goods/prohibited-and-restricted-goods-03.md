@@ -13,7 +13,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -76,8 +76,8 @@ Officer can:
 - Dispose of suspended or detained goods under s.61(8) within the statutory period where both the owner of the goods and the right holder submit the required written confirmations and settlement agreement for destruction at the right holder's expense (s.66C(4)).
 
 Officer cannot:
-- Keep suspended goods held beyond 10 working days (or 3 working days for refrigerated goods, or an extended period up to 10 additional working days) if not informed in writing that legal proceedings have been initiated and all other import/export conditions are met (s.66C(1)–(2)).
-- Keep goods suspended once informed by the registered owner or authorised user that the IP right has ceased to be valid, provided all other import/export conditions are met (s.66C(3)).
+- This section does not give a power to keep suspended goods held beyond 10 working days (or 3 working days for refrigerated goods, or an extended period up to 10 additional working days) if not informed in writing that legal proceedings have been initiated and all other import/export conditions are met (s.66C(1)–(2)). The law is silent here on whether another provision does.
+- This section does not give a power to keep goods suspended once informed by the registered owner or authorised user that the IP right has ceased to be valid, provided all other import/export conditions are met (s.66C(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.66D", "customs-act.txt" %}
 66D. Inspection and taking of samples
@@ -100,7 +100,7 @@ Officer can:
 - Authorise the IP owner, copyright owner, importer, exporter, or agent to inspect suspended or detained goods and remove samples for examination, testing, and analysis, without prejudice to protecting confidential information (s.66D).
 
 Officer cannot:
-- Authorise inspection or sampling under s.66D in a manner that prejudices the protection of confidential information (s.66D).
+- This section does not give a power to authorise inspection or sampling under s.66D in a manner that prejudices the protection of confidential information (s.66D). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.66DA", "customs-act.txt" %}
 66DA. Exclusion from suspension or detention
@@ -143,8 +143,8 @@ Officer can:
 - Require the economic operator to justify the authenticity and genuineness of goods claimed under s.66DA(1)(b)–(d), and if not satisfied, request the IP owner or authorised user to provide justification (s.66DA(2)(b)–(c)(i)).
 
 Officer cannot:
-- Suspend or detain under Part VIA small quantities of non-commercial goods for personal use in small consignments or passenger, master, or crew luggage (s.66DA(1)(a)).
-- Refuse to clear goods under s.66DA(2)(c) if the IP owner or authorised user fails to provide justification within 5 working days from the date of the Director-General's request (s.66DA(2)(c)(ii)).
+- This section does not give a power to suspend or detain under Part VIA small quantities of non-commercial goods for personal use in small consignments or passenger, master, or crew luggage (s.66DA(1)(a)). The law is silent here on whether another provision does.
+- This section does not give a power to refuse to clear goods under s.66DA(2)(c) if the IP owner or authorised user fails to provide justification within 5 working days from the date of the Director-General's request (s.66DA(2)(c)(ii)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.66E", "customs-act.txt" %}
 66E. Interpretation of this Part
@@ -169,7 +169,7 @@ Officer can:
 - Recognise both locally registered IP owners under the Industrial Property Act or Copyright Act and foreign-registered IP owners approved by the Director-General as "owner" for Part VIA (s.66E).
 
 Officer cannot:
-- Recognise a foreign-registered IP owner under s.66E(b) unless the foreign competent authority is approved by the Director-General (s.66E(b)).
+- This section does not give a power to recognise a foreign-registered IP owner under s.66E(b) unless the foreign competent authority is approved by the Director-General (s.66E(b)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.131A", "customs-act.txt" %}
 131A. Physical cross-border transportation
@@ -362,7 +362,7 @@ Officer can:
 
 Officer cannot:
 - Require a declaration under s.131A(1A)(b) without reasonable suspicion that the amount exceeds the threshold or may involve money laundering, financing of terrorism, or another criminal offence (s.131A(1A)(b)).
-- Detain and search a person under s.131A(3) unless the person refused to declare under s.131A(1A)(b) or the officer has reasonable cause to believe the declaration is false or misleading in a material particular (s.131A(3)).
+- This section does not give a power to detain and search a person under s.131A(3) unless the person refused to declare under s.131A(1A)(b) or the officer has reasonable cause to believe the declaration is false or misleading in a material particular (s.131A(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.156A", "customs-act.txt" %}
 156A. Selected prohibited goods
@@ -408,7 +408,7 @@ Officer can:
 - Allow export of selected prohibited goods on conditions determined by the Director-General and refund duty, excise duty, and taxes paid upon exportation, subject to payment of the penalty (or without penalty for goods imported and under customs control before commencement of s.156A), and require a Government agency certificate that the goods are fit for export (s.156A(3), (5)).
 
 Officer cannot:
-- Treat goods as "selected prohibited goods" under s.156A unless they are prohibited goods determined by the Director-General and listed as such on the Authority's website (s.156A(6)).
+- This section does not give a power to treat goods as "selected prohibited goods" under s.156A unless they are prohibited goods determined by the Director-General and listed as such on the Authority's website (s.156A(6)). The law is silent here on whether another provision does.
 - Impose a penalty exceeding 100,000 rupees under s.156A(1) (s.156A(1)).
 
 {% limits %}
