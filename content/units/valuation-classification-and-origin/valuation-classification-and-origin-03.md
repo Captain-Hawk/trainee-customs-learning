@@ -12,9 +12,9 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -85,7 +85,7 @@ Officer can:
 - Interpret questions arising under section 18 of the Act and related regulations in accordance with the Agreement and relevant WTO publications (reg.10(1)).
 
 Officer cannot:
-- Refuse to make the Agreement and relevant WTO publications available for consultation (reg.10(2)).
+- This section does not give a power to refuse to make the Agreement and relevant WTO publications available for consultation (reg.10(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.10A", "customs-regulations.txt" %}
 10A. Transaction value of goods
@@ -141,8 +141,8 @@ Officer can:
 - Accept transaction value when the sale is at arm's length and not subject to another condition or consideration affecting value (reg.10A(2)).
 
 Officer cannot:
-- Add buying commissions to the transaction value (reg.10A(1)(a)(i)).
-- Determine value under section 18A if there is insufficient information to determine any amount required to be added under reg.10A(1) (reg.10A(4)).
+- This section does not give a power to add buying commissions to the transaction value (reg.10A(1)(a)(i)). The law is silent here on whether another provision does.
+- This section does not give a power to determine value under section 18A if there is insufficient information to determine any amount required to be added under reg.10A(1) (reg.10A(4)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.10B", "customs-regulations.txt" %}
 10B. Transaction value of identical goods
@@ -179,8 +179,8 @@ Officer can:
 - Use the transaction value of identical goods at the same commercial level and substantially the same quantities, or adjust identical goods at a different commercial level or quantity to account for those differences (reg.10B(1)–(3)).
 
 Officer cannot:
-- Choose a higher qualifying transaction value when more than one transaction value of identical goods satisfies reg.10B(1) or (2); the lowest must be used (reg.10B(4)).
-- Determine value under section 18B if there is insufficient information to determine a required commercial-level or quantity adjustment (reg.10B(5)).
+- This section does not give a power to choose a higher qualifying transaction value when more than one transaction value of identical goods satisfies reg.10B(1) or (2); the lowest must be used (reg.10B(4)). The law is silent here on whether another provision does.
+- This section does not give a power to determine value under section 18B if there is insufficient information to determine a required commercial-level or quantity adjustment (reg.10B(5)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.10C", "customs-regulations.txt" %}
 10C. Transaction value of similar goods
@@ -196,7 +196,7 @@ Officer can:
 - Apply all provisions of reg.10B—including commercial-level and quantity adjustments and lowest-value selection—when valuing similar goods under s.18C (reg.10C).
 
 Officer cannot:
-- Determine value under section 18C if there is insufficient information to make a required adjustment under reg.10B(3), or select other than the lowest qualifying transaction value (reg.10C, reg.10B(4)–(5)).
+- This section does not give a power to determine value under section 18C if there is insufficient information to make a required adjustment under reg.10B(3), or select other than the lowest qualifying transaction value (reg.10C, reg.10B(4)–(5)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.20(2), determinations of disputed classification or origin are subject to section 15 and section 127A.

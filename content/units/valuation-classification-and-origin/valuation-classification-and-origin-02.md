@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -48,7 +48,7 @@ Officer can:
 - Determine customs value by summing the cost of production and materials with the usual profit and general expenses for export sales to Mauritius, as prescribed, when s.18D cannot be used (s.18E(1)–(2)).
 
 Officer cannot:
-- Apply the computed method when value can be determined under s.18D, unless the importer has reversed the order in writing under s.18(3) (s.18E(1)).
+- This section does not give a power to apply the computed method when value can be determined under s.18D, unless the importer has reversed the order in writing under s.18(3) (s.18E(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.18F", "customs-act.txt" %}
 18F. Fall back method of valuation
@@ -83,7 +83,7 @@ Officer can:
 - Determine value by applying the methods in s.18A to s.18E in a reasonable manner and adjusting them as necessary, where value cannot be determined under s.18E (s.18F(1)–(2)).
 
 Officer cannot:
-- Base fall back valuation on Mauritian selling prices of locally produced goods, the higher of 2 alternative values, the domestic market price in the country of export, production costs outside s.18E, export prices to a country other than Mauritius, or minimum, arbitrary, or fictitious values (s.18F(3)(a)–(f)).
+- This section does not give a power to base fall back valuation on Mauritian selling prices of locally produced goods, the higher of 2 alternative values, the domestic market price in the country of export, production costs outside s.18E, export prices to a country other than Mauritius, or minimum, arbitrary, or fictitious values (s.18F(3)(a)–(f)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.19", "customs-act.txt" %}
 19. Under or over valuation of goods
@@ -263,9 +263,9 @@ Officer can:
 - Post a notice on the Authority's website stating that a previously published ruling ceases to be binding from a date not earlier than the notice date (s.19B(8)).
 
 Officer cannot:
-- Give a ruling on an issue that is the subject of an objection, Assessment Review Committee representations, or an appeal before the Tribunal, Supreme Court, or Judicial Committee of the Privy Council (s.19B(3A)).
-- Indicate the identity of the person to whom the ruling relates when publishing it (s.19B(6)).
-- Make a website revocation notice take effect earlier than the date of the notice (s.19B(8)).
+- This section does not give a power to give a ruling on an issue that is the subject of an objection, Assessment Review Committee representations, or an appeal before the Tribunal, Supreme Court, or Judicial Committee of the Privy Council (s.19B(3A)). The law is silent here on whether another provision does.
+- This section does not give a power to indicate the identity of the person to whom the ruling relates when publishing it (s.19B(6)). The law is silent here on whether another provision does.
+- This section does not give a power to make a website revocation notice take effect earlier than the date of the notice (s.19B(8)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.18F(3), fall back valuation must never use Mauritian domestic prices of locally produced goods, the higher of two alternative values, domestic market prices in the export country, non-s.18E production costs, export prices to third countries, or minimum, arbitrary, or fictitious values.

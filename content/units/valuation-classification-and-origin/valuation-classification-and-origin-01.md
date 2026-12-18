@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -64,8 +64,8 @@ Officer can:
 - Apply the computed method (s.18E) before the deductive method (s.18D) if the importer opts for that reversal by notice in writing to the Director-General (s.18(3)).
 
 Officer cannot:
-- Skip ahead in the valuation sequence or apply a later method when an earlier method can determine the value (s.18(2), s.18(4)).
-- Reverse the order of the deductive and computed methods without written notice from the importer to the Director-General (s.18(3)).
+- This section does not give a power to skip ahead in the valuation sequence or apply a later method when an earlier method can determine the value (s.18(2), s.18(4)). The law is silent here on whether another provision does.
+- This section does not give a power to reverse the order of the deductive and computed methods without written notice from the importer to the Director-General (s.18(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.18A", "customs-act.txt" %}
 18A. Transaction value of goods
@@ -88,7 +88,7 @@ Officer can:
 - Include all costs, charges, and expenses incidental to the sale contract and delivery, as well as prescribed loading, freight, insurance, and other charges, and apply prescribed adjustments (s.18A(a)–(b)).
 
 Officer cannot:
-- Use the transaction value method if the prescribed conditions are not satisfied (s.18A).
+- This section does not give a power to use the transaction value method if the prescribed conditions are not satisfied (s.18A). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.18B", "customs-act.txt" %}
 18B. Transaction value of identical goods
@@ -122,8 +122,8 @@ Officer can:
 - Treat goods as identical despite minor differences in appearance that do not affect value, provided they match in physical characteristics, quality, reputation, country of production, and producer (s.18B(2)(a)).
 
 Officer cannot:
-- Treat goods as identical if they incorporate engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius and supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export (s.18B(2)(b)).
-- Use s.18B when the value can be determined under s.18A or when the prescribed conditions are not satisfied (s.18B(1)).
+- This section does not give a power to treat goods as identical if they incorporate engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius and supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export (s.18B(2)(b)). The law is silent here on whether another provision does.
+- This section does not give a power to use s.18B when the value can be determined under s.18A or when the prescribed conditions are not satisfied (s.18B(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.18C", "customs-act.txt" %}
 18C Transaction value of similar goods
@@ -163,8 +163,8 @@ Officer can:
 - Take into consideration similar goods produced by a different person in the same country where the goods are not produced by the producer of the goods being valued (s.18C(3)).
 
 Officer cannot:
-- Treat goods as similar if they incorporate Mauritius-undertaken engineering, development work, artwork, design work, plans, or sketches supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export (s.18C(2)(b)).
-- Use s.18C when value can be determined under s.18B or when prescribed conditions are not satisfied (s.18C(1)).
+- This section does not give a power to treat goods as similar if they incorporate Mauritius-undertaken engineering, development work, artwork, design work, plans, or sketches supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export (s.18C(2)(b)). The law is silent here on whether another provision does.
+- This section does not give a power to use s.18C when value can be determined under s.18B or when prescribed conditions are not satisfied (s.18C(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.18D", "customs-act.txt" %}
 18D. Deductive method of valuation
@@ -184,7 +184,7 @@ Officer can:
 - Determine customs value using the sale value in Mauritius of the goods being valued, or of identical or similar goods, less prescribed importation and sale expenses, when s.18C cannot be used (s.18D(1)–(2)).
 
 Officer cannot:
-- Apply the deductive method when value can be determined under s.18C (s.18D(1)), or before s.18E if the importer has given written notice under s.18(3) to reverse the order.
+- This section does not give a power to apply the deductive method when value can be determined under s.18C (s.18D(1)), or before s.18E if the importer has given written notice under s.18(3) to reverse the order. The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.18(2)–(4), valuation methods must be applied in strict sequential order (s.18A, s.18B, s.18C, s.18D, s.18E, s.18F); only the sequence of s.18D and s.18E may be reversed, and only by written notice from the importer to the Director-General.
