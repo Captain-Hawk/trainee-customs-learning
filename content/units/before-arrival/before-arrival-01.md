@@ -13,7 +13,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -53,7 +53,7 @@ Officer can:
 - Allow electronic import/export entries, Excise Act entries, advance inbound/outbound/transit cargo or container information, payment of duty, excise duty and taxes, and any other required act under customs laws through a Director-General-approved computer system (s.16A(a)–(d)).
 
 Officer cannot:
-- The law is silent on this.
+- This section states no express limit.
 
 {% law "Customs Act", "s.16B", "customs-act.txt" %}
 16B. Facilities to qualified TradeNet users
@@ -107,7 +107,7 @@ Officer can:
 
 Officer cannot:
 - Grant the s.16B(2) facilities again to a TradeNet user before 12 months have expired from the withdrawal date specified in the Director-General's written notification (s.16B(7)).
-- Access the business premises under s.16B(5) outside reasonable times or for purposes other than examining the documents referred to in s.16B(2) (s.16B(5)).
+- This section does not give a power to access the business premises under s.16B(5) outside reasonable times or for purposes other than examining the documents referred to in s.16B(2) (s.16B(5)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.16C", "customs-act.txt" %}
 16C. Agency Cooperation
@@ -143,7 +143,7 @@ Officer can:
 - Share mutually agreed information (Director-General) electronically or in another appropriate manner with another public sector agency or parastatal body for the discharge of its functions under s.16C(1)(a)–(d) (s.16C(1)).
 
 Officer cannot:
-- Share information under s.16C(1) with a body that is not a public sector agency or parastatal body, or where the information is not mutually agreed upon and required for the listed functions (s.16C(1)).
+- This section does not give a power to share information under s.16C(1) with a body that is not a public sector agency or parastatal body, or where the information is not mutually agreed upon and required for the listed functions (s.16C(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.16D", "customs-act.txt" %}
 16D. Coordinated Border Management Unit
@@ -174,7 +174,7 @@ Officer can:
 - Collect fees and charges levied by a Ministry or agency in relation to the importation, exportation, and transit of goods on its behalf through TradeNet or another manner determined by the Director-General and the Ministry or agency (s.16D(4)).
 
 Officer cannot:
-- The law is silent on this.
+- This section states no express limit.
 
 {% law "Customs Act", "s.25", "customs-act.txt" %}
 25. Customs control of goods
@@ -232,7 +232,7 @@ Officer can:
 - Use risk management (Director-General) to enforce customs laws by systematically identifying risk and implementing necessary measures to limit exposure to risk, and must use risk management to exercise border control (s.25A(1)–(2)).
 
 Officer cannot:
-- The law is silent on this.
+- This section states no express limit.
 
 {% limits %}
 - Under s.16B(3), qualified TradeNet user status under s.16B(1) does not apply where goods covered by an electronic declaration are subject to examination before delivery.
