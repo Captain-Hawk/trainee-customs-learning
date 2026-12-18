@@ -71,7 +71,7 @@ Officer can:
 - Claim by written notice (registered post or electronic) a penalty of 500 rupees per day of non-compliance with paragraph (1)(b), including Saturdays and public holidays, up to 5,000 rupees (reg.22(2)–(3)).
 
 Officer cannot:
-- Claim a total penalty exceeding 5,000 rupees under paragraph (2), or charge the 300-rupee fee where the Director-General determines the amendment is attributable to just or reasonable cause (reg.22(2), (5)(b)).
+- Cannot claim a total penalty exceeding 5,000 rupees under paragraph (2), or charge the 300-rupee fee where the Director-General determines the amendment is attributable to just or reasonable cause (reg.22(2), (5)(b)).
 
 {% law "Customs Regulations", "reg.23", "customs-regulations.txt" %}
 23. Parcels List.
@@ -89,7 +89,7 @@ Officer can:
 - Require the master of any ship or aircraft to submit an electronic or otherwise acceptable declaration listing all small addressed packages not borne on the manifest (reg.23(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to treat small addressed packages omitted from the manifest as exempt from declaration under this regulation (reg.23(1)). The law is silent here on whether another provision does.
+- This section gives no power to exempt small addressed packages not borne on the manifest from declaration (reg.23(1)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.24", "customs-regulations.txt" %}
 24. Discharge of Cargo before Report.
@@ -106,7 +106,7 @@ Officer can:
 - Authorise (through the Comptroller) a ship or aircraft to break bulk before report on a Form No. 1 application where no arms, ammunition, or allied products are on board (reg.24).
 
 Officer cannot:
-- This section does not give a power to authorise breaking bulk before report if the ship or aircraft has any arms or ammunition and allied products on board (reg.24). The law is silent here on whether another provision does.
+- Cannot authorise a ship or aircraft to break bulk before a report or manifest is made except where it has no arms or ammunition and allied products on board (reg.24).
 
 {% law "Customs Regulations", "reg.25", "customs-regulations.txt" %}
 25. Calling Aircraft or Ship.
@@ -124,7 +124,7 @@ Officer can:
 - Dispense (through the Comptroller) a vessel or aircraft calling only for bunker, provisions, or stores from making a regulation 20 report or manifest, subject to determined conditions (reg.25).
 
 Officer cannot:
-- This section does not give a power to grant a regulation 25 dispensation to a vessel or aircraft that is calling for purposes other than bunker, provisions, or stores (reg.25). The law is silent here on whether another provision does.
+- Cannot grant a regulation 25 dispensation except to a vessel or aircraft calling only for bunker, provisions, or stores (reg.25).
 
 {% law "Customs Regulations", "reg.26", "customs-regulations.txt" %}
 26. Pleasure Boats.
@@ -164,7 +164,7 @@ Officer can:
 - Require Form No. 31 from the owner or master of a pleasure boat, require an office cheque or bank guarantee security for stays exceeding 90 days in a year, and realise the security if the boat fails to leave after 183 days without just or reasonable cause (reg.26(1)–(4)).
 
 Officer cannot:
-- Require security under paragraph (2) or realise security under paragraph (3) where the Director-General is satisfied the boat failed to leave at the expiry of 90 or 183 days due to just or reasonable cause (reg.26(4)).
+- Cannot require security under paragraph (2) or realise security under paragraph (3) where the Director-General is satisfied the boat failed to leave at the expiry of 90 or 183 days due to just or reasonable cause (reg.26(4)).
 
 {% limits %}
 - Under reg.22(1)(b) and (2), manifest amendments must be made within 5 working days of landing or berthing; the late penalty is capped at 5,000 rupees, and under reg.22(4) the recipient may object under s.24A(3) and lodge written representations with the Assessment Review Committee.

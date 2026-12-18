@@ -43,7 +43,7 @@ Officer can:
 - Apply the goods-accounting requirements of sections 71 and 71A to the Mauritius Ports Authority, with necessary exceptions, modifications, and adaptations (s.57A).
 
 Officer cannot:
-- Exempt the Mauritius Ports Authority from the accounting framework of sections 71 and 71A where no necessary exception applies (s.57A).
+- This section gives no power to exempt the Mauritius Ports Authority from the accounting framework of sections 71 and 71A (s.57A). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.57B", "customs-act.txt" %}
 57B. Accounting of goods by freight forwarding agent
@@ -68,7 +68,7 @@ Officer can:
 - Apply sections 71 and 71A to the freight forwarding agent for accounting of goods at its premises, with necessary exceptions, modifications, and adaptations (s.57B(2)).
 
 Officer cannot:
-- This section does not give a power to accept a freight forwarding agent's unstuffed-consignment return as complete under subsection (1) if it omits manifested-and-unloaded, unloaded-but-not-manifested, short-shipped, or delivered goods (s.57B(1)(a)–(d)). The law is silent here on whether another provision does.
+- This section gives no power to accept a freight forwarding agent's unstuffed-consignment return as complete if it omits manifested-and-unloaded, unloaded-but-not-manifested, short-shipped, or delivered goods (s.57B(1)(a)–(d)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.58", "customs-act.txt" %}
 58. Return for landing aircraft
@@ -102,7 +102,7 @@ Officer can:
 - Apply sections 71 and 71A to the landed aircraft cargo with necessary modifications, adaptations, and exceptions (s.58(3)).
 
 Officer cannot:
-- This section does not give a power to require the aircraft agent rather than the managing competent authority to submit the return when the airport is under the management of a competent authority (s.58(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to require the aircraft agent rather than the managing competent authority to submit the return when the airport is under the management of a competent authority (s.58(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.59", "customs-act.txt" %}
 59. Removal of goods landed from aircraft
@@ -123,7 +123,7 @@ Officer can:
 - Require the aircraft agent to store undelivered air cargo in a place approved by the Director-General not later than the day following the day of the aircraft's inward report (s.59(1)).
 
 Officer cannot:
-- This section does not give a power to be held liable (through the Director-General) for any loss or damage to goods stored in accordance with subsection (1) (s.59(2)). The law is silent here on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.60", "customs-act.txt" %}
 60. Repacking of goods
@@ -142,7 +142,7 @@ Officer can:
 - Prevent any person other than the Mauritius Ports Authority or another competent authority from repacking or rearranging landed packages unless they hold the Director-General's written authorisation (s.60).
 
 Officer cannot:
-- This section does not give a power to require written authorisation from the Director-General under this section for repacking or rearranging carried out by the Mauritius Ports Authority or another competent authority (s.60). The law is silent here on whether another provision does.
+- Cannot permit any person other than the Mauritius Ports Authority or another competent authority to repack or rearrange landed packages except with the written authorisation of the Director-General (s.60).
 
 {% limits %}
 - Under s.58(1)–(2), the duty to submit the aircraft cargo return shifts from the aircraft agent to the competent authority where the airport is under the management of a competent authority.

@@ -44,7 +44,7 @@ Officer can:
 - Allow packages containing corpses, human remains, or cremated remains to be landed and removed without entry or examination once a permit from the Permanent Secretary of the Ministry of Health is produced (reg.32).
 
 Officer cannot:
-- Allow removal without entry or examination under this regulation unless a permit from the Permanent Secretary of the Ministry of Health is produced (reg.32).
+- Cannot allow landing and removal of corpses or human remains without entry or examination unless a permit from the Permanent Secretary of the Ministry of Health is produced (reg.32).
 
 {% law "Customs Regulations", "reg.34", "customs-regulations.txt" %}
 34. Stacking of Cargo.
@@ -63,7 +63,7 @@ Officer can:
 - Require landed cargo to be stacked according to marks in a manner allowing a complete check of all packages, and require transhipment or other-port cargo to be stacked separately from Mauritius cargo (reg.34(1), (3)).
 
 Officer cannot:
-- This section does not give a power to accept mixed stacking of transhipment or other-port cargo with cargo destined for Mauritius (reg.34(3)). The law is silent here on whether another provision does.
+- This section gives no power to accept mixed stacking of transhipment or other-port cargo with cargo destined for Mauritius (reg.34(3)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.35", "customs-regulations.txt" %}
 35. Abandoned Goods.
@@ -84,7 +84,7 @@ Officer can:
 - Require written notice with full particulars from an importer abandoning goods, and supervise the destruction or disposal of abandoned goods at the owner's expense (reg.35(1)–(2)).
 
 Officer cannot:
-- Allow abandoned goods to be destroyed or disposed of without an officer present (reg.35(2)).
+- This section gives no power to allow abandoned goods to be destroyed or disposed of in the absence of an officer (reg.35(2)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.35A", "customs-regulations.txt" %}
 35A.Sale of goods under section 61, 77, or 144 of the Act
@@ -158,7 +158,7 @@ Officer can:
 - Supervise physical stocktaking of warehoused goods at reasonable times at the company's expense, and require net proceeds and a certified list within 7 days after sale (reg.35A(11)–(12)).
 
 Officer cannot:
-- Permit goods to be sold by the contracted auctioneer below the 50%/25%/2% minimum selling prices in paragraph (8) without the Comptroller's approval (reg.35A(8)–(9)).
+- Cannot permit goods to be sold by the contracted auctioneer below the 50%, 25%, or 2% minimum selling prices in paragraph (8) without the Comptroller's approval (reg.35A(8)–(9)).
 
 {% law "Customs Regulations", "reg.35B", "customs-regulations.txt" %}
 35B. Bond by proprietor or occupier
@@ -176,7 +176,7 @@ Officer can:
 - Require a section 70 bond to have at least one surety deemed adequate by the Director-General and to be in the approved form and manner (reg.35B(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to accept a section 70 bond without at least one adequate surety or in a form not approved by the Director-General (reg.35B(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to accept a section 70 bond lacking at least one adequate surety or in a form not approved by the Director-General (reg.35B(1)–(2)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.32, landing and removal of corpses or human remains without entry or examination requires production of a permit from the Permanent Secretary of the Ministry of Health.

@@ -51,7 +51,7 @@ Officer can:
 - Require a departing traveller carrying more than 500,000 rupees (or foreign-currency equivalent) in listed currency or high-value items—or any departing traveller when required—to make a declaration on a Director-General-approved form (reg.81(a)–(b)).
 
 Officer cannot:
-- This section does not give a power to accept a departing section 131A declaration under this regulation on a form not approved by the Director-General (reg.81). The law is silent here on whether another provision does.
+- This section gives no power to accept a departing section 131A declaration on a form not approved by the Director-General (reg.81). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.82", "customs-regulations.txt" %}
 82. Entry for Merchandise, Newspapers and Magazines.
@@ -95,7 +95,7 @@ Officer can:
 - Require merchandise intended for sale carried in a person's baggage to be specifically declared as cargo on the appropriate bill of entry (reg.82(2)).
 
 Officer cannot:
-- This section does not give a power to require a formal entry for bona fide personal baggage or non-sale postal/courier parcels and trade samples under paragraph (1), or treat merchandise for sale in baggage as exempt from a bill of entry (reg.82(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to require a formal entry for bona fide personal baggage or non-sale postal or courier parcels and trade samples (reg.82(1)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.83", "customs-regulations.txt" %}
 83. Part Clearance of Baggage.
@@ -114,7 +114,7 @@ Officer can:
 - Allow part clearance of dutiable baggage provided the uncleared goods are left in the Customs Warehouse, and charge prescribed rent if they are not removed within 3 days (reg.83).
 
 Officer cannot:
-- This section does not give a power to allow uncleared dutiable goods from a part clearance to be taken out of Customs custody instead of being left in the Customs Warehouse (reg.83). The law is silent here on whether another provision does.
+- This section gives no power to allow uncleared dutiable goods from a part clearance to be taken out of Customs custody instead of being left in the Customs Warehouse (reg.83). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.84", "customs-regulations.txt" %}
 84. Unaccompanied Baggage.
@@ -132,7 +132,7 @@ Officer can:
 - Deal with unaccompanied, unmanifested baggage in the same manner as accompanied baggage for examination purposes where it is covered by the person's declaration of package contents (reg.84).
 
 Officer cannot:
-- This section does not give a power to apply this examination treatment to unaccompanied unmanifested baggage that is not covered by the person's declaration of the contents of the packages (reg.84). The law is silent here on whether another provision does.
+- This section gives no power to treat unaccompanied unmanifested baggage as accompanied baggage for examination where it is not covered by the person's declaration of package contents (reg.84). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.85", "customs-regulations.txt" %}
 85. Entrance and Exit for Vehicles in Customs Area.
@@ -152,7 +152,7 @@ Officer can:
 - Enforce gate notice-board instructions issued by the Comptroller for all vehicles and pedestrians entering or leaving a Customs Area, port premises, airport, or Freeport zone, or authorise an exception (reg.85).
 
 Officer cannot:
-- This section does not give a power to enforce unpublished instructions under this regulation, as it applies to instructions given by notice displayed on a notice board at the gate (reg.85). The law is silent here on whether another provision does.
+- This section gives no power to enforce instructions that are not displayed on a notice board at the gate of the Customs Area, port premises, airport, or Freeport zone (reg.85). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.81(a), mandatory departure declaration applies to currency, bearer negotiable instruments, precious stones/metals, or high-value goods exceeding 500,000 rupees or its foreign-currency equivalent.

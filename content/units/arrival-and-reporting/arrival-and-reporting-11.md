@@ -44,7 +44,7 @@ Officer can:
 - Require any vehicle in the Customs Area to refrain from plying for hire or parking, and to proceed immediately outside once passenger pick-up/drop-off or loading/unloading is complete (reg.86(1)–(3)).
 
 Officer cannot:
-- This section does not give a power to permit vehicles to park or ply for hire within the Customs Area under this regulation (reg.86(1), (3)). The law is silent here on whether another provision does.
+- This section gives no power to permit any vehicle to ply for hire or park within the Customs Area (reg.86(1), (3)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.87", "customs-regulations.txt" %}
 87. Removal of Goods.
@@ -61,7 +61,7 @@ Officer can:
 - Require all goods being removed from the Customs Area to be accompanied by the Comptroller's required documents and collect those documents at the exit gate (reg.87).
 
 Officer cannot:
-- This section does not give a power to allow goods to be removed from the Customs Area without the required documents being handed over to the exit-gate officer (reg.87). The law is silent here on whether another provision does.
+- This section gives no power to allow goods to be removed from the Customs Area unaccompanied by the required documents or before those documents are handed to the exit-gate officer (reg.87). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.88", "customs-regulations.txt" %}
 88. Goods on Quay at Owner’s Risk.
@@ -82,7 +82,7 @@ Officer can:
 - Watch non-sealed-container goods landed or brought to the quay for shipment outside normal working days and hours at the owner's expense (reg.88(2)).
 
 Officer cannot:
-- This section does not give a power to charge the owner for outside-hours watching under paragraph (2) where the goods are in a container under Customs seal (reg.88(2)). The law is silent here on whether another provision does.
+- This section gives no power to charge the owner for outside-hours watching where the goods are in a container under Customs seal (reg.88(2)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.89", "customs-regulations.txt" %}
 89. Fire or Naked Lights Prohibited.
@@ -100,7 +100,7 @@ Officer can:
 - Enforce the prohibition against lighting any fire or naked light on any quay or covered place occupied by goods under Customs control, and against smoking in any shed or covered place occupied by such goods (reg.89(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to permit fires, naked lights, or smoking in covered places occupied by goods under Customs control under this regulation (reg.89(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to permit any fire, naked light, or smoking in any shed or covered place occupied by goods under Customs control (reg.89(1)–(2)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.88(2), officer watching of quay goods outside normal working days and hours at the owner's expense does not apply to goods in a container under Customs seal.
