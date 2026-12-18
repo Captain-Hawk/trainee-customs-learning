@@ -5,8 +5,22 @@ permalink: /index.html
 ---
 <h1 class="govuk-heading-xl govuk-!-margin-bottom-3">What do you want to learn today?</h1>
 <p class="govuk-body-l">
-  Choose a topic below or search by unit title or section number. Your progress stays on this device only.
+  Choose a chapter below or search by unit title or section number. Your progress stays on this device only.
 </p>
+
+<section class="alc-design-panel" aria-labelledby="how-unit-works-heading">
+  <h2 id="how-unit-works-heading" class="govuk-heading-m govuk-!-margin-bottom-3">How each unit works</h2>
+  <ul class="govuk-list govuk-list--bullet">
+    <li>Floor case first: you see the law applied to a real situation before you read it (worked examples).</li>
+    <li>Three recall questions at the end: recalling an answer fixes it in memory better than rereading (retrieval practice).</li>
+    <li>Flowcharts beside the text: words and pictures together are easier to learn (dual coding).</li>
+    <li>Short units, one idea per block, a colour per chapter: less to hold in your head at once (cognitive load).</li>
+    <li>Officer can and cannot lists show what each section says, with links where another section gives the power.</li>
+  </ul>
+  <p class="govuk-body govuk-!-margin-bottom-0">
+    <a class="govuk-link" href="/how-this-was-designed/">Read the research behind this design</a>
+  </p>
+</section>
 
 <section class="alc-search" aria-labelledby="search-heading">
   <h2 id="search-heading" class="govuk-heading-m govuk-!-margin-bottom-2">Search units and sections</h2>
@@ -21,15 +35,21 @@ permalink: /index.html
 </section>
 
 <section aria-labelledby="groups-heading">
-  <h2 id="groups-heading" class="govuk-heading-l">Curriculum sections</h2>
+  <div class="alc-section-header">
+    <h2 id="groups-heading" class="govuk-heading-l">Curriculum chapters</h2>
+    <p class="govuk-body">
+      <a class="govuk-link" href="{{ site.pdfPath }}">Download the whole curriculum (PDF)</a>
+    </p>
+  </div>
   <div class="alc-card-grid">
     {% for group in groups %}
+      {% if group.letter != "m" %}
       {% set groupUnits = collections.unit | unitsByGroup(group.slug) %}
       <article class="alc-card alc-card--{{ group.letter }}" data-group-card="{{ group.slug }}">
         <div>
-          <span class="alc-card__letter">Section {{ group.letter | upper }}</span>
+          <span class="alc-card__letter">Chapter {{ group.chapterNumber }}</span>
           <h3 class="alc-card__title">
-            <a class="alc-card__link" href="/groups/{{ group.slug }}/">{{ group.title }}</a>
+            <a class="alc-card__link" href="/chapters/{{ group.slug }}/">{{ group.title }}</a>
           </h3>
           <p class="alc-card__desc">{{ group.description }}</p>
         </div>
@@ -38,6 +58,7 @@ permalink: /index.html
           <span data-group-progress="{{ group.slug }}"></span>
         </p>
       </article>
+      {% endif %}
     {% endfor %}
   </div>
 </section>

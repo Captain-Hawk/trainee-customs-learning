@@ -2,19 +2,21 @@
 permalink: /sw.js
 eleventyExcludeFromCollections: true
 ---
-const CACHE_NAME = "alc-cache-v2";
+const CACHE_NAME = "alc-cache-v3";
 const PRECACHE_URLS = [
   "{{ '/' | url }}",
+  "{{ '/how-this-was-designed/' | url }}",
   "{{ '/assets/main.css' | url }}",
   "{{ '/assets/app.js' | url }}",
   "{{ '/assets/govuk-frontend.min.js' | url }}",
   "{{ '/assets/icon.svg' | url }}",
   "{{ '/assets/fonts/public-sans-latin-wght-normal.woff2' | url }}",
   "{{ '/assets/fonts/public-sans-latin-wght-italic.woff2' | url }}",
-  "{{ '/assets/fonts/source-serif-4-latin-wght-normal.woff2' | url }}",
-  "{{ '/assets/fonts/source-serif-4-latin-wght-italic.woff2' | url }}",
   "{{ '/search-index.json' | url }}",
-  "{{ '/manifest.webmanifest' | url }}"
+  "{{ '/manifest.webmanifest' | url }}",
+  "{{ '/print/aditees-learning-corner.pdf' | url }}"{% for g in groups %}{% if g.letter != "m" %},
+  "{{ ('/chapters/' + g.slug + '/') | url }}",
+  "{{ ('/print/chapter-' + g.chapterNumber + '-' + g.slug + '.pdf') | url }}"{% endif %}{% endfor %}
 ];
 
 self.addEventListener("install", (event) => {

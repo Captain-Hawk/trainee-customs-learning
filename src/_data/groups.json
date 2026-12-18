@@ -1,77 +1,90 @@
 [
   {
+    "chapterNumber": 1,
     "letter": "a",
     "slug": "foundations",
     "title": "Foundations",
-    "description": "Definitions, officers and their powers."
+    "description": "The terms, offices and general rules the rest of the curriculum builds on."
   },
   {
+    "chapterNumber": 2,
     "letter": "b",
     "slug": "before-arrival",
     "title": "Before arrival",
-    "description": "Pre-arrival information and manifests."
+    "description": "The rules that apply to goods before they reach Mauritius."
   },
   {
+    "chapterNumber": 3,
     "letter": "c",
     "slug": "arrival-and-reporting",
     "title": "Arrival and reporting",
-    "description": "Reporting vessels, aircraft and cargo on arrival."
+    "description": "How ships, aircraft and their cargo are reported to Customs on arrival."
   },
   {
+    "chapterNumber": 4,
     "letter": "d",
     "slug": "declaration-and-clearance",
     "title": "Declaration and clearance",
-    "description": "Lodging declarations, examination and release of goods."
+    "description": "How goods are declared, duty is paid and goods are cleared."
   },
   {
+    "chapterNumber": 5,
     "letter": "e",
     "slug": "valuation-classification-and-origin",
     "title": "Valuation, classification and origin",
-    "description": "Customs value, tariff classification and rules of origin."
+    "description": "How the value, tariff class and origin of goods are worked out."
   },
   {
+    "chapterNumber": 6,
     "letter": "f",
     "slug": "duties-taxes-and-excise",
     "title": "Duties, taxes and excise",
-    "description": "Assessment, payment, exemptions and excise duties."
+    "description": "What duty, excise and taxes are charged and how they are paid or refunded."
   },
   {
+    "chapterNumber": 7,
     "letter": "g",
     "slug": "warehousing",
     "title": "Warehousing",
-    "description": "Bonded warehouses, storage and removal of goods."
+    "description": "How goods are stored under Customs control before duty is paid."
   },
   {
+    "chapterNumber": 8,
     "letter": "h",
     "slug": "special-regimes",
     "title": "Special regimes",
-    "description": "Transit, temporary admission, drawback and free zones."
+    "description": "The regimes that suspend or relieve duty, such as drawback and temporary admission."
   },
   {
+    "chapterNumber": 9,
     "letter": "i",
     "slug": "export",
     "title": "Export",
-    "description": "Export declarations, controls and outbound clearance."
+    "description": "How goods leave Mauritius under Customs control."
   },
   {
+    "chapterNumber": 10,
     "letter": "j",
     "slug": "prohibited-and-restricted-goods",
     "title": "Prohibited and restricted goods",
-    "description": "Controls on prohibited and restricted imports and exports."
+    "description": "Which goods cannot come in or go out, or need a permit."
   },
   {
+    "chapterNumber": 11,
     "letter": "k",
     "slug": "offences-seizure-and-penalties",
     "title": "Offences, seizure and penalties",
-    "description": "Customs offences, detention, seizure and penalties."
+    "description": "What officers can do when the law is broken, and the penalties."
   },
   {
+    "chapterNumber": 12,
     "letter": "l",
     "slug": "drugs-and-smuggling",
     "title": "Drugs and smuggling",
-    "description": "Short overview of narcotics and anti-smuggling controls."
+    "description": "The Customs rules on smuggling and dangerous drugs."
   },
   {
+    "chapterNumber": 13,
     "letter": "m",
     "slug": "international-conventions",
     "title": "International conventions",

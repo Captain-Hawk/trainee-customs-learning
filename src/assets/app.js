@@ -169,11 +169,39 @@
     }
   }
 
+  function initTocHighlight() {
+    const tocLinks = Array.from(document.querySelectorAll("[data-alc-toc] a[href^='#']"));
+    if (!tocLinks.length || !("IntersectionObserver" in window)) return;
+
+    const map = new Map();
+    tocLinks.forEach((link) => {
+      const id = link.getAttribute("href").slice(1);
+      const target = document.getElementById(id);
+      if (target) map.set(target, link);
+    });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            tocLinks.forEach((l) => l.classList.remove("alc-toc-link--active"));
+            const active = map.get(entry.target);
+            if (active) active.classList.add("alc-toc-link--active");
+          }
+        }
+      },
+      { rootMargin: "-15% 0px -70% 0px", threshold: 0 }
+    );
+
+    map.forEach((_, target) => observer.observe(target));
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initProgressTracking();
     initRevealButtons();
     initSearch();
     initMermaid();
     initServiceWorker();
+    initTocHighlight();
   });
 })();

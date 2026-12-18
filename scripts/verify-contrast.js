@@ -1,4 +1,3 @@
-const fs = require("fs");
 const path = require("path");
 const sass = require("sass");
 
@@ -16,14 +15,6 @@ function hexToRgb(hex) {
   ];
 }
 
-function relativeLuminance([r, g, b]) {
-  const srgb = [r, g, b].map((v) => {
-    const c = v / 255;
-    return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
-  });
-  return 0.2126 * srgb[0] + 0.7152 * srgb[1] + 0.0722 * srgb[2];
-}
-
 function parseColorToRgb(val) {
   if (!val) return null;
   const s = String(val).trim().toLowerCase();
@@ -37,29 +28,37 @@ function parseColorToRgb(val) {
   return hexToRgb(s);
 }
 
+function relativeLuminance([r, g, b]) {
+  const srgb = [r, g, b].map((v) => {
+    const c = v / 255;
+    return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+  });
+  return 0.2126 * srgb[0] + 0.7152 * srgb[1] + 0.0722 * srgb[2];
+}
+
 function contrastRatio(c1, c2) {
   const rgb1 = parseColorToRgb(c1);
   const rgb2 = parseColorToRgb(c2);
   if (!rgb1 || !rgb2) return null;
   const l1 = relativeLuminance(rgb1);
   const l2 = relativeLuminance(rgb2);
-  const lighter = Math.max(l1, l2);
-  const darker = Math.min(l1, l2);
-  return (lighter + 0.05) / (darker + 0.05);
+  return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
 }
 
 function extractColorFromRule(css, selector) {
   const esc = selector.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const re = new RegExp(`(?:^|[},\\s])${esc}\\s*\\{([^}]*)\\}`, "i");
-  const m = css.match(re);
-  if (!m) return { color: null, bg: null };
-  const body = m[1];
-  const colorM = body.match(/(?:^|;)\s*color:\s*(#[0-9a-fA-F]{3,6}|rgb\([^)]+\)|white|black)/i);
-  const bgM = body.match(/background-color:\s*(#[0-9a-fA-F]{3,6}|rgb\([^)]+\)|white|black)/i);
-  return {
-    color: colorM ? colorM[1].trim() : null,
-    bg: bgM ? bgM[1].trim() : null
-  };
+  const re = new RegExp(`(?:^|[},\\n])\\s*${esc}(?:\\s*,\\s*[^{]+)?\\s*\\{([^}]*)\\}`, "gi");
+  let color = null;
+  let bg = null;
+  let m;
+  while ((m = re.exec(css)) !== null) {
+    const body = m[1];
+    const colorM = body.match(/(?:^|;)\s*color:\s*(#[0-9a-fA-F]{3,6}|rgb\([^)]+\)|white|black)/i);
+    const bgM = body.match(/background-color:\s*(#[0-9a-fA-F]{3,6}|rgb\([^)]+\)|white|black)/i);
+    if (colorM) color = colorM[1].trim();
+    if (bgM) bg = bgM[1].trim();
+  }
+  return { color, bg };
 }
 
 function main() {
@@ -69,43 +68,59 @@ function main() {
   });
   const css = compiled.css;
 
+  let failures = 0;
+
+  // Fail if any custom .alc-* rule uses #ffffff or #fff as background-color
+  const alcRuleRe = /(\.alc-[^{]+)\{([^}]*)\}/g;
+  let am;
+  while ((am = alcRuleRe.exec(css)) !== null) {
+    if (/background-color:\s*(?:#ffffff|#fff|white)\b/i.test(am[2])) {
+      console.error(`FAIL [verify-contrast] Plain white (#FFFFFF) background found in ${am[1].trim()}`);
+      failures++;
+    }
+  }
+
   const pairs = [];
   const pushPair = (label, fg, bg) => pairs.push({ label, fg, bg });
 
-  // Core UI surfaces
   const header = extractColorFromRule(css, ".alc-header");
   pushPair("Header (.alc-header)", header.color, header.bg);
 
   const footer = extractColorFromRule(css, ".alc-footer");
   pushPair("Footer (.alc-footer)", footer.color, footer.bg);
 
+  const design = extractColorFromRule(css, ".alc-design-panel");
+  pushPair("Design panel (.alc-design-panel)", design.color, design.bg);
+
   const card = extractColorFromRule(css, ".alc-card");
   const cardDesc = extractColorFromRule(css, ".alc-card__desc");
   const cardLink = extractColorFromRule(css, ".alc-card__link");
-  const cardMeta = extractColorFromRule(css, ".alc-card__meta");
   pushPair("Card body (.alc-card__desc on .alc-card)", cardDesc.color, card.bg);
   pushPair("Card link (.alc-card__link on .alc-card)", cardLink.color, card.bg);
-  pushPair("Card meta (.alc-card__meta on .alc-card)", cardMeta.color, card.bg);
 
   const floorCase = extractColorFromRule(css, ".alc-block--floor-case");
-  pushPair("Floor case panel (.alc-block--floor-case)", "#0b0c0c", floorCase.bg);
+  pushPair("Floor case panel (.alc-block--floor-case)", floorCase.color, floorCase.bg);
 
   const streetRule = extractColorFromRule(css, ".alc-street-rule");
   pushPair("Street rule box (.alc-street-rule)", streetRule.color, streetRule.bg);
 
-  const warning = extractColorFromRule(css, ".alc-warning-banner");
-  pushPair("Warning banner (.alc-warning-banner)", warning.color, warning.bg);
+  const meaning = extractColorFromRule(css, ".alc-meaning");
+  pushPair("Meaning panel (.alc-meaning)", meaning.color, meaning.bg);
 
-  // All 12 chapter tags and limits boxes
+  const toc = extractColorFromRule(css, ".alc-toc-box");
+  pushPair("Contents bar (.alc-toc-box)", toc.color || "#0b0c0c", toc.bg || "#fcfaf5");
+
   for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"]) {
-    const tag = extractColorFromRule(css, `.alc-chapter-tag--${letter}`);
-    pushPair(`Chapter ${letter} tag (.alc-chapter-tag--${letter})`, tag.color, tag.bg);
+    const band = extractColorFromRule(css, `.alc-chapter-opener--${letter}`);
+    pushPair(`Chapter ${letter} band`, band.color, band.bg);
+
+    const law = extractColorFromRule(css, `.alc-chapter--${letter} .alc-law-box`);
+    pushPair(`Chapter ${letter} law box`, "#0b0c0c", law.bg);
 
     const lim = extractColorFromRule(css, `.alc-chapter--${letter} .alc-block--limits`);
     pushPair(`Chapter ${letter} limits box`, lim.color, lim.bg);
   }
 
-  let failures = 0;
   let minRatio = Infinity;
   let minLabel = "";
 
@@ -121,9 +136,7 @@ function main() {
       minLabel = p.label;
     }
     if (ratio < 4.5) {
-      console.error(
-        `FAIL [verify-contrast] ${p.label}: ${ratio.toFixed(2)}:1 < 4.5:1 (fg=${p.fg}, bg=${p.bg})`
-      );
+      console.error(`FAIL [verify-contrast] ${p.label}: ${ratio.toFixed(2)}:1 < 4.5:1 (fg=${p.fg}, bg=${p.bg})`);
       failures++;
     }
   }
@@ -134,7 +147,7 @@ function main() {
   }
 
   console.log(
-    `verify-contrast passed (${pairs.length} colour pairs checked; minimum ${minRatio.toFixed(2)}:1 on ${minLabel}, all >= 4.5:1).`
+    `verify-contrast passed (${pairs.length} colour pairs checked, 0 #FFFFFF backgrounds; minimum ${minRatio.toFixed(2)}:1 on ${minLabel}, all >= 4.5:1).`
   );
 }
 

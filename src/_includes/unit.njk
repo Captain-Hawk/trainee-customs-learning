@@ -1,15 +1,18 @@
 {% extends "base.njk" %}
 {% set groupObj = groups | findGroup(group) %}
+{% set chapterUnits = collections.unit | unitsByGroup(group) %}
+{% set prev = collections.orderedUnits | prevUnit(id) %}
+{% set next = collections.orderedUnits | nextUnit(id) %}
 
 {% block breadcrumbs %}
-<nav class="govuk-breadcrumbs" aria-label="Breadcrumb">
+<nav class="govuk-breadcrumbs alc-no-print" aria-label="Breadcrumb">
   <ol class="govuk-breadcrumbs__list">
     <li class="govuk-breadcrumbs__list-item">
       <a class="govuk-breadcrumbs__link" href="/">Home</a>
     </li>
     {% if groupObj %}
     <li class="govuk-breadcrumbs__list-item">
-      <a class="govuk-breadcrumbs__link" href="/groups/{{ groupObj.slug }}/">{{ groupObj.title }}</a>
+      <a class="govuk-breadcrumbs__link" href="/chapters/{{ groupObj.slug }}/">Chapter {{ groupObj.chapterNumber }}: {{ groupObj.title }}</a>
     </li>
     {% endif %}
     <li class="govuk-breadcrumbs__list-item" aria-current="page">{{ title }}</li>
@@ -19,6 +22,14 @@
 
 {% block main %}
 <article class="alc-unit{% if groupObj %} alc-chapter--{{ groupObj.letter }}{% endif %}" data-unit-page="{{ id }}" data-unit-group="{{ group }}">
+  {% if groupObj and groupObj.letter != "m" %}
+  <div class="alc-unit-chapter-band alc-unit-chapter-band--{{ groupObj.letter }}">
+    <a class="alc-unit-chapter-band__link" href="/chapters/{{ groupObj.slug }}/">
+      Chapter {{ groupObj.chapterNumber }}: {{ groupObj.title }}
+    </a>
+  </div>
+  {% endif %}
+
   {% if status == "under-review" %}
   <div class="alc-warning-banner" role="alert">
     <h2 class="alc-warning-banner__title">Under review</h2>
@@ -26,61 +37,115 @@
   </div>
   {% endif %}
 
-  {% if groupObj %}
-  <p class="govuk-!-margin-bottom-2">
-    <strong class="govuk-tag alc-chapter-tag alc-chapter-tag--{{ groupObj.letter }}">{{ groupObj.title }}</strong>
-  </p>
-  {% endif %}
-  <span class="govuk-caption-l">
-    {% if groupObj %}{{ groupObj.title }}{% else %}{{ group }}{% endif %} &middot; Unit {{ id }}
-  </span>
-  <h1 class="govuk-heading-xl alc-unit-heading govuk-!-margin-bottom-3">{{ title }}</h1>
-
-  <div class="govuk-!-margin-bottom-6">
-    {% if sections and sections.length %}
-    <p class="govuk-body-s govuk-!-margin-bottom-1">
-      <strong>Sections covered:</strong> {{ sections | join(", ") }}
-    </p>
-    {% endif %}
-    <p class="govuk-body-s govuk-!-margin-bottom-1">
-      <strong>Law checked against MRA copy dated 1 October 2026</strong> ({{ law_checked | formatDate }})
-      &middot;
-      <strong>Status:</strong>
-      {% if status == "verified" %}
-        <strong class="govuk-tag govuk-tag--green">Verified</strong>
-      {% elif status == "under-review" %}
-        <strong class="govuk-tag govuk-tag--yellow">Under review</strong>
-      {% else %}
-        <strong class="govuk-tag govuk-tag--grey">Draft</strong>
+  <div class="alc-unit-top-bar">
+    <div>
+      <h1 class="govuk-heading-xl alc-unit-heading govuk-!-margin-bottom-2">{{ title }}</h1>
+      {% if sections and sections.length %}
+      <p class="govuk-body-s govuk-!-margin-bottom-1">
+        <strong>Sections covered:</strong> {{ sections | join(", ") }}
+      </p>
       {% endif %}
-    </p>
+      <p class="govuk-body-s govuk-!-margin-bottom-3">
+        Law checked against MRA copy dated 1 October 2026
+      </p>
+    </div>
+    <div class="alc-no-print">
+      <button type="button" class="govuk-button govuk-button--secondary" onclick="window.print()">
+        Print this unit
+      </button>
+    </div>
   </div>
 
-  {{ content | safe }}
+  {# Mobile contents bar (closed by default) #}
+  <details class="govuk-details alc-mobile-contents alc-no-print">
+    <summary class="govuk-details__summary">
+      <span class="govuk-details__summary-text">Contents</span>
+    </summary>
+    <div class="govuk-details__text">
+      <nav aria-label="On this page">
+        <p class="govuk-body-s govuk-!-font-weight-bold govuk-!-margin-bottom-1">On this page</p>
+        <ul class="govuk-list alc-toc-list">
+          <li><a class="govuk-link" href="#floor-case">Floor case</a></li>
+          <li><a class="govuk-link" href="#street-rule">Street rule</a></li>
+          <li><a class="govuk-link" href="#why-this-law-exists">Why this law exists</a></li>
+          {% for sec in sections %}
+            {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") %}
+            {% set secSlug = secShort | slugifyId %}
+            <li><a class="govuk-link" href="#law-{{ secSlug }}">Exact legal text: {{ secShort }}</a></li>
+            <li><a class="govuk-link" href="#meaning-{{ secSlug }}">What {{ secShort }} means</a></li>
+          {% endfor %}
+          <li><a class="govuk-link" href="#limits">Limits</a></li>
+          <li><a class="govuk-link" href="#quick-recall">Quick recall</a></li>
+        </ul>
+      </nav>
+    </div>
+  </details>
 
-  {% if sources and sources.length %}
-  <section class="alc-block alc-block--sources" aria-labelledby="heading-sources">
-    <h2 id="heading-sources" class="govuk-heading-m alc-block__heading">Sources</h2>
-    <ul class="govuk-list govuk-list--bullet">
-      {% for src in sources %}
-      <li>
-        {% if src.url %}
-          <a class="govuk-link" href="{{ src.url }}" rel="noopener noreferrer">{{ src.title }}</a>
-        {% else %}
-          {{ src.title }}
+  <div class="alc-unit-layout">
+    <aside class="alc-unit-sidebar alc-no-print" aria-label="Unit and chapter contents">
+      <nav class="alc-toc-box" aria-label="On this page">
+        <h2 class="govuk-heading-s govuk-!-margin-bottom-2">On this page</h2>
+        <ul class="govuk-list alc-toc-list" data-alc-toc>
+          <li><a class="govuk-link alc-toc-link" href="#floor-case">Floor case</a></li>
+          <li><a class="govuk-link alc-toc-link" href="#street-rule">Street rule</a></li>
+          <li><a class="govuk-link alc-toc-link" href="#why-this-law-exists">Why this law exists</a></li>
+          {% for sec in sections %}
+            {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") %}
+            {% set secSlug = secShort | slugifyId %}
+            <li><a class="govuk-link alc-toc-link" href="#law-{{ secSlug }}">Exact legal text: {{ secShort }}</a></li>
+            <li><a class="govuk-link alc-toc-link" href="#meaning-{{ secSlug }}">What {{ secShort }} means</a></li>
+          {% endfor %}
+          <li><a class="govuk-link alc-toc-link" href="#limits">Limits</a></li>
+          <li><a class="govuk-link alc-toc-link" href="#quick-recall">Quick recall</a></li>
+        </ul>
+      </nav>
+
+      {% if chapterUnits.length %}
+      <nav class="alc-chapter-nav" aria-label="In this chapter">
+        <h2 class="govuk-heading-s govuk-!-margin-bottom-2">In this chapter</h2>
+        <ul class="govuk-list alc-chapter-nav__list">
+          {% for u in chapterUnits %}
+          <li class="alc-chapter-nav__item{% if u.data.id == id %} alc-chapter-nav__item--current{% endif %}">
+            <a class="govuk-link" href="{{ u.url }}"{% if u.data.id == id %} aria-current="page"{% endif %}>{{ u.data.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+      {% endif %}
+    </aside>
+
+    <div class="alc-unit-content alc-reading-measure">
+      {{ content | safe }}
+
+      {% if prev or next %}
+      <nav class="govuk-pagination alc-no-print" aria-label="Pagination">
+        {% if prev %}
+        <div class="govuk-pagination__prev">
+          <a class="govuk-link govuk-pagination__link" href="{{ prev.url }}" rel="prev">
+            <svg class="govuk-pagination__icon govuk-pagination__icon--prev" xmlns="http://www.w3.org/2000/svg" height="13" width="15" aria-hidden="true" focusable="false" viewBox="0 0 15 13">
+              <path d="m6.5938-0.0078125-6.7266 6.7266 6.7441 6.4062 1.377-1.449-4.1856-3.9768h12.896v-2h-12.984l4.2931-4.293-1.414-1.414z"></path>
+            </svg>
+            <span class="govuk-pagination__link-title">Previous</span>
+            <span class="govuk-visually-hidden">:</span>
+            <span class="govuk-pagination__link-label">{{ prev.data.title }}</span>
+          </a>
+        </div>
         {% endif %}
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
-
-  <div class="govuk-!-margin-top-6 alc-no-print">
-    {% if groupObj %}
-    <a class="govuk-back-link" href="/groups/{{ groupObj.slug }}/">Back to {{ groupObj.title }}</a>
-    {% else %}
-    <a class="govuk-back-link" href="/">Back to home</a>
-    {% endif %}
+        {% if next %}
+        <div class="govuk-pagination__next">
+          <a class="govuk-link govuk-pagination__link" href="{{ next.url }}" rel="next">
+            <span class="govuk-pagination__link-title">Next</span>
+            <span class="govuk-visually-hidden">:</span>
+            <span class="govuk-pagination__link-label">{{ next.data.title }}</span>
+            <svg class="govuk-pagination__icon govuk-pagination__icon--next" xmlns="http://www.w3.org/2000/svg" height="13" width="15" aria-hidden="true" focusable="false" viewBox="0 0 15 13">
+              <path d="m8.107-0.0078125-1.4136 1.414 4.2926 4.293h-12.986v2h12.896l-4.1855 3.9766 1.377 1.4492 6.7441-6.4062-6.7246-6.7266z"></path>
+            </svg>
+          </a>
+        </div>
+        {% endif %}
+      </nav>
+      {% endif %}
+    </div>
   </div>
 </article>
 {% endblock %}

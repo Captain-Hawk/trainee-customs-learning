@@ -1,0 +1,61 @@
+---
+pagination:
+  data: groups
+  size: 1
+  alias: group
+layout: base.njk
+eleventyComputed:
+  title: "Chapter {{ group.chapterNumber }}: {{ group.title }}"
+permalink: "/chapters/{{ group.slug }}/index.html"
+---
+{% if group.letter != "m" %}
+<div class="alc-chapter-opener alc-chapter-opener--{{ group.letter }}">
+  <div class="govuk-width-container">
+    <p class="alc-chapter-opener__label">Chapter {{ group.chapterNumber }}</p>
+    <h1 class="alc-chapter-opener__title">{{ group.title }}</h1>
+    <p class="alc-chapter-opener__lead">{{ group.description }}</p>
+  </div>
+</div>
+
+<div class="govuk-!-margin-top-6 govuk-!-margin-bottom-6 alc-no-print">
+  {% set pdfInfo = chapterPdfPages[group.slug] %}
+  <a class="govuk-button govuk-!-margin-bottom-0" href="/print/chapter-{{ group.chapterNumber }}-{{ group.slug }}.pdf">
+    Download this chapter (PDF)
+  </a>
+  {% if pdfInfo and pdfInfo.pages %}
+    <span class="govuk-body-s govuk-!-margin-left-3">{{ pdfInfo.pages }} pages</span>
+  {% endif %}
+</div>
+{% else %}
+<h1 class="govuk-heading-xl">{{ group.title }}</h1>
+<p class="govuk-body-l">{{ group.description }}</p>
+{% endif %}
+
+{% set groupUnits = collections.unit | unitsByGroup(group.slug) %}
+{% if groupUnits.length %}
+<ol class="alc-chapter-unit-list">
+  {% for unit in groupUnits %}
+  <li class="alc-chapter-unit-card alc-chapter-unit-card--{{ group.letter }}" data-unit-list-item="{{ unit.data.id }}">
+    <div class="alc-chapter-unit-card__body">
+      <h2 class="govuk-heading-m govuk-!-margin-bottom-1">
+        {{ loop.index }}. {{ unit.data.title }}
+      </h2>
+      {% if unit.data.sections and unit.data.sections.length %}
+      <p class="alc-chapter-unit-card__sections">
+        {{ unit.data.sections | join(", ") }}
+      </p>
+      {% endif %}
+    </div>
+    <div class="alc-chapter-unit-card__action">
+      <a class="govuk-link govuk-!-font-weight-bold" href="{{ unit.url }}">Start</a>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+{% else %}
+<p class="govuk-body">No units have been added to this chapter yet.</p>
+{% endif %}
+
+<p class="govuk-!-margin-top-6 alc-no-print">
+  <a class="govuk-back-link" href="/">Back to all chapters</a>
+</p>

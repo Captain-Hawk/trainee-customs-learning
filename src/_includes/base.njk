@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b0c0c">
+  <meta name="theme-color" content="#1d70b8">
   <title>{% if title %}{{ title }} — {% endif %}{{ site.name }}</title>
   <meta name="description" content="{{ description or site.tagline }}">
   <link rel="manifest" href="/manifest.webmanifest">
@@ -21,6 +21,7 @@
       <nav aria-label="Primary navigation">
         <ul class="alc-header__nav">
           <li><a href="/" class="alc-header__nav-link">Home</a></li>
+          <li><a href="/how-this-was-designed/" class="alc-header__nav-link">How this was designed</a></li>
           <li><a href="{{ site.pdfPath }}" class="alc-header__nav-link">Print PDF</a></li>
         </ul>
       </nav>
@@ -36,17 +37,13 @@
 
   <footer class="alc-footer" role="contentinfo">
     <div class="govuk-width-container">
-      <ul class="alc-footer__links">
-        <li><a class="govuk-link" href="/">Home</a></li>
-        <li><a class="govuk-link" href="{{ site.pdfPath }}">Download printable PDF</a></li>
+      <p class="govuk-body-s govuk-!-margin-bottom-2">
+        Aditee's Learning Corner. Customs curriculum for Trainee Customs Officers, Batch 2026. Developed by Koogen Vencatasawmy, Technical Officer, MRA Customs, using retrieval practice, worked examples, dual coding and cognitive load principles.
+      </p>
+      <ul class="alc-footer__links govuk-!-margin-bottom-0">
+        <li><a class="govuk-link" href="/how-this-was-designed/">How this was designed</a></li>
+        <li><a class="govuk-link" href="{{ site.pdfPath }}">Download the whole curriculum (PDF)</a></li>
       </ul>
-      <p class="govuk-body-s govuk-!-margin-bottom-1">
-        {{ site.name }} &mdash; {{ site.tagline }}.
-      </p>
-      <p class="govuk-body-s govuk-!-margin-bottom-0">
-        Site code is licensed under the MIT Licence. Legal texts belong to their respective official publishers.
-        Progress is stored only in your browser&rsquo;s local storage; no tracking or cookies are used.
-      </p>
     </div>
   </footer>
 
