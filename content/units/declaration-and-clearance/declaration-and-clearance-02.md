@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -42,7 +42,7 @@ Officer can:
 - Make the allowance for tare that is prescribed (s.11).
 
 Officer cannot:
-- Grant a tare allowance that is not prescribed (s.11).
+- This section does not give a power to grant a tare allowance that is not prescribed (s.11). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.13", "customs-act.txt" %}
 13. Payment of duty, excise duty and taxes on manifested goods
@@ -60,7 +60,7 @@ Officer can:
 - Charge duty, excise duty, and taxes on all dutiable goods shown on an import manifest unless non-landing in Mauritius is proved to the Director-General's satisfaction (s.13).
 
 Officer cannot:
-- Waive duty, excise duty, and taxes on manifested dutiable goods without proof to the Director-General's satisfaction that the goods were not landed in Mauritius (s.13).
+- This section does not give a power to waive duty, excise duty, and taxes on manifested dutiable goods without proof to the Director-General's satisfaction that the goods were not landed in Mauritius (s.13). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.16", "customs-act.txt" %}
 16. Delivery of documents with entry
@@ -105,7 +105,7 @@ Officer can:
 - Refuse to accept any invoice or certification that does not contain the prescribed particulars (s.16(3)).
 
 Officer cannot:
-- Require ordinary commercial documents covered only by s.16(1) (and not s.16(2)(b)) to be submitted with the entry rather than kept by the person under s.43A (s.16(2)(a)).
+- This section does not give a power to require ordinary commercial documents covered only by s.16(1) (and not s.16(2)(b)) to be submitted with the entry rather than kept by the person under s.43A (s.16(2)(a)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.17", "customs-act.txt" %}
 17. Powers of Director-General over documents
@@ -214,7 +214,7 @@ Officer can:
 - Carry out a post-control audit by document examination or at the importer's business premises within 3 years from the date of validation of the bill of entry (s.25B(7)(a)).
 
 Officer cannot:
-- Release goods to a Government agency under s.25B(3)(a)(i) without first placing them under that agency's seal in the customs area (s.25B(3)(b)).
+- This section does not give a power to release goods to a Government agency under s.25B(3)(a)(i) without first placing them under that agency's seal in the customs area (s.25B(3)(b)). The law is silent here on whether another provision does.
 - Carry out a post-control audit under s.25B(7)(a) more than 3 years after the date of validation of the bill of entry (s.25B(7)(a)).
 
 {% limits %}

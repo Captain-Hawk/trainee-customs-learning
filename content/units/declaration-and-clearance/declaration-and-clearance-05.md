@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -43,7 +43,7 @@ Officer can:
 - Require a fresh security whenever the Director-General is dissatisfied with the sufficiency of a previously given security (s.41).
 
 Officer cannot:
-- Demand a fresh security under s.41 without the Director-General being dissatisfied with the sufficiency of the existing security (s.41).
+- This section does not give a power to demand a fresh security under s.41 without the Director-General being dissatisfied with the sufficiency of the existing security (s.41). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.42", "customs-act.txt" %}
 42. General bonds
@@ -61,7 +61,7 @@ Officer can:
 - Accept a general bond covering all transactions for the time and amount approved by the Director-General (s.42).
 
 Officer cannot:
-- Accept a general bond without the authority and time/amount approval of the Director-General (s.42).
+- This section does not give a power to accept a general bond without the authority and time/amount approval of the Director-General (s.42). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.43", "customs-act.txt" %}
 43. Cancellation of security
@@ -116,7 +116,7 @@ Officer can:
 - Demand that a business importer or exporter make available any transaction record, chronological entry copy, and supporting original or copy documents within the 5-year retention period (s.43A(1)–(3)).
 
 Officer cannot:
-- Require a non-business private importer or exporter to maintain business-premises records under s.43A(1) (s.43A(1)).
+- This section does not give a power to require a non-business private importer or exporter to maintain business-premises records under s.43A(1) (s.43A(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.43B", "customs-act.txt" %}
 43B. Record to be kept by Director-General
@@ -134,7 +134,7 @@ Officer can:
 - Keep all documents electronically or in another form determined by the Director-General for at least 5 years, and dispose of them afterward subject to any legal proceedings (s.43B(1)–(2)).
 
 Officer cannot:
-- Dispose of documents before the 5-year retention period expires or in disregard of legal proceedings (s.43B(1)–(2)).
+- This section does not give a power to dispose of documents before the 5-year retention period expires or in disregard of legal proceedings (s.43B(1)–(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.43, cancellation of a security is permitted only after 3 years from the date of the security or the time specified for performance of its conditions, whichever is later.

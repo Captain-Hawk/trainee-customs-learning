@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -55,7 +55,7 @@ Officer can:
 - Apply the 30-day (or prescribed) payment window to Minister-approved petroleum products imported by the State Trading Corporation (s.8(2)).
 
 Officer cannot:
-- Demand immediate payment under s.8(1) on goods entered to be warehoused in a bonded warehouse or goods free of duty, excise duty, and taxes (s.8(1)).
+- This section does not give a power to demand immediate payment under s.8(1) on goods entered to be warehoused in a bonded warehouse or goods free of duty, excise duty, and taxes (s.8(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.9", "customs-act.txt" %}
 9. Duty rate
@@ -147,7 +147,7 @@ Officer can:
 
 Officer cannot:
 - Claim a total late-submission penalty exceeding 5,000 rupees under s.9A(4) (s.9A(4)).
-- Grant deferred payment under s.9A(3) unless the SME or VAT-registered person provides an adequate bond with at least one surety and is compliant with a Revenue Law (s.9A(3)).
+- This section does not give a power to grant deferred payment under s.9A(3) unless the SME or VAT-registered person provides an adequate bond with at least one surety and is compliant with a Revenue Law (s.9A(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.9C", "customs-act.txt" %}
 9C. Time limit for proceeding with validated bill of entry by exporter
@@ -187,7 +187,7 @@ Officer can:
 - Ascertain the weight or measurement of goods for specific-duty purposes using the standard weights and measures established by Mauritian law (s.10).
 
 Officer cannot:
-- Ascertain dutiable weight or measurement using non-standard units not established by the laws of Mauritius (s.10).
+- This section does not give a power to ascertain dutiable weight or measurement using non-standard units not established by the laws of Mauritius (s.10). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.8(2), the 30-day deferred payment period applies only to Minister-approved petroleum products imported by the State Trading Corporation.

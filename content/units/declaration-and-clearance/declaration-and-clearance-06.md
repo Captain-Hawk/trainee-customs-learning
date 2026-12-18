@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -44,7 +44,7 @@ Officer can:
 - Calculate overtime in one-hour units, counting any portion of an hour as a complete unit (reg.9(2)).
 
 Officer cannot:
-- Pro-rate overtime charges into fractions of an hour instead of counting any portion as a complete unit (reg.9(2)).
+- This section does not give a power to pro-rate overtime charges into fractions of an hour instead of counting any portion as a complete unit (reg.9(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.13", "customs-regulations.txt" %}
 13. Invoices.
@@ -96,7 +96,7 @@ Officer can:
 - Require a deposit when invoices or related documents are considered unsatisfactory, refunding it after duty adjustment when produced or paying it into the Consolidated Fund if not produced (reg.13(5)–(7)).
 
 Officer cannot:
-- Retain a deposit paid under reg.13(5) once the importer produces the necessary invoice or documents and any duty adjustment is made (reg.13(6)).
+- This section does not give a power to retain a deposit paid under reg.13(5) once the importer produces the necessary invoice or documents and any duty adjustment is made (reg.13(6)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.14", "customs-regulations.txt" %}
 14. Disposal of Deposits.
@@ -113,7 +113,7 @@ Officer can:
 - Transfer a temporary-admission deposit to the Consolidated Fund if it remains unclaimed 6 months after the temporary admission period expires (reg.14).
 
 Officer cannot:
-- Transfer a temporary-admission deposit to the Consolidated Fund under reg.14 before 6 months have elapsed after the expiry of the temporary admission period (reg.14).
+- This section does not give a power to transfer a temporary-admission deposit to the Consolidated Fund under reg.14 before 6 months have elapsed after the expiry of the temporary admission period (reg.14). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.15", "customs-regulations.txt" %}
 15. Provisional Entry.
@@ -145,7 +145,7 @@ Officer can:
 - Pay the provisional-entry deposit into the Consolidated Fund if the importer cannot produce documentary evidence or make a complete perfect entry within the s.38 delay (reg.15(3)).
 
 Officer cannot:
-- Withhold refund of the deposit (and any excess duty paid) once a complete perfect entry (Form No. 10) is passed within the authorised delay (reg.15(2)).
+- This section does not give a power to withhold refund of the deposit (and any excess duty paid) once a complete perfect entry (Form No. 10) is passed within the authorised delay (reg.15(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.16", "customs-regulations.txt" %}
 16. Missing Goods.

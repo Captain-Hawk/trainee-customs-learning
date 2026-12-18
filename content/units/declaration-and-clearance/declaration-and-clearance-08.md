@@ -11,7 +11,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -120,7 +120,7 @@ Officer can:
 - Treat a bill of entry as not completely passed until it has been validated at Customs (reg.31).
 
 Officer cannot:
-- Treat the passing of a bill of entry as completed before validation at Customs (reg.31).
+- This section does not give a power to treat the passing of a bill of entry as completed before validation at Customs (reg.31). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.33", "customs-regulations.txt" %}
 33. Articles for repair.
@@ -144,7 +144,7 @@ Officer can:
 - Examine the repaired articles produced at the place of shipment on reshipment and endorse Form No. 37 (reg.33(2)).
 
 Officer cannot:
-- Endorse Form No. 37 for reshipment without the repaired goods being produced at the place of shipment and examined by the officer (reg.33(2)).
+- This section does not give a power to endorse Form No. 37 for reshipment without the repaired goods being produced at the place of shipment and examined by the officer (reg.33(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.29(1)(b) and (3), the beneficiary receipt must be submitted within 15 days after clearance, and the late penalty is 2,000 rupees per day capped at 20,000 rupees (disapplied if just or reasonable cause is shown under reg.29(4A)).
