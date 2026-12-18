@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -64,7 +64,7 @@ Officer can:
 - Open any package, locker, or place, examine all goods, fasten down hatchways, lock, seal, or mark goods, and remove goods to the customs warehouse (s.128(3)–(4)).
 
 Officer cannot:
-- Exercise boarding, search, or securing powers under this section outside the borders of Mauritius, its territorial waters, and its air space (s.128(1)).
+- This section does not give a power to exercise boarding, search, or securing powers under this section outside the borders of Mauritius, its territorial waters, and its air space (s.128(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.129", "customs-act.txt" %}
 129. Patrol of coasts
@@ -81,7 +81,7 @@ Officer can:
 - Patrol upon and pass freely along and over any part of the coast, shores, banks, or beaches of any port, bay, or harbour while acting in the course of duty, together with assisting persons (s.129).
 
 Officer cannot:
-- Rely on this section when not acting in the course of duty (s.129).
+- This section does not give a power to rely on this section when not acting in the course of duty (s.129). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.130", "customs-act.txt" %}
 130. Boats to be moored in any place
@@ -99,7 +99,7 @@ Officer can:
 - Haul a Customs service vessel or boat onto any part of the coast or the shores, banks, or beaches of any port, bay, or harbour, and keep it moored there for as long as considered necessary (s.130).
 
 Officer cannot:
-- Exercise this mooring power unless acting as the officer in charge for the time being of a vessel or boat employed in the service of Customs (s.130).
+- This section does not give a power to exercise this mooring power unless acting as the officer in charge for the time being of a vessel or boat employed in the service of Customs (s.130). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.131", "customs-act.txt" %}
 131. Power to question
@@ -123,7 +123,7 @@ Officer can:
 - Inspect that person's travel documents (including passport, laissez-passer, and tickets) and save a scanned copy in the Customs Management System (s.131(2)).
 
 Officer cannot:
-- Use s.131(2) to inspect and scan travel documents outside the course of questioning a person who has landed from, got out of, or is about to embark on an aircraft or ship (s.131(1)–(2)).
+- This section does not give a power to use s.131(2) to inspect and scan travel documents outside the course of questioning a person who has landed from, got out of, or is about to embark on an aircraft or ship (s.131(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.132", "customs-act.txt" %}
 132. Detention and search of suspected persons
@@ -176,8 +176,8 @@ Officer can:
 
 Officer cannot:
 - Detain a person for longer than 24 hours without referring them to the Police or releasing them (s.132(1B)).
-- Search a female unless the searching officer is a female officer (s.132(2)).
-- Compel an internal medical examination without a Magistrate's order based on information on oath (s.132(5)(a)).
+- This section does not give a power to search a female unless the searching officer is a female officer (s.132(2)). The law is silent here on whether another provision does.
+- This section does not give a power to compel an internal medical examination without a Magistrate's order based on information on oath (s.132(5)(a)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.128(1), boarding, search, and securing powers apply within the borders of Mauritius, including its territorial waters and air space.

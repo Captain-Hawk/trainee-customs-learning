@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -50,7 +50,7 @@ Officer can:
 - Object (by the Director-General) to judicial delivery of seized goods, or assess the adequacy of the surety and receive the bond for double the value of the goods (s.146(1)–(2)).
 
 Officer cannot:
-- Accept security under s.146 for less than double the value of the seized goods or without at least one adequate surety (s.146(1)–(2)).
+- This section does not give a power to accept security under s.146 for less than double the value of the seized goods or without at least one adequate surety (s.146(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.147", "customs-act.txt" %}
 147. Burden of proof
@@ -68,7 +68,7 @@ Officer can:
 - Rely on the statutory rule that a claimant alleging an illegal seizure must prove that illegality in any resulting proceedings (s.147).
 
 Officer cannot:
-- Rely on s.147 to expand seizure grounds beyond those authorised by the Act; it governs only the burden of proof in proceedings (s.147).
+- This section does not give a power to rely on s.147 to expand seizure grounds beyond those authorised by the Act; it governs only the burden of proof in proceedings (s.147). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.151", "customs-act.txt" %}
 151. Seizure of goods
@@ -132,7 +132,7 @@ Officer can:
 - Seize any goods falling within paragraphs (a) to (r) of s.151(1), which thereupon become liable to forfeiture (s.151(1)–(2)).
 
 Officer cannot:
-- Seize goods under s.151(1)(i) for improper classification or description where it does not appear to have been done wilfully or deliberately, or seize crew, master, or passenger baggage under s.151(1)(n) (s.151(1)(i), (n)).
+- This section does not give a power to seize goods under s.151(1)(i) for improper classification or description where it does not appear to have been done wilfully or deliberately, or seize crew, master, or passenger baggage under s.151(1)(n) (s.151(1)(i), (n)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.152", "customs-act.txt" %}
 152. Seizure of modes of transport
@@ -149,7 +149,7 @@ Officer can:
 - Seize any vehicle, aircraft, or ship knowingly used or permitted to be used by its owner to convey goods seizable under s.151 (s.152).
 
 Officer cannot:
-- Seize a vehicle, aircraft, or ship under s.152 unless it was knowingly used or permitted to be used by its owner in conveying such goods (s.152).
+- This section does not give a power to seize a vehicle, aircraft, or ship under s.152 unless it was knowingly used or permitted to be used by its owner in conveying such goods (s.152). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.153", "customs-act.txt" %}
 153. Seizure of goods and packages
@@ -170,7 +170,7 @@ Officer can:
 - Seize any ship, aircraft, vehicle, or container specially constructed, adapted, altered, or fitted to conceal goods, which is liable to forfeiture (s.153(2)).
 
 Officer cannot:
-- Seize a conveyance or container under s.153(2) unless it (or part of it) was specially constructed, adapted, altered, or fitted for the purpose of concealing goods (s.153(2)).
+- This section does not give a power to seize a conveyance or container under s.153(2) unless it (or part of it) was specially constructed, adapted, altered, or fitted for the purpose of concealing goods (s.153(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.146(1)–(2), judicial release of seized goods is barred if the Director-General objects and requires a bond with at least one adequate surety for double the value of the goods.

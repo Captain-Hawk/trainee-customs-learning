@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -61,7 +61,7 @@ Officer can:
 Officer cannot:
 - Arrest without warrant under s.137 for an offence outside the listed categories or without reasonable ground (s.137(1)).
 - Hold an arrested person for more than 24 hours without referring them to the police (s.137(2)).
-- Use more than reasonable force to make the arrest (s.137(4)).
+- This section does not give a power to use more than reasonable force to make the arrest (s.137(4)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.138", "customs-act.txt" %}
 138. Impounding of documents
@@ -82,7 +82,7 @@ Officer can:
 - Impound or retain (by the Director-General) any document presented in connection with an entry or required to be produced under the Act (s.138(1)).
 
 Officer cannot:
-- Refuse to give a duly certified copy of an impounded document to the person otherwise entitled to it when they apply (s.138(1)).
+- This section does not give a power to refuse to give a duly certified copy of an impounded document to the person otherwise entitled to it when they apply (s.138(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.139", "customs-act.txt" %}
 139. Further proof of proper entry
@@ -102,7 +102,7 @@ Officer can:
 - Detain goods or require proof by declaration or document production (by the Director-General) of ownership, description, value, or duty rating, and refuse delivery or export entry if proof is not given (s.139).
 
 Officer cannot:
-- Exercise this power except through the Director-General in relation to proving ownership, description, valuation, or duty rating of goods (s.139).
+- This section does not give a power to exercise this power except through the Director-General in relation to proving ownership, description, valuation, or duty rating of goods (s.139). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.140", "customs-act.txt" %}
 140. Translation of foreign documents
@@ -121,7 +121,7 @@ Officer can:
 - Require (by the Director-General) an English translation of any non-English document presented for Customs business, at the owner's expense and by an approved translator (s.140).
 
 Officer cannot:
-- Require a translation under s.140 for a document already in English or unrelated to the business of Customs (s.140).
+- This section does not give a power to require a translation under s.140 for a document already in English or unrelated to the business of Customs (s.140). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.141", "customs-act.txt" %}
 141. Customs samples
@@ -139,7 +139,7 @@ Officer can:
 - Take, utilise, and dispose of samples (by the Director-General) of any goods under Customs control in the prescribed manner for any purpose deemed necessary (s.141).
 
 Officer cannot:
-- Take samples under s.141 from goods that are not under the control of Customs, or outside the prescribed manner (s.141).
+- This section does not give a power to take samples under s.141 from goods that are not under the control of Customs, or outside the prescribed manner (s.141). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.137(1)–(2) and (4), arrest without warrant is limited to the listed offences on reasonable ground, using reasonable force only, with referral to the police as soon as practicable and within 24 hours.

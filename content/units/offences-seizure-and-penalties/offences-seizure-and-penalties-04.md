@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -81,7 +81,7 @@ Officer can:
 - Supervise any second analysis requested by the importer and, if its results differ materially from the first, request a final and conclusive third analysis (s.141A(4)(c), (5)(a)–(b)).
 
 Officer cannot:
-- Omit informing the importer in writing of the contents of the laboratory or accredited body's report following testing under this section (s.141A(5)(c)).
+- This section does not give a power to omit informing the importer in writing of the contents of the laboratory or accredited body's report following testing under this section (s.141A(5)(c)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.142", "customs-act.txt" %}
 142. Officers may board ships hovering on coast
@@ -145,7 +145,7 @@ Officer can:
 - Sell (by the Director-General) perishable, living, or wasting/high-storage-cost seized goods forthwith with the consent of the owner or agent, holding proceeds in escrow (s.143(3)).
 
 Officer cannot:
-- Sell perishable or wasting seized goods forthwith under s.143(3)(a) without the consent of the owner or agent (s.143(3)(a)).
+- This section does not give a power to sell perishable or wasting seized goods forthwith under s.143(3)(a) without the consent of the owner or agent (s.143(3)(a)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.144", "customs-act.txt" %}
 144. Seized goods to be sold by public auction or public tender
@@ -174,7 +174,7 @@ Officer can:
 - Deliver seized goods into the Director-General's custody for sale by public auction or public tender (subject to s.143(2) or a Court order), or for destruction or reservation as directed by the Minister (s.144(1)–(2)).
 
 Officer cannot:
-- Sell seized goods privately rather than by public auction or public tender, or override a Ministerial direction to destroy or reserve them (s.144(1)–(2)).
+- This section does not give a power to sell seized goods privately rather than by public auction or public tender, or override a Ministerial direction to destroy or reserve them (s.144(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.145", "customs-act.txt" %}
 145. Value of goods seized
@@ -194,7 +194,7 @@ Officer can:
 - Value seized goods at the time of seizure, disregarding any reduction in value caused by damage during an attempt to destroy or make away with them when calculating value-based penalties (s.145(1)–(2)).
 
 Officer cannot:
-- Reduce the value of goods for penalty purposes because someone damaged them while trying to destroy or make away with them (s.145(2)).
+- This section does not give a power to reduce the value of goods for penalty purposes because someone damaged them while trying to destroy or make away with them (s.145(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.141A(4)(b)–(d), an importer's counter-analysis request must be made in writing within 14 days of being informed of the report, carried out within 30 days under the proper officer's supervision, and paid for by the importer.

@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -86,7 +86,7 @@ Officer can:
 - Detain an aircraft or ship whose owner is convicted under s.154(1) until the penalty is paid or security to the satisfaction of the Court is given (s.154(1)).
 
 Officer cannot:
-- Continue detaining the aircraft or ship under s.154(1) once the penalty is paid or Court-approved security is furnished (s.154(1)).
+- This section does not give a power to continue detaining the aircraft or ship under s.154(1) once the penalty is paid or Court-approved security is furnished (s.154(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.155", "customs-act.txt" %}
 155. Collusion
@@ -114,7 +114,7 @@ Officer can:
 - Report and refer any suspected officer or police collusion under s.155(a)–(d) for prosecution (s.155).
 
 Officer cannot:
-- Make a collusive seizure, agree not to seize forfeitable property, conspire to stage a seizure for reward, rescue seized goods, or destroy goods or documents to prevent seizure (s.155(a)–(d)).
+- This section does not give a power to make a collusive seizure, agree not to seize forfeitable property, conspire to stage a seizure for reward, rescue seized goods, or destroy goods or documents to prevent seizure (s.155(a)–(d)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.157", "customs-act.txt" %}
 157. Shooting offences
@@ -135,7 +135,7 @@ Officer can:
 - Refer any shooting at a Customs ship, remotely piloted surveillance aircraft, or officer, or wounding or maiming of an officer, for prosecution carrying penal servitude (s.157(a)–(c)).
 
 Officer cannot:
-- Try or compound a s.157 offence as a minor matter; it carries penal servitude on conviction (s.157).
+- This section does not give a power to try or compound a s.157 offence as a minor matter; it carries penal servitude on conviction (s.157). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.158", "customs-act.txt" %}
 158. Customs offences
@@ -198,7 +198,7 @@ Officer can:
 - Investigate and refer for prosecution any person—including an agent or broker under s.158(5)—who commits an offence listed in s.158(1)–(3) (s.158(1)–(5)).
 
 Officer cannot:
-- Treat a statement as false under s.158(4) unless it is incorrect or misleading in a material particular (s.158(4)).
+- This section does not give a power to treat a statement as false under s.158(4) unless it is incorrect or misleading in a material particular (s.158(4)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.158A", "customs-act.txt" %}
 878
@@ -224,7 +224,7 @@ Officer can:
 - Rely on computer-produced documents as admissible evidence in Customs proceedings once the prescribed conditions are shown to be satisfied (s.158A(1)).
 
 Officer cannot:
-- Admit a computer-produced document under s.158A(1) without showing that the prescribed conditions have been satisfied, or override a court order requiring oral evidence for special cause (s.158A(1)–(2)).
+- This section does not give a power to admit a computer-produced document under s.158A(1) without showing that the prescribed conditions have been satisfied, or override a court order requiring oral evidence for special cause (s.158A(1)–(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.154(1), detention of an aircraft or ship ends once the penalty is paid or Court-approved security is given.

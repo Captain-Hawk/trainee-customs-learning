@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -48,7 +48,7 @@ Officer can:
 - Stop and search any vehicle within a customs area, port premises, airport, or freeport zone upon reasonable suspicion to check for dutiable, prohibited, or restricted imports or exports (s.133(1)).
 
 Officer cannot:
-- Stop and search a vehicle under s.133 without reasonable suspicion (s.133(1)).
+- This section does not give a power to stop and search a vehicle under s.133 without reasonable suspicion (s.133(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.134", "customs-act.txt" %}
 134. Power to stop vehicles outside customs area
@@ -67,7 +67,7 @@ Officer can:
 - Stop and search any vehicle outside a customs area upon reasonable suspicion to check for dutiable, prohibited, or restricted imports or exports (s.134(1)).
 
 Officer cannot:
-- Stop and search a vehicle under s.134 without reasonable suspicion (s.134(1)).
+- This section does not give a power to stop and search a vehicle under s.134 without reasonable suspicion (s.134(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.134A", "customs-act.txt" %}
 812
@@ -105,7 +105,7 @@ Officer can:
 - Direct any person in a customs area or qualifying customs-control place not to use, or to stop using, an electronic communication device once the Director-General's prohibition sign is displayed (s.134A(2)–(3)).
 
 Officer cannot:
-- Give a binding direction under s.134A(3) if no prohibition sign is displayed under s.134A(2), or apply the prohibition to a disability device (s.134A(2)–(3), (5)).
+- This section does not give a power to give a binding direction under s.134A(3) if no prohibition sign is displayed under s.134A(2), or apply the prohibition to a disability device (s.134A(2)–(3), (5)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.135", "customs-act.txt" %}
 135. Search warrant
@@ -144,7 +144,7 @@ Officer can:
 
 Officer cannot:
 - Search unlicensed premises under s.135 without a warrant issued by the Director-General on reasonable suspicion (s.135(1)–(2)).
-- Release prohibited goods under s.135(4) (s.135(4)).
+- This section does not give a power to release prohibited goods under s.135(4) (s.135(4)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.136", "customs-act.txt" %}
 136. Power to take assistance
@@ -160,7 +160,7 @@ Officer can:
 - Be assisted by any police officer and any other persons considered necessary when acting under a s.135 search warrant (s.136).
 
 Officer cannot:
-- Rely on s.136 unless acting under a warrant issued under s.135 (s.136).
+- This section does not give a power to rely on s.136 unless acting under a warrant issued under s.135 (s.136). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.133(1) and s.134(1), stopping and searching a vehicle requires reasonable suspicion and must be for ascertaining whether dutiable, prohibited, or restricted imports or exports are contained therein.
