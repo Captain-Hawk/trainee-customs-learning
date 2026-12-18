@@ -43,7 +43,7 @@ Officer can:
 - Refer to the legislation as the Excise Act in official notices and records (s.1).
 
 Officer cannot:
-- This section does not give a power to claim any substantive excise power solely from s.1 (s.1). The law is silent here on whether another provision does.
+- This section gives no power to take any substantive excise action (s.1). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.2", "excise-act.txt" %}
 2 INTERPRETATION
@@ -537,7 +537,7 @@ Officer can:
 - Apply the exact product, strength, and premises definitions in s.2 when classifying excisable goods and inspecting factories or licensed premises (s.2).
 
 Officer cannot:
-- This section does not give a power to classify beer or spirit cooler as an "alcoholic beverage" or classify alcoholic products as "liquor" under the Excise Act definitions (s.2). The law is silent here on whether another provision does.
+- This section gives no power to classify beer or spirit cooler as an "alcoholic beverage" or classify alcoholic products as "liquor" (s.2). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.51", "excise-act.txt" %}
 51. Cessation of business
@@ -568,7 +568,7 @@ Officer can:
 - Enforce the 6-month post-cessation prohibition on selling, storing, exposing, or offering for sale goods labelled by a former manufacturer without written authorisation (s.51(4)).
 
 Officer cannot:
-- Permit transfer of remaining excisable goods to another factory without the Director-General's approval, or allow sale of labelled stock after 6 months without written authorisation (s.51(2)(b), (4)).
+- Cannot allow excisable goods labelled by a former manufacturer to be sold, stored, exposed, or offered for sale after 6 months from ceasing to hold the licence except with the Director-General's written authorisation (s.51(4)).
 
 {% law "Excise Act", "s.53", "excise-act.txt" %}
 53 Erroneous refund, remission, exemption or reduction
@@ -592,7 +592,7 @@ Officer can:
 - Prepare a recovery demand for the Director-General within 3 years of an erroneous excise remission, exemption, refund, or reduction, giving 28 days to pay by written notice (s.53(1)–(2)).
 
 Officer cannot:
-- Demand repayment under s.53 after 3 years have elapsed from the date of the erroneous remission, exemption, refund, or reduction (s.53(1)).
+- Cannot demand repayment under s.53 after 3 years from the date of the erroneous remission, exemption, refund, or reduction (s.53(1)).
 
 {% law "Excise Act", "s.54", "excise-act.txt" %}
 54 Erroneous claim
@@ -617,7 +617,7 @@ Officer can:
 - Initiate recovery of an erroneous s.52A, s.52B, or s.52C claim within 3 years by written notice requiring payment within 28 days, escalating unpaid notices to recovery under Customs Act s.14(2A) (s.54(1)–(3)).
 
 Officer cannot:
-- Demand repayment of an erroneous s.52A, s.52B, or s.52C claim more than 3 years after the date it was erroneously paid (s.54(1)).
+- Cannot demand repayment of an erroneous s.52A, s.52B, or s.52C claim after 3 years from the date it was erroneously paid (s.54(1)).
 
 {% limits %}
 - Under s.51(2)(a), a former manufacturer has 10 days after ceasing to hold a licence to submit entries and pay excise duty on remaining factory goods.

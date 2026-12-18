@@ -46,7 +46,7 @@ Officer can:
 - Verify that an agent or broker holds written authorisation from the Director-General before accepting business for entering or clearing aircraft, ships, goods, or manifested baggage (s.117).
 
 Officer cannot:
-- This section does not give a power to treat an agent or broker authorisation under s.117 as covering accompanied non-manifested personal baggage of persons travelling by air or sea (s.117). The law is silent here on whether another provision does.
+- This section gives no power to authorise an agent or broker for the accompanied non-manifested personal baggage of persons travelling by air or sea (s.117). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.118", "customs-act.txt" %}
 118. Execution of bond
@@ -75,7 +75,7 @@ Officer can:
 - Check that a broker has a 250,000-rupee bond or a freight forwarding agent has a bond of at least 1,000,000 rupees with at least one surety (s.118(1)–(3)).
 
 Officer cannot:
-- Accept a broker's bond below 250,000 rupees, a freight forwarding agent's bond below 1,000,000 rupees, or a bond with no surety (s.118(1)–(3)).
+- Cannot accept a broker's bond below 250,000 rupees, a freight forwarding agent's bond below 1,000,000 rupees, or a bond with no surety (s.118(1)–(3)).
 
 {% law "Customs Act", "s.119", "customs-act.txt" %}
 119. Requisites for agents and brokers
@@ -142,7 +142,8 @@ Officer can:
 - Treat an agent's or broker's storage facilities as part of a quay, wharf, or airport for the purposes of section 55 (s.119(2)).
 
 Officer cannot:
-- This section does not give a power to treat shipping or aircraft agents entering or clearing the aircraft or ship itself as "agents or brokers" under Part XIV (s.119(6)). The law is silent here on whether another provision does.
+- Cannot allow a suspended agent or broker to carry out duties during the period of suspension unless authorised by the Director-General under s.119(5B) (s.119(5A)–(5B)).
+- This section gives no power to treat shipping or aircraft agents entering or clearing the aircraft or ship as "agents or brokers" under Part XIV (s.119(6)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.119A", "customs-act.txt" %}
 119A. Duties and obligations of a freight forwarding agent or broker
@@ -159,7 +160,7 @@ Officer can:
 - Enforce prescribed regulatory duties and obligations relating to the entry of goods against freight forwarding agents and brokers alongside Act requirements (s.119A).
 
 Officer cannot:
-- This section does not give a power to impose unprescribed entry duties on an agent or broker under s.119A (s.119A). The law is silent here on whether another provision does.
+- This section gives no power to impose entry duties on a freight forwarding agent or broker beyond those under this Act or prescribed by regulations (s.119A). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.119B", "customs-act.txt" %}
 119B . Fees and charges leviable by agent
@@ -177,7 +178,7 @@ Officer can:
 - Check that fees and charges levied by an agent for consolidated cargo services match the prescribed rates (s.119B).
 
 Officer cannot:
-- This section does not give a power to set or approve ad hoc agent fee rates outside those prescribed under s.119B (s.119B). The law is silent here on whether another provision does.
+- This section gives no power to approve or levy agent fee rates for consolidated cargo other than the prescribed rates (s.119B). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.117, agent or broker authorisation does not extend to accompanied non-manifested personal baggage of air or sea travellers.

@@ -43,7 +43,7 @@ Officer can:
 - Identify and fly the official square blue flag bearing "MAURITIUS Customs" in bold white characters (reg.3).
 
 Officer cannot:
-- This section does not give a power to substitute an unofficial flag design as the Customs flag under reg.3 (reg.3). The law is silent here on whether another provision does.
+- This section gives no power to substitute an unofficial flag design as the Customs flag (reg.3). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.3A", "customs-regulations.txt" %}
 3A. Use of seal, stamp or mark
@@ -59,7 +59,7 @@ Officer can:
 - Apply any identifiable seal, stamp, or mark determined by the Director-General in performing Customs duties (reg.3A).
 
 Officer cannot:
-- This section does not give a power to determine or adopt an official Customs seal, stamp, or mark independently of the Director-General (reg.3A). The law is silent here on whether another provision does.
+- This section gives no power to an officer other than the Director-General to determine an official Customs seal, stamp, or mark (reg.3A). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.3B", "customs-regulations.txt" %}
 3B. Wearing of uniform by proper officer
@@ -75,7 +75,7 @@ Officer can:
 - Wear the uniform specified in the Tenth Schedule when performing duty as a proper officer (reg.3B).
 
 Officer cannot:
-- This section does not give a power to wear a non-conforming uniform in place of the Tenth Schedule uniform unless authorised under s.4A of the Act (reg.3B). The law is silent here on whether another provision does.
+- This section gives no power to wear a uniform other than the one set out in the Tenth Schedule (reg.3B). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.4", "customs-regulations.txt" %}
 4. Attendance Hours.
@@ -152,7 +152,7 @@ Officer can:
 - Provide public customs services during the standard hours listed in reg.4(a) and (b)(i)–(xi) without an overtime request (reg.4).
 
 Officer cannot:
-- This section does not give a power to treat public holidays as standard attendance days under reg.4(b) without authorisation from the Director-General or an overtime approval under reg.5 (reg.4(b)). The law is silent here on whether another provision does.
+- Cannot treat public holidays as standard attendance days under reg.4(b) unless otherwise authorised by the Director-General or permitted under reg.5 (reg.4(b)).
 
 {% law "Customs Regulations", "reg.5", "customs-regulations.txt" %}
 5. Overtime Hours and Special Attendance.
@@ -180,7 +180,7 @@ Officer can:
 - Perform duty outside reg.4 hours or provide special attendance within those hours once an application on Form No. 1 has been approved and the required deposit made (reg.5(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to accept an out-of-hours or special attendance application lodged without Form No. 1, without the required deposit, or without specifying the required period (reg.5(2), (4)). The law is silent here on whether another provision does.
+- Cannot accept an out-of-hours or special attendance application that is not made on Form No. 1 with the required deposit, does not specify the period required, or is lodged after 15.00 hours on a weekday or after noon on a Saturday (reg.5(2), (4)).
 
 {% limits %}
 - Under reg.4(b), standard attendance hours apply only on days other than public holidays unless otherwise authorised by the Director-General.

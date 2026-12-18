@@ -62,8 +62,7 @@ Officer can:
 - Receive and use approved light firearms, ammunition, and defensive weapons in the discharge of duties and exercise of powers once trained or tested and holding valid written authorisation from the Director-General (s.4B(1), (4), (5)).
 
 Officer cannot:
-- This section does not give a power to be provided with a firearm, ammunition, or defensive weapon for any purpose other than discharging duties and exercising powers (s.4B(5)(a)). The law is silent here on whether another provision does.
-- This section does not give a power to be provided with a firearm without weapon-handling training or a Commissioner of Police competency test, or without a valid written authorisation from the Director-General (s.4B(5)(b)–(c)). The law is silent here on whether another provision does.
+- Cannot be provided with a firearm, ammunition, or other defensive weapon unless it is for use in discharging duties and exercising powers, the officer has undergone appropriate weapon-handling training or a competency test conducted by the Commissioner of Police, and the officer holds a valid written authorisation from the Director-General (s.4B(5)(a)–(c)).
 
 {% law "Customs Act", "s.5", "customs-act.txt" %}
 5. Power to hold inquiries
@@ -101,7 +100,7 @@ Officer can:
 - Conduct an inquiry when directed to do so by the Director-General into a matter under the Director-General's responsibility or into an officer's conduct (s.5(1)).
 
 Officer cannot:
-- This section does not give a power to issue a compulsory witness or document Order under s.5(2) in their own right, as that power is given to the Director-General (s.5(2)). The law is silent here on whether another provision does.
+- This section gives no power to an officer other than the Director-General to issue a compulsory witness or document Order (s.5(2)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.6", "customs-act.txt" %}
 6. Working days and hours
@@ -120,7 +119,7 @@ Officer can:
 - Supervise cargo discharge, landing, loading, or receipt outside prescribed working days and hours when the Director-General has granted permission (s.6).
 
 Officer cannot:
-- This section does not give a power to allow cargo discharge, landing, loading, or receipt outside prescribed working days and hours without the Director-General's permission (s.6). The law is silent here on whether another provision does.
+- Cannot allow cargo discharge, landing, loading, or receipt outside the prescribed working days and hours except with the permission of the Director-General (s.6).
 
 {% law "Customs Act", "s.7", "customs-act.txt" %}
 7. Overtime and other charges
@@ -141,7 +140,7 @@ Officer can:
 - Receive a meal or a prescribed meal allowance when continued presence is required up to prescribed hours or beyond during permitted out-of-hours work (s.7(b)).
 
 Officer cannot:
-- This section does not give a power to charge an arbitrary overtime or meal rate, as both the service charge and meal allowance must be at prescribed rates (s.7(a)–(b)). The law is silent here on whether another provision does.
+- This section gives no power to charge an overtime or meal allowance rate other than the prescribed rates (s.7(a)–(b)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.7A", "customs-act.txt" %}
 7A. Act or thing in respect of a validated bill of entry passed before 2 years
@@ -168,7 +167,7 @@ Officer can:
 - Escalate a validated bill of entry passed more than 2 years ago to the Director-General where evidence points to prima facie fraud (s.7A(1)).
 
 Officer cannot:
-- Require information or a return, or make an assessment or claim for duty, excise duty, and taxes on a validated bill of entry passed more than 2 years earlier unless the Director-General is satisfied there is prima facie fraud (s.7A(1)).
+- Cannot require information or a return, or make an assessment or claim for duty, excise duty, and taxes on a validated bill of entry passed before a period of 2 years unless the Director-General is satisfied there is prima facie fraud (s.7A(1)).
 
 {% limits %}
 - Under s.4B(4)–(5), firearms are limited to light weapons approved by the Commissioner of Police and cannot be issued without training or a police competency test and valid written authorisation from the Director-General.

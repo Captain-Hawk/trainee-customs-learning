@@ -58,7 +58,8 @@ Officer can:
 - Refuse to transact Customs business with a person acting as a customs clerk who is not registered with the Director-General (s.120(3)).
 
 Officer cannot:
-- This section does not give a power to suspend or cancel a customs clerk's registration without first giving the clerk an opportunity to answer the charge in writing (s.120(5)). The law is silent here on whether another provision does.
+- Cannot allow any person to act as a customs clerk unless registered with the Director-General (s.120(3)).
+- This section gives no power to suspend or cancel a customs clerk's registration before giving the clerk an opportunity to answer the charge in writing (s.120(5)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.121", "customs-act.txt" %}
 121. No entry of goods by unauthorised persons
@@ -83,7 +84,7 @@ Officer can:
 - Report for prosecution any person who makes or causes an entry of goods without being duly authorised by the importer, exporter, or consignee (s.121).
 
 Officer cannot:
-- This section does not give a power to accept an entry of goods made by a person lacking due authorisation from the importer, exporter, or consignee (s.121). The law is silent here on whether another provision does.
+- This section gives no power to accept an entry of goods from a person who lacks due authorisation from the importer, exporter, or consignee (s.121). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.122", "customs-act.txt" %}
 122. Authority may be required
@@ -105,7 +106,7 @@ Officer can:
 - Request written authority specifying the business and reasonable details when acting for the Director-General on an application to transact business for another person, and reject the application if it is not produced (s.122(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to demand unreasonable information beyond the business and reasonable details determined by the Director-General under s.122(2) (s.122(2)). The law is silent here on whether another provision does.
+- This section gives no power to demand information beyond the business and reasonable details determined by the Director-General (s.122(2)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.123", "customs-act.txt" %}
 123. Liability of agents and brokers
@@ -134,7 +135,7 @@ Officer can:
 - Hold an agent, broker, or other representative personally liable for duties, excise duty, taxes, and required acts performed while acting for the owner, without relieving the owner (s.123(1), (3)).
 
 Officer cannot:
-- Hold a former agent or broker liable under s.123 for duties that become payable or acts that fall due after they ceased to be the owner's agent, unless they undertook personal liability (s.123(2)).
+- Cannot hold a former agent or broker liable under s.123 for duties that become payable or acts that fall due after they ceased to be the owner's agent, unless they undertook personal liability (s.123(2)).
 
 {% law "Customs Act", "s.124", "customs-act.txt" %}
 124. Liability of owner for acts of agent or his own employee
@@ -159,7 +160,7 @@ Officer can:
 - Attribute an authorised agent's or designated clerk's acts and declarations to the owner for liability and prosecution unless the owner establishes otherwise to the Director-General's satisfaction (s.124(1)).
 
 Officer cannot:
-- Seek imprisonment of an owner for an offence committed by their agent or designated clerk unless the owner actually consented to the offence (s.124(2)).
+- Cannot seek imprisonment of an owner for an offence committed by their duly authorised agent or designated clerk unless the owner actually consented to the offence (s.124(2)).
 
 {% limits %}
 - Under s.120(5), the Director-General must give a customs clerk an opportunity to answer in writing any charge of misconduct, dishonesty, or fraud before issuing a suspension or cancellation notice.

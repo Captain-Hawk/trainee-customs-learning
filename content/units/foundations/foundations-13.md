@@ -52,7 +52,7 @@ Officer can:
 - Refer Excise Act and Excise Regulations offences for prosecution before a Magistrate, or note DPP forum discretion for offences listed in the Fourth Schedule to the MRA Act 2004 (s.55(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to choose the court forum for Fourth Schedule MRA Act 2004 offences, as that discretion belongs to the Director of Public Prosecutions (s.55(2)). The law is silent here on whether another provision does.
+- This section gives no power to an officer to choose the court forum for Fourth Schedule MRA Act 2004 offences, as that discretion belongs to the Director of Public Prosecutions (s.55(2)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.56", "excise-act.txt" %}
 56. Application of act
@@ -74,7 +74,7 @@ Officer can:
 - Enforce the Excise Act across the Island of Mauritius and, where extended by Ministerial regulations, on other islands of the State of Mauritius (s.56(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to enforce the Excise Act on another island of the State of Mauritius unless the Minister has extended the relevant provision by regulations (s.56(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to enforce the Excise Act on another island of the State of Mauritius where the Minister has not extended the provision by regulations (s.56(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.57", "excise-act.txt" %}
 57. Regulations
@@ -97,7 +97,7 @@ Officer can:
 - Enforce regulations, Schedule amendments, fees, and charges made by the Minister under s.57 (s.57(1)–(3)).
 
 Officer cannot:
-- This section does not give a power to amend Schedules or create excise regulations independently of the Minister (s.57(1)). The law is silent here on whether another provision does.
+- This section gives no power to an officer to make excise regulations or amend Schedules, as that power belongs to the Minister (s.57(1)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.57A", "excise-act.txt" %}
 57A. Transitional provisions
@@ -140,7 +140,7 @@ Officer can:
 - Verify both the pre-6 June 2025 trigger (import permit, shipment, or bonded warehousing) and clearance on or before 30 June 2025 before applying pre-6 June 2025 vehicle excise rates under s.57A(3B) (s.57A(3B)).
 
 Officer cannot:
-- This section does not give a power to apply pre-6 June 2025 vehicle rates under s.57A(3B) to a vehicle cleared from Customs after 30 June 2025 (s.57A(3B)(d)). The law is silent here on whether another provision does.
+- This section gives no power to apply pre-6 June 2025 vehicle rates to a vehicle cleared from Customs after 30 June 2025 (s.57A(3B)(d)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.58", "excise-act.txt" %}
 58. -
@@ -154,7 +154,7 @@ Officer can:
 - Note that section 58 contains no printed operative text in the consolidated MRA copy of the Excise Act (s.58).
 
 Officer cannot:
-- This section does not give a power to rely on section 58 for any excise enforcement power or obligation (s.58). The law is silent here on whether another provision does.
+- This section gives no power to take any excise enforcement action, as no operative text is printed under it (s.58). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.55(2), choosing whether to prosecute Fourth Schedule MRA Act 2004 offences before a Judge without a jury, the Intermediate Court, or a District Court is at the discretion of the Director of Public Prosecutions.
