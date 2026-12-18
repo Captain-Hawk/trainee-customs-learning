@@ -43,7 +43,7 @@ Officer can:
 - Require a fresh security whenever the Director-General is dissatisfied with the sufficiency of a previously given security (s.41).
 
 Officer cannot:
-- This section gives no power to demand a fresh security where the Director-General is satisfied with the sufficiency of the existing security (s.41). The law is silent on whether another provision does.
+- Cannot require a fresh security unless the Director-General is dissatisfied with the sufficiency of the security previously given (s.41).
 
 {% law "Customs Act", "s.42", "customs-act.txt" %}
 42. General bonds
@@ -61,7 +61,7 @@ Officer can:
 - Accept a general bond covering all transactions for the time and amount approved by the Director-General (s.42).
 
 Officer cannot:
-- This section gives no power to accept a general bond outside the authority and time/amount approval of the Director-General (s.42). The law is silent on whether another provision does.
+- Cannot accept a general bond without the authority of the Director-General or outside the time and amount the Director-General approves (s.42).
 
 {% law "Customs Act", "s.43", "customs-act.txt" %}
 43. Cancellation of security
@@ -116,7 +116,7 @@ Officer can:
 - Demand that a business importer or exporter make available any transaction record, chronological entry copy, and supporting original or copy documents within the 5-year retention period (s.43A(1)–(3)).
 
 Officer cannot:
-- This section gives no power to require a non-business private importer or exporter to maintain business-premises records (s.43A(1)). The law is silent on whether another provision does.
+- Only persons who import or export goods in the course of their business are required under this section to keep business-premises records (s.43A(1)).
 
 {% law "Customs Act", "s.43B", "customs-act.txt" %}
 43B. Record to be kept by Director-General

@@ -42,7 +42,7 @@ Officer can:
 - Make the allowance for tare that is prescribed (s.11).
 
 Officer cannot:
-- This section gives no power to grant a tare allowance that is not prescribed (s.11). The law is silent on whether another provision does.
+- Cannot grant a tare allowance other than as prescribed (s.11).
 
 {% law "Customs Act", "s.13", "customs-act.txt" %}
 13. Payment of duty, excise duty and taxes on manifested goods
@@ -105,7 +105,7 @@ Officer can:
 - Refuse to accept any invoice or certification that does not contain the prescribed particulars (s.16(3)).
 
 Officer cannot:
-- This section gives no power to require ordinary commercial documents covered by s.16(1) (and not s.16(2)(b)) to be submitted with the entry rather than kept by the person under s.43A (s.16(2)(a)). The law is silent on whether another provision does.
+- Cannot require ordinary commercial documents covered by s.16(1) (and not s.16(2)(b)) to be submitted with the entry rather than kept by the person under s.43A (s.16(2)(a)).
 
 {% law "Customs Act", "s.17", "customs-act.txt" %}
 17. Powers of Director-General over documents
@@ -214,7 +214,7 @@ Officer can:
 - Carry out a post-control audit by document examination or at the importer's business premises within 3 years from the date of validation of the bill of entry (s.25B(7)(a)).
 
 Officer cannot:
-- This section gives no power to release goods to a Government agency before placing them under that agency's seal in the customs area (s.25B(3)(b)). The law is silent on whether another provision does.
+- Cannot release goods to a Government agency under s.25B(3)(a)(i) before placing them under that agency's seal in the customs area (s.25B(3)(b)).
 - Cannot carry out a post-control audit more than 3 years after the date of validation of the bill of entry (s.25B(7)(a)).
 
 {% limits %}

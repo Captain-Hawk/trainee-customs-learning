@@ -83,7 +83,7 @@ Officer can:
 - Authorise a compliant importer to submit a monthly consolidated bill of entry for air imports on determined terms and conditions (s.30(5)(a)).
 
 Officer cannot:
-- This section gives no power to apply a validation-date duty rate to goods cleared under a monthly consolidated bill of entry instead of the rate in force at the time of delivery or removal (s.30(5)(b)). The law is silent on whether another provision does.
+- Cannot apply a rate other than the rate in force at the time of delivery or removal to goods cleared under a monthly consolidated bill of entry (s.30(5)(b)).
 
 {% law "Customs Act", "s.30A", "customs-act.txt" %}
 30A. Entry of imported goods in multiple or split shipments
@@ -102,7 +102,7 @@ Officer can:
 - Allow an importer to import goods in multiple or split shipments and enter them under their single-shipment classification on determined conditions (s.30A).
 
 Officer cannot:
-- This section gives no power to permit split-shipment single-classification entry outside the Director-General's allowance and conditions (s.30A). The law is silent on whether another provision does.
+- Only the Director-General may allow split-shipment single-classification entry, in the manner and on the conditions the Director-General determines (s.30A).
 
 {% law "Customs Act", "s.33", "customs-act.txt" %}
 33. Holder of a draft
@@ -153,7 +153,7 @@ Officer can:
 - Require the bill of entry to be delivered in the prescribed form with particulars written and arranged as required by the Director-General (s.34(1)–(2)).
 
 Officer cannot:
-- This section gives no power to accept a bill of entry that omits the prescribed form or fails to arrange particulars as required by the Director-General (s.34(1)–(2)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.35", "customs-act.txt" %}
 35. Making of entries
@@ -176,7 +176,7 @@ Officer can:
 - Collect the processing fee specified in the Fifth Schedule from any person making an entry (s.35(3)).
 
 Officer cannot:
-- This section gives no power to waive the Fifth Schedule processing fee when an entry is made (s.35(3)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% limits %}
 - Under s.30(5)(c)–(d), a consolidated air-import bill of entry must be validated at month-end (or not later than 2 days before the end of June) and paid within 5 working days from month-end (or not later than 2 days before the end of June).

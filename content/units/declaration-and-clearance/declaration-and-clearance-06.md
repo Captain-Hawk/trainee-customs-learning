@@ -44,7 +44,7 @@ Officer can:
 - Calculate overtime in one-hour units, counting any portion of an hour as a complete unit (reg.9(2)).
 
 Officer cannot:
-- This section gives no power to pro-rate overtime charges into fractions of an hour instead of counting any portion as a complete unit (reg.9(2)). The law is silent on whether another provision does.
+- Cannot pro-rate overtime into fractions of an hour; any portion of one hour counts as a complete one-hour unit (reg.9(2)).
 
 {% law "Customs Regulations", "reg.13", "customs-regulations.txt" %}
 13. Invoices.
@@ -96,7 +96,7 @@ Officer can:
 - Require a deposit when invoices or related documents are considered unsatisfactory, refunding it after duty adjustment when produced or paying it into the Consolidated Fund if not produced (reg.13(5)–(7)).
 
 Officer cannot:
-- This section gives no power to retain a deposit paid under reg.13(5) once the importer produces the necessary invoice or documents and any duty adjustment is made (reg.13(6)). The law is silent on whether another provision does.
+- Cannot retain a deposit paid under reg.13(5) once the importer produces the necessary invoice or documents and any necessary duty adjustment is made (reg.13(6)).
 
 {% law "Customs Regulations", "reg.14", "customs-regulations.txt" %}
 14. Disposal of Deposits.
@@ -113,7 +113,7 @@ Officer can:
 - Transfer a temporary-admission deposit to the Consolidated Fund if it remains unclaimed 6 months after the temporary admission period expires (reg.14).
 
 Officer cannot:
-- This section gives no power to transfer a temporary-admission deposit to the Consolidated Fund before 6 months have elapsed after the expiry of the temporary admission period (reg.14). The law is silent on whether another provision does.
+- Cannot transfer a temporary-admission deposit to the Consolidated Fund before 6 months have elapsed after the expiry of the temporary admission period (reg.14).
 
 {% law "Customs Regulations", "reg.15", "customs-regulations.txt" %}
 15. Provisional Entry.
@@ -145,7 +145,7 @@ Officer can:
 - Pay the provisional-entry deposit into the Consolidated Fund if the importer cannot produce documentary evidence or make a complete perfect entry within the s.38 delay (reg.15(3)).
 
 Officer cannot:
-- This section gives no power to withhold refund of the deposit and any excess duty paid once a complete perfect entry (Form No. 10) is passed within the authorised delay (reg.15(2)). The law is silent on whether another provision does.
+- Cannot withhold refund of the deposit and any excess duty paid once a complete perfect entry (Form No. 10) is passed within the authorised delay (reg.15(2)).
 
 {% law "Customs Regulations", "reg.16", "customs-regulations.txt" %}
 16. Missing Goods.

@@ -45,7 +45,7 @@ Officer can:
 - Deal with the goods in accordance with an entry once it has been passed by the Director-General (s.36).
 
 Officer cannot:
-- This section gives no power to treat an unpassed entry as the warrant to deal with goods (s.36). The law is silent on whether another provision does.
+- Only an entry passed by the Director-General serves as the warrant to the proper officer for dealing with the goods (s.36).
 
 {% law "Customs Act", "s.37", "customs-act.txt" %}
 37. Provisional entry
@@ -70,7 +70,7 @@ Officer can:
 - Require payment of estimated duty, excise duty, and taxes plus a deposit on a provisional entry (s.37(2)).
 
 Officer cannot:
-- This section gives no power to authorise a provisional entry in the absence of the importer's declaration that full particulars cannot be supplied immediately (s.37(1)). The law is silent on whether another provision does.
+- Cannot authorise a provisional entry unless the importer is unable immediately to supply full particulars and makes a declaration to that effect before the Director-General (s.37(1)).
 
 {% law "Customs Act", "s.38", "customs-act.txt" %}
 38. Perfect entry
@@ -136,7 +136,7 @@ Officer can:
 - Review a security during its validity period, subject to s.41 (s.39(5)).
 
 Officer cannot:
-- This section gives no power to accept a bond lacking at least one surety that the Director-General considers adequate (s.39(3)). The law is silent on whether another provision does.
+- Cannot accept a bond without at least one surety that is adequate in the Director-General's opinion (s.39(3)).
 
 {% law "Customs Act", "s.40", "customs-act.txt" %}
 40. Production of security
@@ -155,7 +155,7 @@ Officer can:
 - Produce an overdue security on or after its due date to obtain judgment for its stated liability against the subscribers without further proof, unless release or satisfaction is established (s.40).
 
 Officer cannot:
-- This section gives no power to obtain judgment on production of a security before its due date or where release or satisfaction of the security is established (s.40). The law is silent on whether another provision does.
+- Cannot obtain judgment on production of a security before its due date or where release or satisfaction of the security is established (s.40).
 
 {% limits %}
 - Under s.38(1), the initial deadline for a perfect entry is 3 months from passing the provisional entry, and any extension by the Director-General must not exceed 3 further months.

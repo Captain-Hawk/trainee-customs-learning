@@ -55,7 +55,7 @@ Officer can:
 - Apply the 30-day (or prescribed) payment window to Minister-approved petroleum products imported by the State Trading Corporation (s.8(2)).
 
 Officer cannot:
-- This section gives no power to require immediate payment on goods entered to be warehoused in a bonded warehouse or goods free of duty, excise duty, and taxes (s.8(1)). The law is silent on whether another provision does.
+- Cannot require payment of duty, excise duty, and taxes on goods entered to be warehoused in a bonded warehouse or goods free of duty, excise duty, and taxes (s.8(1)).
 
 {% law "Customs Act", "s.9", "customs-act.txt" %}
 9. Duty rate
@@ -147,7 +147,7 @@ Officer can:
 
 Officer cannot:
 - Cannot claim a total late-submission penalty exceeding 5,000 rupees (s.9A(4)).
-- This section gives no power to allow deferred payment to an SME or VAT-registered person who has not provided an adequate bond with at least one surety or is not compliant with a Revenue Law (s.9A(3)). The law is silent on whether another provision does.
+- Cannot allow deferred payment to an SME or VAT-registered person who has not provided an adequate bond with at least one surety or is not in compliance with a Revenue Law (s.9A(3)).
 
 {% law "Customs Act", "s.9C", "customs-act.txt" %}
 9C. Time limit for proceeding with validated bill of entry by exporter
@@ -187,7 +187,7 @@ Officer can:
 - Ascertain the weight or measurement of goods for specific-duty purposes using the standard weights and measures established by Mauritian law (s.10).
 
 Officer cannot:
-- This section gives no power to ascertain dutiable weight or measurement using units other than the standard weights and measures established by the laws of Mauritius (s.10). The law is silent on whether another provision does.
+- Cannot ascertain dutiable weight or measurement using units other than the standard weights and measures established by the laws of Mauritius (s.10).
 
 {% limits %}
 - Under s.8(2), the 30-day deferred payment period applies only to Minister-approved petroleum products imported by the State Trading Corporation.
