@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -51,7 +51,7 @@ Officer can:
 - Access every part of any warehouse at all hours of the day and night, examine the goods therein, and break open the warehouse for that purpose without incurring liability (s.79(1)–(2)).
 
 Officer cannot:
-- Break open a warehouse under s.79(1) for a purpose other than accessing and examining the goods therein (s.79(1)).
+- This section does not give a power to break open a warehouse under s.79(1) for a purpose other than accessing and examining the goods therein (s.79(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.80", "customs-act.txt" %}
 80. Re-examination of goods
@@ -75,7 +75,7 @@ Officer can:
 - Charge duty, excise duty, and taxes on the original entry (with any reduction the Director-General thinks fit) where the Director-General considers the loss shown is excessive (s.80(1)).
 
 Officer cannot:
-- Make any allowance for a deficiency on wines or spirits in bottles (s.80(2)).
+- This section does not give a power to make any allowance for a deficiency on wines or spirits in bottles (s.80(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.81", "customs-act.txt" %}
 81. Revaluation
@@ -123,7 +123,7 @@ Officer can:
 - At the owner's request after repacking, cause or permit resulting refuse, damaged or surplus goods, or goods not worth the duty, excise duty, and taxes to be destroyed and remit the duty, excise duty, and taxes on them (s.82(2)).
 
 Officer cannot:
-- Destroy refuse, damaged, or surplus goods under s.82(2)(a) without a request from the owner of the goods (s.82(2)(a)).
+- This section does not give a power to destroy refuse, damaged, or surplus goods under s.82(2)(a) without a request from the owner of the goods (s.82(2)(a)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Section 78 is repealed by Finance Act 2013.

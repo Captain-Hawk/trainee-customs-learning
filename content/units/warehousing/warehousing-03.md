@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -52,7 +52,7 @@ Officer can:
 - Process entries of warehoused goods for home consumption, export, or export as ship's stores (s.74(a), (b), (d)).
 
 Officer cannot:
-- Accept an entry of warehoused goods under the repealed paragraphs (c) or (e) of s.74 (s.74(c), (e)).
+- This section does not give a power to accept an entry of warehoused goods under the repealed paragraphs (c) or (e) of s.74 (s.74(c), (e)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.74A", "customs-act.txt" %}
 74A. Goods in bonded warehouse when sold or transferred
@@ -72,7 +72,7 @@ Officer can:
 - Refuse entry into any other bonded warehouse (in or outside a freeport zone) for goods sold or transferred from a bonded warehouse to a freeport zone operator (s.74A).
 
 Officer cannot:
-- Permit goods sold or transferred from a bonded warehouse to a freeport zone operator to enter another bonded warehouse (s.74A).
+- This section does not give a power to permit goods sold or transferred from a bonded warehouse to a freeport zone operator to enter another bonded warehouse (s.74A). The law is silent here on whether another provision does.
 
 ### s.75
 
@@ -103,7 +103,7 @@ Officer can:
 - Apply the 24-month warehousing limit from the date of entry for goods entered outside the historical 36-month and 42-month periods (s.76(1)–(3)).
 
 Officer cannot:
-- Shorten the statutory warehousing period below the applicable duration set out in s.76(1)–(3) (s.76).
+- This section does not give a power to shorten the statutory warehousing period below the applicable duration set out in s.76(1)–(3) (s.76). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.77", "customs-act.txt" %}
 77. Failure to clear warehoused goods

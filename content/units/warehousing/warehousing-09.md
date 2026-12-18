@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -52,7 +52,7 @@ Officer can:
 - Require applications for section 82 warehouse operations to be submitted on Form No. 17 of the First Schedule (reg.52).
 
 Officer cannot:
-- Process a section 82 warehouse operations application under reg.52 without Form No. 17 of the First Schedule (reg.52).
+- This section does not give a power to process a section 82 warehouse operations application under reg.52 without Form No. 17 of the First Schedule (reg.52). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.53", "customs-regulations.txt" %}
 53. Repacking.
@@ -83,7 +83,7 @@ Officer can:
 - Require repacked goods not removed at once to be stored separately from other packages and collect duty, excise duty, and taxes immediately on any unpacked balance (reg.53(2), (4)).
 
 Officer cannot:
-- Defer payment of duty, excise duty, and taxes on the balance of an original package that is not repacked (reg.53(4)).
+- This section does not give a power to defer payment of duty, excise duty, and taxes on the balance of an original package that is not repacked (reg.53(4)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.54", "customs-regulations.txt" %}
 54. Reducing of Wines and Spirits.
@@ -102,7 +102,7 @@ Officer can:
 - Authorise the container sizes into which reduced or blended wines or spirits must be packed immediately, and collect duty, excise duty, and taxes at once on any unpacked quantity (reg.54(1)–(2)).
 
 Officer cannot:
-- Allow reduced or blended wines or spirits to remain unpacked in the bonded warehouse without immediate payment of duty, excise duty, and taxes on the unpacked quantity (reg.54(1)–(2)).
+- This section does not give a power to allow reduced or blended wines or spirits to remain unpacked in the bonded warehouse without immediate payment of duty, excise duty, and taxes on the unpacked quantity (reg.54(1)–(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Regulations 49 and 50 are revoked by GN 184/2016.

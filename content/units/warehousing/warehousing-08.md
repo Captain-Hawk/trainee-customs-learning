@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Bonded warehouse proprietors must provide officer facilities, keep directed reco
 {% endstreetRule %}
 
 {% why %}
-Regulation 45A(1) states its purpose: for the purpose of section 67A of the Act. For regulations 45, 46, 47, and 48, the Regulations do not state their purpose.
+The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.45", "customs-regulations.txt" %}
@@ -194,7 +194,7 @@ Officer can:
 - Prohibit duty-paid goods from remaining in a bonded warehouse and prohibit duty-free goods from being stored there unless packed with dutiable goods (reg.46(1)–(2)).
 
 Officer cannot:
-- Allow duty-free goods to be stored separately from dutiable goods in a bonded warehouse (reg.46(2)).
+- This section does not give a power to allow duty-free goods to be stored separately from dutiable goods in a bonded warehouse (reg.46(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.47", "customs-regulations.txt" %}
 47. No Examination in Absence of an Officer.
@@ -213,7 +213,7 @@ Officer can:
 - Attend and supervise the authorised opening of packages or examination of goods in a bonded warehouse (reg.47(1)).
 
 Officer cannot:
-- Permit packages to be opened or goods examined in a bonded warehouse without both authorisation and the presence of an officer (reg.47(1)).
+- This section does not give a power to permit packages to be opened or goods examined in a bonded warehouse without both authorisation and the presence of an officer (reg.47(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.48", "customs-regulations.txt" %}
 48. Only Approved Goods in Bonded Warehouse.
@@ -233,7 +233,7 @@ Officer can:
 - Prevent the storage of dangerous goods in a general-merchandise bonded warehouse without authorisation, and prevent any unapproved goods from being stored in a warehouse approved for particular goods (reg.48(1)–(2)).
 
 Officer cannot:
-- Allow other goods to be stored in a bonded warehouse approved specifically for particular goods (reg.48(2)).
+- This section does not give a power to allow other goods to be stored in a bonded warehouse approved specifically for particular goods (reg.48(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.45(1)(e)(i), reg.45(2)(d)(i), and reg.45A(2), each daily penalty of 5,000 rupees is capped at 50,000 rupees in total, and each is subject to objection under s.24A(3) and representations to the Assessment Review Committee.
