@@ -48,7 +48,7 @@ Officer can:
 - Verify that a departing aircraft or ship (other than one calling for bunkers, provisions, and stores) holds a certificate of clearance, and that for ships the Director-General has consented to the Director of Shipping granting clearance (s.94).
 
 Officer cannot:
-- This section does not give a power to require a clearance certificate under s.94 from an aircraft or ship calling for bunkers, provisions, and stores (s.94). The law is silent here on whether another provision does.
+- This section gives no power to require a clearance certificate from an aircraft or ship calling for bunkers, provisions, and stores (s.94). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.95", "customs-act.txt" %}
 95. Requisites for obtaining clearance
@@ -72,7 +72,7 @@ Officer can:
 - Withhold a certificate of clearance until the master has made due outward report, delivered any required outward manifest, furnished required voyage and cargo documents, and complied with all legal requirements for inward and outward cargo (s.95(a)–(c)).
 
 Officer cannot:
-- This section does not give a power to issue a certificate of clearance under s.94 when any requisite in s.95 has not been met (s.95). The law is silent here on whether another provision does.
+- Cannot issue a certificate of clearance under section 94 unless the master has met every requisite in section 95 (s.95).
 
 {% law "Customs Act", "s.96", "customs-act.txt" %}
 96. Missing goods to be accounted for
@@ -95,7 +95,7 @@ Officer can:
 - Require the master, where required by the Director-General, to account to the Director-General's satisfaction for any manifested goods not on board (s.96(b)).
 
 Officer cannot:
-- This section does not give a power to excuse a master from accounting for manifested goods missing from the vessel or aircraft when required by the Director-General (s.96(b)). The law is silent here on whether another provision does.
+- This section gives no power to excuse a master from accounting for manifested goods missing from the vessel or aircraft when required by the Director-General (s.96(b)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.97", "customs-act.txt" %}
 97. Stores subject to seal
@@ -139,7 +139,7 @@ Officer can:
 - Require full disclosure of dutiable unconsumed stores from the master and crew on boarding (s.97(3)).
 
 Officer cannot:
-- This section does not give a power to authorise breaking or tampering with a seal placed under s.97(1) while the aircraft or ship remains in port or at the airport without the Director-General's permission (s.97(2)). The law is silent here on whether another provision does.
+- Cannot allow a seal placed under subsection (1) to be broken, disturbed, or tampered with while the aircraft or ship remains in port or at the airport except with the permission of the Director-General (s.97(2)).
 
 {% law "Customs Act", "s.97A", "customs-act.txt" %}
 97A. Customs-Approved Storeroom
@@ -167,7 +167,7 @@ Officer can:
 - Enforce prescribed conditions and procedures for aircraft supplies entering and leaving a Customs-Approved Storeroom (s.97A(3)).
 
 Officer cannot:
-- This section does not give a power to approve, revoke, or alter a Customs-Approved Storeroom except by notice in writing from the Director-General (s.97A(1), (4)). The law is silent here on whether another provision does.
+- This section gives no power to approve, revoke, or alter a Customs-Approved Storeroom otherwise than by notice in writing from the Director-General (s.97A(1), (4)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.94, an aircraft or ship calling for bunkers, provisions, and stores is excluded from the clearance certificate requirement, and ship clearance by the Director of Shipping requires the Director-General's consent.

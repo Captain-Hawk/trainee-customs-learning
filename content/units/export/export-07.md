@@ -46,7 +46,7 @@ Officer can:
 - Require an exporter to pass an export bill of entry on Single Goods Declaration Form No. 36 before giving any permit for delivery of goods for export (reg.60(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to give a permit for the delivery of goods for export before an export entry has been passed (reg.60(2)). The law is silent here on whether another provision does.
+- This section gives no power to give a permit for the delivery of goods for export before an export entry has been passed (reg.60(2)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.61", "customs-regulations.txt" %}
 61. Export of Rum and other spirits.
@@ -84,7 +84,7 @@ Officer can:
 - Watch unshipped spirits outside a non-Customs-Warehouse storage place specified by the Comptroller, at the exporter's expense (reg.61(6)).
 
 Officer cannot:
-- This section does not give a power to grant permission for shipment of rum or other spirits before examination by the proper officer (reg.61(2)). The law is silent here on whether another provision does.
+- This section gives no power to grant permission for shipment of rum or other spirits before examination by the proper officer (reg.61(2)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.62", "customs-regulations.txt" %}
 62. Aircraft’s or Ship’s Stores.
@@ -109,7 +109,7 @@ Officer can:
 - Require stores disclosures under s.97(3) of the Act to be submitted electronically (or in another manner acceptable to the Director-General) on Form No. 24A or IMO FAL Forms 3, 4, 5, and 6 (reg.62(1)–(1A)).
 
 Officer cannot:
-- Require a disclosure under reg.62(1) when an aircraft only remains in Mauritius during a period when officers are on duty at the airport (reg.62(2)).
+- Cannot require a disclosure under paragraph (1) when an aircraft only remains in Mauritius during a period when officers are on duty at the airport (reg.62(2)).
 
 {% law "Customs Regulations", "reg.63", "customs-regulations.txt" %}
 63. Allowance for the Master and Crew.
@@ -138,7 +138,7 @@ Officer can:
 - Prevent any of those allowance goods from being landed without payment of the appropriate duty, excise duty, and taxes (reg.63(3)).
 
 Officer cannot:
-- This section does not give a power to grant reg.63(1) allowances to crew members who are not victualled on board or who do not remain on board while the vessel or aircraft is in port, or for goods not already on board (reg.63(2)). The law is silent here on whether another provision does.
+- Cannot grant paragraph (1) allowances for goods not already on board or for crew not victualled and remaining on board, as allowances apply only to stores already on board and crew victualled and remaining on board (reg.63(2)).
 
 {% law "Customs Regulations", "reg.64", "customs-regulations.txt" %}
 64. Shipment of Stores from Bond and Free of Import Duty.
@@ -160,7 +160,7 @@ Officer can:
 - Require Form No. 19 for an application under s.100 of the Act and require a Single Goods Declaration Form No. 36 bill of entry to be passed before any stores are shipped (reg.64(1), (3)).
 
 Officer cannot:
-- This section does not give a power to allow stores to be shipped under reg.64 before a Single Goods Declaration Form No. 36 bill of entry has been passed (reg.64(3)). The law is silent here on whether another provision does.
+- This section gives no power to allow stores to be shipped before a Single Goods Declaration Form No. 36 bill of entry has been passed (reg.64(3)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.60(2), no permit for delivery of goods for export may be given before an export entry is passed.

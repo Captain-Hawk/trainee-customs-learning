@@ -45,7 +45,7 @@ Officer can:
 - Require a drawback claim to be made and subscribed by the actual exporter in the prescribed form and manner (s.107).
 
 Officer cannot:
-- This section does not give a power to accept a drawback application under s.107 from someone other than the actual exporter (s.107). The law is silent here on whether another provision does.
+- This section gives no power to accept a drawback application from someone other than the actual exporter (s.107). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.108", "customs-act.txt" %}
 108. When no drawback allowed
@@ -75,7 +75,7 @@ Officer can:
 - Examine goods entered for export under drawback at the quay, wharf, or other place of shipment and treat misdescribed or unshipped goods—together with their packages and all other contents—as liable to forfeiture (s.108).
 
 Officer cannot:
-- This section does not give a power to allow drawback on goods found not to match the entry description or found not to have been shipped (s.108). The law is silent here on whether another provision does.
+- This section gives no power to allow drawback on goods found not to match the entry description or found not to have been shipped (s.108). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.109", "customs-act.txt" %}
 109. Standard drawback rates
@@ -94,7 +94,7 @@ Officer can:
 - Process drawback claims for Mauritian-manufactured exports using prescribed standard drawback rates where the prescribed conditions are met (s.109).
 
 Officer cannot:
-- This section does not give a power to apply a standard drawback rate under s.109 outside the rates and conditions prescribed by regulations (s.109). The law is silent here on whether another provision does.
+- This section gives no power to apply a standard drawback rate outside the rates and conditions prescribed by regulations (s.109). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.20A", "customs-regulations.txt" %}
 20A. Report of outward cargo
@@ -142,7 +142,7 @@ Officer can:
 - Claim a penalty of 500 rupees per day of non-compliance (capped at 5,000 rupees) by written notice from the Director-General (reg.20A(4)–(5)).
 
 Officer cannot:
-- Impose a total late-report penalty exceeding 5,000 rupees under reg.20A(4) (reg.20A(4)).
+- Cannot impose a total late-report penalty exceeding 5,000 rupees under paragraph (4) (reg.20A(4)).
 
 {% law "Customs Regulations", "reg.51", "customs-regulations.txt" %}
 51. Ship’s or Aircraft’s Stores.
@@ -162,7 +162,7 @@ Officer can:
 - Seal the stores or accompany them directly to the ship or aircraft when required (reg.51(2)).
 
 Officer cannot:
-- This section does not give a power to permit bonded stores delivered for a ship or aircraft to remain unshipped past the day of delivery from the warehouse under reg.51(1) (reg.51(1)). The law is silent here on whether another provision does.
+- This section gives no power to permit bonded stores delivered for a ship or aircraft to remain unshipped past the day of delivery from the warehouse (reg.51(1)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.107, only actual exporters may apply for drawback on duly exported goods.
