@@ -95,16 +95,16 @@
 
 ## G. Warehousing
 
-- [todo] warehousing-01 (5 sections): Customs Act s.22A, Customs Act s.67, Customs Act s.67A, Customs Act s.68, Customs Act s.69
-- [todo] warehousing-02 (5 sections): Customs Act s.70, Customs Act s.71, Customs Act s.71A, Customs Act s.72, Customs Act s.73
-- [todo] warehousing-03 (5 sections): Customs Act s.74, Customs Act s.74A, Customs Act s.75, Customs Act s.76, Customs Act s.77
-- [todo] warehousing-04 (5 sections): Customs Act s.78, Customs Act s.79, Customs Act s.80, Customs Act s.81, Customs Act s.82
-- [todo] warehousing-05 (5 sections): Customs Act s.83, Customs Act s.84, Customs Act s.85, Customs Act s.86, Customs Act s.87
-- [todo] warehousing-06 (5 sections): Customs Act s.88, Customs Act s.89, Customs Act s.90, Customs Regulations reg.38, Customs Regulations reg.39
-- [todo] warehousing-07 (5 sections): Customs Regulations reg.40, Customs Regulations reg.41, Customs Regulations reg.42, Customs Regulations reg.43, Customs Regulations reg.44
-- [todo] warehousing-08 (5 sections): Customs Regulations reg.45, Customs Regulations reg.45A, Customs Regulations reg.46, Customs Regulations reg.47, Customs Regulations reg.48
-- [todo] warehousing-09 (5 sections): Customs Regulations reg.49, Customs Regulations reg.50, Customs Regulations reg.52, Customs Regulations reg.53, Customs Regulations reg.54
-- [todo] warehousing-10 (3 sections): Customs Regulations reg.55, Customs Regulations reg.55A, Customs Regulations reg.61A
+- [done] warehousing-01 (5 sections): Customs Act s.22A, Customs Act s.67, Customs Act s.67A, Customs Act s.68, Customs Act s.69
+- [done] warehousing-02 (5 sections): Customs Act s.70, Customs Act s.71, Customs Act s.71A, Customs Act s.72, Customs Act s.73
+- [done] warehousing-03 (5 sections): Customs Act s.74, Customs Act s.74A, Customs Act s.75, Customs Act s.76, Customs Act s.77
+- [done] warehousing-04 (5 sections): Customs Act s.78, Customs Act s.79, Customs Act s.80, Customs Act s.81, Customs Act s.82
+- [done] warehousing-05 (5 sections): Customs Act s.83, Customs Act s.84, Customs Act s.85, Customs Act s.86, Customs Act s.87
+- [done] warehousing-06 (5 sections): Customs Act s.88, Customs Act s.89, Customs Act s.90, Customs Regulations reg.38, Customs Regulations reg.39
+- [done] warehousing-07 (5 sections): Customs Regulations reg.40, Customs Regulations reg.41, Customs Regulations reg.42, Customs Regulations reg.43, Customs Regulations reg.44
+- [done] warehousing-08 (5 sections): Customs Regulations reg.45, Customs Regulations reg.45A, Customs Regulations reg.46, Customs Regulations reg.47, Customs Regulations reg.48
+- [done] warehousing-09 (5 sections): Customs Regulations reg.49, Customs Regulations reg.50, Customs Regulations reg.52, Customs Regulations reg.53, Customs Regulations reg.54
+- [done] warehousing-10 (3 sections): Customs Regulations reg.55, Customs Regulations reg.55A, Customs Regulations reg.61A
 
 ## H. Special regimes
 
