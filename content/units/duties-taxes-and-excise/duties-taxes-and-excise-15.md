@@ -50,7 +50,7 @@ Officer can:
 - Process Part III licence applications on the Seventh Schedule form after consultation with the Commissioner, within the 12-hour (Occasional) and 3-hour (Restaurant Extension) maximums (reg.5(1)–(2)).
 
 Officer cannot:
-- Issue an Occasional liquor retailer licence for more than 12 hours or a Restaurant (Extension) liquor licence for more than 3 hours (reg.5(2)(a)–(b)).
+- Cannot issue an Occasional liquor retailer licence for more than 12 hours or a Restaurant (Extension) liquor licence for more than 3 hours (reg.5(2)(a)–(b)).
 
 {% law "Excise Regulations", "reg.6", "excise-regulations.txt" %}
 6. No application for the renewal of a Part II licence shall be entertained unless —
@@ -66,7 +66,7 @@ Officer can:
 - Refuse to entertain a Part II renewal application if the expired licence is not returned or if more than 2 months have elapsed since expiry (reg.6(a)–(b)).
 
 Officer cannot:
-- Entertain a Part II renewal application made more than 2 months after expiry or without return of the expired licence (reg.6).
+- Cannot entertain a Part II renewal application made more than 2 months after expiry or without return of the expired licence (reg.6).
 
 {% law "Excise Regulations", "reg.7", "excise-regulations.txt" %}
 7. (1) Where an application for the issue or transfer of a Part I or Part II licence has been
@@ -87,7 +87,7 @@ Officer can:
 - Reject any fresh Part I or Part II application submitted within 6 months of a refusal or licence cancellation, and halt any transfer application while offence proceedings against the licensee remain pending (reg.7(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to entertain a fresh application during the 6-month cooling-off period or process a licence transfer before pending offence proceedings against the licensee are finally determined (reg.7(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to entertain a fresh Part I or Part II application during the 6-month period after refusal or cancellation, or entertain or continue a licence transfer while offence proceedings against the licensee are pending (reg.7(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.8", "excise-regulations.txt" %}
 8. The licensing authority may, where it is satisfied that a licence has been destroyed, lost or
@@ -103,7 +103,7 @@ Officer can:
 - Issue a duplicate licence upon satisfaction that the original was destroyed, lost, or defaced and upon payment of the 200-rupee fee (reg.8).
 
 Officer cannot:
-- This section does not give a power to issue a duplicate licence under reg.8 without being satisfied of destruction, loss, or defacement and without the 200-rupee fee (reg.8). The law is silent here on whether another provision does.
+- This section gives no power to issue a duplicate licence without being satisfied of destruction, loss, or defacement and without payment of the 200-rupee fee (reg.8). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.9", "excise-regulations.txt" %}
 9. (1)
@@ -124,7 +124,7 @@ Officer can:
 - Maintain the register of all Part I and Part II licences and prepare the annual year-end public notice listing all licences issued, renewed, transferred, cancelled, or surrendered (reg.9(2)).
 
 Officer cannot:
-- This section does not give a power to omit the annual year-end public notice of Part I and Part II licence actions required by reg.9(2)(b) (reg.9(2)(b)). The law is silent here on whether another provision does.
+- This section gives no power to omit the annual year-end public notice of Part I and Part II licence actions required by reg.9(2)(b) (reg.9(2)(b)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.5(2), Occasional liquor licences cannot exceed 12 hours and Restaurant (Extension) licences cannot exceed 3 hours.

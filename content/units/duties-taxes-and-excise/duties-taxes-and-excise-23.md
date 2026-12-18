@@ -42,7 +42,7 @@ Officer can:
 - Prohibit the "Sparkling" label on any cider, perry, or alcoholic beverage that is not carbonated to the Director-General's satisfaction (reg.44).
 
 Officer cannot:
-- This section does not give a power to allow a "Sparkling" label where carbonation does not meet the Director-General's satisfaction (reg.44). The law is silent here on whether another provision does.
+- Cannot allow a "Sparkling" label on any cider, perry, or alcoholic beverage unless it is carbonated to the Director-General's satisfaction (reg.44).
 
 {% law "Excise Regulations", "reg.45", "excise-regulations.txt" %}
 45. No person shall mix alcohol with other ingredients in the course of the manufacture of
@@ -58,7 +58,7 @@ Officer can:
 - Require written authorisation from the Director-General—and compliance with its terms and conditions—before alcohol is mixed with other ingredients for perfumed spirits or cosmetics (reg.45).
 
 Officer cannot:
-- This section does not give a power to permit alcohol mixing for perfumed spirits or cosmetics on oral permission alone (reg.45). The law is silent here on whether another provision does.
+- Cannot permit mixing alcohol with other ingredients for perfumed spirits or cosmetics except with the Director-General's written authorisation and subject to its terms and conditions (reg.45).
 
 {% law "Excise Regulations", "reg.46", "excise-regulations.txt" %}
 46. Every person licensed as manufacturer of perfumed spirits or cosmetics shall keep records and
@@ -73,7 +73,7 @@ Officer can:
 - Inspect records and blending reports of alcohol purchased, used, and quantity obtained kept by licensed manufacturers of perfumed spirits or cosmetics (reg.46).
 
 Officer cannot:
-- This section does not give a power to reject computer-kept records and blending reports solely because they are electronic (reg.46). The law is silent here on whether another provision does.
+- This section gives no power to reject computer-kept records and blending reports solely because they are electronic (reg.46). The law is silent on whether another provision does.
 
 **Excise Regulations reg.47**: Repealed (revoked by GN 152 of 2016).
 
@@ -98,7 +98,7 @@ Officer can:
 - Require licensed spirit vinegar and vinegar manufacturers to keep records and blending reports of alcohol purchased, used, and quantity obtained (reg.48(2)).
 
 Officer cannot:
-- This section does not give a power to permit later-day mixing for vinegar in ungauged vats or casks, even with written authorisation (reg.48(1)(a)–(b)). The law is silent here on whether another provision does.
+- Cannot permit later-day mixing of alcohol, fruit wine, or wine for vinegar except with the Director-General's written authorisation and in previously gauged vats or casks (reg.48(1)(a)–(b)).
 
 {% limits %}
 - Under reg.44, the "Sparkling" label requires carbonation to the Director-General's satisfaction.

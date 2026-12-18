@@ -45,7 +45,7 @@ Officer can:
 - Execute a search warrant issued in the prescribed form by the Director-General to search any premises and seize goods, apparatus, records, or documents upon reasonable suspicion of an Excise Act offence (s.30).
 
 Officer cannot:
-- This section does not give a power to search premises under s.30 without a warrant issued by the Director-General in the prescribed form based on reasonable suspicion (s.30). The law is silent here on whether another provision does.
+- This section gives no power to search premises under s.30 without a warrant issued by the Director-General in the prescribed form based on reasonable suspicion (s.30). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.31", "excise-act.txt" %}
 31. Power to take assistance
@@ -61,7 +61,7 @@ Officer can:
 - Take assistance from any police officer and such other persons as the officer thinks necessary when acting under a s.30 search warrant (s.31).
 
 Officer cannot:
-- This section does not give a power to rely on s.31 to take assistance when not acting under a warrant issued under s.30 (s.31). The law is silent here on whether another provision does.
+- This section gives no power to take assistance under s.31 when not acting under a warrant issued under s.30 (s.31). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.32", "excise-act.txt" %}
 32. Power to stop and search any vehicle
@@ -80,7 +80,7 @@ Officer can:
 - Stop and search any vehicle upon reasonable suspicion to ascertain whether it contains evidence of an Excise Act offence (s.32(1)).
 
 Officer cannot:
-- This section does not give a power to stop and search a vehicle under s.32(1) without reasonable suspicion (s.32(1)). The law is silent here on whether another provision does.
+- This section gives no power to stop and search a vehicle under s.32(1) without reasonable suspicion (s.32(1)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.33", "excise-act.txt" %}
 33. Arrest and search
@@ -99,7 +99,8 @@ Officer can:
 - Arrest without warrant any person reasonably suspected of having committed or being about to commit an Excise Act offence, and search that arrested person without warrant (s.33(1)–(2)).
 
 Officer cannot:
-- Arrest or search a person under s.33 without reasonable suspicion, or hold an arrested person for more than 24 hours without referring them to the Police (s.33(1), (3)).
+- Cannot hold an arrested person for more than 24 hours without referring them to the Police (s.33(3)).
+- This section gives no power to arrest or search a person in the absence of reasonable suspicion of an Excise Act offence (s.33(1)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.34", "excise-act.txt" %}
 34. Seizure of goods
@@ -148,8 +149,8 @@ Officer can:
 - Serve a notice of seizure stating reasons within 21 days, sell perishable or (with consent) wasting goods under Customs Act s.144 with escrow proceeds, or destroy seized excisable goods reasonably suspected to be injurious to health (s.34(2), (4)–(5)).
 
 Officer cannot:
-- Fail to serve a notice of seizure stating the reasons within 21 days of seizure (s.34(2)).
-- This section does not give a power to sell wasting non-perishable goods that are the subject matter of criminal proceedings without the consent of the person (s.34(4)(a)(ii)(A)). The law is silent here on whether another provision does.
+- Cannot fail to serve a notice of seizure stating the reasons within 21 days of seizure (s.34(2)).
+- This section gives no power to sell wasting non-perishable goods that are the subject matter of criminal proceedings without the consent of the person (s.34(4)(a)(ii)(A)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.30, s.32(1), s.33(1), and s.34(1), warrant issue, vehicle search, arrest, and seizure each require reasonable suspicion of an Excise Act offence.

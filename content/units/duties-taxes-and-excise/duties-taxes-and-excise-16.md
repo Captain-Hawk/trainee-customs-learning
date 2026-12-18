@@ -44,7 +44,7 @@ Officer can:
 - Enforce the Director-General's procedures and conditions—including requiring security for possessing and using a still—for registration of a still holder or transfer of excisable goods under s.19 (reg.10).
 
 Officer cannot:
-- This section does not give a power to register a holder of a still or authorise a s.19 transfer without compliance with the procedures and conditions determined by the Director-General (reg.10). The law is silent here on whether another provision does.
+- This section gives no power to register a holder of a still or authorise a s.19 transfer without compliance with the procedures and conditions determined by the Director-General (reg.10). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.11", "excise-regulations.txt" %}
 11. Where excisable goods are transferred, the transfer shall be accompanied by a copy of the
@@ -60,7 +60,7 @@ Officer can:
 - Require any transfer of excisable goods to be accompanied by a copy of the relevant customs declaration or, where none exists, an approved form duly filled in by both transferor and transferee (reg.11).
 
 Officer cannot:
-- This section does not give a power to accept an undocumented transfer of excisable goods, or a substitute form that has not been approved by the Director-General or duly filled in by both transferor and transferee (reg.11). The law is silent here on whether another provision does.
+- This section gives no power to accept an undocumented transfer of excisable goods, or a substitute form that has not been approved by the Director-General or duly filled in by both transferor and transferee (reg.11). The law is silent on whether another provision does.
 
 ### reg.12
 

@@ -89,7 +89,7 @@ Officer can:
 - Prevent any importer, manufacturer, or new entrant from entering quantities exceeding their allocated allowable quantity during the controlled period (s.3F(5)).
 
 Officer cannot:
-- This section does not give a power to apply s.3F anti-forestalling caps to goods outside Part I of the Eighth Schedule or outside a controlled period (s.3F(1), (6)). The law is silent here on whether another provision does.
+- This section gives no power to apply anti-forestalling caps to goods outside Part I of the Eighth Schedule or outside a controlled period (s.3F(1), (6)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.4", "excise-act.txt" %}
 4 Entries for excisable goods
@@ -141,7 +141,7 @@ Officer can:
 - Treat every entry under s.4(1)–(3) as a self-assessment of its particulars (s.4(4)).
 
 Officer cannot:
-- Allow excisable goods covered by s.4(1) to be deposited in or removed from a factory without a validated entry and required security, unless covered by a s.4(3) consolidated-entry authorisation (s.4(2)–(3)).
+- Cannot allow excisable goods covered by s.4(1) to be deposited in or removed from a factory without a validated entry and required security, unless covered by a s.4(3) consolidated-entry authorisation (s.4(2)–(3)).
 
 {% law "Excise Act", "s.4A", "excise-act.txt" %}
 4A Accounting of goods warehoused in an excise warehouse.
@@ -158,7 +158,7 @@ Officer can:
 - Apply sections 71 and 71A of the Customs Act (with necessary modifications, adaptations, and exceptions) to account for goods warehoused in an excise warehouse (s.4A).
 
 Officer cannot:
-- This section does not give a power to exempt goods in an excise warehouse from the adapted s.71 and s.71A Customs Act accounting requirements (s.4A). The law is silent here on whether another provision does.
+- This section gives no power to exempt goods in an excise warehouse from the adapted s.71 and s.71A Customs Act accounting requirements (s.4A). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.5", "excise-act.txt" %}
 5 Payment under protest
@@ -262,8 +262,8 @@ Officer can:
 - Issue a post-clearance notice of assessment within 2 years (or 3 years for undisclosed valuation information) claiming underpaid excise duty and MID levy, up to 50% penalty, and 0.5% monthly interest (s.5(1)(ac), (ad)).
 
 Officer cannot:
-- Issue a post-clearance excise notice of assessment more than 2 years after the validated bill of entry unless the 3-year undisclosed-valuation exception applies (s.5(1)(ac)–(ad)).
-- Delay notice of assessment after payment under protest beyond 5 working days, or let an objection go undetermined past 4 months without it being considered allowed (s.5(1)(aa)(ii), (3)(b)–(c)).
+- Cannot issue a post-clearance excise notice of assessment later than 2 years after the validated bill of entry unless the 3-year undisclosed-valuation exception applies (s.5(1)(ac)–(ad)).
+- Cannot delay a notice of assessment after payment under protest beyond 5 working days, or leave an objection undetermined past 4 months without it being considered allowed (s.5(1)(aa)(ii), (3)(b)–(c)).
 
 ### s.6
 

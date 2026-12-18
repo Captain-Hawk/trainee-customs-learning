@@ -51,7 +51,7 @@ Officer can:
 - Enforce carbonation satisfaction, approved stoppering (crown corks or other approved stoppers), and the contaminant limits (0.2 ppm arsenic, 7 ppm copper, 1 ppm lead, 70 ppm sulphur dioxide) on bottled beer and shandy (reg.59(a)–(c)).
 
 Officer cannot:
-- This section does not give a power to permit bottled beer or shandy using unapproved stoppers or exceeding the listed chemical ceilings under this regulation (reg.59(b)–(c)). The law is silent here on whether another provision does.
+- Cannot permit bottled beer or shandy that uses unapproved stoppers or exceeds the stated arsenic, copper, lead, or sulphur dioxide upper limits (reg.59(b)–(c)).
 
 {% law "Excise Regulations", "reg.60", "excise-regulations.txt" %}
 60. The excise duty on beer shall be due —
@@ -69,7 +69,7 @@ Officer can:
 - Treat excise duty on beer as due at conditioning for bulk imported flat beer, or at wort collection in fermenting vessels in every other case (reg.60(a)–(b)).
 
 Officer cannot:
-- This section does not give a power to defer the beer excise duty due point past conditioning or wort collection under this regulation (reg.60). The law is silent here on whether another provision does.
+- This section gives no power to defer the beer excise duty due point past conditioning or wort collection (reg.60). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.61", "excise-regulations.txt" %}
 61. The excise duty on shandy shall be due at the time the mixture of beer and soft drink is made.
@@ -83,7 +83,7 @@ Officer can:
 - Treat excise duty on shandy as due at the moment the beer and soft drink mixture is made (reg.61).
 
 Officer cannot:
-- This section does not give a power to treat shandy duty as due only upon bottling or sale under this regulation (reg.61). The law is silent here on whether another provision does.
+- This section gives no power to treat shandy duty as due upon bottling or sale instead of when the mixture is made (reg.61). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.62", "excise-regulations.txt" %}
 62. Any residue remaining after the manufacture of beer may, with the approval of the Director-
@@ -99,7 +99,7 @@ Officer can:
 - Require Director-General approval and compliance with any determined conditions before beer residue is disposed of (reg.62).
 
 Officer cannot:
-- This section does not give a power to allow unapproved disposal of beer manufacturing residue under this regulation (reg.62). The law is silent here on whether another provision does.
+- This section gives no power to permit unapproved disposal of beer manufacturing residue (reg.62). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.63", "excise-regulations.txt" %}
 63. (1) Every person who intends to construct or import a still or to cause a still to be
@@ -123,7 +123,7 @@ Officer can:
 - Prevent the sale or transfer of a still unless the owner gives written notice and the transferee declares the transfer and location in the Director-General's register (reg.63(3)(a)–(b)).
 
 Officer cannot:
-- This section does not give a power to accept oral notice in place of written notice for still construction, importation, or transfer (reg.63(1), reg.63(3)(a)). The law is silent here on whether another provision does.
+- Cannot allow sale or transfer of a still unless the owner has given written notice to the Director-General and the transferee makes the required register declaration (reg.63(3)(a)–(b)).
 
 {% limits %}
 - Under reg.59(c), bottled beer and shandy must not exceed 0.2 ppm arsenic, 7 ppm copper, 1 ppm lead, or 70 ppm sulphur dioxide.

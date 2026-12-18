@@ -42,7 +42,7 @@ Officer can:
 - Inspect the manufacturer's register to verify daily signed entries of quantities and strength of alcohol and feints or low wines deposited in or removed from the storeroom (reg.69).
 
 Officer cannot:
-- This section does not give a power to accept unsigned or non-daily entries as compliant with this regulation (reg.69). The law is silent here on whether another provision does.
+- This section gives no power to accept unsigned or non-daily entries in the storeroom register (reg.69). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.70", "excise-regulations.txt" %}
 70. (1) Subject to paragraph (2), all alcohol distilled in a distillery shall directly and
@@ -62,7 +62,7 @@ Officer can:
 - Require distilled alcohol to pass directly through a gauged and marked flowmeter into storeroom butts unless the Director-General has granted a dispensation (reg.70(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to allow distillation without a gauged and marked flowmeter unless the Director-General has dispensed the manufacturer for a determined period (reg.70(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to allow distillation in a distillery when no gauged and marked flowmeter is used and no dispensation has been granted by the Director-General (reg.70(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.71", "excise-regulations.txt" %}
 71. Except with the Director- General’s written authorisation no person shall remove alcohol from a
@@ -80,7 +80,7 @@ Officer can:
 - Prohibit removal of alcohol from a storeroom in vessels under 200 litres or without legible litre contents and manufacturer name markings, unless the Director-General gives written authorisation (reg.71(a)–(b)).
 
 Officer cannot:
-- This section does not give a power to allow storeroom removals in vessels under 200 litres without the Director-General's written authorisation (reg.71). The law is silent here on whether another provision does.
+- Cannot allow storeroom removals in vessels containing less than 200 litres or without the required legible markings except with the Director-General's written authorisation (reg.71).
 
 {% law "Excise Regulations", "reg.72", "excise-regulations.txt" %}
 72. No person shall export alcohol except with the written authorisation of the Director-General
@@ -95,7 +95,7 @@ Officer can:
 - Require the Director-General's written authorisation and compliance with its terms and conditions before alcohol is exported (reg.72).
 
 Officer cannot:
-- This section does not give a power to permit alcohol export without written authorisation from the Director-General (reg.72). The law is silent here on whether another provision does.
+- Cannot permit alcohol export except with the Director-General's written authorisation and subject to its terms and conditions (reg.72).
 
 {% law "Excise Regulations", "reg.73", "excise-regulations.txt" %}
 73. (1) Where it is proposed to remove alcohol from a vat or cask for the manufacture of rum,
@@ -119,7 +119,7 @@ Officer can:
 - Prevent any removal from or addition to a sampled vat or cask until the manufacturer certifies that furfuraldehyde does not exceed one-tenth of a gramme per hectolitre of absolute alcohol (reg.73(3)).
 
 Officer cannot:
-- This section does not give a power to permit alcohol to be added to or removed from a sampled vat or cask without the required furfuraldehyde certificate (reg.73(3)). The law is silent here on whether another provision does.
+- Cannot permit alcohol to be removed from or added to a sampled vat or cask unless the manufacturer gives the required furfuraldehyde certificate (reg.73(3)).
 
 {% limits %}
 - Under reg.70(1)–(2), a gauged and marked flowmeter is mandatory unless the Director-General grants a dispensation for a determined period.

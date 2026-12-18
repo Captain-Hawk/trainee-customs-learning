@@ -43,7 +43,7 @@ Officer can:
 - Require advance payment of payable fees, or accept a deposit, bank guarantee, or other guarantee that the Director-General considers adequate in lieu of advance payment (reg.20(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to accept a guarantee in lieu of advance payment unless the Director-General considers it adequate (reg.20(2)). The law is silent here on whether another provision does.
+- This section gives no power to accept a guarantee in lieu of advance payment if the Director-General does not consider it adequate (reg.20(2)). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.21", "excise-regulations.txt" %}
 21. (1) No person shall —
@@ -66,7 +66,7 @@ Officer can:
 - Prohibit use of another manufacturer's branded containers or ungauged/uncertified vats or casks, and direct vat placement and verify glass tubes with cocks on a legible graduated scale (reg.21(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to allow use of a vat or cask that has not been gauged and marked by the Mauritius Standards Bureau or another competent body with a certificate received (reg.21(1)(b)). The law is silent here on whether another provision does.
+- Cannot allow use of a vat or cask unless it has been gauged and marked by the Mauritius Standards Bureau or another competent body and a certificate received (reg.21(1)(b)).
 
 {% law "Excise Regulations", "reg.22", "excise-regulations.txt" %}
 22. No person shall store water in a factory except with the Director-General's written
@@ -81,7 +81,7 @@ Officer can:
 - Enforce that no water is stored in a factory without the Director-General's written authorisation (reg.22).
 
 Officer cannot:
-- This section does not give a power to permit water storage in a factory on oral approval alone, as reg.22 requires written authorisation from the Director-General (reg.22). The law is silent here on whether another provision does.
+- Cannot permit water storage in a factory except with the Director-General's written authorisation (reg.22).
 
 {% law "Excise Regulations", "reg.23", "excise-regulations.txt" %}
 23. No alcohol, molasses or sugar cane juice removed from a factory for delivery shall be
@@ -99,7 +99,7 @@ Officer can:
 - Check that any transport or delivery of alcohol, molasses, or sugar cane juice from a factory is accompanied by an endorsed customs declaration or an approved form duly filled in by the transferor (reg.23).
 
 Officer cannot:
-- This section does not give a power to allow transport or delivery of alcohol, molasses, or sugar cane juice from a factory without the required endorsed customs declaration or approved transferor-completed form (reg.23). The law is silent here on whether another provision does.
+- Cannot allow transport or delivery of alcohol, molasses, or sugar cane juice from a factory unless accompanied by the endorsed customs declaration or an approved transferor-completed form (reg.23).
 
 {% law "Excise Regulations", "reg.24", "excise-regulations.txt" %}
 24. No excisable goods shall be removed from a factory, sold, stored, exposed or offered for sale
@@ -120,7 +120,7 @@ Officer can:
 - Verify that excisable goods removed from a factory, sold, stored, or offered for sale are in containers labelled with specific name, quantity/weight, and (where appropriate) alcoholic strength, and that a label sample was forwarded to the Director-General before removal (reg.24).
 
 Officer cannot:
-- This section does not give a power to permit removal of excisable goods from a factory when a sample of the label has not been forwarded to the Director-General beforehand or when required label details are missing (reg.24). The law is silent here on whether another provision does.
+- Cannot permit removal of excisable goods from a factory except in a compliant labelled container with a sample of the label forwarded to the Director-General beforehand (reg.24).
 
 {% limits %}
 - Under reg.20(1)–(2), fees must be paid in advance unless the Director-General accepts an adequate deposit, bank guarantee, or other guarantee.

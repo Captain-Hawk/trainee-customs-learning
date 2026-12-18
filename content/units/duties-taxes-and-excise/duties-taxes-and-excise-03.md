@@ -50,7 +50,7 @@ Officer can:
 - Pursue recovery actions or remedies without being barred by any law relating to the limitation of action (s.148(2)).
 
 Officer cannot:
-- This section does not give a power to institute recovery or forfeiture proceedings under customs laws in a name other than the Director-General's, or bypass s.24A where it applies (s.148(1)). The law is silent here on whether another provision does.
+- This section gives no power to institute recovery or forfeiture proceedings in a name other than the Director-General's, or bypass s.24A where it applies (s.148(1)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.149", "customs-act.txt" %}
 149. Security to abide by decree of court
@@ -73,7 +73,7 @@ Officer can:
 - Agree with the owner or claimant on the full value of the goods, or rely on court-authorised appraisement where there is no agreement, for the security required to release goods pending appeal (s.149(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to block execution of a court judgment ordering return of goods pending appeal once the party furnishes security to the court's satisfaction for restitution or full value (s.149(1)). The law is silent here on whether another provision does.
+- This section gives no power to stay execution of a court judgment ordering return of goods pending appeal once the party furnishes security to the court's satisfaction for restitution or full value (s.149(1)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.3", "excise-act.txt" %}
 3 Charge to excise duty
@@ -118,7 +118,7 @@ Officer can:
 - Enforce excise duty and MID levy despite a general duty or levy exemption in another enactment for a statutory corporation or other person (s.3(4)).
 
 Officer cannot:
-- This section does not give a power to grant a Part IA First Schedule exemption unless the conditions laid down under the terms of the exemption are fulfilled (s.3(3)). The law is silent here on whether another provision does.
+- This section gives no power to grant a Part IA First Schedule exemption where the conditions laid down under the terms of the exemption are not fulfilled (s.3(3)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.3A", "excise-act.txt" %}
 3A CHARGE TO MID LEVY
@@ -140,7 +140,7 @@ Officer can:
 - Charge and collect MID levy on Part II First Schedule excisable goods entered for home consumption at the rate and time specified in the First Schedule (s.3A(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to charge MID levy under s.3A on goods not specified in Part II of the First Schedule or not for home consumption (s.3A(1)). The law is silent here on whether another provision does.
+- This section gives no power to charge MID levy on goods outside Part II of the First Schedule or not for home consumption (s.3A(1)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.3AA", "excise-act.txt" %}
 3AA. EXCISE DUTY ON PLASTIC BOTTLES CONTAINING GOODS
@@ -160,7 +160,7 @@ Officer can:
 - Charge and collect excise duty on plastic bottles containing goods meant for home consumption using the taxable base and rate under H.S. Code 3923.30.10 in Part I of the First Schedule (s.3AA(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to charge excise duty under s.3AA on plastic bottles containing goods that are not meant for home consumption (s.3AA(1)). The law is silent here on whether another provision does.
+- This section gives no power to charge excise duty on plastic bottles containing goods not meant for home consumption (s.3AA(1)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under Customs Act s.148(1), recovery and forfeiture proceedings are subject to section 24A and must be instituted in the Director-General's name.

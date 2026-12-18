@@ -48,7 +48,7 @@ Officer can:
 - Enforce the caramel-only colouring rule, heavy-metal upper limits (2 ppm lead, 20 ppm copper, 1 ppm arsenic), and the 70 ppm sulphur dioxide preservative cap for vinegar and spirit vinegar (reg.49(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to permit any colouring other than caramel or any preservative other than sulphur dioxide up to 70 ppm in vinegar or spirit vinegar (reg.49(1)(a), reg.49(2)). The law is silent here on whether another provision does.
+- Cannot permit colouring other than caramel, heavy metals exceeding the stated upper limits, or any preservative other than sulphur dioxide up to 70 ppm in vinegar or spirit vinegar (reg.49(1)–(2)).
 
 {% law "Excise Regulations", "reg.50", "excise-regulations.txt" %}
 50. (1) revoked by GN 01 of 2010
@@ -68,7 +68,7 @@ Officer can:
 - Enforce the minimum 7 degrees of acetic acid (measured by Salleron's acidimeter) for acetous liquid used in vinegar or spirit vinegar manufacture (reg.50(4)).
 
 Officer cannot:
-- This section does not give a power to enforce revoked paragraphs (1) and (2) of reg.50 (reg.50(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to enforce revoked paragraphs (1) and (2) of reg.50 (reg.50(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.51", "excise-regulations.txt" %}
 51. No alcohol used in the manufacture of spirit vinegar shall be of an alcoholic strength of less
@@ -83,7 +83,7 @@ Officer can:
 - Prohibit the use of alcohol below 92 per cent alcohol by volume in the manufacture of spirit vinegar (reg.51).
 
 Officer cannot:
-- Approve alcohol below 92 per cent alcohol by volume for spirit vinegar manufacture under this regulation (reg.51).
+- Cannot approve alcohol below 92 per cent alcohol by volume for spirit vinegar manufacture (reg.51).
 
 {% law "Excise Regulations", "reg.52", "excise-regulations.txt" %}
 52. No manufacturer shall store leaf tobacco purchased from the National Agricultural Products
@@ -98,7 +98,7 @@ Officer can:
 - Require all leaf tobacco purchased from the National Agricultural Products Regulatory Office to be stored in an excise warehouse (reg.52).
 
 Officer cannot:
-- This section does not give a power to permit storage of NAPRO-purchased leaf tobacco outside an excise warehouse under this regulation (reg.52). The law is silent here on whether another provision does.
+- Cannot permit storage of NAPRO-purchased leaf tobacco except in an excise warehouse (reg.52).
 
 {% law "Excise Regulations", "reg.53", "excise-regulations.txt" %}
 53. (1) Tobacco products removed from a factory may, with the Director-General's written
@@ -115,7 +115,7 @@ Officer can:
 - Require both the Director-General's written authorisation and original immediate retail containers before tobacco products are returned to a factory for reconditioning (reg.53(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to allow tobacco products to be returned for reconditioning if they are not in their original immediate retail containers (reg.53(2)). The law is silent here on whether another provision does.
+- Cannot allow tobacco products to be returned to a factory for reconditioning unless they are in the original and immediate containers in which they are sold by retail (reg.53(2)).
 
 {% limits %}
 - Under reg.49, vinegar and spirit vinegar may contain only caramel colouring, up to 2 ppm lead, 20 ppm copper, 1 ppm arsenic, and up to 70 ppm sulphur dioxide.

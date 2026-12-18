@@ -46,7 +46,7 @@ Officer can:
 - Require an appointed administrator, executor, receiver, or liquidator of a Customs trader to submit notice of appointment within 15 days in the Director-General's approved form and manner (s.14D).
 
 Officer cannot:
-- This section does not give a power to shorten the 15-day statutory period given to the appointee to notify the Director-General (s.14D). The law is silent here on whether another provision does.
+- This section gives no power to shorten the statutory notice period for an appointee to notify the Director-General (s.14D). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.15", "customs-act.txt" %}
 15. Payment under protest
@@ -181,9 +181,9 @@ Officer can:
 - Treat an objection as lapsed with written notice if the owner fails to specify detailed grounds for each item (s.15(2)(b)–(ba)).
 
 Officer cannot:
-- This section does not give a power to fail to clear the goods once payment under protest is made, or issue the s.15(1A) notice of assessment later than 5 working days from payment (s.15(1A)(a)). The law is silent here on whether another provision does.
-- Issue a post-clearance assessment after 2 years (or 3 years for undisclosed valuation information) from the validated bill of entry (s.15(1B)(a)–(b)).
-- Let the objection directorate take more than 4 months from receipt to determine an objection without it being considered allowed (s.15(2A)(b)–(c)).
+- Cannot withhold clearance once payment under protest is made, or fail to issue the notice of assessment not later than 5 working days from payment (s.15(1A)(a)).
+- Cannot issue a post-clearance assessment later than 2 years (or 3 years for undisclosed valuation information) from the validated bill of entry (s.15(1B)(a)–(b)).
+- Cannot leave an objection undetermined for more than 4 months from receipt without it being considered allowed (s.15(2A)(b)–(c)).
 
 {% law "Customs Act", "s.23", "customs-act.txt" %}
 23. Refunds
@@ -298,8 +298,8 @@ Officer can:
 - Reject claims made after 3 years from payment or for amounts less than 250 rupees (or such other prescribed amount) (s.23(3), (3A)).
 
 Officer cannot:
-- Make a repayment under s.23(1), (1A), or (2) if the claim is made after 3 years from the date of payment, or if the amount is less than 250 rupees (or prescribed amount) (s.23(3), (3A)).
-- Delay giving written notice of a refund refusal beyond 28 days from receipt of the claim (s.23(4)).
+- Cannot make a repayment under s.23(1), (1A), or (2) if the claim is made after 3 years from payment, or if the amount is less than 250 rupees (or another prescribed amount) (s.23(3), (3A)).
+- Cannot delay giving written notice of a refund refusal beyond 28 days from receipt of the claim (s.23(4)).
 
 {% law "Customs Act", "s.24", "customs-act.txt" %}
 24. Erroneous refund or reduction
@@ -380,7 +380,7 @@ Officer can:
 - Charge interest at 0.5% per month or part of a month if the demanded amount is not paid within 28 days (s.24(2)–(3)).
 
 Officer cannot:
-- Make a demand under s.24(1) more than 3 years after the date the duty, excise duty, or taxes were erroneously refunded or reduced (s.24(1)).
+- Cannot make a demand more than 3 years after the date the duty, excise duty, or taxes were erroneously refunded or reduced (s.24(1)).
 
 {% law "Customs Act", "s.24A", "customs-act.txt" %}
 24A. Non-payment or underpayment of duty, excise duty and taxes
@@ -495,8 +495,8 @@ Officer can:
 - Deem an objection lapsed with written notice if the objector fails to state detailed grounds or pay the 5% (max 5 million rupees) deposit (s.24A(3)(b), (bb)).
 
 Officer cannot:
-- Issue a s.24A(1) notice for a validated bill of entry passed before a period of 2 years, except under s.7A or the 3-year undisclosed-valuation exception in s.24A(2A) (s.24A(2), (2A)).
-- This section does not give a power to delay issuing a post-agreement or post-decision payment notice beyond 5 working days of notification from the Committee or Tribunal (s.24A(6)(a)). The law is silent here on whether another provision does.
+- Cannot issue a s.24A(1) notice for a validated bill of entry passed more than 2 years earlier, except under s.7A or the 3-year undisclosed-valuation exception (s.24A(2), (2A)).
+- This section gives no power to delay issuing a post-agreement or post-decision payment notice beyond the 5-working-day statutory period after notification from the Committee or Tribunal (s.24A(6)(a)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.14D, an administrator, executor, receiver, or liquidator has 15 days from appointment to notify the Director-General.

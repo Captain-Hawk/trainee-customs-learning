@@ -45,7 +45,7 @@ Officer can:
 - Collect a 5% late payment penalty on unpaid excise duty when a manufacturer fails to pay in accordance with s.3(2)(b) (s.7(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to charge a late payment penalty under s.7 at a rate other than 5% of the unpaid excise duty (s.7(2)). The law is silent here on whether another provision does.
+- This section gives no power to charge a late payment penalty at a rate other than 5% of the unpaid excise duty (s.7(2)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.7A", "excise-act.txt" %}
 7A Interest on late payment of excise duty
@@ -63,7 +63,7 @@ Officer can:
 - Charge interest at 0.5% of unpaid excise duty for each month or part of a month that it remains unpaid by a manufacturer (s.7A(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to charge interest under s.7A at a rate other than 0.5% per month or part of a month (s.7A(2)). The law is silent here on whether another provision does.
+- This section gives no power to charge interest at a rate other than 0.5% per month or part of a month (s.7A(2)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.8", "excise-act.txt" %}
 8 Export of excisable goods
@@ -79,7 +79,7 @@ Officer can:
 - Exempt excisable goods from excise duty where they are exported under Customs control or exported as ship's stores (s.8).
 
 Officer cannot:
-- This section does not give a power to demand excise duty on excisable goods exported under Customs control or as ship's stores (s.8). The law is silent here on whether another provision does.
+- This section gives no power to demand excise duty on excisable goods exported under Customs control or exported as ship's stores (s.8). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.9", "excise-act.txt" %}
 9 Licensing
@@ -101,7 +101,7 @@ Officer can:
 - Accept a composite licence application with a fee equal to the sum total of each included licence fee (s.9(2)).
 
 Officer cannot:
-- This section does not give a power to discount the fee for a composite licence below the sum total of the individual licence fees (s.9(2)(b)). The law is silent here on whether another provision does.
+- This section gives no power to discount the fee for a composite licence below the sum total of the individual licence fees (s.9(2)(b)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.10", "excise-act.txt" %}
 10 Issue of licence
@@ -142,7 +142,7 @@ Officer can:
 - Refuse to issue a licence on any prescribed ground, and enforce any Ministerial order limiting retail alcoholic-product licences in a specified area and period (s.10(2), (4)–(5)).
 
 Officer cannot:
-- This section does not give a power to issue a Part I or Part II licence without a DPP certificate of character, or a Part III licence without Commissioner of Police clearance (s.10(1)(c)–(d)). The law is silent here on whether another provision does.
+- This section gives no power to issue a Part I or Part II licence without a DPP certificate of character, or a Part III licence without Commissioner of Police clearance (s.10(1)(c)–(d)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.7(2) and s.7A(2), late excise payment penalty is fixed at 5% and interest is fixed at 0.5% per month or part of a month.

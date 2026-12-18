@@ -50,7 +50,7 @@ Officer can:
 - Carry out a Director-General-authorised controlled delivery by clearing suspect excisable goods in the same state or seizing and replacing them with other goods to identify offenders (s.34A(1)).
 
 Officer cannot:
-- This section does not give a power to conduct a controlled delivery under s.34A without the Director-General's authorisation or for a purpose other than identifying persons involved in a suspected offence (s.34A(1)). The law is silent here on whether another provision does.
+- This section gives no power to conduct a controlled delivery without the Director-General's authorisation or for a purpose other than identifying persons involved in a suspected offence (s.34A(1)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.35", "excise-act.txt" %}
 35. Security for goods seized
@@ -70,7 +70,7 @@ Officer can:
 - Hold security furnished to the Director-General equal to 2 times the duty-inclusive value of seized goods when a Court orders their release pending an action against seizure (s.35).
 
 Officer cannot:
-- This section does not give a power to release seized goods under s.35 without a Court order and security representing 2 times the value of the goods inclusive of excise duty payable (s.35). The law is silent here on whether another provision does.
+- This section gives no power to release seized goods under s.35 without a Court order and security representing 2 times the value of the goods inclusive of excise duty payable (s.35). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.36", "excise-act.txt" %}
 36. Forfeiture
@@ -91,7 +91,7 @@ Officer can:
 - Produce seized stills, molasses, sugar cane juice, wash, residue of wash, and other s.34-seized items to the Court so mandatory (s.36(1)) or discretionary (s.36(2)) forfeiture can be ordered on conviction (s.36(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to treat s.36 forfeiture as taking effect without a Court conviction and order (s.36(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to treat s.36 forfeiture as taking effect without a Court conviction and order (s.36(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.37", "excise-act.txt" %}
 37. Disposal of seized goods
@@ -112,7 +112,7 @@ Officer can:
 - Deliver all seized goods into the Director-General's custody for sale by public auction or public tender, or for destruction or reservation for public use if directed by the Minister (subject to Court orders) (s.37(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to dispose of seized goods contrary to a Court order, or destroy or reserve them for public use without a Ministerial direction under s.37(2) (s.37(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to dispose of seized goods contrary to a Court order, or destroy or reserve them for public use without a Ministerial direction (s.37(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.37A", "excise-act.txt" %}
 37A. Powers of police officers
@@ -129,7 +129,7 @@ Officer can:
 - Coordinate with police officers exercising excise powers under ss.20(1), 29, 32, 33, and 34 or assisting the licensing authority under s.49 for offence detection (s.37A).
 
 Officer cannot:
-- This section does not give a power to rely on s.37A to grant police officers Excise Act powers outside ss.20(1), 29, 32, 33, 34, and s.49 support (s.37A). The law is silent here on whether another provision does.
+- This section gives no power to grant police officers Excise Act powers outside ss.20(1), 29, 32, 33, 34, and s.49 support (s.37A). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.34A(1), controlled delivery requires the Director-General's authorisation and must be for identifying persons involved in a suspected offence.

@@ -42,7 +42,7 @@ Officer can:
 - Prohibit the bottling of bulk imported or purchased liquor outside a liquor depot or bonded warehouse (reg.88).
 
 Officer cannot:
-- This section does not give a power to authorise bulk liquor bottling at premises that are neither a liquor depot nor a bonded warehouse under this regulation (reg.88). The law is silent here on whether another provision does.
+- This section gives no power to allow bottling of liquor imported or purchased in bulk outside a liquor depot or a bonded warehouse (reg.88). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.89", "excise-regulations.txt" %}
 89. Every liquor depot which contains liquor imported or purchased in bulk shall be kept under
@@ -57,7 +57,7 @@ Officer can:
 - Require both Customs locks and the manufacturer's locks on every liquor depot containing bulk imported or purchased liquor (reg.89).
 
 Officer cannot:
-- This section does not give a power to permit a liquor depot containing bulk liquor to be kept under only the manufacturer's locks (reg.89). The law is silent here on whether another provision does.
+- This section gives no power to permit a liquor depot containing bulk liquor to be kept under the manufacturer's locks alone (reg.89). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.90", "excise-regulations.txt" %}
 90. (1) Every bottler of liquor shall keep a register in which he shall record the quantity of
@@ -75,7 +75,7 @@ Officer can:
 - Inspect the bottler's register to verify separate tracking of received, bottled, and delivered quantities for each consignment and each type of liquor (reg.90(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to accept combined register entries that merge different consignments or different types of liquor (reg.90(2)). The law is silent here on whether another provision does.
+- This section gives no power to accept combined register entries that merge different consignments or different types of liquor (reg.90(2)). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.91", "excise-regulations.txt" %}
 91. Where the bottling of any consignment or type of liquor is completed, the bottler shall submit
@@ -91,7 +91,7 @@ Officer can:
 - Verify the quantities and countersign the bottler's completion return before submission to the Director-General (reg.91).
 
 Officer cannot:
-- This section does not give a power to accept a completed bottling return under this regulation that lacks either the bottler's signature or an officer's countersignature (reg.91). The law is silent here on whether another provision does.
+- This section gives no power to accept a completed bottling return that lacks either the bottler's signature or an officer's countersignature (reg.91). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.92", "excise-regulations.txt" %}
 92. A liquor depot may be used by two or more bottlers of liquor if-
@@ -112,7 +112,7 @@ Officer can:
 - Permit shared use of a liquor depot only when each bottler is separately licensed, only one uses it at a time, and Director-General conditions are met (reg.92(a)–(c)).
 
 Officer cannot:
-- This section does not give a power to allow two bottlers to use a shared liquor depot simultaneously (reg.92(b)). The law is silent here on whether another provision does.
+- This section gives no power to allow two or more bottlers to use a shared liquor depot at the same time (reg.92(b)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.88, bulk liquor may only be bottled in a liquor depot or bonded warehouse.

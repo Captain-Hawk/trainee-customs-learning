@@ -52,7 +52,7 @@ Officer can:
 - Take samples of alcohol, rum, local rum, or compounded spirits outside reg.73 by issuing a receipt, dividing into three labelled sealed bottles (where quantity is sufficient), and distributing one each to the Chief Government Analyst, the sampled person, and the officer (reg.74(a)–(c)).
 
 Officer cannot:
-- This section does not give a power to omit the receipt or fail to divide, label, and seal the three bottles when the secured quantity is sufficient (reg.74(a)–(c)). The law is silent here on whether another provision does.
+- Cannot omit the receipt or fail to divide, label, and seal the sample into three bottles unless the quantity secured is insufficient (reg.74(a)–(c)).
 
 {% law "Excise Regulations", "reg.75", "excise-regulations.txt" %}
 75. Where a report from the Chief Government Analyst shows that any alcohol in a vat or cask in a
@@ -69,7 +69,7 @@ Officer can:
 - Refuse authorisation to use alcohol from a vat or cask for rum, local rum, or compounded spirits when the Chief Government Analyst's report shows furfuraldehyde above one-tenth of a gramme per hectolitre of absolute alcohol (reg.75).
 
 Officer cannot:
-- This section does not give a power to authorise alcohol from a vat or cask reported above the furfuraldehyde limit to be used for rum, local rum, or compounded spirits (reg.75). The law is silent here on whether another provision does.
+- This section gives no power to authorise any alcohol in a vat or cask to be used in manufacturing rum, local rum, or compounded spirits when the Chief Government Analyst's report shows furfuraldehyde higher than one-tenth of a gramme per hectolitre of absolute alcohol (reg.75). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.76", "excise-regulations.txt" %}
 76. (1) Where the report from the Chief Government Analyst shows that any sample taken
@@ -89,7 +89,7 @@ Officer can:
 - Issue written notice from the Director-General to the sampled person when a reg.74 sample exceeds the furfuraldehyde limit (reg.76(1)).
 
 Officer cannot:
-- This section does not give a power to omit written notice to the sampled person when a reg.74 sample exceeds the furfuraldehyde limit (reg.76(1)). The law is silent here on whether another provision does.
+- This section gives no power to omit written notice to the sampled person when a reg.74 sample exceeds the furfuraldehyde limit (reg.76(1)). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.77", "excise-regulations.txt" %}
 77. Every manufacturer shall store alcohol intended for maturation in such part of a storeroom as
@@ -104,7 +104,7 @@ Officer can:
 - Direct the specific part of a storeroom where a manufacturer must store alcohol intended for maturation (reg.77).
 
 Officer cannot:
-- This section does not give a power to allow alcohol intended for maturation to be stored outside the storeroom area directed by the Director-General (reg.77). The law is silent here on whether another provision does.
+- This section gives no power to allow alcohol intended for maturation to be stored outside the storeroom area directed by the Director-General (reg.77). The law is silent on whether another provision does.
 
 {% law "Excise Regulations", "reg.78", "excise-regulations.txt" %}
 78. Every manufacturer intending to bottle matured rum, matured local rum or matured agricultural
@@ -121,7 +121,7 @@ Officer can:
 - Require an immediate post-bottling return showing the quantity of matured rum received and the quantity obtained after bottling (reg.78).
 
 Officer cannot:
-- This section does not give a power to waive the requirement to submit the bottling return immediately after bottling a consignment under this regulation (reg.78). The law is silent here on whether another provision does.
+- This section gives no power to waive the requirement to submit the bottling return immediately after bottling a consignment (reg.78). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.74(b)–(c), a non-reg.73 sample must be split into three labelled, sealed bottles unless the quantity secured is insufficient.

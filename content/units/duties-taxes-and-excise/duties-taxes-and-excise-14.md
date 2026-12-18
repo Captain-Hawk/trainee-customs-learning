@@ -78,7 +78,7 @@ Officer can:
 - Verify quarterly waste plastic bottle/flake export or recycling claims against the 1,000 kg threshold, bill of lading/particulars, and Fourth Schedule formula, and effect payment within 15 days of receipt (s.52A(1)–(5)).
 
 Officer cannot:
-- Entertain a s.52A claim unless the weight exceeds 1,000 kg during the calendar year, or pay later than 15 days after receipt once satisfied (s.52A(3), (5)).
+- Cannot entertain a s.52A claim unless the calendar-year weight exceeds 1,000 kilogrammes, or pay later than 15 days after receipt once satisfied (s.52A(3), (5)).
 
 {% law "Excise Act", "s.52B", "excise-act.txt" %}
 52B Claim on waste tyres exported, whether shredded or not, or recycled into reusable goods
@@ -116,7 +116,7 @@ Officer can:
 - Process quarterly waste tyre export or recycling claims exceeding 1,000 kg under the Sixth Schedule formula and effect payment within 15 days of receipt (s.52B(1)–(5)).
 
 Officer cannot:
-- This section does not give a power to entertain a s.52B claim where the calendar-year weight does not exceed 1,000 kg (s.52B(3)). The law is silent here on whether another provision does.
+- Cannot entertain a s.52B claim unless the calendar-year weight exceeds 1,000 kilogrammes, or pay later than 15 days after receipt once satisfied (s.52B(3), (5)).
 
 {% law "Excise Act", "s.52C", "excise-act.txt" %}
 52C. Claim on electric motor vehicle or car
@@ -179,7 +179,7 @@ Officer can:
 - Verify electric vehicle claims against the Seventh Schedule H.S. Codes, qualifying purchase window, and 30-day deadline (or just/reasonable cause for late filing), and effect payment within 15 days of receipt (s.52C(1)–(3)).
 
 Officer cannot:
-- Delay payment beyond 15 days after receipt once satisfied that the claim meets s.52C requirements (s.52C(3)).
+- Cannot delay payment beyond 15 days after receipt once satisfied that the claim meets s.52C requirements (s.52C(3)).
 
 {% law "Excise Regulations", "reg.3", "excise-regulations.txt" %}
 3. (1) (a) No person shall carry on any business specified in column 3 of Part I of the
@@ -243,7 +243,7 @@ Officer can:
 - Refuse a Part I licence on any ground in reg.3(2)(a)–(g) or if a required Fourth Schedule security bond is not furnished or in force (reg.3(2)–(3)).
 
 Officer cannot:
-- This section does not give a power to grant a Fourth Schedule licence issue, renewal, or transfer without an adequate security bond with at least one surety in force (reg.3(3)(a)–(b)). The law is silent here on whether another provision does.
+- Cannot grant a Fourth Schedule licence issue, renewal, or transfer unless an adequate security bond with at least one surety is furnished or in force (reg.3(3)(a)–(b)).
 
 {% law "Excise Regulations", "reg.4", "excise-regulations.txt" %}
 4. (1) (a) Every application for the issue or transfer of a Part II licence shall be made to
@@ -314,7 +314,7 @@ Officer can:
 - Refuse a Part II application on any ground in reg.3(2) (reg.4(4)).
 
 Officer cannot:
-- This section does not give a power to transfer a Part II licence to premises in a different district, town, or village, or entertain an objection received outside the 21-day time limits in reg.4(3)(b) (reg.4(1)(b), (3)(b)). The law is silent here on whether another provision does.
+- Cannot transfer a Part II licence to premises in a different district, town, or village, or entertain an objection unless received within 21 days as required by reg.4(3)(b) (reg.4(1)(b), (3)(b)).
 
 {% limits %}
 - Under Excise Act s.52A(2)–(5) and s.52B(2)–(5), waste plastic and waste tyre claims require exceeding 1,000 kg in the calendar year, filing within 15 days of quarter-end, and payment within 15 days of receipt.
