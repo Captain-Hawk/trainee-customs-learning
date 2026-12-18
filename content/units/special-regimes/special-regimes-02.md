@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -45,7 +45,7 @@ Officer can:
 - Apply the same coasting trade laws and regulations, including rules on crew stores, to foreign aircraft and ships as to Mauritian aircraft and ships (s.112).
 
 Officer cannot:
-- Exempt a foreign aircraft or ship in coasting trade from Mauritian coasting laws merely because it is foreign-registered or travelling in ballast (s.112).
+- This section does not give a power to exempt a foreign aircraft or ship in coasting trade from Mauritian coasting laws merely because it is foreign-registered or travelling in ballast (s.112). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.113", "customs-act.txt" %}
 113. Officers may board
@@ -65,7 +65,7 @@ Officer can:
 - Require the production of all documents that ought to be on board the aircraft or ship (s.113).
 
 Officer cannot:
-- Demand documents under s.113 that are not documents which ought to be on board the coasting aircraft or ship (s.113).
+- This section does not give a power to demand documents under s.113 that are not documents which ought to be on board the coasting aircraft or ship (s.113). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.114", "customs-act.txt" %}
 114. Goods entered outwards without landing
@@ -114,7 +114,7 @@ Officer can:
 - Assess whether any deficiency in remaining stores on return to the Island of Mauritius exceeds what is reasonable and hold the master liable for treble the duty, excise duty, and taxes on the excess (s.115(2)).
 
 Officer cannot:
-- Impose treble duty on a store deficiency that the Director-General considers reasonable (s.115(2)).
+- This section does not give a power to impose treble duty on a store deficiency that the Director-General considers reasonable (s.115(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.116", "customs-act.txt" %}
 116. Goods to be carried coastwise
@@ -132,7 +132,7 @@ Officer can:
 - Restrict coastwise carriage to goods produced in Mauritius or legally imported goods on which any applicable duty, excise duty, and taxes have been paid (s.116).
 
 Officer cannot:
-- Permit goods to be carried coastwise if they were not produced in Mauritius and have not been legally imported with applicable duty, excise duty, and taxes paid (s.116).
+- This section does not give a power to permit goods to be carried coastwise if they were not produced in Mauritius and have not been legally imported with applicable duty, excise duty, and taxes paid (s.116). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.113, boarding and search powers apply to aircraft or ships in Mauritius engaged in coasting trade, and document demands apply to documents that ought to be on board.

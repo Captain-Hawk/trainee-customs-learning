@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Freeport Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/extra/FreeportAct2004.pdf"
 ---
 
 {% floorCase %}
@@ -54,7 +54,7 @@ Officer can:
 - Apply the Excise Act to goods manufactured or produced in a freeport zone if they are entered for consumption in Mauritius (s.3(2)).
 
 Officer cannot:
-- Apply the Excise Act to goods manufactured or produced in a freeport zone that are not entered for consumption in Mauritius (s.3(2)).
+- This section does not give a power to apply the Excise Act to goods manufactured or produced in a freeport zone that are not entered for consumption in Mauritius (s.3(2)). The law is silent here on whether another provision does.
 
 {% law "Freeport Act", "s.4", "freeport-act.txt" %}
 4. Delimitation of freeport zones
@@ -73,7 +73,7 @@ Officer can:
 - Determine whether an area is a freeport zone by reference to the First Schedule as amended by Ministerial regulations (s.4(1)–(2)).
 
 Officer cannot:
-- Treat an area outside the First Schedule as a freeport zone unless added by regulations made by the Minister on the recommendation of the Economic Development Board (s.4(1)–(2)).
+- This section does not give a power to treat an area outside the First Schedule as a freeport zone unless added by regulations made by the Minister on the recommendation of the Economic Development Board (s.4(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Freeport Act", "s.5", "freeport-act.txt" %}
 5. Enclosure of freeport zones
@@ -93,7 +93,7 @@ Officer can:
 - Require a freeport developer to enclose, maintain, and guard its allocated freeport zone and establish appropriate entry and exit points to the satisfaction of the Director-General (s.5).
 
 Officer cannot:
-- Waive the requirement that zone enclosure, maintenance, guarding, and entry/exit points meet the satisfaction of the Director-General (s.5).
+- This section does not give a power to waive the requirement that zone enclosure, maintenance, guarding, and entry/exit points meet the satisfaction of the Director-General (s.5). The law is silent here on whether another provision does.
 
 {% law "Freeport Act", "s.6", "freeport-act.txt" %}
 6. Administration of land in freeport zones
@@ -112,7 +112,7 @@ Officer can:
 - Note that undeveloped freeport zone land may be taken back by the lessor in consultation with the Economic Development Board when a developer breaches lease obligations (s.6).
 
 Officer cannot:
-- Take back undeveloped freeport zone land directly as Customs, since that power belongs to the lessor in consultation with the Economic Development Board (s.6).
+- This section does not give a power to take back undeveloped freeport zone land directly as Customs, since that power belongs to the lessor in consultation with the Economic Development Board (s.6). The law is silent here on whether another provision does.
 
 {% law "Freeport Act", "s.7", "freeport-act.txt" %}
 7. Freeport activities
@@ -241,7 +241,7 @@ Officer can:
 
 Officer cannot:
 - Extend the storage period under s.7(3)(aab) by more than 72 months or apply that extension to goods stored in a bonded warehouse (s.7(3)(aab)).
-- Authorise removal of goods under s.7(4) for a private freeport developer or freeport operator authorised under item 3(12) of the Second Schedule (s.7(7)).
+- This section does not give a power to authorise removal of goods under s.7(4) for a private freeport developer or freeport operator authorised under item 3(12) of the Second Schedule (s.7(7)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.3(1), nothing in the Freeport Act affects the customs laws or the Ports Act.

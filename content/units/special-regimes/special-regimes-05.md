@@ -12,9 +12,9 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
   - title: "Freeport Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/extra/FreeportAct2004.pdf"
 ---
 
 {% floorCase %}
@@ -48,7 +48,7 @@ Officer can:
 - Dispose of unclaimed official samples in such manner as the Comptroller deems fit once one week has elapsed after the passing of the perfect entry (reg.77(2)).
 
 Officer cannot:
-- Refuse to return official samples where return is possible and the importer claims them within one week after the passing of the perfect entry (reg.77(1)).
+- This section does not give a power to refuse to return official samples where return is possible and the importer claims them within one week after the passing of the perfect entry (reg.77(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.90", "customs-regulations.txt" %}
 90. Deferred Duty and Tax Scheme, Voucher Scheme and Promotion of
@@ -271,7 +271,7 @@ Officer can:
 - Enforce the bond, record-keeping, monthly return, annual audited stocktaking, and Director-General stocktaking provisions of reg.90(4)(a)–(b), (10), (11), (12), and (18) against duty-free shops (reg.90A(3)).
 
 Officer cannot:
-- Permit tax-free sales at a duty-free shop to buyers outside the categories listed in reg.90A(2)(a) (reg.90A(2)).
+- This section does not give a power to permit tax-free sales at a duty-free shop to buyers outside the categories listed in reg.90A(2)(a) (reg.90A(2)). The law is silent here on whether another provision does.
 
 {% law "Freeport Act", "s.1", "freeport-act.txt" %}
 1. Short title
@@ -286,7 +286,7 @@ Officer can:
 - Cite the statute as the Freeport Act in official notices and proceedings (s.1).
 
 Officer cannot:
-- Derive substantive operational powers from s.1 alone, as it only names the Act (s.1).
+- This section does not give a power to derive substantive operational powers from s.1 alone, as it only names the Act (s.1). The law is silent here on whether another provision does.
 
 {% law "Freeport Act", "s.2", "freeport-act.txt" %}
 2. Interpretation
@@ -369,7 +369,7 @@ Officer can:
 - Apply the statutory definitions in s.2 when interpreting terms such as "freeport developer", "freeport operator", "freeport zone", and "customs laws" under the Freeport Act (s.2).
 
 Officer cannot:
-- Treat a term defined in s.2 as having a meaning inconsistent with its statutory definition in the Freeport Act (s.2).
+- This section does not give a power to treat a term defined in s.2 as having a meaning inconsistent with its statutory definition in the Freeport Act (s.2). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under Customs Regulations reg.77(1), an importer must claim official samples within one week after the passing of the perfect entry to have them returned as far as possible.

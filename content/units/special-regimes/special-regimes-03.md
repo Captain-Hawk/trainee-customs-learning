@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -56,7 +56,7 @@ Officer can:
 - Keep specified goods under Customs control during transport from the Island of Mauritius to the Island of Rodrigues (s.116A(2)).
 
 Officer cannot:
-- Treat goods listed in the First Schedule as "specified goods" under Part XIIIA (s.116A(3)).
+- This section does not give a power to treat goods listed in the First Schedule as "specified goods" under Part XIIIA (s.116A(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.116B", "customs-act.txt" %}
 116B. Specified goods entering the Island of Rodrigues
@@ -72,7 +72,7 @@ Officer can:
 - Enter specified goods entering the Island of Rodrigues free of duty as deemed imports into Rodrigues (s.116B).
 
 Officer cannot:
-- Charge import duty on specified goods entering the Island of Rodrigues under s.116B (s.116B).
+- This section does not give a power to charge import duty on specified goods entering the Island of Rodrigues under s.116B (s.116B). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.116C", "customs-act.txt" %}
 116C. Specified goods leaving the Island of Rodrigues
@@ -112,7 +112,7 @@ Officer can:
 - Levy duty and excise duty on any value exceeding the passenger allowance, plus VAT calculated on that duty and excise duty (s.116C(4)).
 
 Officer cannot:
-- Grant the passenger duty-free allowance under s.116C(3) for unaccompanied luggage or without presentation of a passport, national identity card, or travel document (s.116C(3)).
+- This section does not give a power to grant the passenger duty-free allowance under s.116C(3) for unaccompanied luggage or without presentation of a passport, national identity card, or travel document (s.116C(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.116D", "customs-act.txt" %}
 116D. Report of ship or aircraft
@@ -132,7 +132,7 @@ Officer can:
 - Require the master of any ship or aircraft transporting specified goods from Mauritius to Rodrigues to submit an approved report covering the craft, cargo, departure, and arrival (s.116D).
 
 Officer cannot:
-- Waive the master's reporting obligation under s.116D for a ship or aircraft carrying specified goods from Mauritius to Rodrigues (s.116D).
+- This section does not give a power to waive the master's reporting obligation under s.116D for a ship or aircraft carrying specified goods from Mauritius to Rodrigues (s.116D). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.116E", "customs-act.txt" %}
 116E. Offences and penalties
@@ -150,7 +150,7 @@ Officer can:
 - Enforce all customs-law offences and penalties against specified goods moving between Mauritius and Rodrigues as if they were exports from or imports into Mauritius (s.116E).
 
 Officer cannot:
-- Treat specified goods moving between Mauritius and Rodrigues as exempt from customs offences and penalties on the ground that both islands are part of Mauritius (s.116E).
+- This section does not give a power to treat specified goods moving between Mauritius and Rodrigues as exempt from customs offences and penalties on the ground that both islands are part of Mauritius (s.116E). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.116A(3), goods specified in the First Schedule are excluded from the definition of "specified goods".
