@@ -48,7 +48,7 @@ Officer can:
 - Reassess the value of deteriorated, lost, or destroyed goods on application and at the expense of the certificate holder, and adjust duty, excise duty, and VAT where satisfied the owner is not responsible (s.18(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to reassess duty, excise duty, and VAT downward under s.18(2) if not satisfied that the owner is not responsible for the deterioration, loss, or destruction (s.18(2)). The law is silent here on whether another provision does.
+- This section gives no power to reassess duty, excise duty, and VAT downward where not satisfied that the owner is not responsible for the deterioration, loss, or destruction (s.18(2)). The law is silent on whether another provision does.
 
 {% law "Freeport Act", "s.19", "freeport-act.txt" %}
 19. Entry for goods
@@ -84,7 +84,7 @@ Officer can:
 - Demand production of the approved hard copy of the electronic declaration and specified documents kept at the TradeNet user's business premises for examination (s.19(2)(b)).
 
 Officer cannot:
-- This section does not give a power to require a TradeNet user to submit hard copies of electronic declarations or specified documents to Customs when filing electronically under s.19(2)(a) (s.19(2)(a)). The law is silent here on whether another provision does.
+- This section gives no power to require a TradeNet user to submit hard copies of electronic declarations or specified documents to Customs when filing electronically (s.19(2)(a)). The law is silent on whether another provision does.
 
 {% law "Freeport Act", "s.20", "freeport-act.txt" %}
 20. Record
@@ -126,7 +126,7 @@ Officer can:
 - Demand production of transaction records, chronological entry copies, and specified documents within the statutory retention period (through the Director-General) (s.20(4)).
 
 Officer cannot:
-- This section does not give a power to accept records under s.20(1) that are not in English or French (s.20(1)). The law is silent here on whether another provision does.
+- This section gives no power to accept transaction records that are not kept in English or French (s.20(1)). The law is silent on whether another provision does.
 
 {% law "Freeport Act", "s.21", "freeport-act.txt" %}
 21. Inspection of records and goods
@@ -146,7 +146,7 @@ Officer can:
 - Inspect section 20 records and documents and access a certificate holder's premises to examine goods at all reasonable times (through the Director-General) (s.21).
 
 Officer cannot:
-- This section does not give a power to exercise inspection or premises-access powers under s.21 outside reasonable times (s.21). The law is silent here on whether another provision does.
+- This section gives no power to inspect records or access a certificate holder's premises outside reasonable times (s.21). The law is silent on whether another provision does.
 
 {% law "Freeport Act", "s.22", "freeport-act.txt" %}
 22. Offences
@@ -179,7 +179,7 @@ Officer can:
 - Report or initiate action for an offence where a certificate holder carries out unauthorised activities, breaches conditions, gives false or misleading documents, obstructs an authorised Customs officer, or contravenes the Act (s.22(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to impose the s.22(2) fine or imprisonment administratively, as those penalties apply only on conviction (s.22(2)). The law is silent here on whether another provision does.
+- This section gives no power to impose the fine or imprisonment administratively, as those penalties apply on conviction (s.22(2)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.18(1)–(2), revaluation is at the certificate holder's expense and tax reassessment requires the Director-General to be satisfied that the owner is not responsible for the deterioration, loss, or destruction.

@@ -48,7 +48,7 @@ Officer can:
 - Dispose of unclaimed official samples in such manner as the Comptroller deems fit once one week has elapsed after the passing of the perfect entry (reg.77(2)).
 
 Officer cannot:
-- This section does not give a power to refuse to return official samples where return is possible and the importer claims them within one week after the passing of the perfect entry (reg.77(1)). The law is silent here on whether another provision does.
+- This section gives no power to refuse to return official samples where return is possible and the importer claims them within one week after the passing of the perfect entry (reg.77(1)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.90", "customs-regulations.txt" %}
 90. Deferred Duty and Tax Scheme, Voucher Scheme and Promotion of
@@ -239,7 +239,7 @@ Officer can:
 - Cause a physical stocktaking of shop goods at any time at the operator's expense and require immediate payment of duty, excise duty, and taxes on any deficiency (reg.90(12)).
 
 Officer cannot:
-- Allow a visitor refund under reg.90(7)–(8) where the aggregate refundable amount before deducting administrative charges is less than 300 rupees (reg.90(8)).
+- Cannot allow a visitor refund where the aggregate refundable amount before deducting administrative charges is less than 300 rupees (reg.90(8)).
 
 {% law "Customs Regulations", "reg.90A", "customs-regulations.txt" %}
 90A. Duty free shop
@@ -271,7 +271,7 @@ Officer can:
 - Enforce the bond, record-keeping, monthly return, annual audited stocktaking, and Director-General stocktaking provisions of reg.90(4)(a)–(b), (10), (11), (12), and (18) against duty-free shops (reg.90A(3)).
 
 Officer cannot:
-- This section does not give a power to permit tax-free sales at a duty-free shop to buyers outside the categories listed in reg.90A(2)(a) (reg.90A(2)). The law is silent here on whether another provision does.
+- This section gives no power to permit tax-free sales at a duty-free shop to buyers outside the categories listed in reg.90A(2)(a) (reg.90A(2)). The law is silent on whether another provision does.
 
 {% law "Freeport Act", "s.1", "freeport-act.txt" %}
 1. Short title
@@ -286,7 +286,7 @@ Officer can:
 - Cite the statute as the Freeport Act in official notices and proceedings (s.1).
 
 Officer cannot:
-- This section does not give a power to derive substantive operational powers from s.1 alone, as it only names the Act (s.1). The law is silent here on whether another provision does.
+- This section states no express limit.
 
 {% law "Freeport Act", "s.2", "freeport-act.txt" %}
 2. Interpretation
@@ -369,7 +369,7 @@ Officer can:
 - Apply the statutory definitions in s.2 when interpreting terms such as "freeport developer", "freeport operator", "freeport zone", and "customs laws" under the Freeport Act (s.2).
 
 Officer cannot:
-- This section does not give a power to treat a term defined in s.2 as having a meaning inconsistent with its statutory definition in the Freeport Act (s.2). The law is silent here on whether another provision does.
+- This section states no express limit.
 
 {% limits %}
 - Under Customs Regulations reg.77(1), an importer must claim official samples within one week after the passing of the perfect entry to have them returned as far as possible.

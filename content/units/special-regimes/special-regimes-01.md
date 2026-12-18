@@ -101,8 +101,8 @@ Officer can:
 - Authorise temporary admission for a determined period for processing and re-exporting goods (s.21(9)).
 
 Officer cannot:
-- Extend a project-related temporary admission period beyond 3 years (s.21(1)(b)).
-- This section does not give a power to collect duty, excise duty, and taxes on temporarily admitted goods where satisfied they were destroyed or lost by accident or force majeure (s.21(6)), unless remaining waste or scrap is put to use in Mauritius (s.21(7)). The law is silent here on whether another provision does.
+- Cannot extend a project-related temporary admission period beyond 3 years (s.21(1)(b)).
+- Cannot collect duty, excise duty, and taxes on temporarily admitted goods where satisfied they were destroyed or lost by accident or force majeure, except on remaining waste or scrap put to use in Mauritius (s.21(6)–(7)).
 
 {% law "Customs Act", "s.21A", "customs-act.txt" %}
 21A. Inward processing
@@ -118,7 +118,7 @@ Officer can:
 - Allow goods to be entered through inward processing under conditions determined by the Director-General (s.21A).
 
 Officer cannot:
-- This section does not give a power to impose inward processing entry outside the conditions determined by the Director-General (s.21A). The law is silent here on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.22", "customs-act.txt" %}
 22. Goods imported for sale to visitors or departing citizens of Mauritius
@@ -145,7 +145,7 @@ Officer can:
 - Enter goods intended for sale in an approved Deferred Duty and Tax Scheme shop or place (other than at the port or airport) with duty, excise duty, and taxes deferred, subject to prescribed conditions (s.22(1)(b), s.22(2)).
 
 Officer cannot:
-- This section does not give a power to apply Deferred Duty and Tax Scheme entry under s.22(1)(b) to a shop at the port or airport or to an unapproved place (s.22(1)(b)). The law is silent here on whether another provision does.
+- This section gives no power to apply Deferred Duty and Tax Scheme entry to a shop at the port or airport or to an unapproved place (s.22(1)(b)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.110", "customs-act.txt" %}
 110. Transit or transhipment
@@ -184,7 +184,7 @@ Officer can:
 - Treat goods as liable to forfeiture where a person tranships or attempts to tranship them, or attempts to take them out of Customs control, without prior authorisation (s.110(4)).
 
 Officer cannot:
-- This section does not give a power to permit transit or transhipment under s.110(1) unless the goods were specifically manifested at import as being for transit or transhipment and the appropriate entry is passed (s.110(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to permit transit or transhipment for goods that were not specifically manifested for transit or transhipment at import or before the appropriate entry is passed (s.110(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.111", "customs-act.txt" %}
 111. Coasting aircraft or ship
@@ -209,7 +209,7 @@ Officer can:
 - Require a written declaration from the master or agent of any coasting aircraft or ship that touched at a port beyond the seas or deviated from its flight or voyage upon arrival in Mauritius (s.111(2)).
 
 Officer cannot:
-- Excuse a coasting aircraft or ship from touching at a foreign port or deviating unless forced to do so by unavoidable circumstances (s.111(1)).
+- Cannot excuse a coasting aircraft or ship from touching at a foreign port or deviating unless forced to do so by unavoidable circumstances (s.111(1)).
 
 {% limits %}
 - Under s.21(1)(a)–(b), temporary admission is limited to 6 months, extendable by another 6 months, and up to a maximum of 3 years for project implementation, subject to adequate security.

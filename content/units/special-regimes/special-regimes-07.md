@@ -51,7 +51,7 @@ Officer can:
 - Verify that any person carrying out a freeport activity in a freeport zone holds an appropriate freeport certificate (s.8(1)).
 
 Officer cannot:
-- Permit a person to carry out a freeport activity in a freeport zone without an appropriate freeport certificate (s.8(1)).
+- Cannot permit a person to carry out a freeport activity in a freeport zone unless the person holds an appropriate freeport certificate (s.8(1)).
 
 {% law "Freeport Act", "s.9", "freeport-act.txt" %}
 9. Application for freeport certificate
@@ -109,7 +109,7 @@ Officer can:
 - Check that a freeport certificate applicant (other than a Global Business Corporation) is a company or cooperative society not engaged in business outside the freeport zone (s.9(3)).
 
 Officer cannot:
-- This section does not give a power to approve or reject a freeport certificate application as Customs, because that authority rests with the Economic Development Board (s.9(6)). The law is silent here on whether another provision does.
+- This section gives no power to Customs to approve or reject a freeport certificate application, as that authority rests with the Economic Development Board (s.9(6)). The law is silent on whether another provision does.
 
 {% law "Freeport Act", "s.10", "freeport-act.txt" %}
 10. Issue of freeport certificate
@@ -137,7 +137,7 @@ Officer can:
 - Inspect a certificate holder's business premises to verify that the freeport certificate is displayed in a conspicuous place (s.10(4)).
 
 Officer cannot:
-- This section does not give a power to treat a transferred freeport certificate as valid unless the transfer was approved by the Economic Development Board (s.10(2)). The law is silent here on whether another provision does.
+- Cannot treat a transferred freeport certificate as valid except with the approval of the Economic Development Board (s.10(2)).
 
 {% law "Freeport Act", "s.11", "freeport-act.txt" %}
 11. Payment of fees
@@ -179,7 +179,7 @@ Officer can:
 - Note that payment of the Third Schedule annual fee to the Chief Executive Officer is a statutory condition for freeport certificates and s.7(3)(a) authorisations (s.11(1)–(3)).
 
 Officer cannot:
-- This section does not give a power to collect Third Schedule freeport certificate fees as Customs, since they are payable to the Chief Executive Officer (s.11(1)). The law is silent here on whether another provision does.
+- This section gives no power to Customs to collect Third Schedule freeport certificate fees, as they are payable to the Chief Executive Officer (s.11(1)). The law is silent on whether another provision does.
 
 {% law "Freeport Act", "s.12", "freeport-act.txt" %}
 12. Suspension or revocation of certificate
@@ -216,7 +216,7 @@ Officer can:
 - Enforce cessation of freeport activities as from the effective date of any suspension or revocation (s.12(2)).
 
 Officer cannot:
-- This section does not give a power to suspend or revoke a freeport certificate unilaterally without the 30-day show-cause notice procedure under s.12(1) (s.12(1)). The law is silent here on whether another provision does.
+- This section gives no power to suspend or revoke a freeport certificate unilaterally before the statutory show-cause notice procedure and consultation with the Director-General are completed (s.12(1)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.9(3), except for a Global Business Corporation, an applicant for a freeport certificate must be a company or cooperative society not engaged in any business activity outside the freeport zone.

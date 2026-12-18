@@ -50,7 +50,7 @@ Officer can:
 - Recognise a licence, permit, or authorisation granted under the repealed Freeport Act 2001 or Freeport Regulations 2001 as valid for its specified period if it was in force immediately before the current Act came into operation (s.27(2)(a)).
 
 Officer cannot:
-- This section does not give a power to treat an existing licence, permit, or authorisation that was in force immediately before commencement as automatically cancelled by the repeal of the 2001 enactments (s.27(2)(a)). The law is silent here on whether another provision does.
+- This section gives no power to treat an existing licence, permit, or authorisation that was in force immediately before commencement as cancelled by the repeal of the 2001 enactments (s.27(2)(a)). The law is silent on whether another provision does.
 
 {% law "Freeport Act", "s.28", "freeport-act.txt" %}
 28. Commencement
@@ -69,7 +69,7 @@ Officer can:
 - Verify whether a provision of the Freeport Act is in force by checking the date fixed by Proclamation (s.28(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to enforce a provision of the Freeport Act before the commencement date fixed for it by Proclamation (s.28(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to enforce a provision of the Freeport Act before the commencement date fixed for it by Proclamation (s.28(1)–(2)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.27(2)(a), saved licences, permits, and authorisations remain valid only for the period specified in them and only if they were in force immediately before the coming into operation of the Act.
