@@ -106,8 +106,8 @@ Officer can:
 - Withdraw the s.16B(2) facilities by written notification (Director-General) if the user fails to satisfy prescribed conditions or fails to allow premises access under s.16B(5) (s.16B(6)).
 
 Officer cannot:
-- Grant the s.16B(2) facilities again to a TradeNet user before 12 months have expired from the withdrawal date specified in the Director-General's written notification (s.16B(7)).
-- This section does not give a power to access the business premises under s.16B(5) outside reasonable times or for purposes other than examining the documents referred to in s.16B(2) (s.16B(5)). The law is silent here on whether another provision does.
+- Cannot grant the s.16B(2) facilities again to a TradeNet user before 12 months have expired from the date specified in the Director-General's written withdrawal notification (s.16B(7)).
+- This section gives no power to access a qualified TradeNet user's business premises outside reasonable times or for purposes other than examining the documents referred to in s.16B(2) (s.16B(5)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.16C", "customs-act.txt" %}
 16C. Agency Cooperation
@@ -143,7 +143,7 @@ Officer can:
 - Share mutually agreed information (Director-General) electronically or in another appropriate manner with another public sector agency or parastatal body for the discharge of its functions under s.16C(1)(a)–(d) (s.16C(1)).
 
 Officer cannot:
-- This section does not give a power to share information under s.16C(1) with a body that is not a public sector agency or parastatal body, or where the information is not mutually agreed upon and required for the listed functions (s.16C(1)). The law is silent here on whether another provision does.
+- This section gives no power to share information with a body other than a public sector agency or parastatal body, or to share information that is not mutually agreed upon and required for the listed functions (s.16C(1)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.16D", "customs-act.txt" %}
 16D. Coordinated Border Management Unit
@@ -214,7 +214,7 @@ Officer can:
 - Be present as the proper officer when a law enforcement agency with an authorised warrant examines, weighs, and secures a consignment in a warehouse or compound under customs control in a customs area (s.25(2)(c)).
 
 Officer cannot:
-- Allow goods subject to customs control to be removed from Customs or delivered to any person without the written authorisation of the Director-General (s.25(2)(b)).
+- Cannot allow goods subject to customs control to be removed from Customs or delivered to any person without the written authorisation of the Director-General (s.25(2)(b)).
 
 {% law "Customs Act", "s.25A", "customs-act.txt" %}
 25A. Risk management

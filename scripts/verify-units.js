@@ -19,19 +19,30 @@ const FIXED_ALLOWED_SENTENCES = new Set([
   "the act does not state its purpose",
   "the regulations do not state their purpose",
   "this section states no express limit",
-  "the law is silent here on whether another provision does"
+  "the law is silent here on whether another provision does",
+  "the law is silent on whether another provision does"
 ]);
 
 const LIMIT_TRIGGERS = [
   "shall not",
   "no person shall",
   "not exceed",
+  "exceed",
   "not later than",
   "only",
   "unless",
   "except",
   "without",
   "subject to"
+];
+
+const TYPE_B_FORBIDDEN_IF_IN_LAW = [
+  "unless",
+  "without",
+  "except",
+  "only",
+  "exceed",
+  "not later than"
 ];
 
 function hasTimeOrAmount(str) {
@@ -207,9 +218,51 @@ function main() {
 
         for (const b of bullets) {
           const text = b.slice(2).trim();
-          if (text.startsWith("This section does not give a power")) continue;
-          if (text === "This section states no express limit.") continue;
           const bLower = text.toLowerCase();
+
+          // Check banned mechanical phrases
+          if (
+            bLower.includes("does not give a power to rely") ||
+            bLower.includes("does not give a power to exercise")
+          ) {
+            console.error(
+              `FAIL [verify-units] Unit ${unitId} (${secObj.section}): Officer cannot bullet contains mechanical phrase: "${text}"`
+            );
+            failures++;
+            continue;
+          }
+          const underMatches = bLower.match(/under this section/g);
+          if (underMatches && underMatches.length >= 2) {
+            console.error(
+              `FAIL [verify-units] Unit ${unitId} (${secObj.section}): Officer cannot bullet repeats "under this section": "${text}"`
+            );
+            failures++;
+            continue;
+          }
+
+          if (text === "This section states no express limit.") continue;
+
+          const isTypeB =
+            text.startsWith("This section gives no power") ||
+            text.startsWith("This section does not give a power");
+
+          if (isTypeB) {
+            // Fail if Type B line contains a real limit trigger that also appears in the section's {% law %} block
+            const badTrigger = TYPE_B_FORBIDDEN_IF_IN_LAW.find(
+              (tr) => bLower.includes(tr) && lawLower.includes(tr)
+            );
+            const badDaysOrRupees =
+              /\b\d[\d,]*(?:\.\d+)?\s*(?:days?|rupees?|rs\.?)\b/i.test(text) &&
+              /\b\d[\d,]*(?:\.\d+)?\s*(?:days?|rupees?|rs\.?)\b/i.test(lawLower);
+            if (badTrigger || badDaysOrRupees) {
+              console.error(
+                `FAIL [verify-units] Unit ${unitId} (${secObj.section}): Type B line contains real statutory limit (${badTrigger || "days/rupees"}): "${text}"`
+              );
+              failures++;
+            }
+            continue;
+          }
+
           const hasMatchingTrigger = LIMIT_TRIGGERS.some(
             (tr) => bLower.includes(tr) && lawLower.includes(tr)
           );
