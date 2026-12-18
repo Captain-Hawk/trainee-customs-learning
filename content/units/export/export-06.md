@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -59,7 +59,7 @@ Officer can:
 - Issue clearance on an electronic platform or in another manner determined by the Director-General once paragraph (1) is satisfied (reg.57(2)).
 
 Officer cannot:
-- Issue clearance under reg.57(2) without the requirements of reg.57(1) being satisfied (reg.57(2)).
+- This section does not give a power to issue clearance under reg.57(2) without the requirements of reg.57(1) being satisfied (reg.57(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.58", "customs-regulations.txt" %}
 58. Outward Manifest.
@@ -77,7 +77,7 @@ Officer can:
 - Require the outward manifest delivered under s.95 of the Act to be in accordance with Forms Nos. 2A and IMO FAL Form 2 (Form No. 39 of the First Schedule) (reg.58).
 
 Officer cannot:
-- Accept an outward manifest under s.95 that is not in accordance with the prescribed forms in reg.58 (reg.58).
+- This section does not give a power to accept an outward manifest under s.95 that is not in accordance with the prescribed forms in reg.58 (reg.58). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.58A", "customs-regulations.txt" %}
 58A Methods of delivery of outward manifest.
@@ -95,7 +95,7 @@ Officer can:
 - Require the outward manifest to be delivered electronically through SITA or by another electronic system or manner acceptable to the Director-General (reg.58A(a)–(b)).
 
 Officer cannot:
-- Accept delivery of an outward manifest in a manner neither through SITA nor acceptable to the Director-General (reg.58A).
+- This section does not give a power to accept delivery of an outward manifest in a manner neither through SITA nor acceptable to the Director-General (reg.58A). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.59", "customs-regulations.txt" %}
 59. Clearance of Calling Aircraft or Ship.
@@ -111,7 +111,7 @@ Officer can:
 - Require outward clearance from a calling aircraft or ship exempt under reg.25 if it ships stores from a bonded warehouse (reg.59).
 
 Officer cannot:
-- Require outward clearance from a calling aircraft or ship exempt from reporting inwards under reg.25 when no stores are shipped from a bonded warehouse (reg.59).
+- This section does not give a power to require outward clearance from a calling aircraft or ship exempt from reporting inwards under reg.25 when no stores are shipped from a bonded warehouse (reg.59). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.57(1)(a), payment of port dues, charges, penalties, and duties may alternatively be secured by a guarantee or deposit required by the Comptroller.

@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -93,7 +93,7 @@ Officer can:
 - Report and initiate enforcement action against the master where a lock, mark, or seal under s.97(1) or s.104(a) is unlawfully opened, altered, or broken, or where stores are unlawfully conveyed away before departure (s.105(1)–(2)).
 
 Officer cannot:
-- Impose a fine directly under s.105, as the penalties apply on conviction (s.105(1)–(2)).
+- This section does not give a power to impose a fine directly under s.105, as the penalties apply on conviction (s.105(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.105A", "customs-act.txt" %}
 105A. Bunker fuel
@@ -171,7 +171,7 @@ Officer can:
 - Verify that goods claimed for drawback meet the export or freeport-zone admission conditions before drawback is paid (s.106(1)–(4)).
 
 Officer cannot:
-- Pay drawback before the aircraft or ship carrying the goods has left Mauritius, except when the goods are admitted into a freeport zone exclusively for export (s.106(3)–(4)).
+- This section does not give a power to pay drawback before the aircraft or ship carrying the goods has left Mauritius, except when the goods are admitted into a freeport zone exclusively for export (s.106(3)–(4)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.104(b), placing non-alcohol/tobacco stores on board without seal is allowed only where the Director-General is satisfied they are solely for servicing or maintenance of the aircraft or ship.

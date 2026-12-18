@@ -10,7 +10,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -41,7 +41,7 @@ Officer can:
 - Require every export entry for goods exported under drawback to bear the words "Exported under Drawback" under the description of the goods (reg.70).
 
 Officer cannot:
-- Accept an export entry for drawback goods that omits the required words "Exported under Drawback" under the goods description (reg.70).
+- This section does not give a power to accept an export entry for drawback goods that omits the required words "Exported under Drawback" under the goods description (reg.70). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.71", "customs-regulations.txt" %}
 71. Post Office Drawback.
@@ -57,7 +57,7 @@ Officer can:
 - Require goods to be exported under drawback through the Post Office to be produced for examination, and supervise their packing and posting (reg.71).
 
 Officer cannot:
-- Clear postal drawback goods that have not been produced for examination or packed and posted under the proper officer's supervision (reg.71).
+- This section does not give a power to clear postal drawback goods that have not been produced for examination or packed and posted under the proper officer's supervision (reg.71). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.72", "customs-regulations.txt" %}
 72. Drawback at Standard Rates.
@@ -73,7 +73,7 @@ Officer can:
 - Process payment for drawback in respect of goods specified in the Second Schedule notwithstanding reg.67 (reg.72).
 
 Officer cannot:
-- Apply reg.72 standard-rate drawback to goods that are not specified in the Second Schedule (reg.72).
+- This section does not give a power to apply reg.72 standard-rate drawback to goods that are not specified in the Second Schedule (reg.72). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.70, the required wording "Exported under Drawback" must appear specifically under the description of the goods on all entries for goods exported under drawback.

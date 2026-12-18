@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -50,7 +50,7 @@ Officer can:
 - Enforce any limitation imposed by the Comptroller on other bonded stores where there is reason to believe they are being exported as merchandise under the guise of stores (reg.65(b)).
 
 Officer cannot:
-- Allow tobacco, wines, or spirits to be shipped as stores in quantities that bring the total on board above the reg.66 maximum for the voyage (reg.65(a)).
+- This section does not give a power to allow tobacco, wines, or spirits to be shipped as stores in quantities that bring the total on board above the reg.66 maximum for the voyage (reg.65(a)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.66", "customs-regulations.txt" %}
 66. Quantity of Tobacco, wines and spirits allowed.
@@ -72,7 +72,7 @@ Officer can:
 - Apply the quantities determined by the Comptroller for sugar or other Mauritian-produced goods shipped as stores (reg.66(2)).
 
 Officer cannot:
-- Allow tobacco, spirits, or wine as ship's or aircraft's stores above 250 gms, 1 litre, or 1 litre per person per week respectively (reg.66(1)).
+- This section does not give a power to allow tobacco, spirits, or wine as ship's or aircraft's stores above 250 gms, 1 litre, or 1 litre per person per week respectively (reg.66(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.67", "customs-regulations.txt" %}
 67. Drawback on Goods Exported after Manufacture.
@@ -97,7 +97,7 @@ Officer can:
 - Require certification from the Mauritius Standards Bureau or another recognised institution as to imported raw material content where required by the Comptroller (reg.67(c)).
 
 Officer cannot:
-- Consider or pay a drawback claim under s.106(1) if it is not on Form No. 32 or if the exporter failed to make prior arrangements before exportation (reg.67(a)–(b)).
+- This section does not give a power to consider or pay a drawback claim under s.106(1) if it is not on Form No. 32 or if the exporter failed to make prior arrangements before exportation (reg.67(a)–(b)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.68", "customs-regulations.txt" %}
 68. Drawback on Goods Exported in the Same State.
@@ -121,7 +121,7 @@ Officer can:
 - Reject a same-state drawback claim made more than 6 months after import or where the F.O.B. export value is not greater than the C.I.F. import value (reg.68(b)(i)–(ii)).
 
 Officer cannot:
-- Accept a same-state drawback claim outside the 6-month import window or where the F.O.B. value at export does not exceed the C.I.F. value at import (reg.68(b)).
+- This section does not give a power to accept a same-state drawback claim outside the 6-month import window or where the F.O.B. value at export does not exceed the C.I.F. value at import (reg.68(b)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.69", "customs-regulations.txt" %}
 69. Claim for Drawback.
@@ -150,7 +150,7 @@ Officer can:
 - Consider multiple small drawback claims (each not exceeding 500 rupees) where their aggregate amount at any one time is not less than 5,000 rupees (reg.69(4)).
 
 Officer cannot:
-- Pay drawback on goods that have not been cleared for export by the proper officer (reg.69(2)).
+- This section does not give a power to pay drawback on goods that have not been cleared for export by the proper officer (reg.69(2)). The law is silent here on whether another provision does.
 - Consider a single drawback claim amounting to less than 500 rupees unless it is part of an aggregate claim of at least 5,000 rupees under reg.69(4) (reg.69(3)–(4)).
 
 {% limits %}
