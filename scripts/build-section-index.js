@@ -62,9 +62,10 @@ function findBodyStart(lines) {
 }
 
 function findFirstScheduleLine(lines, bodyStart) {
+  const schedStartRe = /^(?:SCHEDULES|(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE)\b/;
   for (let i = bodyStart + 1; i < lines.length; i++) {
     const l = lines[i].trim();
-    if (/^FIRST\s+SCHEDULE\b/.test(l) && l.length < 80) {
+    if (schedStartRe.test(l) && l.length < 80) {
       return i; // 0-based index
     }
     if (/^First\s+Schedule\b/.test(l) && l.length < 40 && !/[;,]/.test(l)) {
@@ -112,8 +113,8 @@ function parseTocEntries(lines, bodyStart, prefix) {
 
   const partRe = /^(PART\s+[IVXLCDM]+[A-Z]?)\s*(?:[—–-]\s*(.*))?$/i;
   const schedRe = /^((?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+SCHEDULE)\b/i;
-  // Section/regulation in TOC: "12A. Heading ..." or "4 Heading ..."
-  const numRe = /^(\d+[A-Z]{0,3})(?:\.|\s+)\s*(.*)$/;
+  // Section/regulation in TOC: "12A. Heading", "16AA. Heading", "18C Transaction...", "35A.Sale..."
+  const numRe = /^(\d+[A-Z]{0,2})(?:\s*\.\s*|\s+)(.*)$/;
 
   for (let i = 0; i < tocLines.length; i++) {
     const raw = tocLines[i].trim();
@@ -151,8 +152,8 @@ function parseTocEntries(lines, bodyStart, prefix) {
     const nm = raw.match(numRe);
     if (nm) {
       const num = nm[1];
-      // Skip year-like numbers or dates (e.g. "1988", "1989", "01")
-      if (num.length >= 4 || num.startsWith("0")) continue;
+      // Skip 4-digit years (e.g. "1988", "1989") or leading-zero dates ("01")
+      if (/^\d{4}$/.test(num) || num.startsWith("0")) continue;
       let rest = nm[2].trim();
       // If rest is empty or doesn't end with page number in dot-leader TOC, check if next line is continuation
       if (!rest && i + 1 < tocLines.length) {
@@ -414,6 +415,33 @@ function main() {
             body_line: found.lineNum,
             unit_id: "",
             note
+          });
+        }
+      }
+
+      // Also capture any lettered section/regulation present in the body but omitted from the printed contents list (e.g. Excise Act s.52B)
+      const existingSecs = new Set(instRows.map((r) => r.section));
+      const bodyLetterRe = /^(\d+[A-Z]{1,2})(?:\s*\.\s*|\s+)([A-Z][A-Za-z].{4,120})$/;
+      for (let i = bodyStart; i < firstScheduleLine; i++) {
+        const raw = lines[i].trim();
+        const bm = raw.match(bodyLetterRe);
+        if (!bm) continue;
+        const num = bm[1];
+        const title = bm[2].trim();
+        if (/^(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/i.test(title)) {
+          continue;
+        }
+        const secKey = `${inst.prefix}${num}`;
+        if (!existingSecs.has(secKey)) {
+          existingSecs.add(secKey);
+          instRows.push({
+            instrument: inst.name,
+            section: secKey,
+            title,
+            status: isRepealedText(title) ? "repealed" : "in force",
+            body_line: i + 1,
+            unit_id: "",
+            note: ""
           });
         }
       }
