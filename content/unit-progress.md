@@ -108,17 +108,17 @@
 
 ## H. Special regimes
 
-- [todo] special-regimes-01 (5 sections): Customs Act s.21, Customs Act s.21A, Customs Act s.22, Customs Act s.110, Customs Act s.111
-- [todo] special-regimes-02 (5 sections): Customs Act s.112, Customs Act s.113, Customs Act s.114, Customs Act s.115, Customs Act s.116
-- [todo] special-regimes-03 (5 sections): Customs Act s.116A, Customs Act s.116B, Customs Act s.116C, Customs Act s.116D, Customs Act s.116E
-- [todo] special-regimes-04 (5 sections): Customs Regulations reg.73, Customs Regulations reg.74, Customs Regulations reg.74A, Customs Regulations reg.75, Customs Regulations reg.76
-- [todo] special-regimes-05 (5 sections): Customs Regulations reg.77, Customs Regulations reg.90, Customs Regulations reg.90A, Freeport Act s.1, Freeport Act s.2
-- [todo] special-regimes-06 (5 sections): Freeport Act s.3, Freeport Act s.4, Freeport Act s.5, Freeport Act s.6, Freeport Act s.7
-- [todo] special-regimes-07 (5 sections): Freeport Act s.8, Freeport Act s.9, Freeport Act s.10, Freeport Act s.11, Freeport Act s.12
-- [todo] special-regimes-08 (5 sections): Freeport Act s.13, Freeport Act s.14, Freeport Act s.15, Freeport Act s.16, Freeport Act s.17
-- [todo] special-regimes-09 (5 sections): Freeport Act s.18, Freeport Act s.19, Freeport Act s.20, Freeport Act s.21, Freeport Act s.22
-- [todo] special-regimes-10 (5 sections): Freeport Act s.23, Freeport Act s.24, Freeport Act s.24A, Freeport Act s.25, Freeport Act s.26
-- [todo] special-regimes-11 (2 sections): Freeport Act s.27, Freeport Act s.28
+- [done] special-regimes-01 (5 sections): Customs Act s.21, Customs Act s.21A, Customs Act s.22, Customs Act s.110, Customs Act s.111
+- [done] special-regimes-02 (5 sections): Customs Act s.112, Customs Act s.113, Customs Act s.114, Customs Act s.115, Customs Act s.116
+- [done] special-regimes-03 (5 sections): Customs Act s.116A, Customs Act s.116B, Customs Act s.116C, Customs Act s.116D, Customs Act s.116E
+- [done] special-regimes-04 (5 sections): Customs Regulations reg.73, Customs Regulations reg.74, Customs Regulations reg.74A, Customs Regulations reg.75, Customs Regulations reg.76
+- [done] special-regimes-05 (5 sections): Customs Regulations reg.77, Customs Regulations reg.90, Customs Regulations reg.90A, Freeport Act s.1, Freeport Act s.2
+- [done] special-regimes-06 (5 sections): Freeport Act s.3, Freeport Act s.4, Freeport Act s.5, Freeport Act s.6, Freeport Act s.7
+- [done] special-regimes-07 (5 sections): Freeport Act s.8, Freeport Act s.9, Freeport Act s.10, Freeport Act s.11, Freeport Act s.12
+- [done] special-regimes-08 (5 sections): Freeport Act s.13, Freeport Act s.14, Freeport Act s.15, Freeport Act s.16, Freeport Act s.17
+- [done] special-regimes-09 (5 sections): Freeport Act s.18, Freeport Act s.19, Freeport Act s.20, Freeport Act s.21, Freeport Act s.22
+- [done] special-regimes-10 (5 sections): Freeport Act s.23, Freeport Act s.24, Freeport Act s.24A, Freeport Act s.25, Freeport Act s.26
+- [done] special-regimes-11 (2 sections): Freeport Act s.27, Freeport Act s.28
 
 ## I. Export
 
