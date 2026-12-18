@@ -48,8 +48,8 @@ Officer can:
 - Act on the Director-General's authorisation to seize suspected dutiable goods and replace them with other goods for entry and clearance (s.142A(1)(b)).
 
 Officer cannot:
-- This section gives no power to an officer to authorise a controlled delivery on their own; that authority is given to the Director-General (s.142A(1)). The law is silent on whether another provision does.
-- This section gives no power to use controlled delivery for goods that are not suspected dutiable goods being imported into Mauritius or put for home consumption, or for a purpose other than identifying the persons involved (s.142A(1)). The law is silent on whether another provision does.
+- Only the Director-General can authorise a controlled delivery (s.142A(1)).
+- Cannot use controlled delivery except for suspected dutiable goods being imported into Mauritius or put for home consumption, and only for the purpose of identifying the persons involved (s.142A(1)).
 
 {% law "Customs Act", "s.156", "customs-act.txt" %}
 156. Smuggling and other prohibited activities
@@ -90,7 +90,7 @@ Officer can:
 - Treat smuggling, importing prohibited or restricted goods, or unlawfully conveying or possessing unpaid, unaccounted-for, smuggled, prohibited, or restricted goods as an offence under s.156(1) for enforcement and prosecution purposes (s.156(1)).
 
 Officer cannot:
-- This section gives no power to impose the fines, imprisonment, or forfeiture directly, because those penalties apply on conviction (s.156(2)). The law is silent on whether another provision does.
+- Cannot impose the fines, imprisonment, or forfeiture directly; those penalties apply only on conviction (s.156(2)).
 
 {% limits %}
 - Under s.142A(1), controlled delivery may only be authorised by the Director-General, only where the Director-General suspects that dutiable goods being imported into Mauritius or put for home consumption may result in an offence under customs laws, and only for the purpose of identifying the persons involved.
