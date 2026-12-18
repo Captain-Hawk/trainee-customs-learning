@@ -93,7 +93,7 @@ Officer can:
 - Refuse approval for a wines and spirits bonded warehouse that adjoins or communicates with a wine or spirits dealer's or retailer's premises (reg.42).
 
 Officer cannot:
-- This section gives no power to approve a bonded warehouse for wines and spirits that is contiguous to or communicates with the premises of a dealer or retailer of wines or spirits (reg.42). The law is silent on whether another provision does.
+- Cannot approve a bonded warehouse for wines and spirits that is contiguous to or communicates with the premises of a dealer or retailer of wines or spirits (reg.42).
 
 {% law "Customs Regulations", "reg.43", "customs-regulations.txt" %}
 43. Premises Adjoining Bonded Warehouse.
@@ -109,7 +109,7 @@ Officer can:
 - Direct the materials to be used for the permanent partition separating a bonded warehouse from any adjoining place (reg.43).
 
 Officer cannot:
-- This section gives no power to accept a temporary or non-permanent divider between a bonded warehouse and an adjoining place (reg.43). The law is silent on whether another provision does.
+- Cannot accept a temporary or non-permanent divider between a bonded warehouse and an adjoining place (reg.43).
 
 {% law "Customs Regulations", "reg.44", "customs-regulations.txt" %}
 44. Locks.
@@ -126,7 +126,7 @@ Officer can:
 - Verify that an approved bonded warehouse is secured under the proprietor's or occupier's locks (reg.44).
 
 Officer cannot:
-- This section gives no power to require Customs locks on an approved bonded warehouse (reg.44). The law is silent on whether another provision does.
+- Cannot require Customs locks on an approved bonded warehouse (reg.44).
 
 {% limits %}
 - Under reg.40(2), bonded warehouse doors must open onto a street or public thoroughfare unless otherwise allowed.

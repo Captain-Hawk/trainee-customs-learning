@@ -50,7 +50,7 @@ Officer can:
 - Require the proprietor or occupier of an approved warehouse (other than the Mauritius Ports Authority and the State Trading Corporation) to give general security by bond with one sufficient surety in a directed sum before any goods are warehoused (s.70).
 
 Officer cannot:
-- This section gives no power to require a bond from the Mauritius Ports Authority or the State Trading Corporation (s.70). The law is silent on whether another provision does.
+- Cannot require a bond from the Mauritius Ports Authority or the State Trading Corporation (s.70).
 
 {% law "Customs Act", "s.71", "customs-act.txt" %}
 71. Account of goods to be warehoused

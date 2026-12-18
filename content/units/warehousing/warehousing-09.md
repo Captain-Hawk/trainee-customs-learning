@@ -52,7 +52,7 @@ Officer can:
 - Require applications for section 82 warehouse operations to be submitted on Form No. 17 of the First Schedule (reg.52).
 
 Officer cannot:
-- This section gives no power to accept a section 82 warehouse operations application that is not made on Form No. 17 of the First Schedule (reg.52). The law is silent on whether another provision does.
+- Cannot accept a section 82 warehouse operations application that is not made on Form No. 17 of the First Schedule (reg.52).
 
 {% law "Customs Regulations", "reg.53", "customs-regulations.txt" %}
 53. Repacking.
@@ -83,7 +83,7 @@ Officer can:
 - Require repacked goods not removed at once to be stored separately from other packages and collect duty, excise duty, and taxes immediately on any unpacked balance (reg.53(2), (4)).
 
 Officer cannot:
-- This section gives no power to defer payment of duty, excise duty, and taxes on the balance of an original package that is not repacked (reg.53(4)). The law is silent on whether another provision does.
+- Cannot defer payment of duty, excise duty, and taxes on the balance of an original package that is not repacked (reg.53(4)).
 
 {% law "Customs Regulations", "reg.54", "customs-regulations.txt" %}
 54. Reducing of Wines and Spirits.
@@ -102,7 +102,7 @@ Officer can:
 - Authorise the container sizes into which reduced or blended wines or spirits must be packed immediately, and collect duty, excise duty, and taxes at once on any unpacked quantity (reg.54(1)–(2)).
 
 Officer cannot:
-- This section gives no power to allow reduced or blended wines or spirits to remain unpacked in the bonded warehouse where duty, excise duty, and taxes are not paid at once on the unpacked quantity (reg.54(1)–(2)). The law is silent on whether another provision does.
+- Cannot allow reduced or blended wines or spirits to remain unpacked in the bonded warehouse without duty, excise duty, and taxes being paid at once on the unpacked quantity (reg.54(1)–(2)).
 
 {% limits %}
 - Regulations 49 and 50 are revoked by GN 184/2016.

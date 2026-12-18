@@ -52,7 +52,7 @@ Officer can:
 - Process entries of warehoused goods for home consumption, export, or export as ship's stores (s.74(a), (b), (d)).
 
 Officer cannot:
-- This section gives no power to accept an entry of warehoused goods under the repealed paragraphs (c) or (e) (s.74(c), (e)). The law is silent on whether another provision does.
+- Cannot accept an entry of warehoused goods under the repealed paragraphs (c) or (e) (s.74(c), (e)).
 
 {% law "Customs Act", "s.74A", "customs-act.txt" %}
 74A. Goods in bonded warehouse when sold or transferred
@@ -72,7 +72,7 @@ Officer can:
 - Refuse entry into any other bonded warehouse (in or outside a freeport zone) for goods sold or transferred from a bonded warehouse to a freeport zone operator (s.74A).
 
 Officer cannot:
-- This section gives no power to permit goods sold or transferred from a bonded warehouse to a freeport zone operator to enter any other bonded warehouse, whether in or outside a freeport zone (s.74A). The law is silent on whether another provision does.
+- Cannot permit goods sold or transferred from a bonded warehouse to a freeport zone operator to enter any other bonded warehouse, whether in or outside a freeport zone (s.74A).
 
 ### s.75
 
@@ -103,7 +103,7 @@ Officer can:
 - Apply the 24-month warehousing limit from the date of entry for goods entered outside the historical 36-month and 42-month periods (s.76(1)–(3)).
 
 Officer cannot:
-- This section gives no power to shorten the statutory warehousing period below the applicable duration (s.76(1)–(3)). The law is silent on whether another provision does.
+- Cannot shorten the statutory warehousing period below the applicable duration (s.76(1)–(3)).
 
 {% law "Customs Act", "s.77", "customs-act.txt" %}
 77. Failure to clear warehoused goods

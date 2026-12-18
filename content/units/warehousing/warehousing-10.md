@@ -67,7 +67,7 @@ Officer can:
 - Disregard a bottling deficit on imported spirits, alcoholic products, wine, ale, or beer up to the lesser of actual deficit or 1%, or another percentage determined by the Director-General, and determine how bottling is carried out (reg.55A(1)–(2)).
 
 Officer cannot:
-- This section gives no power to disregard a bottling deficit beyond the actual deficit (reg.55A(1)). The law is silent on whether another provision does.
+- Cannot disregard a bottling deficit beyond the actual deficit (reg.55A(1)).
 
 {% law "Customs Regulations", "reg.61A", "customs-regulations.txt" %}
 61A.Customs-Approved Storeroom

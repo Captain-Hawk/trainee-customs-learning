@@ -77,7 +77,7 @@ Officer can:
 - Treat goods entered for warehousing on import and subsequently entered for home consumption, export, or removal before physical warehousing as deemed warehoused and deliver them accordingly (s.84).
 
 Officer cannot:
-- This section gives no power to refuse delivery solely because the goods were not physically placed in the warehouse before the subsequent entry for home consumption, export, or removal (s.84). The law is silent on whether another provision does.
+- Cannot refuse delivery solely because the goods were not physically placed in the warehouse before the subsequent entry for home consumption, export, or removal (s.84).
 
 {% law "Customs Act", "s.85", "customs-act.txt" %}
 85. Appointment of customs warehouse
@@ -94,7 +94,7 @@ Officer can:
 - Appoint the customs warehouse (by the Director-General) and publish the appointment in the Gazette (s.85).
 
 Officer cannot:
-- This section gives no power to appoint a customs warehouse without publishing the appointment in the Gazette (s.85). The law is silent on whether another provision does.
+- Cannot appoint a customs warehouse without publishing the appointment in the Gazette (s.85).
 
 {% law "Customs Act", "s.86", "customs-act.txt" %}
 86. Goods lodged in customs warehouse
@@ -123,7 +123,7 @@ Officer can:
 - Deposit in the customs warehouse abandoned goods (outside Mauritius Ports Authority control), seized goods, forfeited goods pending disposal, passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General (s.86(a)–(e)).
 
 Officer cannot:
-- This section gives no power to deposit abandoned goods that are under the control of the Mauritius Ports Authority in the customs warehouse (s.86(a)). The law is silent on whether another provision does.
+- Cannot deposit abandoned goods that are under the control of the Mauritius Ports Authority in the customs warehouse (s.86(a)).
 
 {% law "Customs Act", "s.87", "customs-act.txt" %}
 87. Rent to be charged

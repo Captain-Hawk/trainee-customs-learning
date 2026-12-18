@@ -143,7 +143,7 @@ Officer can:
 - Require the presence of a customs officer for the entry into or removal from a bonded warehouse of goods for re-export (s.67A(1)(b)).
 
 Officer cannot:
-- This section gives no power to require Customs locks for ordinary bonded warehouse management (s.67A(1)(a)). The law is silent on whether another provision does.
+- Cannot require Customs locks for ordinary bonded warehouse management (s.67A(1)(a)).
 
 {% law "Customs Act", "s.68", "customs-act.txt" %}
 68. Appointment of central bonded warehouse
@@ -160,7 +160,7 @@ Officer can:
 - Appoint a location for establishing a central bonded warehouse when directed by the Minister (s.68).
 
 Officer cannot:
-- This section gives no power to appoint a location for a central bonded warehouse on the Director-General's own initiative (s.68). The law is silent on whether another provision does.
+- Cannot appoint a location for a central bonded warehouse without a direction from the Minister (s.68).
 
 {% law "Customs Act", "s.69", "customs-act.txt" %}
 69. Goods to be cleared on revocation
@@ -192,7 +192,7 @@ Officer can:
 - Transfer uncleared goods after the 2-month period to a customs warehouse or an approved auction warehouse for sale under section 61 (s.69(2)).
 
 Officer cannot:
-- This section gives no power to transfer and sell warehoused goods before the 2-month period from revocation has expired (s.69(1)–(2)). The law is silent on whether another provision does.
+- Cannot transfer and sell warehoused goods before the 2-month period from revocation has expired (s.69(1)–(2)).
 
 {% limits %}
 - Under s.67(3), revocation or alteration of a warehouse appointment requires establishing either 6 continuous months of non-operation or misconduct, dishonesty, malpractice, or fraud; under s.67(4), CCTV revocation requires 6 continuous months of non-compliance with s.67(3A)(a), (b), or (c).
