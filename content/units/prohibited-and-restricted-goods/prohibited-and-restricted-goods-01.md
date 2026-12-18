@@ -46,7 +46,7 @@ Officer can:
 - Require an importer of goods valued at at least 500,000 rupees, on a risk management basis, to substantiate details of the source of funds used for purchasing the goods in the form and manner determined by the Director-General (s.16AA).
 
 Officer cannot:
-- Use s.16AA to require a source-of-funds declaration for imported goods valued at less than 500,000 rupees (s.16AA).
+- Cannot require a source-of-funds substantiation under s.16AA for imported goods valued at less than 500,000 rupees (s.16AA).
 
 {% law "Customs Act", "s.25C", "customs-act.txt" %}
 25C. Suspension of clearance of suspected prohibited goods
@@ -77,7 +77,7 @@ Officer can:
 - Clear the goods through the Director-General if the consulted agency does not respond within 30 days from the date of the request (s.25C(2)–(3)).
 
 Officer cannot:
-- This section does not give a power to clear suspected prohibited goods under s.25C(3) before the 30-day response period has elapsed without a response from the consulted agency (s.25C(2)–(3)). The law is silent here on whether another provision does.
+- Cannot clear suspected prohibited goods under s.25C(3) before 30 days have elapsed without a response from the consulted agency (s.25C(2)–(3)).
 
 {% law "Customs Act", "s.62", "customs-act.txt" %}
 62. Prohibition of certain imports and exports
@@ -93,7 +93,7 @@ Officer can:
 - Enforce import or export prohibitions established by the Minister through regulations under this section (s.62).
 
 Officer cannot:
-- This section does not give a power to make regulations prohibiting the import or export of goods, as that power belongs to the Minister (s.62). The law is silent here on whether another provision does.
+- This section gives no power to an officer to make regulations prohibiting the import or export of goods, as that power belongs to the Minister (s.62). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.63", "customs-act.txt" %}
 63. Prohibited imports
@@ -115,7 +115,7 @@ Officer can:
 - Treat base or counterfeit coin, falsely marked manufactured articles within s.63(b), and goods prohibited from import by any other enactment as prohibited imports (s.63(a)–(c)).
 
 Officer cannot:
-- This section does not give a power to treat manufactured articles as prohibited under s.63(b) unless the marking is calculated to impart a special character of manufacture that the articles do not actually possess (s.63(b)). The law is silent here on whether another provision does.
+- This section gives no power to treat manufactured articles as prohibited imports where their marking is not calculated to impart a special character of manufacture that they do not actually possess (s.63(b)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.64", "customs-act.txt" %}
 64. Export subject to restriction
@@ -134,7 +134,7 @@ Officer can:
 - Treat goods exported contrary to any specified condition or restriction under any enactment relating to export as prohibited exports for the purposes of the Customs Act (s.64).
 
 Officer cannot:
-- This section does not give a power to deem goods to be prohibited exports under s.64 where they are exported in compliance with the specified conditions or restrictions (s.64). The law is silent here on whether another provision does.
+- This section gives no power to treat goods as prohibited exports where they are exported in compliance with the specified conditions or restrictions (s.64). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.16AA, the requirement to substantiate the source of funds applies on a risk management basis and only to imported goods of a value of at least 500,000 rupees.
