@@ -6,191 +6,436 @@ const TEXT_DIR = path.join(ROOT, "sources/text");
 const COVERAGE_CSV = path.join(ROOT, "content/coverage-map.csv");
 const NEEDS_REVIEW_MD = path.join(ROOT, "sources/needs-review.md");
 
-const INSTRUMENT_NAMES = {
-  "customs-act.txt": "Customs Act",
-  "customs-regulations.txt": "Customs Regulations",
-  "excise-act.txt": "Excise Act",
-  "excise-regulations.txt": "Excise Regulations"
-};
+const INSTRUMENTS = [
+  { file: "customs-act.txt", name: "Customs Act", prefix: "s." },
+  { file: "customs-regulations.txt", name: "Customs Regulations", prefix: "reg." },
+  { file: "excise-act.txt", name: "Excise Act", prefix: "s." },
+  { file: "excise-regulations.txt", name: "Excise Regulations", prefix: "reg." },
+  { file: "freeport-act.txt", name: "Freeport Act", prefix: "s." }
+];
 
 function csvEscape(val) {
-  const str = String(val || "");
+  const str = String(val === undefined || val === null ? "" : val);
   if (/[",\r\n]/.test(str)) {
     return `"${str.replace(/"/g, '""')}"`;
   }
   return str;
 }
 
-function parseNumberValue(secStr) {
-  const m = String(secStr).match(/(\d+)/);
-  return m ? parseInt(m[1], 10) : -1;
+function cleanTocTitle(raw) {
+  let s = String(raw || "").trim();
+  // Strip dot leaders and trailing page numbers (e.g. "Title ...... 12" or "Title 12")
+  s = s.replace(/\.{2,}\s*\d*\s*$/g, "").trim();
+  s = s.replace(/\s+\d+\s*$/g, "").trim();
+  // Strip trailing standalone dot left over from "Short Title."
+  s = s.replace(/\.+$/, "").trim();
+  return s;
 }
 
-function indexFile(fileName, content) {
-  const instrument = INSTRUMENT_NAMES[fileName] || path.basename(fileName, ".txt");
-  const isReg = /regulations/i.test(fileName);
-  const prefix = isReg ? "reg." : "s.";
-  const lines = content.split(/\r?\n/);
+function isRepealedText(text) {
+  return /\b(repealed|revoked|deleted)\b/i.test(String(text || ""));
+}
 
+function normaliseForCompare(text) {
+  return String(text || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function findBodyStart(lines) {
+  // Body starts at the second occurrence of "1. Short title" / "1 SHORT TITLE" (after line 25)
+  for (let i = 25; i < lines.length; i++) {
+    const l = lines[i].trim();
+    if (/^1\.?\s+Short\s+[Tt]itle\b/i.test(l) || /^1\s+SHORT\s+TITLE\b/.test(l)) {
+      return i; // 0-based index
+    }
+  }
+  // Fallback for Excise Regulations: look for "1." after Contents (after line 30)
+  for (let i = 30; i < lines.length; i++) {
+    const l = lines[i].trim();
+    if (/^1\.\s+/.test(l) && !/\.{3,}/.test(l)) {
+      return i;
+    }
+  }
+  return 0;
+}
+
+function findFirstScheduleLine(lines, bodyStart) {
+  for (let i = bodyStart + 1; i < lines.length; i++) {
+    const l = lines[i].trim();
+    if (/^FIRST\s+SCHEDULE\b/.test(l) && l.length < 80) {
+      return i; // 0-based index
+    }
+  }
+  return lines.length;
+}
+
+function findSchedulesInBody(lines, firstScheduleLine) {
+  const schedules = [];
+  const seen = new Set();
+  const schedRe = /^((?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+SCHEDULE)\*?\s*(?:[—–-]\s*(.*))?$/;
+  for (let i = firstScheduleLine; i < lines.length; i++) {
+    const l = lines[i].trim();
+    if (l.length > 90) continue;
+    const m = l.match(schedRe);
+    if (m) {
+      const id = m[1].replace(/\s+/g, " ").trim();
+      if (!seen.has(id)) {
+        seen.add(id);
+        let title = (m[2] || "").trim();
+        if (!title && i + 1 < lines.length) {
+          const next = lines[i + 1].trim();
+          if (next && next.length < 90 && !/^\(/.test(next) && !/^PART\b/.test(next)) {
+            title = next;
+          }
+        }
+        schedules.push({
+          section: id,
+          title,
+          status: isRepealedText(l + " " + title) ? "repealed" : "in force",
+          body_line: i + 1
+        });
+      }
+    }
+  }
+  return schedules;
+}
+
+function parseTocEntries(lines, bodyStart, prefix) {
+  const tocLines = lines.slice(0, bodyStart);
   const entries = [];
-  const needsReview = [];
-  const repealed = [];
-  const seenSections = new Set();
+  const seenNumbers = new Set();
 
-  // Patterns for Mauritius Acts & Regulations
   const partRe = /^(PART\s+[IVXLCDM]+[A-Z]?)\s*(?:[—–-]\s*(.*))?$/i;
-  const scheduleRe = /^((?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|\d+(?:ST|ND|RD|TH))?\s*SCHEDULE(?:\s+[A-Z0-9]+)?)\s*(?:[—–-]\s*(.*))?$/i;
-  const numberedHeadingRe = /^(\d+[A-Z]{0,3})\.\s+([A-Z][^\n]{1,140})$/;
-  const uncertainHeadingRe = /^(?:PART\b|SCHEDULE\b|\d+[A-Z]{0,3}\s*[.—–-])/i;
+  const schedRe = /^((?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+SCHEDULE)\b/i;
+  // Section/regulation in TOC: "12A. Heading ..." or "4 Heading ..."
+  const numRe = /^(\d+[A-Z]{0,3})(?:\.|\s+)\s*(.*)$/;
 
-  for (let i = 0; i < lines.length; i++) {
-    const lineNum = i + 1;
+  for (let i = 0; i < tocLines.length; i++) {
+    const raw = tocLines[i].trim();
+    if (!raw) continue;
+    if (/^(Contents|ARRANGEMENT OF SECTIONS|01\.\d{2}\.\d{4})/i.test(raw)) continue;
+    if (/^(THE |Act |Government Notice|Regulations made|This version|The MRA|\[Amendments|Proclaimed|Sub-Part)/i.test(raw)) continue;
+
+    // PART heading
+    const pm = raw.match(partRe);
+    if (pm && /^PART\s+[IVXLCDM]/i.test(raw)) {
+      const partId = pm[1].toUpperCase().replace(/\s+/g, " ");
+      let title = cleanTocTitle(pm[2] || "");
+      // Handle wrapped PART titles (e.g. Excise Regulations PART VI)
+      let j = i + 1;
+      while (j < tocLines.length && !/\.{2,}\s*\d+\s*$/.test(raw) && !/\s+\d+\s*$/.test(raw)) {
+        const nxt = tocLines[j].trim();
+        if (!nxt || partRe.test(nxt) || numRe.test(nxt) || schedRe.test(nxt)) break;
+        title = cleanTocTitle(`${title} ${nxt}`);
+        i = j;
+        if (/\.{2,}\s*\d+\s*$/.test(nxt) || /\s+\d+\s*$/.test(nxt)) break;
+        j++;
+      }
+      entries.push({ kind: "part", section: partId, title, status: isRepealedText(title) ? "repealed" : "in force" });
+      continue;
+    }
+
+    // SCHEDULE in TOC
+    const sm = raw.match(schedRe);
+    if (sm && raw === raw.toUpperCase().replace(/\d+$/, "").trim() || (sm && /\.{2,}|\s+\d+$/.test(raw))) {
+      // We will record schedules from body with their body_line
+      continue;
+    }
+
+    // Numbered section/regulation
+    const nm = raw.match(numRe);
+    if (nm) {
+      const num = nm[1];
+      // Skip year-like numbers or dates (e.g. "1988", "1989", "01")
+      if (num.length >= 4 || num.startsWith("0")) continue;
+      let rest = nm[2].trim();
+      // If rest is empty or doesn't end with page number in dot-leader TOC, check if next line is continuation
+      if (!rest && i + 1 < tocLines.length) {
+        const nxt = tocLines[i + 1].trim();
+        if (nxt && !numRe.test(nxt) && !partRe.test(nxt)) {
+          rest = nxt;
+          i++;
+        }
+      }
+      const title = cleanTocTitle(rest);
+      const secKey = `${prefix}${num}`;
+      if (!seenNumbers.has(secKey)) {
+        seenNumbers.add(secKey);
+        entries.push({
+          kind: "numbered",
+          num,
+          section: secKey,
+          title,
+          status: isRepealedText(title) ? "repealed" : "in force"
+        });
+      }
+    }
+  }
+
+  return entries;
+}
+
+function findNumberInBody(lines, bodyStart, firstScheduleLine, num) {
+  // Pass 1: exact dotted section/regulation heading: "164." or "15. Payment under protest"
+  const dotRe = new RegExp(`^${num}\\.(?:\\s*(.*))?$`);
+  for (let i = bodyStart; i < firstScheduleLine; i++) {
+    const raw = lines[i].trim();
+    const m = raw.match(dotRe);
+    if (m) {
+      const rest = (m[1] || "").trim();
+      // Exclude decimals/times like "15.00" (dotRe requires whitespace or end after dot? No, wait: \s* allows 00!)
+      if (raw.length > num.length + 1 && !/^\s/.test(raw.slice(num.length + 1))) continue;
+      return { lineNum: i + 1, rest, raw };
+    }
+  }
+  // Pass 2: undotted heading like "4 Entries for excisable goods" or "1 SHORT TITLE" (must be followed by space + uppercase letter)
+  const spaceRe = new RegExp(`^${num}\\s+([A-Z].*)$`);
+  for (let i = bodyStart; i < firstScheduleLine; i++) {
+    const raw = lines[i].trim();
+    const m = raw.match(spaceRe);
+    if (m) {
+      return { lineNum: i + 1, rest: m[1].trim(), raw };
+    }
+  }
+  return null;
+}
+
+function parseExciseRegulationsBody(lines, bodyStart, firstScheduleLine) {
+  const entries = [];
+  const seen = new Set();
+  const partRe = /^(PART\s+[IVXLCDM]+[A-Z]?)\s*(?:[—–-]\s*(.*))?$/;
+  // In Excise Regulations body, regulations appear as "1. Short title" or "18. ..." or "18." followed by heading/text
+  const regRe = /^(\d+[A-Z]{0,3})\.\s*(.*)$/;
+
+  for (let i = bodyStart; i < firstScheduleLine; i++) {
     const raw = lines[i].trim();
     if (!raw) continue;
 
-    // 1. Part heading
     const pm = raw.match(partRe);
-    if (pm && raw === raw.toUpperCase()) {
+    if (pm) {
       const partId = pm[1].replace(/\s+/g, " ").trim();
       let title = (pm[2] || "").trim();
-      if (!title && i + 1 < lines.length) {
-        const nextLine = lines[i + 1].trim();
-        if (nextLine && nextLine === nextLine.toUpperCase() && !numberedHeadingRe.test(nextLine)) {
-          title = nextLine;
+      if (!title && i + 1 < firstScheduleLine) {
+        const nxt = lines[i + 1].trim();
+        if (nxt && nxt === nxt.toUpperCase() && !regRe.test(nxt)) {
+          title = nxt;
         }
       }
-      entries.push({ instrument, section: partId, title, unit_id: "" });
+      entries.push({
+        section: partId,
+        title,
+        status: isRepealedText(title) ? "repealed" : "in force",
+        body_line: i + 1
+      });
       continue;
     }
 
-    // 2. Schedule heading
-    const sm = raw.match(scheduleRe);
-    if (sm && raw === raw.toUpperCase() && raw.length < 100) {
-      const schedId = sm[1].replace(/\s+/g, " ").trim();
-      const title = (sm[2] || "").trim();
-      entries.push({ instrument, section: schedId, title, unit_id: "" });
-      continue;
-    }
-
-    // 3. Section or Regulation heading: e.g. "12A. Power to examine goods" or "15. —" (repealed)
-    const nm = raw.match(numberedHeadingRe);
-    if (nm) {
-      const num = nm[1];
-      const rest = nm[2].trim();
-      // Skip obvious body sentences (too long or ending with period and containing many words)
-      if (rest.length > 120) {
-        continue;
-      }
-      const secKey = `${prefix}${num}`;
-      if (!seenSections.has(secKey)) {
-        seenSections.add(secKey);
-        entries.push({ instrument, section: secKey, title: rest, unit_id: "" });
-        if (/repealed/i.test(rest)) {
-          repealed.push(`${secKey} (${rest})`);
-        }
-      }
-      continue;
-    }
-
-    // 4. Repealed marker like "14. — [Repealed ...]" or "14. [Repealed]"
-    const repRe = /^(\d+[A-Z]{0,3})\.\s*(?:[—–-]\s*)?\[?\s*Repealed[^\]]*\]?/i;
-    const rm = raw.match(repRe);
+    const rm = raw.match(regRe);
     if (rm) {
-      const secKey = `${prefix}${rm[1]}`;
-      if (!seenSections.has(secKey)) {
-        seenSections.add(secKey);
-        entries.push({ instrument, section: secKey, title: raw.slice(rm[1].length + 1).trim(), unit_id: "" });
-        repealed.push(`${secKey} (${raw})`);
+      const num = rm[1];
+      if (num.length >= 4 || num.startsWith("0")) continue;
+      const secKey = `reg.${num}`;
+      if (seen.has(secKey)) continue;
+      seen.add(secKey);
+
+      let title = rm[2].trim();
+      // If the previous non-empty line is a short heading (not ending in period/semicolon, not a PART, not starting with "(")
+      // or if title starts with "(1)" then the heading may be on the line above!
+      if (title.startsWith("(1)") || !title) {
+        for (let k = i - 1; k >= Math.max(bodyStart, i - 2); k--) {
+          const prev = lines[k].trim();
+          if (
+            prev &&
+            prev.length < 90 &&
+            !/[.;:]$/.test(prev) &&
+            !/^PART\b/.test(prev) &&
+            !/^\(/.test(prev) &&
+            !/^\d+\./.test(prev)
+          ) {
+            title = prev;
+            break;
+          }
+        }
       }
-      continue;
-    }
 
-    // 5. Uncertain heading-like lines
-    if (uncertainHeadingRe.test(raw) && raw.length < 90 && !/^\(\d+\)/.test(raw)) {
-      needsReview.push({ file: fileName, lineNum, raw });
-    }
-  }
-
-  const numbered = entries.filter((e) => e.section.startsWith(prefix));
-  let highest = "None";
-  let maxVal = -1;
-  for (const e of numbered) {
-    const val = parseNumberValue(e.section);
-    if (val >= maxVal) {
-      maxVal = val;
-      highest = e.section;
+      entries.push({
+        section: secKey,
+        title,
+        status: isRepealedText(title + " " + rm[2]) ? "repealed" : "in force",
+        body_line: i + 1
+      });
     }
   }
 
-  return {
-    instrument,
-    entries,
-    needsReview,
-    repealed,
-    sectionCount: numbered.length,
-    highest
-  };
+  return entries;
 }
 
 function main() {
-  if (!fs.existsSync(TEXT_DIR)) {
-    console.log("No sources/text/ directory found.");
-    return;
-  }
+  const allRows = [];
+  const notFoundInBody = [];
+  const headingDisagreements = [];
 
-  const txtFiles = fs
-    .readdirSync(TEXT_DIR)
-    .filter((f) => f.toLowerCase().endsWith(".txt"))
-    .sort();
+  for (const inst of INSTRUMENTS) {
+    const filePath = path.join(TEXT_DIR, inst.file);
+    if (!fs.existsSync(filePath)) {
+      console.warn(`Skipping missing text file: ${inst.file}`);
+      continue;
+    }
 
-  if (txtFiles.length === 0) {
-    console.log("No .txt files found in sources/text/. Existing content/coverage-map.csv left unchanged.");
-    return;
-  }
+    const lines = fs.readFileSync(filePath, "utf8").split(/\r?\n/);
+    const bodyStart = findBodyStart(lines);
+    const firstScheduleLine = findFirstScheduleLine(lines, bodyStart);
+    const schedules = findSchedulesInBody(lines, firstScheduleLine);
 
-  const allEntries = [];
-  const allNeedsReview = [];
+    const tocEntries = parseTocEntries(lines, bodyStart, inst.prefix);
+    const numberedToc = tocEntries.filter((e) => e.kind === "numbered");
 
-  for (const file of txtFiles) {
-    const content = fs.readFileSync(path.join(TEXT_DIR, file), "utf8");
-    const result = indexFile(file, content);
-    allEntries.push(...result.entries);
-    allNeedsReview.push(...result.needsReview);
+    let instRows = [];
+
+    if (numberedToc.length > 0) {
+      for (const entry of tocEntries) {
+        if (entry.kind === "part") {
+          instRows.push({
+            instrument: inst.name,
+            section: entry.section,
+            title: entry.title,
+            status: entry.status,
+            body_line: "",
+            unit_id: ""
+          });
+          continue;
+        }
+
+        const found = findNumberInBody(lines, bodyStart, firstScheduleLine, entry.num);
+        if (!found) {
+          notFoundInBody.push(
+            `- **${inst.name} ${entry.section}** ("${entry.title}"): in contents list, not found in body (lines ${bodyStart + 1}–${firstScheduleLine}).`
+          );
+          instRows.push({
+            instrument: inst.name,
+            section: entry.section,
+            title: entry.title,
+            status: entry.status,
+            body_line: "",
+            unit_id: ""
+          });
+        } else {
+          // Check heading disagreement only if body line has a short heading (not bare number, not starting with "(1)" body text)
+          const bodyRest = found.rest;
+          if (
+            bodyRest &&
+            bodyRest.length <= 100 &&
+            !/^\(1\)/.test(bodyRest) &&
+            !/^\[?(?:repealed|revoked|deleted)/i.test(bodyRest) &&
+            !isRepealedText(entry.title)
+          ) {
+            const tocNorm = normaliseForCompare(entry.title);
+            const bodyNorm = normaliseForCompare(bodyRest);
+            // Only flag if body line is clearly a different heading (not a prefix/continuation of the same heading)
+            if (
+              tocNorm &&
+              bodyNorm &&
+              !bodyNorm.startsWith(tocNorm.slice(0, Math.min(18, tocNorm.length))) &&
+              !tocNorm.startsWith(bodyNorm.slice(0, Math.min(18, bodyNorm.length)))
+            ) {
+              headingDisagreements.push(
+                `- **${inst.name} ${entry.section}** (body line ${found.lineNum}): contents="${entry.title}" vs body="${bodyRest}"`
+              );
+            }
+          }
+
+          instRows.push({
+            instrument: inst.name,
+            section: entry.section,
+            title: entry.title,
+            status: entry.status,
+            body_line: found.lineNum,
+            unit_id: ""
+          });
+        }
+      }
+    } else {
+      // Excise Regulations has only PARTs in Contents; parse body regulations directly
+      const bodyEntries = parseExciseRegulationsBody(lines, bodyStart, firstScheduleLine);
+      instRows = bodyEntries.map((e) => ({
+        instrument: inst.name,
+        section: e.section,
+        title: e.title,
+        status: e.status,
+        body_line: e.body_line,
+        unit_id: ""
+      }));
+    }
+
+    // Append schedules
+    for (const s of schedules) {
+      instRows.push({
+        instrument: inst.name,
+        section: s.section,
+        title: s.title,
+        status: s.status,
+        body_line: s.body_line,
+        unit_id: ""
+      });
+    }
+
+    allRows.push(...instRows);
+
+    const numbered = instRows.filter((r) => r.section.startsWith(inst.prefix));
+    const repealedCount = numbered.filter((r) => r.status === "repealed").length;
+    const inForceCount = numbered.filter((r) => r.status === "in force").length;
+    let highest = "None";
+    let maxVal = -1;
+    for (const r of numbered) {
+      const m = r.section.match(/(\d+)/);
+      const val = m ? parseInt(m[1], 10) : -1;
+      if (val >= maxVal) {
+        maxVal = val;
+        highest = r.section;
+      }
+    }
 
     console.log(
-      `${result.instrument}: ${result.sectionCount} sections/regulations found | Highest: ${result.highest} | Repealed: ${result.repealed.length}`
+      `${inst.name}: ${instRows.length} total rows (${numbered.length} numbered) | Highest: ${highest} | In force: ${inForceCount} | Repealed: ${repealedCount}`
     );
-    if (result.repealed.length > 0) {
-      console.log(`  Repealed: ${result.repealed.join("; ")}`);
-    }
   }
 
   // Write coverage-map.csv
-  const csvLines = ["instrument,section,title,unit_id"];
-  for (const row of allEntries) {
+  const csvLines = ["instrument,section,title,status,body_line,unit_id"];
+  for (const r of allRows) {
     csvLines.push(
-      [row.instrument, row.section, row.title, row.unit_id].map(csvEscape).join(",")
+      [r.instrument, r.section, r.title, r.status, r.body_line, r.unit_id].map(csvEscape).join(",")
     );
   }
   fs.writeFileSync(COVERAGE_CSV, csvLines.join("\n") + "\n", "utf8");
-  console.log(`Wrote ${allEntries.length} rows to content/coverage-map.csv`);
+  console.log(`Wrote ${allRows.length} rows to content/coverage-map.csv`);
 
-  // Write sources/needs-review.md
+  // Write needs-review.md (Part C items; Part D check-gaps.js will append gaps)
   const reviewLines = [
-    "# Headings Needing Manual Review",
+    "# Needs Review",
     "",
-    "Headings that `scripts/build-section-index.js` could not parse with certainty are listed below with their file, line number, and raw text.",
+    "## Master-list entries not found in body",
     ""
   ];
-  if (allNeedsReview.length === 0) {
-    reviewLines.push("No uncertain headings were found.");
+  if (notFoundInBody.length === 0) {
+    reviewLines.push("None.");
   } else {
-    for (const item of allNeedsReview) {
-      reviewLines.push(`- **${item.file}** (line ${item.lineNum}): \`${item.raw}\``);
-    }
+    reviewLines.push(...notFoundInBody);
   }
+
+  reviewLines.push("", "## Heading disagreements (contents list vs body)", "");
+  if (headingDisagreements.length === 0) {
+    reviewLines.push("None.");
+  } else {
+    reviewLines.push(...headingDisagreements);
+  }
+
   fs.writeFileSync(NEEDS_REVIEW_MD, reviewLines.join("\n") + "\n", "utf8");
-  console.log(`Wrote ${allNeedsReview.length} item(s) to sources/needs-review.md`);
+  console.log(
+    `Wrote needs-review.md (${notFoundInBody.length} not found in body, ${headingDisagreements.length} heading disagreements)`
+  );
 }
 
 main();

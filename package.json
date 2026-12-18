@@ -7,7 +7,7 @@
     "start": "npm run build:css && eleventy --serve",
     "build:css": "sass src/styles/main.scss dist/assets/main.css --load-path=node_modules --style=compressed --no-source-map --quiet-deps",
     "extract": "node scripts/extract-text.js",
-    "index": "node scripts/build-section-index.js",
+    "index": "node scripts/build-section-index.js && node scripts/check-gaps.js",
     "verify:quotes": "node scripts/verify-quotes.js",
     "verify:coverage": "node scripts/verify-coverage.js",
     "verify:sources": "node scripts/verify-sources.js",

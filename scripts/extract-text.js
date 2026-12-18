@@ -2,9 +2,10 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = process.cwd();
-const PDF_DIR = fs.existsSync(path.join(ROOT, "sources/pdf"))
-  ? path.join(ROOT, "sources/pdf")
-  : path.join(ROOT, "pdf");
+const PDF_DIRS = [
+  path.join(ROOT, "sources/pdf"),
+  path.join(ROOT, "sources/extra")
+];
 const TEXT_DIR = path.join(ROOT, "sources/text");
 
 function identifyInstrument(titlePageText) {
@@ -16,12 +17,14 @@ function identifyInstrument(titlePageText) {
   const isExciseReg = /\bEXCISE\b[^.\n]{0,40}\bREGULATIONS\b/.test(norm);
   const isCustomsAct = /\bCUSTOMS\s+ACT\b/.test(norm) && !isCustomsReg;
   const isExciseAct = /\bEXCISE\s+ACT\b/.test(norm) && !isExciseReg;
+  const isFreeportAct = /\bFREEPORT\s+ACT\b/.test(norm);
 
   const matches = [];
   if (isCustomsAct) matches.push("customs-act.txt");
   if (isCustomsReg) matches.push("customs-regulations.txt");
   if (isExciseAct) matches.push("excise-act.txt");
   if (isExciseReg) matches.push("excise-regulations.txt");
+  if (isFreeportAct) matches.push("freeport-act.txt");
 
   return matches.length === 1 ? matches[0] : null;
 }
@@ -127,18 +130,20 @@ async function extractPdf(pdfjsLib, filePath) {
 }
 
 async function main() {
-  if (!fs.existsSync(PDF_DIR)) {
-    console.log("No sources/pdf/ directory found. Nothing to extract.");
-    return;
+  const pdfEntries = [];
+  for (const dir of PDF_DIRS) {
+    if (!fs.existsSync(dir)) continue;
+    const files = fs
+      .readdirSync(dir)
+      .filter((f) => f.toLowerCase().endsWith(".pdf"))
+      .sort();
+    for (const file of files) {
+      pdfEntries.push({ file, fullPath: path.join(dir, file) });
+    }
   }
 
-  const pdfFiles = fs
-    .readdirSync(PDF_DIR)
-    .filter((f) => f.toLowerCase().endsWith(".pdf"))
-    .sort();
-
-  if (pdfFiles.length === 0) {
-    console.log("No PDF files found in sources/pdf/. Nothing to extract.");
+  if (pdfEntries.length === 0) {
+    console.log("No PDF files found in sources/pdf/ or sources/extra/. Nothing to extract.");
     return;
   }
 
@@ -150,8 +155,7 @@ async function main() {
   const assignments = new Map();
   const extracted = [];
 
-  for (const file of pdfFiles) {
-    const fullPath = path.join(PDF_DIR, file);
+  for (const { file, fullPath } of pdfEntries) {
     const result = await extractPdf(pdfjsLib, fullPath);
 
     if (!result.hasTextLayer) {
