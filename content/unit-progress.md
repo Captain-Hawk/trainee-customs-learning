@@ -140,15 +140,15 @@
 
 ## K. Offences, seizure and penalties
 
-- [todo] offences-seizure-and-penalties-01 (5 sections): Customs Act s.128, Customs Act s.129, Customs Act s.130, Customs Act s.131, Customs Act s.132
-- [todo] offences-seizure-and-penalties-02 (5 sections): Customs Act s.133, Customs Act s.134, Customs Act s.134A, Customs Act s.135, Customs Act s.136
-- [todo] offences-seizure-and-penalties-03 (5 sections): Customs Act s.137, Customs Act s.138, Customs Act s.139, Customs Act s.140, Customs Act s.141
-- [todo] offences-seizure-and-penalties-04 (5 sections): Customs Act s.141A, Customs Act s.142, Customs Act s.143, Customs Act s.144, Customs Act s.145
-- [todo] offences-seizure-and-penalties-05 (5 sections): Customs Act s.146, Customs Act s.147, Customs Act s.151, Customs Act s.152, Customs Act s.153
-- [todo] offences-seizure-and-penalties-06 (5 sections): Customs Act s.154, Customs Act s.155, Customs Act s.157, Customs Act s.158, Customs Act s.158A
-- [todo] offences-seizure-and-penalties-07 (5 sections): Customs Act s.158B, Customs Act s.159, Customs Act s.160, Customs Act s.161, Customs Act s.162
-- [todo] offences-seizure-and-penalties-08 (5 sections): Excise Act s.40, Excise Act s.41, Excise Act s.42, Excise Act s.43, Excise Act s.44
-- [todo] offences-seizure-and-penalties-09 (6 sections): Excise Act s.45, Excise Act s.46, Excise Act s.47, Excise Act s.48, Excise Act s.49, Excise Act s.50
+- [done] offences-seizure-and-penalties-01 (5 sections): Customs Act s.128, Customs Act s.129, Customs Act s.130, Customs Act s.131, Customs Act s.132
+- [done] offences-seizure-and-penalties-02 (5 sections): Customs Act s.133, Customs Act s.134, Customs Act s.134A, Customs Act s.135, Customs Act s.136
+- [done] offences-seizure-and-penalties-03 (5 sections): Customs Act s.137, Customs Act s.138, Customs Act s.139, Customs Act s.140, Customs Act s.141
+- [done] offences-seizure-and-penalties-04 (5 sections): Customs Act s.141A, Customs Act s.142, Customs Act s.143, Customs Act s.144, Customs Act s.145
+- [done] offences-seizure-and-penalties-05 (5 sections): Customs Act s.146, Customs Act s.147, Customs Act s.151, Customs Act s.152, Customs Act s.153
+- [done] offences-seizure-and-penalties-06 (5 sections): Customs Act s.154, Customs Act s.155, Customs Act s.157, Customs Act s.158, Customs Act s.158A
+- [done] offences-seizure-and-penalties-07 (5 sections): Customs Act s.158B, Customs Act s.159, Customs Act s.160, Customs Act s.161, Customs Act s.162
+- [done] offences-seizure-and-penalties-08 (5 sections): Excise Act s.40, Excise Act s.41, Excise Act s.42, Excise Act s.43, Excise Act s.44
+- [done] offences-seizure-and-penalties-09 (6 sections): Excise Act s.45, Excise Act s.46, Excise Act s.47, Excise Act s.48, Excise Act s.49, Excise Act s.50
 
 ## L. Drugs and smuggling
 
