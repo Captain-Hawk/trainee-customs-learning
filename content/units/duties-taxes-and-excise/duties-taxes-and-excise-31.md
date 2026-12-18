@@ -52,7 +52,7 @@ Officer can:
 - Require legible markings at both ends of denaturing casks before and immediately after denaturing (reg.83(2)–(3)).
 
 Officer cannot:
-- This section gives no power to allow denatured alcohol casks to remain marked as "alcohol" without "Denatured" after denaturing is completed (reg.83(3)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.84", "excise-regulations.txt" %}
 84. Every distiller-bottler shall keep at his distillery a register in which he shall record particulars
@@ -67,7 +67,7 @@ Officer can:
 - Inspect the distiller-bottler's distillery register of all denatured alcohol manufactured and delivered (reg.84).
 
 Officer cannot:
-- This section gives no power to exempt a distiller-bottler from keeping the denatured alcohol register at the distillery (reg.84). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.85", "excise-regulations.txt" %}
 85. (1) Every distiller-bottler shall record in separate registers —

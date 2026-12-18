@@ -69,7 +69,7 @@ Officer can:
 - Treat excise duty on beer as due at conditioning for bulk imported flat beer, or at wort collection in fermenting vessels in every other case (reg.60(a)–(b)).
 
 Officer cannot:
-- This section gives no power to defer the beer excise duty due point past conditioning or wort collection (reg.60). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.61", "excise-regulations.txt" %}
 61. The excise duty on shandy shall be due at the time the mixture of beer and soft drink is made.
@@ -83,7 +83,7 @@ Officer can:
 - Treat excise duty on shandy as due at the moment the beer and soft drink mixture is made (reg.61).
 
 Officer cannot:
-- This section gives no power to treat shandy duty as due upon bottling or sale instead of when the mixture is made (reg.61). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.62", "excise-regulations.txt" %}
 62. Any residue remaining after the manufacture of beer may, with the approval of the Director-
@@ -99,7 +99,7 @@ Officer can:
 - Require Director-General approval and compliance with any determined conditions before beer residue is disposed of (reg.62).
 
 Officer cannot:
-- This section gives no power to permit unapproved disposal of beer manufacturing residue (reg.62). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.63", "excise-regulations.txt" %}
 63. (1) Every person who intends to construct or import a still or to cause a still to be

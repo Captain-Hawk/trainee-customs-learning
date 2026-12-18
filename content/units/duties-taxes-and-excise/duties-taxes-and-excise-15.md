@@ -87,7 +87,7 @@ Officer can:
 - Reject any fresh Part I or Part II application submitted within 6 months of a refusal or licence cancellation, and halt any transfer application while offence proceedings against the licensee remain pending (reg.7(1)–(2)).
 
 Officer cannot:
-- This section gives no power to entertain a fresh Part I or Part II application during the 6-month period after refusal or cancellation, or entertain or continue a licence transfer while offence proceedings against the licensee are pending (reg.7(1)–(2)). The law is silent on whether another provision does.
+- Cannot entertain a fresh Part I or Part II application during the 6-month period after refusal or cancellation, or entertain or continue a licence transfer while offence proceedings against the licensee are pending (reg.7(1)–(2)).
 
 {% law "Excise Regulations", "reg.8", "excise-regulations.txt" %}
 8. The licensing authority may, where it is satisfied that a licence has been destroyed, lost or
@@ -103,7 +103,7 @@ Officer can:
 - Issue a duplicate licence upon satisfaction that the original was destroyed, lost, or defaced and upon payment of the 200-rupee fee (reg.8).
 
 Officer cannot:
-- This section gives no power to issue a duplicate licence without being satisfied of destruction, loss, or defacement and without payment of the 200-rupee fee (reg.8). The law is silent on whether another provision does.
+- Cannot issue a duplicate licence without being satisfied of destruction, loss, or defacement and without payment of the 200-rupee fee (reg.8).
 
 {% law "Excise Regulations", "reg.9", "excise-regulations.txt" %}
 9. (1)
@@ -124,7 +124,7 @@ Officer can:
 - Maintain the register of all Part I and Part II licences and prepare the annual year-end public notice listing all licences issued, renewed, transferred, cancelled, or surrendered (reg.9(2)).
 
 Officer cannot:
-- This section gives no power to omit the annual year-end public notice of Part I and Part II licence actions required by reg.9(2)(b) (reg.9(2)(b)). The law is silent on whether another provision does.
+- Cannot omit the annual year-end public notice of Part I and Part II licence actions required by reg.9(2)(b) (reg.9(2)(b)).
 
 {% limits %}
 - Under reg.5(2), Occasional liquor licences cannot exceed 12 hours and Restaurant (Extension) licences cannot exceed 3 hours.

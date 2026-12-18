@@ -89,7 +89,7 @@ Officer can:
 - Prevent any importer, manufacturer, or new entrant from entering quantities exceeding their allocated allowable quantity during the controlled period (s.3F(5)).
 
 Officer cannot:
-- This section gives no power to apply anti-forestalling caps to goods outside Part I of the Eighth Schedule or outside a controlled period (s.3F(1), (6)). The law is silent on whether another provision does.
+- Cannot apply anti-forestalling caps to goods outside Part I of the Eighth Schedule or outside a controlled period (s.3F(1), (6)).
 
 {% law "Excise Act", "s.4", "excise-act.txt" %}
 4 Entries for excisable goods
@@ -158,7 +158,7 @@ Officer can:
 - Apply sections 71 and 71A of the Customs Act (with necessary modifications, adaptations, and exceptions) to account for goods warehoused in an excise warehouse (s.4A).
 
 Officer cannot:
-- This section gives no power to exempt goods in an excise warehouse from the adapted s.71 and s.71A Customs Act accounting requirements (s.4A). The law is silent on whether another provision does.
+- Cannot exempt goods in an excise warehouse from the adapted s.71 and s.71A Customs Act accounting requirements (s.4A).
 
 {% law "Excise Act", "s.5", "excise-act.txt" %}
 5 Payment under protest

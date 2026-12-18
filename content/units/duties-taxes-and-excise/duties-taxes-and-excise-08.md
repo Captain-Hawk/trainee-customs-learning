@@ -47,7 +47,7 @@ Officer can:
 - Prohibit manufacture of excisable goods (other than leaf tobacco) outside a factory or outside a prescribed or Director-General-approved process (s.16).
 
 Officer cannot:
-- This section gives no power to apply the factory and process restriction to leaf tobacco (s.16). The law is silent on whether another provision does.
+- Cannot apply the factory and process restriction to leaf tobacco (s.16).
 
 {% law "Excise Act", "s.17", "excise-act.txt" %}
 17 Interference with factory, apparatus and excisable goods
@@ -66,7 +66,7 @@ Officer can:
 - Require the Director-General's written authorisation before any alteration to a factory or any movement or interference with factory apparatus other than a cask (s.17).
 
 Officer cannot:
-- This section gives no power to treat moving a cask in a factory as a breach of s.17(b) (s.17(b)). The law is silent on whether another provision does.
+- Cannot treat moving a cask in a factory as a breach of s.17(b) (s.17(b)).
 
 {% law "Excise Act", "s.18", "excise-act.txt" %}
 18 Possession of molasses, sugar cane juice and wash
@@ -88,7 +88,7 @@ Officer can:
 - Enforce that molasses and sugar cane juice are kept only at a distillery, sugar factory premises, or a Director-General-approved storage place, and wash only at an authorised manufacturing factory (s.18).
 
 Officer cannot:
-- This section gives no power to restrict possession of molasses or sugar cane juice at a distillery, sugar factory premises, or Director-General-approved storage place (s.18(a)). The law is silent on whether another provision does.
+- Cannot restrict possession of molasses or sugar cane juice at a distillery, sugar factory premises, or Director-General-approved storage place (s.18(a)).
 
 {% law "Excise Act", "s.19", "excise-act.txt" %}
 19 Use of Still and transfer of excisable goods and still

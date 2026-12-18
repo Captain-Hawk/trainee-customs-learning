@@ -46,7 +46,7 @@ Officer can:
 - Require manufacturers to keep records in the Director-General's approved form covering raw materials received, excisable goods manufactured, and excise warehouse deposits and removals (reg.30).
 
 Officer cannot:
-- This section gives no power to accept unapproved record formats where the Director-General has specified an approved manner and form (reg.30). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.30A", "excise-regulations.txt" %}
 30A. Every manufacturer shall –
@@ -65,7 +65,7 @@ Officer can:
 - Require a manufacturer to conduct an annual physical stocktaking within one month after each 12-month period and submit a qualified auditor's certified statement within one month after the stocktaking month (reg.30A(a)–(b)).
 
 Officer cannot:
-- This section gives no power to accept an uncertified stock statement in place of one duly certified by a qualified auditor (reg.30A(b)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.31", "excise-regulations.txt" %}
 31. No person shall remove alcohol deposited in the store room of a factory except for the

@@ -77,7 +77,7 @@ Officer can:
 - Require every packet and package of tobacco products to bear an indication that the tobacco was manufactured in Mauritius (reg.56).
 
 Officer cannot:
-- This section gives no power to waive the Mauritius manufacture indication on packets or packages (reg.56). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.57", "excise-regulations.txt" %}
 57. Any person who —
@@ -103,7 +103,7 @@ Officer can:
 - Treat any person carrying out any of the activities in reg.57(a)–(e) as manufacturing beer (reg.57).
 
 Officer cannot:
-- This section gives no power to exclude carbonation of imported bulk flat beer or fermentation of non-malt agricultural products from beer manufacture (reg.57(ca), reg.57(e)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.58", "excise-regulations.txt" %}
 58. No person shall remove beer or shandy from a factory in any quantity less than 45 litres.
@@ -117,7 +117,7 @@ Officer can:
 - Prevent the removal of beer or shandy from a factory in any quantity under 45 litres (reg.58).
 
 Officer cannot:
-- This section gives no power to allow removal of beer or shandy from a factory in any quantity less than 45 litres (reg.58). The law is silent on whether another provision does.
+- Cannot allow removal of beer or shandy from a factory in any quantity less than 45 litres (reg.58).
 
 {% limits %}
 - Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco without Director-General authorisation, and a copy of the removal application must accompany the tobacco.

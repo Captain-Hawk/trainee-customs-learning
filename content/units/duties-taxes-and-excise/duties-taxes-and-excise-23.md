@@ -73,7 +73,7 @@ Officer can:
 - Inspect records and blending reports of alcohol purchased, used, and quantity obtained kept by licensed manufacturers of perfumed spirits or cosmetics (reg.46).
 
 Officer cannot:
-- This section gives no power to reject computer-kept records and blending reports solely because they are electronic (reg.46). The law is silent on whether another provision does.
+- This section states no express limit.
 
 **Excise Regulations reg.47**: Repealed (revoked by GN 152 of 2016).
 

@@ -48,7 +48,7 @@ Officer can:
 - Offer to buy tobacco products, spirits, alcoholic products, wine, ale, or beer in the discharge of functions to detect an Excise Act offence without that act being rendered unlawful by the Act (s.38A).
 
 Officer cannot:
-- This section gives no power to make test purchases outside the discharge of functions for detecting an offence under the Excise Act (s.38A). The law is silent on whether another provision does.
+- Cannot make test purchases outside the discharge of functions for detecting an offence under the Excise Act (s.38A).
 
 {% law "Excise Act", "s.38B", "excise-act.txt" %}
 38B. Photograph, video or other image of goods as evidence
@@ -64,7 +64,7 @@ Officer can:
 - Use photographs, videos, or other images of excisable goods as evidence in accordance with Customs Act s.158B as adapted (s.38B).
 
 Officer cannot:
-- This section gives no power to bypass the evidentiary conditions of Customs Act s.158B when using photographs, videos, or images of excisable goods (s.38B). The law is silent on whether another provision does.
+- Cannot bypass the evidentiary conditions of Customs Act s.158B when using photographs, videos, or images of excisable goods (s.38B).
 
 ### s.39
 
@@ -150,7 +150,7 @@ Officer can:
 
 Officer cannot:
 - Cannot make an excise duty refund below the Fifth Schedule minimum or on an application made more than 3 years after payment (s.52(1), (3)).
-- This section gives no power to withhold tax-free Bank of Mauritius Key Rate interest on a refund granted under s.52 (s.52(9)). The law is silent on whether another provision does.
+- Cannot withhold tax-free Bank of Mauritius Key Rate interest on a refund granted under s.52 (s.52(9)).
 
 {% limits %}
 - Under s.38A, protection for test purchases applies only to an officer acting in the discharge of functions to detect an Excise Act offence, for tobacco products, spirits, alcoholic products, wine, ale, or beer.

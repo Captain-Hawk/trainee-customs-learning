@@ -49,7 +49,7 @@ Officer can:
 - Inspect daily excise stamp records and monthly summaries (including serial numbers by type and colour) as part of section 24 statutory records (reg.99D(1)–(2)).
 
 Officer cannot:
-- This section gives no power to reject computer-kept excise stamp records solely because they are electronic (reg.99D(1)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.99E", "excise-regulations.txt" %}
 99E. (1) For the purposes of section 3E of, and Part IV of the First Schedule to, the Act,
@@ -112,7 +112,7 @@ Officer can:
 - Seek Mauritius Standards Bureau testing where an appliance appears not to match its certificate (reg.99E(3)), and clear untestable personal-use appliances under the subheading attracting the highest excise duty rate (reg.99E(3A)(b)(ii)).
 
 Officer cannot:
-- This section gives no power to apply reg.99E to electrical appliances shipped on or before 31 August 2013 or imported under the listed Customs Tariff Act or Mauritian Diaspora Scheme exemptions (reg.99E(4)(a)–(c)). The law is silent on whether another provision does.
+- Cannot apply reg.99E to electrical appliances shipped on or before 31 August 2013 or imported under the listed Customs Tariff Act or Mauritian Diaspora Scheme exemptions (reg.99E(4)(a)–(c)).
 
 {% law "Excise Regulations", "reg.99F", "excise-regulations.txt" %}
 99F. (1) Where excisable goods contained in plant-based bottles are put for home consumption

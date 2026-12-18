@@ -42,7 +42,7 @@ Officer can:
 - Inspect the manufacturer's register to verify daily signed entries of quantities and strength of alcohol and feints or low wines deposited in or removed from the storeroom (reg.69).
 
 Officer cannot:
-- This section gives no power to accept unsigned or non-daily entries in the storeroom register (reg.69). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.70", "excise-regulations.txt" %}
 70. (1) Subject to paragraph (2), all alcohol distilled in a distillery shall directly and
@@ -62,7 +62,7 @@ Officer can:
 - Require distilled alcohol to pass directly through a gauged and marked flowmeter into storeroom butts unless the Director-General has granted a dispensation (reg.70(1)–(2)).
 
 Officer cannot:
-- This section gives no power to allow distillation in a distillery when no gauged and marked flowmeter is used and no dispensation has been granted by the Director-General (reg.70(1)–(2)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.71", "excise-regulations.txt" %}
 71. Except with the Director- General’s written authorisation no person shall remove alcohol from a

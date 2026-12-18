@@ -88,7 +88,7 @@ Officer can:
 - Station officers at a factory, supervise alcohol mixing, or escort alcohol removed from a distillery, and charge the licensee the Eighth Schedule fee per officer where reg.18(2) applies (reg.18(1)–(2)).
 
 Officer cannot:
-- This section gives no power to charge the reg.18(2) fee for officers stationed during standard reg.17(1) weekday or Saturday hours outside meal breaks when not performing reg.18(1)(b) or (c) duties (reg.18(2)). The law is silent on whether another provision does.
+- Cannot charge the reg.18(2) fee for officers stationed during standard reg.17(1) weekday or Saturday hours outside meal breaks when not performing reg.18(1)(b) or (c) duties (reg.18(2)).
 
 {% law "Excise Regulations", "reg.19", "excise-regulations.txt" %}
 19. (1) Subject to paragraph (2), every manufacturer shall, in respect of the travelling expenses
@@ -106,7 +106,7 @@ Officer can:
 - Collect the Eighth Schedule travelling-expense fee for every officer stationed or required at a factory, unless the Director-General has authorised manufacturer-provided transport and granted an exemption (reg.19(1)–(2)).
 
 Officer cannot:
-- This section gives no power to exempt a manufacturer from the reg.19(1) travelling fee without the Director-General's authorisation for the manufacturer to provide transport at its own expense (reg.19(2)). The law is silent on whether another provision does.
+- Cannot exempt a manufacturer from the reg.19(1) travelling fee without the Director-General's authorisation for the manufacturer to provide transport at its own expense (reg.19(2)).
 
 {% limits %}
 - Under reg.17(1)–(2), standard hours are 8 a.m.–4 p.m. (weekdays) and 8 a.m.–1 p.m. (Saturdays), and out-of-hours operation requires written notification not less than 2 days in advance.

@@ -62,7 +62,7 @@ Officer can:
 - Issue a written notice requiring a manufacturer to close the factory and suspending the licence where a s.25(1) or (2) direction or requirement has not been complied with, without refunding any licence fee (s.11(4)).
 
 Officer cannot:
-- This section gives no power to refund any portion of the licence fee for the period a factory remained closed under a s.11(4)(a) suspension (s.11(4)(b)). The law is silent on whether another provision does.
+- Cannot refund any portion of the licence fee for the period a factory remained closed under a s.11(4)(a) suspension (s.11(4)(b)).
 
 {% law "Excise Act", "s.12", "excise-act.txt" %}
 12 Renewal of licence
@@ -117,7 +117,7 @@ Officer can:
 - Endorse the name of a surviving spouse, heir, or representative on written application after a Part I or Part II licensee's death, bankruptcy, or insanity to operate for the unexpired portion (s.13(4)).
 
 Officer cannot:
-- This section gives no power to transfer a Part III licence, or transfer a Part I or Part II licence without prescribed conditions being fulfilled and a s.10(1)(c) certificate of character (s.13(1)–(2)). The law is silent on whether another provision does.
+- Cannot transfer a Part III licence, or transfer a Part I or Part II licence without prescribed conditions being fulfilled and a s.10(1)(c) certificate of character (s.13(1)–(2)).
 
 ### s.14
 
@@ -157,7 +157,7 @@ Officer can:
 - Initiate enforcement for an offence under s.15(4) where a licensee fails to comply with s.15 (s.15(4)).
 
 Officer cannot:
-- This section gives no power to waive the under-18 prohibition or mandatory signage requirements for a licensee covered by s.15 (s.15(1)–(2)). The law is silent on whether another provision does.
+- Cannot waive the under-18 prohibition or mandatory signage requirements for a licensee covered by s.15 (s.15(1)–(2)).
 
 {% limits %}
 - Under s.11(1), licences are valid only for the specified factory or premises and expire on 31 December (or the stated date and time for Part III).

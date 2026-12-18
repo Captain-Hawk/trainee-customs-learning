@@ -42,7 +42,7 @@ Officer can:
 - Require excisable goods intended for export or delivery free of excise duty to bear a distinctive mark approved by the Director-General (reg.25).
 
 Officer cannot:
-- This section gives no power to require a distinctive mark on goods that are neither intended for export nor for delivery free of excise duty (reg.25). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.26", "excise-regulations.txt" %}
 26. (1) Where excisable goods are authorised to be removed from a factory free of excise duty
@@ -94,8 +94,8 @@ Officer can:
 - Enforce opening-time restrictions on premises licensed under column 1 of the Second Schedule (reg.27(1)).
 
 Officer cannot:
-- This section gives no power to affect a licensee's right to keep licensed premises open for another lawful trade or business carried on there under another enactment (reg.27(2)). The law is silent on whether another provision does.
-- This section gives no power to prevent holders of licences under items 1, 2, 3, 4, and 7 of the Second Schedule from keeping their licensed premises open until 9 p.m. daily from 23 December to 4 January (reg.27(3)). The law is silent on whether another provision does.
+- Cannot affect a licensee's right to keep licensed premises open for another lawful trade or business carried on there under another enactment (reg.27(2)).
+- Cannot prevent holders of licences under items 1, 2, 3, 4, and 7 of the Second Schedule from keeping their licensed premises open until 9 p.m. daily from 23 December to 4 January (reg.27(3)).
 
 {% law "Excise Regulations", "reg.28", "excise-regulations.txt" %}
 28. (1) No person shall, on any premises to which a licence specified in column 1 of the
@@ -117,7 +117,7 @@ Officer can:
 - Enforce the prohibition against persons other than the licensee, agent, or servant being or remaining on licensed premises outside opening time (reg.28(2)).
 
 Officer cannot:
-- This section gives no power to bar the licensee, or the licensee's agent or servant, from being or remaining in licensed premises outside opening time (reg.28(2)). The law is silent on whether another provision does.
+- Cannot bar the licensee, or the licensee's agent or servant, from being or remaining in licensed premises outside opening time (reg.28(2)).
 
 {% law "Excise Regulations", "reg.29", "excise-regulations.txt" %}
 29. (1) The Director-General shall cause a stocktaking of the excisable goods in a factory to

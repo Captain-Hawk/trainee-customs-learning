@@ -43,7 +43,7 @@ Officer can:
 - Require advance payment of payable fees, or accept a deposit, bank guarantee, or other guarantee that the Director-General considers adequate in lieu of advance payment (reg.20(1)–(2)).
 
 Officer cannot:
-- This section gives no power to accept a guarantee in lieu of advance payment if the Director-General does not consider it adequate (reg.20(2)). The law is silent on whether another provision does.
+- Cannot accept a guarantee in lieu of advance payment if the Director-General does not consider it adequate (reg.20(2)).
 
 {% law "Excise Regulations", "reg.21", "excise-regulations.txt" %}
 21. (1) No person shall —

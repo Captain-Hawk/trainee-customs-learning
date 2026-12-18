@@ -46,7 +46,7 @@ Officer can:
 - Register a transferee who has made a declaration under reg.63(3)(b) to authorise possession of the still once reg.65 is satisfied (reg.64(1)).
 
 Officer cannot:
-- This section gives no power to register a person in possession of a still in breach of reg.65 (reg.64(1)). The law is silent on whether another provision does.
+- Cannot register a person in possession of a still in breach of reg.65 (reg.64(1)).
 
 {% law "Excise Regulations", "reg.65", "excise-regulations.txt" %}
 65. (1) No person in possession of a still shall be registered unless seals have been affixed to
@@ -84,7 +84,7 @@ Officer can:
 - Require a still holder to mark, stamp, or affix the Director-General's directed stamp or impression within 7 days of licence or authorisation issue (reg.66).
 
 Officer cannot:
-- This section gives no power to waive the statutory deadline for marking, stamping, or affixing the directed stamp or impression on a still (reg.66). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.67", "excise-regulations.txt" %}
 67. Any person who wishes to remove molasses from a sugar factory or residue of wash from the
@@ -101,7 +101,7 @@ Officer can:
 - Require prior written notice stating the quantity required before molasses or wash residue is removed from a sugar factory or distillery wash vats (reg.67).
 
 Officer cannot:
-- This section gives no power to accept oral notice in place of prior written notice (reg.67). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.68", "excise-regulations.txt" %}
 68. (1) Except with the Director-General's written authorisation the distillery and its storeroom

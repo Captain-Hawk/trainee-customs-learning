@@ -66,7 +66,7 @@ Officer can:
 - Treat excise duty as due upon completion of fermentation for unfortified wines and upon mixing with alcohol for fortified wines (reg.35(a)–(b)).
 
 Officer cannot:
-- This section gives no power to defer the excise duty due point beyond completion of fermentation for unfortified wines or beyond mixing with alcohol for fortified wines (reg.35). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.36", "excise-regulations.txt" %}
 36. Except with the Director-General's written authorisation, no person shall use alcohol or liquor
@@ -100,7 +100,7 @@ Officer can:
 - Enforce the prohibition against any preservative other than sulphur dioxide up to 450 parts per million in wine and fortified wine manufacture (reg.37).
 
 Officer cannot:
-- This section gives no power to permit any preservative other than sulphur dioxide, or sulphur dioxide above 450 parts per million, in listed wine or fortified wine manufacture (reg.37). The law is silent on whether another provision does.
+- Cannot permit any preservative other than sulphur dioxide, or sulphur dioxide above 450 parts per million, in listed wine or fortified wine manufacture (reg.37).
 
 {% law "Excise Regulations", "reg.38", "excise-regulations.txt" %}
 38. No fortified wine, fortified island wine, fortified admixed wine, fortified made wine or fortified
@@ -116,7 +116,7 @@ Officer can:
 - Enforce the ban on unapproved colouring matter in fortified wines (reg.38).
 
 Officer cannot:
-- This section gives no power to approve colouring matter on behalf of the Permanent Secretary (reg.38). The law is silent on whether another provision does.
+- Cannot permit listed fortified wines to contain colouring matter unless approved by the Permanent Secretary (reg.38).
 
 {% limits %}
 - Under reg.34, upper limits in wines and fortified wines are 1 ppm lead, 7 ppm copper, 0.2 ppm arsenic, and 450 mg/L sulphur dioxide at 20 degrees.

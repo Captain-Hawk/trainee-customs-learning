@@ -43,7 +43,7 @@ Officer can:
 - Apply the same control measures to excisable goods manufactured by a distiller-bottler as apply to imported goods of the like nature (s.21).
 
 Officer cannot:
-- This section gives no power to treat distiller-bottler manufactured excisable goods under a looser control standard than imported goods of the like nature (s.21). The law is silent on whether another provision does.
+- Cannot treat distiller-bottler manufactured excisable goods under a looser control standard than imported goods of the like nature (s.21).
 
 {% law "Excise Act", "s.21A", "excise-act.txt" %}
 21A. Risk management
@@ -62,7 +62,7 @@ Officer can:
 - Use risk management to systematically identify risk and implement control measures on imported and locally manufactured excisable goods at the border and in Mauritius (s.21A(1)–(2)).
 
 Officer cannot:
-- This section gives no power to restrict excise risk management to the border alone, as s.21A(2) requires its use both at the border and in Mauritius (s.21A(2)). The law is silent on whether another provision does.
+- Cannot restrict excise risk management to the border alone, as s.21A(2) requires its use both at the border and in Mauritius (s.21A(2)).
 
 {% law "Excise Act", "s.22", "excise-act.txt" %}
 22 Stocktaking and excise duty unpaid
@@ -170,7 +170,7 @@ Officer can:
 - Direct the manner of export for excisable goods meant for export on which excise duty has not been paid (s.23(3)).
 
 Officer cannot:
-- This section gives no power to accept a security bond without one sufficient surety (s.23(1)–(2)). The law is silent on whether another provision does.
+- Cannot accept a security bond without one sufficient surety (s.23(1)–(2)).
 
 {% law "Excise Act", "s.24", "excise-act.txt" %}
 24 Record
@@ -193,7 +193,7 @@ Officer can:
 - Require a business to keep full and true written records in English or French of every transaction and any additional records required by the Director-General, retained for 5 years after transaction completion (s.24(1)–(2)).
 
 Officer cannot:
-- This section gives no power to require transaction records under s.24(1)(a) to be kept in a language other than English or French (s.24(1)(a)). The law is silent on whether another provision does.
+- Cannot require transaction records under s.24(1)(a) to be kept in a language other than English or French (s.24(1)(a)).
 
 {% limits %}
 - Under s.22(3), penalty on unpaid excise duty cannot exceed 50% and interest is 0.5% per month or part of a month; payment is due within 28 days of the written notice.

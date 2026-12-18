@@ -68,7 +68,7 @@ Officer can:
 - Enforce the minimum 7 degrees of acetic acid (measured by Salleron's acidimeter) for acetous liquid used in vinegar or spirit vinegar manufacture (reg.50(4)).
 
 Officer cannot:
-- This section gives no power to enforce revoked paragraphs (1) and (2) of reg.50 (reg.50(1)–(2)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Regulations", "reg.51", "excise-regulations.txt" %}
 51. No alcohol used in the manufacture of spirit vinegar shall be of an alcoholic strength of less

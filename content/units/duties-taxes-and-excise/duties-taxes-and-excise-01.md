@@ -91,7 +91,7 @@ Officer can:
 
 Officer cannot:
 - Cannot grant VAT deferral where the duty-paid value of the capital goods is less than 500,000 rupees or any other condition in s.9B(2) is not met (s.9B(1)–(2)).
-- This section gives no power to block a VAT-registered person from objecting to a s.9B(2A)(b) penalty notice under s.24A(3)–(4) or appealing to the Tribunal under s.6 of the Revenue Tribunal Act 2025 (s.9B(2A)(c)). The law is silent on whether another provision does.
+- Cannot block a VAT-registered person from objecting to a s.9B(2A)(b) penalty notice under s.24A(3)–(4) or appealing to the Tribunal under s.6 of the Revenue Tribunal Act 2025 (s.9B(2A)(c)).
 
 {% law "Customs Act", "s.14", "customs-act.txt" %}
 14. Recovery of duty, excise duty and taxes
@@ -144,7 +144,7 @@ Officer can:
 
 Officer cannot:
 - Cannot charge a penalty exceeding 50% of the underpaid amount (s.14(1A)).
-- This section gives no power to apply Part IVC of the Mauritius Revenue Authority Act to unpaid amounts before determination of any objection appeal before the Tribunal under the Revenue Tribunal Act 2025 (s.14(2A)). The law is silent on whether another provision does.
+- Cannot apply Part IVC of the Mauritius Revenue Authority Act to unpaid amounts before determination of any objection appeal before the Tribunal under the Revenue Tribunal Act 2025 (s.14(2A)).
 
 {% law "Customs Act", "s.14A", "customs-act.txt" %}
 14A. Penalty for late payment of unpaid duty, excise duty and taxes
@@ -163,7 +163,7 @@ Officer can:
 - Require payment of a 5% late payment penalty in addition to unpaid duty, excise duty, and taxes when a person fails to pay (s.14A(1)–(2)).
 
 Officer cannot:
-- This section gives no power to impose a late payment penalty at a rate other than 5% of the unpaid duty, excise duty, and taxes (s.14A(2)). The law is silent on whether another provision does.
+- Cannot impose a late payment penalty at a rate other than 5% of the unpaid duty, excise duty, and taxes (s.14A(2)).
 
 {% law "Customs Act", "s.14B", "customs-act.txt" %}
 14B . Interest on late payment of unpaid duty, excise duty and taxes
@@ -184,7 +184,7 @@ Officer can:
 - Charge interest at 0.5% of unpaid duty, excise duty, and taxes for each month or part of a month during which the amount remains unpaid (s.14B(1)–(2)).
 
 Officer cannot:
-- This section gives no power to charge interest at a rate other than 0.5% per month or part of a month (s.14B(2)). The law is silent on whether another provision does.
+- Cannot charge interest at a rate other than 0.5% per month or part of a month (s.14B(2)).
 
 {% law "Customs Act", "s.14C", "customs-act.txt" %}
 14C. Duty, excise duty and tax liability of principal officer of private company
@@ -214,7 +214,7 @@ Officer can:
 - Enforce personal liability against the principal officer for the company's payable duty, excise duty, and taxes to the extent of any amount the officer retained or should have retained under s.14C(1)(b) (s.14C(1)(c)).
 
 Officer cannot:
-- This section gives no power to hold a person personally liable if they are not the principal officer of a private company as defined in s.14C(2), or for more than what they retained or should have retained (s.14C(1)(c), (2)). The law is silent on whether another provision does.
+- Cannot hold a person personally liable if they are not the principal officer of a private company as defined in s.14C(2), or for more than what they retained or should have retained (s.14C(1)(c), (2)).
 
 {% limits %}
 - Under s.9B(2), VAT deferral applies only to plant and machinery cleared by a VAT-registered person where the duty-paid value is at least 500,000 rupees and all six listed conditions are met.

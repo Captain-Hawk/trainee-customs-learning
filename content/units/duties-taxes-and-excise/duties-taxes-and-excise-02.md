@@ -46,7 +46,7 @@ Officer can:
 - Require an appointed administrator, executor, receiver, or liquidator of a Customs trader to submit notice of appointment within 15 days in the Director-General's approved form and manner (s.14D).
 
 Officer cannot:
-- This section gives no power to shorten the statutory notice period for an appointee to notify the Director-General (s.14D). The law is silent on whether another provision does.
+- Cannot shorten the 15-day statutory notice period for an appointee to notify the Director-General (s.14D).
 
 {% law "Customs Act", "s.15", "customs-act.txt" %}
 15. Payment under protest
@@ -496,7 +496,7 @@ Officer can:
 
 Officer cannot:
 - Cannot issue a s.24A(1) notice for a validated bill of entry passed more than 2 years earlier, except under s.7A or the 3-year undisclosed-valuation exception (s.24A(2), (2A)).
-- This section gives no power to delay issuing a post-agreement or post-decision payment notice beyond the 5-working-day statutory period after notification from the Committee or Tribunal (s.24A(6)(a)). The law is silent on whether another provision does.
+- Cannot delay issuing a post-agreement or post-decision payment notice beyond the 5-working-day statutory period after notification from the Committee or Tribunal (s.24A(6)(a)).
 
 {% limits %}
 - Under s.14D, an administrator, executor, receiver, or liquidator has 15 days from appointment to notify the Director-General.
