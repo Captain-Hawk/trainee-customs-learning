@@ -89,7 +89,7 @@ Officer can:
 - Investigate and refer for prosecution any person committing an unlawful dealing listed in s.40(1)(a)–(n) (s.40(1)).
 
 Officer cannot:
-- This section gives no power to treat possession of spirits over 50% alcohol by volume as an offence where the person holds the Director-General's written authorisation (s.40(1)(k)). The law is silent on whether another provision does.
+- Cannot treat possession of spirits over 50% alcohol by volume as an offence where the person holds the Director-General's written authorisation (s.40(1)(k)).
 
 {% law "Excise Act", "s.41", "excise-act.txt" %}
 41 Unlawful possession of excisable goods and apparatus
@@ -119,7 +119,7 @@ Officer can:
 - Refer for prosecution any unauthorised custody, keeping, or dealing in illicit molasses, sugar cane juice, wash, apparatus, or excisable goods under s.41(1) (s.41(1)).
 
 Officer cannot:
-- This section gives no power to shift the burden of proof onto the person charged where the relevant circumstances do not raise a presumption requiring some explanation (s.41(2)). The law is silent on whether another provision does.
+- Cannot shift the burden of proof onto the person charged where the relevant circumstances do not raise a presumption requiring some explanation (s.41(2)).
 
 {% law "Excise Act", "s.42", "excise-act.txt" %}
 42. Misuse of excisable goods
@@ -137,7 +137,7 @@ Officer can:
 - Refer for prosecution any breach of condition, diversion of purpose, or unauthorised sale of conditional excisable goods (s.42).
 
 Officer cannot:
-- This section gives no power to treat dealings with excisable goods as misuse where the goods were not delivered or received under a condition, for a specific purpose, or for use by a particular person (s.42). The law is silent on whether another provision does.
+- Cannot treat dealings with excisable goods as misuse where the goods were not delivered or received under a condition, for a specific purpose, or for use by a particular person (s.42).
 
 {% law "Excise Act", "s.43", "excise-act.txt" %}
 43. Collusion
@@ -161,7 +161,7 @@ Officer can:
 - Report and refer for prosecution any officer, police officer, or third party involved in collusive seizure, bribery, or inducement under s.43(1)–(2) (s.43(1)–(2)).
 
 Officer cannot:
-- This section gives no power to make a collusive seizure, agree not to seize seizable items, or directly or indirectly accept any payment or reward relating to duties under the Excise Act (s.43(1)). The law is silent on whether another provision does.
+- Cannot make a collusive seizure, agree not to seize seizable items, or directly or indirectly accept any payment or reward relating to duties under the Excise Act (s.43(1)).
 
 {% law "Excise Act", "s.44", "excise-act.txt" %}
 44. Obstruction of officers
@@ -181,7 +181,7 @@ Officer can:
 - Refer for prosecution anyone who interferes with an arrest, search, or seizure, or anyone found on s.29 premises where access was not granted within a reasonable time of request (s.44(1)–(2)).
 
 Officer cannot:
-- This section gives no power to treat persons on s.29 premises as deemed to have obstructed an officer where access was not requested or was granted within a reasonable time (s.44(2)). The law is silent on whether another provision does.
+- Cannot treat persons on s.29 premises as deemed to have obstructed an officer where access was not requested or was granted within a reasonable time (s.44(2)).
 
 {% limits %}
 - Under s.40(1)(k), possession of spirits above 50% ABV is permitted if the person has the Director-General's written authorisation.

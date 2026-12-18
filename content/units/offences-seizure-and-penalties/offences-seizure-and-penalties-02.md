@@ -48,7 +48,7 @@ Officer can:
 - Stop and search any vehicle within a customs area, port premises, airport, or freeport zone upon reasonable suspicion to check for dutiable, prohibited, or restricted imports or exports (s.133(1)).
 
 Officer cannot:
-- This section gives no power to stop and search a vehicle when there is no reasonable suspicion (s.133(1)). The law is silent on whether another provision does.
+- Cannot stop and search a vehicle without reasonable suspicion (s.133(1)).
 
 {% law "Customs Act", "s.134", "customs-act.txt" %}
 134. Power to stop vehicles outside customs area
@@ -67,7 +67,7 @@ Officer can:
 - Stop and search any vehicle outside a customs area upon reasonable suspicion to check for dutiable, prohibited, or restricted imports or exports (s.134(1)).
 
 Officer cannot:
-- This section gives no power to stop and search a vehicle when there is no reasonable suspicion (s.134(1)). The law is silent on whether another provision does.
+- Cannot stop and search a vehicle without reasonable suspicion (s.134(1)).
 
 {% law "Customs Act", "s.134A", "customs-act.txt" %}
 812
@@ -105,7 +105,7 @@ Officer can:
 - Direct any person in a customs area or qualifying customs-control place not to use, or to stop using, an electronic communication device once the Director-General's prohibition sign is displayed (s.134A(2)–(3)).
 
 Officer cannot:
-- This section gives no power to direct a person to stop using an electronic communication device if no prohibition sign is displayed, or to apply the prohibition to a disability device (s.134A(2)–(3), (5)). The law is silent on whether another provision does.
+- Cannot direct a person to stop using an electronic communication device if no prohibition sign is displayed, or apply the prohibition to a disability device (s.134A(2)–(3), (5)).
 
 {% law "Customs Act", "s.135", "customs-act.txt" %}
 135. Search warrant
@@ -143,8 +143,8 @@ Officer can:
 - Release detained non-prohibited goods (by the Director-General) on request against a bank guarantee for underpaid duty, excise duty, and taxes and retention of appropriate samples as exhibits (s.135(4)).
 
 Officer cannot:
-- This section gives no power to search unlicensed premises where the Director-General has not issued a search warrant on reasonable suspicion (s.135(1)–(2)). The law is silent on whether another provision does.
-- This section gives no power to release detained prohibited goods (s.135(4)). The law is silent on whether another provision does.
+- Cannot search unlicensed premises where the Director-General has not issued a search warrant on reasonable suspicion (s.135(1)–(2)).
+- Cannot release detained prohibited goods (s.135(4)).
 
 {% law "Customs Act", "s.136", "customs-act.txt" %}
 136. Power to take assistance
@@ -160,7 +160,7 @@ Officer can:
 - Be assisted by any police officer and any other persons considered necessary when acting under a s.135 search warrant (s.136).
 
 Officer cannot:
-- This section gives no power to take assistance from a police officer or other persons when not acting under a warrant issued under s.135 (s.136). The law is silent on whether another provision does.
+- Cannot take assistance from a police officer or other persons when not acting under a warrant issued under s.135 (s.136).
 
 {% limits %}
 - Under s.133(1) and s.134(1), stopping and searching a vehicle requires reasonable suspicion and must be for ascertaining whether dutiable, prohibited, or restricted imports or exports are contained therein.
