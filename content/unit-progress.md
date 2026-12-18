@@ -21,7 +21,7 @@
 
 ## B. Before arrival
 
-- [todo] before-arrival-01 (6 sections): Customs Act s.16A, Customs Act s.16B, Customs Act s.16C, Customs Act s.16D, Customs Act s.25, Customs Act s.25A
+- [done] before-arrival-01 (6 sections): Customs Act s.16A, Customs Act s.16B, Customs Act s.16C, Customs Act s.16D, Customs Act s.25, Customs Act s.25A
 
 ## C. Arrival and reporting
 
