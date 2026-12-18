@@ -66,7 +66,7 @@ Officer can:
 - Take a photograph, video, or other image of goods as evidence while enforcing Customs laws, and give a certificate appending the image with the details in s.158B(4) (s.158B(1), (4)).
 
 Officer cannot:
-- This section does not give a power to rely on prima facie proof of date, time, and position under s.158B(2) unless all conditions in s.158B(3)(a)–(d) are satisfied (s.158B(3)). The law is silent here on whether another provision does.
+- This section gives no power to treat a photograph, video, or other image as prima facie evidence of date, time, and position where the conditions in s.158B(3)(a)–(d) are not met (s.158B(3)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.159", "customs-act.txt" %}
 159. Joint and several liability to penalties
@@ -82,7 +82,7 @@ Officer can:
 - Pursue full recovery of a jointly and severally incurred pecuniary penalty against each and every liable person (s.159).
 
 Officer cannot:
-- This section does not give a power to treat joint and several liability under s.159 as splitting the penalty into partial shares for each offender (s.159). The law is silent here on whether another provision does.
+- This section gives no power to split a jointly and severally incurred pecuniary penalty into partial shares for each person (s.159). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.160", "customs-act.txt" %}
 160. Other penalties
@@ -116,7 +116,7 @@ Officer can:
 - Refer import or export contraventions without a specific penalty for prosecution under the residual penalties in s.160(1)–(2), with import goods liable to forfeiture (s.160(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to apply s.160 residual penalties where the Act already provides a specific penalty for that offence (s.160(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to apply residual penalties where the Act already provides a specific penalty for the offence (s.160(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.161", "customs-act.txt" %}
 161. Jurisdiction
@@ -144,7 +144,7 @@ Officer can:
 - Refer Customs Act offences (other than s.157) for trial before a Magistrate, or follow the DPP's forum election for Fourth Schedule offences under the MRA Act 2004 (s.161(1), (4)).
 
 Officer cannot:
-- This section does not give a power to bring a s.157 shooting offence before a Magistrate for trial under s.161(1) (s.161(1)). The law is silent here on whether another provision does.
+- This section gives no power to have an offence under section 157 tried before a Magistrate (s.161(1)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.162", "customs-act.txt" %}
 893 894 895 896 897
@@ -192,8 +192,8 @@ Officer can:
 - Proceed under s.24A or refer the case to the Police (by the Director-General with DPP consent) if compounding is not consented to or agreed (s.162(6)).
 
 Officer cannot:
-- This section does not give a power to compound an offence without the 4-member committee's recommendation, the DPP's consent, and a written agreement signed by the Director-General and the person and witnessed by an officer (s.162(1)–(3)). The law is silent here on whether another provision does.
-- This section does not give a power to initiate further proceedings against a person in respect of an offence already compounded under s.162 (s.162(5)(b)). The law is silent here on whether another provision does.
+- This section gives no power to compound an offence where the 4-member committee has not recommended compounding, the Director of Public Prosecutions has not consented, or there is no written agreement witnessed by an officer (s.162(1)–(3)). The law is silent on whether another provision does.
+- This section gives no power to initiate further proceedings against a person in respect of a compounded offence (s.162(5)(b)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.158B(3), superimposed date, time, and position are prima facie evidence only if the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer, the image is taken by a proper officer, and any digitally transmitted image is verified and confirmed.

@@ -66,7 +66,7 @@ Officer can:
 - Refer for prosecution any person committing an offence under s.45(1) or s.45(2)(a)–(h) (s.45(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to treat an officer or police officer acting in the exercise of duties under the Act as committing an offence under s.45(1) (s.45(1)). The law is silent here on whether another provision does.
+- This section gives no power to treat an officer or police officer acting in the exercise of duties under the Act as committing an offence of unauthorised access to a locked or sealed factory (s.45(1)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.46", "excise-act.txt" %}
 46. Burden of proof
@@ -82,7 +82,7 @@ Officer can:
 - Rely on s.46 so that any claimant challenging an Excise Act seizure bears the burden of proving illegality (s.46).
 
 Officer cannot:
-- This section does not give a power to use s.46 to justify a seizure outside the powers granted by the Act; it allocates only the burden of proof (s.46). The law is silent here on whether another provision does.
+- This section gives no power to seize goods; it allocates the burden of proving illegality in proceedings arising out of a seizure (s.46). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.47", "excise-act.txt" %}
 47. Evidence
@@ -108,7 +108,7 @@ Officer can:
 - Rely on the rebuttable presumptions in s.47(b)–(d) and on alcoholometer readings verified against the standard alcoholometer at the Director-General's Office (s.47(a)–(d)).
 
 Officer cannot:
-- Rely on an alcoholometer reading in evidence unless it agrees with the standard alcoholometer kept at the Director-General's Office (s.47(a)).
+- Cannot accept an alcoholometer reading in evidence unless it agrees with that of the standard alcoholometer kept at the Director-General's Office (s.47(a)).
 
 {% law "Excise Act", "s.48", "excise-act.txt" %}
 48. Penalties
@@ -132,7 +132,7 @@ Officer can:
 - Seek both the residual penalty under s.48(1) (where no specific penalty applies) and recovery of due excise duty, customs duty, VAT, and licence fees under s.48(2) on conviction (s.48(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to apply the s.48(1) residual penalty where a specific penalty is already provided by the Act (s.48(1)). The law is silent here on whether another provision does.
+- This section gives no power to apply the residual penalty where the Act already provides a specific penalty for the offence (s.48(1)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.49", "excise-act.txt" %}
 313
@@ -218,7 +218,8 @@ Officer can:
 - Affix (for the licensing authority) a conspicuous notice of suspension or a 14-day notice of revocation/cancellation on the licensed premises, and refer non-surrender after 7 days as an offence (s.49(2)(b)–(c), (7)–(8)).
 
 Officer cannot:
-- Reinstate a suspended licence unless the reason for the suspension has ceased to exist, or refund licence fees/pay compensation for the suspended or unexpired period (s.49(5)–(6)).
+- Cannot reinstate a suspended licence unless the reason for the suspension has ceased to exist (s.49(5)).
+- This section gives no power to refund the licence fee or pay compensation for the period of suspension or the unexpired period of a suspended, revoked, or cancelled licence (s.49(6)). The law is silent on whether another provision does.
 
 {% law "Excise Act", "s.50", "excise-act.txt" %}
 314315316317
@@ -234,7 +235,7 @@ Officer can:
 - Apply the Customs Act s.162 compounding framework to offences involving excise duty and MID levy (s.50).
 
 Officer cannot:
-- This section does not give a power to compound excise duty or MID levy offences outside the requirements of Customs Act s.162 (s.50). The law is silent here on whether another provision does.
+- This section gives no power to compound excise duty or MID levy offences outside the requirements of Customs Act s.162 (s.50). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.47(a), an alcoholometer reading is not accepted in evidence unless it agrees with the standard alcoholometer kept at the Director-General's Office.

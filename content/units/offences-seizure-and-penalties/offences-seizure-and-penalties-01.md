@@ -64,7 +64,8 @@ Officer can:
 - Open any package, locker, or place, examine all goods, fasten down hatchways, lock, seal, or mark goods, and remove goods to the customs warehouse (s.128(3)–(4)).
 
 Officer cannot:
-- This section does not give a power to exercise boarding, search, or securing powers under this section outside the borders of Mauritius, its territorial waters, and its air space (s.128(1)). The law is silent here on whether another provision does.
+- This section gives no power to board, search, or secure goods on an aircraft or ship outside the borders of Mauritius, its territorial waters, and its air space (s.128(1)). The law is silent on whether another provision does.
+- Cannot open, alter, break, or erase any fastening, mark, lock, or seal placed by an officer except by authority of the Director-General while the goods remain subject to the control of Customs (s.128(5)).
 
 {% law "Customs Act", "s.129", "customs-act.txt" %}
 129. Patrol of coasts
@@ -81,7 +82,7 @@ Officer can:
 - Patrol upon and pass freely along and over any part of the coast, shores, banks, or beaches of any port, bay, or harbour while acting in the course of duty, together with assisting persons (s.129).
 
 Officer cannot:
-- This section does not give a power to rely on this section when not acting in the course of duty (s.129). The law is silent here on whether another provision does.
+- This section gives no power to patrol or pass along the coast, shores, banks, or beaches when not acting in the course of duty (s.129). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.130", "customs-act.txt" %}
 130. Boats to be moored in any place
@@ -99,7 +100,7 @@ Officer can:
 - Haul a Customs service vessel or boat onto any part of the coast or the shores, banks, or beaches of any port, bay, or harbour, and keep it moored there for as long as considered necessary (s.130).
 
 Officer cannot:
-- This section does not give a power to exercise this mooring power unless acting as the officer in charge for the time being of a vessel or boat employed in the service of Customs (s.130). The law is silent here on whether another provision does.
+- This section gives no power to haul or moor a vessel or boat if not the officer in charge for the time being of a vessel or boat employed in the service of Customs (s.130). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.131", "customs-act.txt" %}
 131. Power to question
@@ -123,7 +124,7 @@ Officer can:
 - Inspect that person's travel documents (including passport, laissez-passer, and tickets) and save a scanned copy in the Customs Management System (s.131(2)).
 
 Officer cannot:
-- This section does not give a power to use s.131(2) to inspect and scan travel documents outside the course of questioning a person who has landed from, got out of, or is about to embark on an aircraft or ship (s.131(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to inspect and scan travel documents outside the course of questioning a person who has landed from, got out of, or is about to embark on an aircraft or ship (s.131(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.132", "customs-act.txt" %}
 132. Detention and search of suspected persons
@@ -175,9 +176,9 @@ Officer can:
 - Swear an information on oath before a Magistrate to seek an order for medical examination and appropriate medical treatment by a Government medical officer where internal concealment of dangerous drugs, currency, precious stones, precious metals, or jewellery is reasonably suspected (s.132(5)(a)).
 
 Officer cannot:
-- Detain a person for longer than 24 hours without referring them to the Police or releasing them (s.132(1B)).
-- This section does not give a power to search a female unless the searching officer is a female officer (s.132(2)). The law is silent here on whether another provision does.
-- This section does not give a power to compel an internal medical examination without a Magistrate's order based on information on oath (s.132(5)(a)). The law is silent here on whether another provision does.
+- Cannot detain a person later than 24 hours from the commencement of detention without referring the person to the Police or releasing them (s.132(1B)).
+- Cannot search a female except by a female officer (s.132(2)).
+- This section gives no power to compel an internal medical examination where a Magistrate has not made an order on an information on oath from a proper officer (s.132(5)(a)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.128(1), boarding, search, and securing powers apply within the borders of Mauritius, including its territorial waters and air space.
