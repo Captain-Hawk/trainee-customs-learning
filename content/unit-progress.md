@@ -39,14 +39,14 @@
 
 ## D. Declaration and clearance
 
-- [todo] declaration-and-clearance-01 (5 sections): Customs Act s.8, Customs Act s.9, Customs Act s.9A, Customs Act s.9C, Customs Act s.10
-- [todo] declaration-and-clearance-02 (5 sections): Customs Act s.11, Customs Act s.13, Customs Act s.16, Customs Act s.17, Customs Act s.25B
-- [todo] declaration-and-clearance-03 (5 sections): Customs Act s.30, Customs Act s.30A, Customs Act s.33, Customs Act s.34, Customs Act s.35
-- [todo] declaration-and-clearance-04 (5 sections): Customs Act s.36, Customs Act s.37, Customs Act s.38, Customs Act s.39, Customs Act s.40
-- [todo] declaration-and-clearance-05 (5 sections): Customs Act s.41, Customs Act s.42, Customs Act s.43, Customs Act s.43A, Customs Act s.43B
-- [todo] declaration-and-clearance-06 (5 sections): Customs Regulations reg.9, Customs Regulations reg.13, Customs Regulations reg.14, Customs Regulations reg.15, Customs Regulations reg.16
-- [todo] declaration-and-clearance-07 (5 sections): Customs Regulations reg.17, Customs Regulations reg.17A, Customs Regulations reg.18, Customs Regulations reg.27, Customs Regulations reg.28
-- [todo] declaration-and-clearance-08 (4 sections): Customs Regulations reg.29, Customs Regulations reg.30, Customs Regulations reg.31, Customs Regulations reg.33
+- [done] declaration-and-clearance-01 (5 sections): Customs Act s.8, Customs Act s.9, Customs Act s.9A, Customs Act s.9C, Customs Act s.10
+- [done] declaration-and-clearance-02 (5 sections): Customs Act s.11, Customs Act s.13, Customs Act s.16, Customs Act s.17, Customs Act s.25B
+- [done] declaration-and-clearance-03 (5 sections): Customs Act s.30, Customs Act s.30A, Customs Act s.33, Customs Act s.34, Customs Act s.35
+- [done] declaration-and-clearance-04 (5 sections): Customs Act s.36, Customs Act s.37, Customs Act s.38, Customs Act s.39, Customs Act s.40
+- [done] declaration-and-clearance-05 (5 sections): Customs Act s.41, Customs Act s.42, Customs Act s.43, Customs Act s.43A, Customs Act s.43B
+- [done] declaration-and-clearance-06 (5 sections): Customs Regulations reg.9, Customs Regulations reg.13, Customs Regulations reg.14, Customs Regulations reg.15, Customs Regulations reg.16
+- [done] declaration-and-clearance-07 (5 sections): Customs Regulations reg.17, Customs Regulations reg.17A, Customs Regulations reg.18, Customs Regulations reg.27, Customs Regulations reg.28
+- [done] declaration-and-clearance-08 (4 sections): Customs Regulations reg.29, Customs Regulations reg.30, Customs Regulations reg.31, Customs Regulations reg.33
 
 ## E. Valuation, classification and origin
 
