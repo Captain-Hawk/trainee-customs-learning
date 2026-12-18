@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -52,7 +52,7 @@ Officer can:
 - Collect any duty, excise duty, or taxes payable on the boat, its cargo, or its stores notwithstanding the declaration (s.48(3)).
 
 Officer cannot:
-- Treat a pleasure-boat declaration under subsection (1) as waiving any duty, excise duty, or taxes payable on the boat, cargo, or stores (s.48(3)).
+- This section does not give a power to treat a pleasure-boat declaration under subsection (1) as waiving any duty, excise duty, or taxes payable on the boat, cargo, or stores (s.48(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.49", "customs-act.txt" %}
 49. Cargo report
@@ -122,7 +122,7 @@ Officer can:
 
 Officer cannot:
 - Claim a total penalty exceeding 5,000 rupees under subsection (3) (s.49(3)).
-- Allow bulk to be broken before the cargo report is made unless the Director-General has especially allowed it (s.49(2)(a)).
+- This section does not give a power to allow bulk to be broken before the cargo report is made unless the Director-General has especially allowed it (s.49(2)(a)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.50", "customs-act.txt" %}
 50. Manifest for other ports
@@ -141,7 +141,7 @@ Officer can:
 - Require the master of a laden ship or aircraft with no goods for Mauritius to deposit the loading-port manifest on reporting arrival (s.50(1)).
 
 Officer cannot:
-- Retain the deposited loading-port manifest after the ship or aircraft clears outwards, as it must be returned to the master on outward clearance (s.50(2)).
+- This section does not give a power to retain the deposited loading-port manifest after the ship or aircraft clears outwards, as it must be returned to the master on outward clearance (s.50(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.51", "customs-act.txt" %}
 51. Master of wrecked ship to report
@@ -160,7 +160,7 @@ Officer can:
 - Require the master, owner, or duly authorised agent of a ship lost or wrecked on the coast of Mauritius to deliver a manifest reporting the ship and cargo without unnecessary delay, so far as possible (s.51).
 
 Officer cannot:
-- Require manifest details beyond what it is possible for the master, owner, or agent to provide following the wreck (s.51).
+- This section does not give a power to require manifest details beyond what it is possible for the master, owner, or agent to provide following the wreck (s.51). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.52", "customs-act.txt" %}
 52. Tonnage of ships
@@ -176,7 +176,7 @@ Officer can:
 - Use the tonnage specified in the ship's certificate of registry as the ship's tonnage for the purposes of the Act (s.52).
 
 Officer cannot:
-- Substitute a different tonnage figure for the purposes of the Act when the tonnage is specified in the ship's certificate of registry (s.52).
+- This section does not give a power to substitute a different tonnage figure for the purposes of the Act when the tonnage is specified in the ship's certificate of registry (s.52). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.49(2)(b), post-submission amendment of a cargo report is limited to obvious errors permitted by the Director-General.

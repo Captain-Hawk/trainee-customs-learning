@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -45,7 +45,7 @@ Officer can:
 - Allow bona fide personal goods carried as luggage by passengers, master, and crew to be imported or exported without a formal entry, subject to prescribed conditions (s.32).
 
 Officer cannot:
-- Treat non-personal commercial goods as exempt from entry under this section, or waive prescribed conditions applying to personal luggage (s.32).
+- This section does not give a power to treat non-personal commercial goods as exempt from entry under this section, or waive prescribed conditions applying to personal luggage (s.32). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.44", "customs-act.txt" %}
 44. Ship to enter ports
@@ -84,7 +84,7 @@ Officer can:
 - Approach, hail, or signal an arriving ship within territorial waters from a Customs or Government vessel flying the proper ensign so that the master must bring the ship to for boarding (s.45).
 
 Officer cannot:
-- Rely on this section to require a ship to bring to unless the vessel is arriving within territorial waters and the signalling Customs or Government vessel is flying the proper ensign (s.45).
+- This section does not give a power to rely on this section to require a ship to bring to unless the vessel is arriving within territorial waters and the signalling Customs or Government vessel is flying the proper ensign (s.45). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.46", "customs-act.txt" %}
 46. Ship or aircraft to bring to at boarding station
@@ -108,7 +108,7 @@ Officer can:
 - Board any ship or aircraft on a risk management basis, provided the master and every crew member have complied with regulation 62 of the Customs Regulations 1989 (s.46(2)).
 
 Officer cannot:
-- Apply the risk-management boarding provision under subsection (2) where the master and every crew member have not complied with regulation 62 of the Customs Regulations 1989 (s.46(2)).
+- This section does not give a power to apply the risk-management boarding provision under subsection (2) where the master and every crew member have not complied with regulation 62 of the Customs Regulations 1989 (s.46(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.47", "customs-act.txt" %}
 47. Unauthorised boarding
@@ -125,7 +125,7 @@ Officer can:
 - Prevent any unauthorised person from boarding a ship or aircraft before the proper officer (s.47).
 
 Officer cannot:
-- Prevent the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry from boarding before the proper officer under this section (s.47).
+- This section does not give a power to prevent the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry from boarding before the proper officer under this section (s.47). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.32, exemption from entry applies only to bona fide personal goods that are luggage of passengers, master, and crew, and is subject to any prescribed conditions.

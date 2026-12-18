@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Human remains may be landed and removed without entry or examination on producti
 {% endstreetRule %}
 
 {% why %}
-Regulation 35A(1) states its purpose: for the purposes of selling any goods under section 61, 77, or 144 of the Act. Regulation 35B(1) states its purpose: for the purpose of section 70 of the Act. For regulations 32, 34, and 35, the Regulations do not state their purpose.
+The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.32", "customs-regulations.txt" %}
@@ -63,7 +63,7 @@ Officer can:
 - Require landed cargo to be stacked according to marks in a manner allowing a complete check of all packages, and require transhipment or other-port cargo to be stacked separately from Mauritius cargo (reg.34(1), (3)).
 
 Officer cannot:
-- Accept mixed stacking of transhipment or other-port cargo with cargo destined for Mauritius (reg.34(3)).
+- This section does not give a power to accept mixed stacking of transhipment or other-port cargo with cargo destined for Mauritius (reg.34(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.35", "customs-regulations.txt" %}
 35. Abandoned Goods.
@@ -176,7 +176,7 @@ Officer can:
 - Require a section 70 bond to have at least one surety deemed adequate by the Director-General and to be in the approved form and manner (reg.35B(1)–(2)).
 
 Officer cannot:
-- Accept a section 70 bond without at least one adequate surety or in a form not approved by the Director-General (reg.35B(1)–(2)).
+- This section does not give a power to accept a section 70 bond without at least one adequate surety or in a form not approved by the Director-General (reg.35B(1)–(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.32, landing and removal of corpses or human remains without entry or examination requires production of a permit from the Permanent Secretary of the Ministry of Health.

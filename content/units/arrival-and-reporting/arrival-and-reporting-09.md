@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -44,7 +44,7 @@ Officer can:
 - Allow (through the Comptroller) loading and unloading away from legal quays where a written request is made and the applicant undertakes to bear officer attendance expenses (reg.36).
 
 Officer cannot:
-- Grant permission under this regulation without a written request and an undertaking by the applicant to bear officers' attendance expenses (reg.36).
+- This section does not give a power to grant permission under this regulation without a written request and an undertaking by the applicant to bear officers' attendance expenses (reg.36). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.37", "customs-regulations.txt" %}
 37. Special landing.
@@ -62,7 +62,7 @@ Officer can:
 - Permit (through the Comptroller) special landing of cargo into a non-bonded, non-Customs warehouse in the custody of the ship's or aircraft's agents, with the importer liable for any charges (reg.37).
 
 Officer cannot:
-- Shift liability for charges arising from a special landing under this regulation away from the importer (reg.37).
+- This section does not give a power to shift liability for charges arising from a special landing under this regulation away from the importer (reg.37). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.78", "customs-regulations.txt" %}
 78. Goods Landed by Mauritius Marine Authority.
@@ -78,7 +78,7 @@ Officer can:
 - Require (through the Director-General) the Mauritius Marine Authority to account for all goods landed by it or on its behalf (reg.78).
 
 Officer cannot:
-- Use this regulation to require accounting from a party other than the Mauritius Marine Authority (reg.78).
+- This section does not give a power to use this regulation to require accounting from a party other than the Mauritius Marine Authority (reg.78). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.79", "customs-regulations.txt" %}
 79. Obligation of passengers, masters and crew of aircraft or ship.
@@ -96,7 +96,7 @@ Officer can:
 - Require any arriving passenger, master, or crew member to declare all goods in their baggage and to open, unpack, and repack packages for examination (reg.79).
 
 Officer cannot:
-- Exempt an arriving passenger, master, or crew member from the duty to declare baggage goods or unpack for examination under this regulation (reg.79).
+- This section does not give a power to exempt an arriving passenger, master, or crew member from the duty to declare baggage goods or unpack for examination under this regulation (reg.79). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.80", "customs-regulations.txt" %}
 80. Persons arriving by air or sea.
@@ -159,7 +159,7 @@ Officer can:
 - Require section 131A declarations on a Director-General-approved form, and prevent removal of landed baggage or goods until chargeable duty, excise duty, and taxes are paid and clearance is given (reg.80(2A), (3A)).
 
 Officer cannot:
-- Permit removal of landed baggage or goods from the designated place before chargeable duty, excise duty, and taxes are paid and the proper officer has cleared them (reg.80(3A)).
+- This section does not give a power to permit removal of landed baggage or goods from the designated place before chargeable duty, excise duty, and taxes are paid and the proper officer has cleared them (reg.80(3A)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.36, loading or unloading outside legal quays requires a written request and an undertaking to bear officer attendance expenses.

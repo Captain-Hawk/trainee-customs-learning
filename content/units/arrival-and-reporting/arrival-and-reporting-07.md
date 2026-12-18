@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Masters and agents must reconcile and amend manifest discrepancies within 5 work
 {% endstreetRule %}
 
 {% why %}
-Regulation 26(1) states its purpose: for the purpose of section 48 of the Act. For regulations 22, 23, 24, 25, and 26(2)–(6), the Regulations do not state their purpose.
+The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.22", "customs-regulations.txt" %}
@@ -89,7 +89,7 @@ Officer can:
 - Require the master of any ship or aircraft to submit an electronic or otherwise acceptable declaration listing all small addressed packages not borne on the manifest (reg.23(1)–(2)).
 
 Officer cannot:
-- Treat small addressed packages omitted from the manifest as exempt from declaration under this regulation (reg.23(1)).
+- This section does not give a power to treat small addressed packages omitted from the manifest as exempt from declaration under this regulation (reg.23(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.24", "customs-regulations.txt" %}
 24. Discharge of Cargo before Report.
@@ -106,7 +106,7 @@ Officer can:
 - Authorise (through the Comptroller) a ship or aircraft to break bulk before report on a Form No. 1 application where no arms, ammunition, or allied products are on board (reg.24).
 
 Officer cannot:
-- Authorise breaking bulk before report if the ship or aircraft has any arms or ammunition and allied products on board (reg.24).
+- This section does not give a power to authorise breaking bulk before report if the ship or aircraft has any arms or ammunition and allied products on board (reg.24). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.25", "customs-regulations.txt" %}
 25. Calling Aircraft or Ship.
@@ -124,7 +124,7 @@ Officer can:
 - Dispense (through the Comptroller) a vessel or aircraft calling only for bunker, provisions, or stores from making a regulation 20 report or manifest, subject to determined conditions (reg.25).
 
 Officer cannot:
-- Grant a regulation 25 dispensation to a vessel or aircraft that is calling for purposes other than bunker, provisions, or stores (reg.25).
+- This section does not give a power to grant a regulation 25 dispensation to a vessel or aircraft that is calling for purposes other than bunker, provisions, or stores (reg.25). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.26", "customs-regulations.txt" %}
 26. Pleasure Boats.

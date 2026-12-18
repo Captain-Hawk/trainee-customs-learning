@@ -12,9 +12,9 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
   - title: "Customs Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -28,7 +28,7 @@ Landed goods unclaimed or unremoved for 2 months may be sold by public auction o
 {% endstreetRule %}
 
 {% why %}
-Customs Act s.61(2A) and (9) state their purposes: for the purpose of subsection (1) (electronic tender bidding) and for the purposes of sale under this section (revaluation). Customs Regulations reg.14B(2) states its purpose: for the purpose of paragraph (1) (levying the electronic-seal fee), and reg.20(1) states its purpose: for the purposes of section 49 of the Act. For the remaining provisions, the Act and Regulations do not state their purpose.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.61", "customs-act.txt" %}
@@ -120,8 +120,8 @@ Officer can:
 - Issue a written notice claiming rent or charges for export, disposal, or destruction of s.66, abandoned, or condemned goods (s.61(8)(b)–(c)).
 
 Officer cannot:
-- Sell goods under subsection (1) without first giving public notice of the sale (s.61(1)).
-- Reserve seized goods for a Ministry or charitable institution under subsection (6)(a), as that power applies only to goods other than seized goods (s.61(6)(a)).
+- This section does not give a power to sell goods under subsection (1) without first giving public notice of the sale (s.61(1)). The law is silent here on whether another provision does.
+- This section does not give a power to reserve seized goods for a Ministry or charitable institution under subsection (6)(a), as that power applies only to goods other than seized goods (s.61(6)(a)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.14A", "customs-regulations.txt" %}
 14A Customs Control of goods
@@ -165,7 +165,7 @@ Officer can:
 - Allow goods to be transferred under an electronic seal affixed by the Director-General on determined terms and conditions, and levy the Eleventh Schedule fee (reg.14B(1)–(2)).
 
 Officer cannot:
-- Waive the Eleventh Schedule fee when transferring goods under an electronic seal under this regulation, as the regulation states the Director-General shall levy it (reg.14B(2)).
+- This section does not give a power to waive the Eleventh Schedule fee when transferring goods under an electronic seal under this regulation, as the regulation states the Director-General shall levy it (reg.14B(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.20", "customs-regulations.txt" %}
 20. Report of inward cargo.
@@ -204,7 +204,7 @@ Officer can:
 - Require laden manifests to specify all five items in reg.20(3)(a)–(e) and show recto-only landing particulars, weight, measurement, and freight, plus a written declaration of the location of any arms, ammunition, explosives, or allied products (reg.20(3)–(5)).
 
 Officer cannot:
-- Accept an inward manifest for a ship or aircraft carrying arms, ammunition, explosives, or allied products without the master's written declaration indicating where those goods are kept (reg.20(5)).
+- This section does not give a power to accept an inward manifest for a ship or aircraft carrying arms, ammunition, explosives, or allied products without the master's written declaration indicating where those goods are kept (reg.20(5)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.21", "customs-regulations.txt" %}
 21. Goods Imported in Containers.
@@ -221,7 +221,7 @@ Officer can:
 - Refuse (through the Comptroller) to accept any entry for goods in a container if the consignee fails to produce a complete and certified list of the goods consigned to them in that container (reg.21).
 
 Officer cannot:
-- Refuse an entry under this regulation where the consignee has produced a complete and certified list of the goods consigned to them in the container (reg.21).
+- This section does not give a power to refuse an entry under this regulation where the consignee has produced a complete and certified list of the goods consigned to them in the container (reg.21). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.61(1), ordinary sale of unclaimed landed goods applies after 2 months from landing and requires public notice.

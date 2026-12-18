@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Goods may only be loaded or unloaded at a port, quay, wharf, or airport unless t
 {% endstreetRule %}
 
 {% why %}
-Section 55(2) states its purpose: for the purpose of ensuring compliance with this Act. For sections 53, 54, 55(1), 56, and 57, the Act does not state its purpose.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.53", "customs-act.txt" %}
@@ -44,7 +44,7 @@ Officer can:
 - Verify whether a person acting as master has been admitted by the Director of Shipping with their name inserted in or endorsed on the ship's certificate of registry (s.53).
 
 Officer cannot:
-- Exercise the refusal power under s.53 directly as a Customs officer, because the section confers that power specifically on the Director of Shipping (s.53).
+- This section does not give a power to exercise the refusal power under s.53 directly as a Customs officer, because the section confers that power specifically on the Director of Shipping (s.53). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.54", "customs-act.txt" %}
 54. Landing of goods
@@ -63,7 +63,7 @@ Officer can:
 - Require all unloaded goods to be landed at a place directed by the Director-General, or transhipped/removed directly to the onward ship or aircraft (s.54(a)–(b)).
 
 Officer cannot:
-- Permit unloaded goods to be placed somewhere neither directed by the Director-General nor part of direct transhipment or removal to the onward vessel or aircraft (s.54).
+- This section does not give a power to permit unloaded goods to be placed somewhere neither directed by the Director-General nor part of direct transhipment or removal to the onward vessel or aircraft (s.54). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.55", "customs-act.txt" %}
 55. Loading and unloading of goods
@@ -85,7 +85,7 @@ Officer can:
 - Issue (through the Director-General) a written direction to the master prohibiting loading, unloading, or delivery of goods to or from the ship or aircraft to ensure compliance with the Act (s.55(2)).
 
 Officer cannot:
-- Prohibit loading, unloading, or delivery under subsection (2) orally or for a purpose other than ensuring compliance with the Act, as a written direction from the Director-General for compliance is required (s.55(2)).
+- This section does not give a power to prohibit loading, unloading, or delivery under subsection (2) orally or for a purpose other than ensuring compliance with the Act, as a written direction from the Director-General for compliance is required (s.55(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.56", "customs-act.txt" %}
 56. Accommodation at ports and airports
@@ -103,7 +103,7 @@ Officer can:
 - Occupy suitable office accommodation provided free of charge for the exclusive use of Customs officers employed at a port or airport, to the satisfaction of the Director-General (s.56).
 
 Officer cannot:
-- Be required to pay rent for or share the designated exclusive-use office accommodation at a port or airport under this section (s.56).
+- This section does not give a power to be required to pay rent for or share the designated exclusive-use office accommodation at a port or airport under this section (s.56). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.57", "customs-act.txt" %}
 57. Return by Mauritius Ports Authority
@@ -128,7 +128,7 @@ Officer can:
 - Require the Mauritius Ports Authority to submit an electronic or otherwise determined return covering all four cargo categories in s.57(a)–(d) when a ship enters a port under its management or that of another duly authorised authority (s.57).
 
 Officer cannot:
-- Treat a return that omits any of the four required cargo categories in paragraphs (a) to (d) as complete under this section (s.57(a)–(d)).
+- This section does not give a power to treat a return that omits any of the four required cargo categories in paragraphs (a) to (d) as complete under this section (s.57(a)–(d)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.53, the power to refuse to admit a person to act as master is vested in the Director of Shipping, not Customs officers.

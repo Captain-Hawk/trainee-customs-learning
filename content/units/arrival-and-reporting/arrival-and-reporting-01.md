@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -45,7 +45,7 @@ Officer can:
 - Charge the same duty on derelict, flotsam, jetsam, or lagan landed, saved, or coming ashore from a wreck as applies to like goods imported into Mauritius (s.12).
 
 Officer cannot:
-- Apply a different duty rate than that applicable to goods of the like kind on import into Mauritius under this section (s.12).
+- This section does not give a power to apply a different duty rate than that applicable to goods of the like kind on import into Mauritius under this section (s.12). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.26", "customs-act.txt" %}
 26. Minimum size of ships
@@ -62,7 +62,7 @@ Officer can:
 - Enforce the prohibition on importing or exporting goods in any ship of less than 50 tons net tonnage unless written permission from the Director-General is held (s.26).
 
 Officer cannot:
-- Allow goods to be imported or exported in a ship of less than 50 tons net tonnage without the Director-General's permission in writing (s.26).
+- This section does not give a power to allow goods to be imported or exported in a ship of less than 50 tons net tonnage without the Director-General's permission in writing (s.26). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.27", "customs-act.txt" %}
 27. Rights of examination and cost
@@ -100,7 +100,7 @@ Officer can:
 - Rely on the statutory protection against Customs liability for loss of or damage to goods under Customs control where no officer acted wilfully or negligently (s.28).
 
 Officer cannot:
-- Avoid Customs liability under this section where loss or damage to controlled goods was caused by the wilful act or negligence of an officer (s.28).
+- This section does not give a power to avoid Customs liability under this section where loss or damage to controlled goods was caused by the wilful act or negligence of an officer (s.28). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.29", "customs-act.txt" %}
 29. Goods imported or exported by post or courier
@@ -117,7 +117,7 @@ Officer can:
 - Exercise Customs control over goods imported or exported through persons holding a postal service licence or courier service licence under the Postal Services Act (s.29).
 
 Officer cannot:
-- Treat goods imported or exported through licensed postal or courier operators as exempt from Customs control under this section (s.29).
+- This section does not give a power to treat goods imported or exported through licensed postal or courier operators as exempt from Customs control under this section (s.29). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.26, importing or exporting goods in a ship of less than 50 tons net tonnage is prohibited unless the Director-General grants permission in writing.
