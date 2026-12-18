@@ -134,9 +134,9 @@
 
 ## J. Prohibited and restricted goods
 
-- [todo] prohibited-and-restricted-goods-01 (5 sections): Customs Act s.16AA, Customs Act s.25C, Customs Act s.62, Customs Act s.63, Customs Act s.64
-- [todo] prohibited-and-restricted-goods-02 (5 sections): Customs Act s.65, Customs Act s.66, Customs Act s.66A, Customs Act s.66B, Customs Act s.66BA
-- [todo] prohibited-and-restricted-goods-03 (6 sections): Customs Act s.66C, Customs Act s.66D, Customs Act s.66DA, Customs Act s.66E, Customs Act s.131A, Customs Act s.156A
+- [done] prohibited-and-restricted-goods-01 (5 sections): Customs Act s.16AA, Customs Act s.25C, Customs Act s.62, Customs Act s.63, Customs Act s.64
+- [done] prohibited-and-restricted-goods-02 (5 sections): Customs Act s.65, Customs Act s.66, Customs Act s.66A, Customs Act s.66B, Customs Act s.66BA
+- [done] prohibited-and-restricted-goods-03 (6 sections): Customs Act s.66C, Customs Act s.66D, Customs Act s.66DA, Customs Act s.66E, Customs Act s.131A, Customs Act s.156A
 
 ## K. Offences, seizure and penalties
 
