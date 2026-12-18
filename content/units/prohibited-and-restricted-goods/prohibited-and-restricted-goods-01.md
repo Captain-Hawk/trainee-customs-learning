@@ -93,7 +93,7 @@ Officer can:
 - Enforce import or export prohibitions established by the Minister through regulations under this section (s.62).
 
 Officer cannot:
-- This section gives no power to an officer to make regulations prohibiting the import or export of goods, as that power belongs to the Minister (s.62). The law is silent on whether another provision does.
+- Only the Minister may make regulations prohibiting the import or export of goods (s.62).
 
 {% law "Customs Act", "s.63", "customs-act.txt" %}
 63. Prohibited imports
@@ -115,7 +115,7 @@ Officer can:
 - Treat base or counterfeit coin, falsely marked manufactured articles within s.63(b), and goods prohibited from import by any other enactment as prohibited imports (s.63(a)–(c)).
 
 Officer cannot:
-- This section gives no power to treat manufactured articles as prohibited imports where their marking is not calculated to impart a special character of manufacture that they do not actually possess (s.63(b)). The law is silent on whether another provision does.
+- Cannot treat manufactured articles as prohibited imports under s.63(b) unless their marking is calculated to impart a special character of manufacture that they do not actually possess (s.63(b)).
 
 {% law "Customs Act", "s.64", "customs-act.txt" %}
 64. Export subject to restriction
@@ -134,7 +134,7 @@ Officer can:
 - Treat goods exported contrary to any specified condition or restriction under any enactment relating to export as prohibited exports for the purposes of the Customs Act (s.64).
 
 Officer cannot:
-- This section gives no power to treat goods as prohibited exports where they are exported in compliance with the specified conditions or restrictions (s.64). The law is silent on whether another provision does.
+- Cannot treat goods as prohibited exports under s.64 where they are exported in compliance with the specified conditions or restrictions (s.64).
 
 {% limits %}
 - Under s.16AA, the requirement to substantiate the source of funds applies on a risk management basis and only to imported goods of a value of at least 500,000 rupees.
