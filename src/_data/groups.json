@@ -1,0 +1,80 @@
+[
+  {
+    "letter": "a",
+    "slug": "foundations",
+    "title": "Foundations",
+    "description": "Definitions, officers and their powers."
+  },
+  {
+    "letter": "b",
+    "slug": "before-arrival",
+    "title": "Before arrival",
+    "description": "Pre-arrival information and manifests."
+  },
+  {
+    "letter": "c",
+    "slug": "arrival-and-reporting",
+    "title": "Arrival and reporting",
+    "description": "Reporting vessels, aircraft and cargo on arrival."
+  },
+  {
+    "letter": "d",
+    "slug": "declaration-and-clearance",
+    "title": "Declaration and clearance",
+    "description": "Lodging declarations, examination and release of goods."
+  },
+  {
+    "letter": "e",
+    "slug": "valuation-classification-and-origin",
+    "title": "Valuation, classification and origin",
+    "description": "Customs value, tariff classification and rules of origin."
+  },
+  {
+    "letter": "f",
+    "slug": "duties-taxes-and-excise",
+    "title": "Duties, taxes and excise",
+    "description": "Assessment, payment, exemptions and excise duties."
+  },
+  {
+    "letter": "g",
+    "slug": "warehousing",
+    "title": "Warehousing",
+    "description": "Bonded warehouses, storage and removal of goods."
+  },
+  {
+    "letter": "h",
+    "slug": "special-regimes",
+    "title": "Special regimes",
+    "description": "Transit, temporary admission, drawback and free zones."
+  },
+  {
+    "letter": "i",
+    "slug": "export",
+    "title": "Export",
+    "description": "Export declarations, controls and outbound clearance."
+  },
+  {
+    "letter": "j",
+    "slug": "prohibited-and-restricted-goods",
+    "title": "Prohibited and restricted goods",
+    "description": "Controls on prohibited and restricted imports and exports."
+  },
+  {
+    "letter": "k",
+    "slug": "offences-seizure-and-penalties",
+    "title": "Offences, seizure and penalties",
+    "description": "Customs offences, detention, seizure and penalties."
+  },
+  {
+    "letter": "l",
+    "slug": "drugs-and-smuggling",
+    "title": "Drugs and smuggling",
+    "description": "Short overview of narcotics and anti-smuggling controls."
+  },
+  {
+    "letter": "m",
+    "slug": "international-conventions",
+    "title": "International conventions",
+    "description": "WCO instruments and other international customs standards."
+  }
+]

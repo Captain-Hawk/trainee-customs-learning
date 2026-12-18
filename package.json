@@ -1,0 +1,28 @@
+{
+  "name": "trainee-customs-learning",
+  "version": "1.0.0",
+  "description": "Aditee's Learning Corner — static customs curriculum for trainee customs officers",
+  "private": true,
+  "scripts": {
+    "start": "npm run build:css && eleventy --serve",
+    "build:css": "sass src/styles/main.scss dist/assets/main.css --load-path=node_modules --style=compressed --no-source-map --quiet-deps",
+    "verify:quotes": "node scripts/verify-quotes.js",
+    "verify:coverage": "node scripts/verify-coverage.js",
+    "verify:sources": "node scripts/verify-sources.js",
+    "verify": "npm run verify:quotes && npm run verify:coverage && npm run verify:sources",
+    "build:site": "npm run verify && npm run build:css && eleventy",
+    "build:pdf": "node scripts/build-pdf.js",
+    "build": "npm run build:site"
+  },
+  "dependencies": {
+    "govuk-frontend": "^5.8.0"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "gray-matter": "^4.0.3",
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.50.0",
+    "qrcode": "^1.5.4",
+    "sass": "^1.83.0"
+  }
+}

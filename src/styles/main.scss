@@ -1,0 +1,291 @@
+$govuk-font-family: "Public Sans", Arial, sans-serif;
+$govuk-include-default-font-face: false;
+$govuk-new-organisation-colours: true;
+
+@import "govuk-frontend/dist/govuk/index";
+
+// Brand & layout overrides (no crown logo, no GOV.UK wordmark, Public Sans everywhere)
+.alc-header {
+  background-color: govuk-colour("black");
+  border-bottom: 10px solid govuk-colour("blue");
+  color: govuk-colour("white");
+}
+
+.alc-header__container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+}
+
+.alc-header__brand {
+  color: govuk-colour("white");
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.2;
+
+  &:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.15em;
+  }
+
+  &:focus {
+    @include govuk-focused-text;
+  }
+}
+
+.alc-header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.alc-header__nav-link {
+  color: govuk-colour("white");
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1rem;
+
+  &:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
+  &:focus {
+    @include govuk-focused-text;
+  }
+}
+
+// Choice cards grid on Welcome screen
+.alc-card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 24px;
+  margin-bottom: 32px;
+
+  @include govuk-media-query($from: tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include govuk-media-query($from: desktop) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.alc-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: govuk-colour("light-grey");
+  border-top: 4px solid govuk-colour("blue");
+  padding: 20px;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    background-color: #e5e7e9;
+  }
+}
+
+.alc-card__letter {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: govuk-colour("dark-grey");
+  margin-bottom: 6px;
+}
+
+.alc-card__title {
+  margin: 0 0 8px 0;
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.alc-card__link {
+  text-decoration: none;
+  color: govuk-colour("blue");
+  font-weight: 700;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus {
+    @include govuk-focused-text;
+  }
+}
+
+.alc-card__desc {
+  margin: 0 0 12px 0;
+  color: govuk-colour("black");
+  font-size: 1rem;
+}
+
+.alc-card__meta {
+  font-size: 0.875rem;
+  color: govuk-colour("dark-grey");
+  margin: 0;
+}
+
+// Search box & results
+.alc-search {
+  background-color: govuk-colour("light-grey");
+  padding: 20px;
+  margin-bottom: 28px;
+  border-left: 5px solid govuk-colour("blue");
+}
+
+.alc-search__results {
+  list-style: none;
+  margin: 16px 0 0 0;
+  padding: 0;
+}
+
+.alc-search__item {
+  background: govuk-colour("white");
+  border: 1px solid govuk-colour("mid-grey");
+  padding: 12px 16px;
+  margin-bottom: 8px;
+}
+
+// Unit content blocks
+.alc-block {
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid govuk-colour("mid-grey");
+}
+
+.alc-block:last-of-type {
+  border-bottom: none;
+}
+
+.alc-block__heading {
+  margin-top: 0;
+}
+
+.alc-street-rule {
+  background-color: #ebf3fa;
+  border-left: 6px solid govuk-colour("blue");
+  padding: 20px;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.alc-law-meta {
+  font-size: 0.9rem;
+  color: govuk-colour("dark-grey");
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.alc-law-text {
+  white-space: pre-wrap;
+  font-family: "Public Sans", Arial, sans-serif;
+}
+
+.alc-reveal-panel {
+  margin-top: 12px;
+  padding: 16px;
+  background-color: govuk-colour("light-grey");
+  border-left: 4px solid govuk-colour("green");
+}
+
+.alc-reveal-panel[hidden] {
+  display: none;
+}
+
+.alc-recall-item {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid govuk-colour("mid-grey");
+  background-color: govuk-colour("white");
+}
+
+.alc-recall-item__q {
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.alc-flowchart {
+  overflow-x: auto;
+  padding: 16px;
+  background-color: govuk-colour("white");
+  border: 1px solid govuk-colour("mid-grey");
+}
+
+.alc-warning-banner {
+  border: 5px solid govuk-colour("yellow");
+  background-color: #fff7d6;
+  padding: 20px;
+  margin-bottom: 28px;
+}
+
+.alc-warning-banner__title {
+  margin: 0 0 8px 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.alc-progress-pill {
+  display: inline-block;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+// Footer
+.alc-footer {
+  background-color: govuk-colour("light-grey");
+  border-top: 1px solid govuk-colour("mid-grey");
+  padding: 32px 0;
+  margin-top: 48px;
+  font-size: 0.95rem;
+}
+
+.alc-footer__links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+// Print-specific helpers
+.alc-print-only {
+  display: none;
+}
+
+@media print {
+  .alc-no-print,
+  .alc-header,
+  .alc-footer,
+  .govuk-breadcrumbs,
+  .govuk-skip-link {
+    display: none !important;
+  }
+
+  .alc-print-only {
+    display: block !important;
+  }
+
+  .alc-floor-answer-print {
+    page-break-before: always;
+    break-before: page;
+  }
+}

@@ -1,0 +1,22 @@
+---
+permalink: /manifest.webmanifest
+eleventyExcludeFromCollections: true
+---
+{
+  "name": "Aditee's Learning Corner",
+  "short_name": "Aditee's Corner",
+  "description": "Customs curriculum for trainee customs officers",
+  "start_url": "{{ '/' | url }}",
+  "scope": "{{ '/' | url }}",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b0c0c",
+  "icons": [
+    {
+      "src": "{{ '/assets/icon.svg' | url }}",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

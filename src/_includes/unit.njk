@@ -1,0 +1,81 @@
+{% extends "base.njk" %}
+{% set groupObj = groups | findGroup(group) %}
+
+{% block breadcrumbs %}
+<nav class="govuk-breadcrumbs" aria-label="Breadcrumb">
+  <ol class="govuk-breadcrumbs__list">
+    <li class="govuk-breadcrumbs__list-item">
+      <a class="govuk-breadcrumbs__link" href="/">Home</a>
+    </li>
+    {% if groupObj %}
+    <li class="govuk-breadcrumbs__list-item">
+      <a class="govuk-breadcrumbs__link" href="/groups/{{ groupObj.slug }}/">{{ groupObj.title }}</a>
+    </li>
+    {% endif %}
+    <li class="govuk-breadcrumbs__list-item" aria-current="page">{{ title }}</li>
+  </ol>
+</nav>
+{% endblock %}
+
+{% block main %}
+<article data-unit-page="{{ id }}" data-unit-group="{{ group }}">
+  {% if status == "under-review" %}
+  <div class="alc-warning-banner" role="alert">
+    <h2 class="alc-warning-banner__title">Under review</h2>
+    <p class="govuk-body govuk-!-margin-bottom-0">The law in this unit has changed and is under review.</p>
+  </div>
+  {% endif %}
+
+  <span class="govuk-caption-l">
+    {% if groupObj %}{{ groupObj.title }}{% else %}{{ group }}{% endif %} &middot; Unit {{ id }}
+  </span>
+  <h1 class="govuk-heading-xl govuk-!-margin-bottom-3">{{ title }}</h1>
+
+  <div class="govuk-!-margin-bottom-6">
+    {% if sections and sections.length %}
+    <p class="govuk-body-s govuk-!-margin-bottom-1">
+      <strong>Sections covered:</strong> {{ sections | join(", ") }}
+    </p>
+    {% endif %}
+    <p class="govuk-body-s govuk-!-margin-bottom-1">
+      <strong>Law checked:</strong> {{ law_checked | formatDate }}
+      &middot;
+      <strong>Status:</strong>
+      {% if status == "verified" %}
+        <strong class="govuk-tag govuk-tag--green">Verified</strong>
+      {% elif status == "under-review" %}
+        <strong class="govuk-tag govuk-tag--yellow">Under review</strong>
+      {% else %}
+        <strong class="govuk-tag govuk-tag--grey">Draft</strong>
+      {% endif %}
+    </p>
+  </div>
+
+  {{ content | safe }}
+
+  {% if sources and sources.length %}
+  <section class="alc-block alc-block--sources" aria-labelledby="heading-sources">
+    <h2 id="heading-sources" class="govuk-heading-m alc-block__heading">Sources</h2>
+    <ul class="govuk-list govuk-list--bullet">
+      {% for src in sources %}
+      <li>
+        {% if src.url %}
+          <a class="govuk-link" href="{{ src.url }}" rel="noopener noreferrer">{{ src.title }}</a>
+        {% else %}
+          {{ src.title }}
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <div class="govuk-!-margin-top-6 alc-no-print">
+    {% if groupObj %}
+    <a class="govuk-back-link" href="/groups/{{ groupObj.slug }}/">Back to {{ groupObj.title }}</a>
+    {% else %}
+    <a class="govuk-back-link" href="/">Back to home</a>
+    {% endif %}
+  </div>
+</article>
+{% endblock %}

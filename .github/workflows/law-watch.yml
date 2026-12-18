@@ -1,0 +1,89 @@
+name: Weekly Law-Change Watch
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "lts/*"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check watched legal sources
+        run: node scripts/check-law-changes.js
+
+      - name: Open issue and pull request on change
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const { execSync } = require("child_process");
+
+            if (!fs.existsSync("law-watch-report.json")) return;
+            const report = JSON.parse(fs.readFileSync("law-watch-report.json", "utf8"));
+            if (!report.changes || report.changes.length === 0) {
+              core.info("No legal source changes detected.");
+              return;
+            }
+
+            const lines = [
+              "The weekly law-change watch detected changes in the following watched source(s):",
+              ""
+            ];
+            for (const c of report.changes) {
+              lines.push(`### ${c.name}`);
+              lines.push(`- **URL:** ${c.url}`);
+              lines.push(`- **Previous SHA-256:** \`${c.oldHash}\``);
+              lines.push(`- **New SHA-256:** \`${c.newHash}\``);
+              lines.push(`- **Affected units:** ${c.units.length ? c.units.join(", ") : "None mapped"}`);
+              lines.push("");
+            }
+            lines.push("A pull request has been opened to mark affected units as `under-review`. No legal text or teaching text was modified.");
+
+            const issue = await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `Law change detected: ${report.changes.map(c => c.name).join(", ")}`,
+              body: lines.join("\n")
+            });
+
+            const branch = `law-watch/update-${Date.now()}`;
+            execSync('git config user.name "github-actions[bot]"');
+            execSync('git config user.email "41898282+github-actions[bot]@users.noreply.github.com"');
+            execSync(`git checkout -b ${branch}`);
+            execSync("git add sources/watch.json content/units");
+
+            const status = execSync("git status --porcelain").toString().trim();
+            if (!status) {
+              core.info("No file changes to commit.");
+              return;
+            }
+
+            execSync('git commit -m "chore(law-watch): mark affected units under-review"');
+            execSync(`git push origin ${branch}`);
+
+            await github.rest.pulls.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: "Mark affected units as under-review after law change",
+              head: branch,
+              base: "main",
+              body: `Automated law-change watch update for issue #${issue.data.number}.\n\nOnly front-matter \`status: under-review\` and \`sources/watch.json\` hashes were updated. No legal text or teaching text was edited.`
+            });

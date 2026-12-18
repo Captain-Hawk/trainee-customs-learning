@@ -1,0 +1,18 @@
+---
+permalink: /search-index.json
+eleventyExcludeFromCollections: true
+---
+[
+{%- for unit in collections.unit %}
+  {%- set g = groups | findGroup(unit.data.group) %}
+  {
+    "id": {{ unit.data.id | dump | safe }},
+    "title": {{ unit.data.title | dump | safe }},
+    "group": {{ unit.data.group | dump | safe }},
+    "groupTitle": {{ (g.title if g else unit.data.group) | dump | safe }},
+    "sections": {{ (unit.data.sections or []) | dump | safe }},
+    "status": {{ (unit.data.status or "draft") | dump | safe }},
+    "url": {{ (unit.url | url) | dump | safe }}
+  }{% if not loop.last %},{% endif %}
+{%- endfor %}
+]

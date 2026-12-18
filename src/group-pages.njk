@@ -1,0 +1,48 @@
+---
+pagination:
+  data: groups
+  size: 1
+  alias: group
+layout: group.njk
+eleventyComputed:
+  title: "{{ group.title }}"
+permalink: "/groups/{{ group.slug }}/index.html"
+---
+<span class="govuk-caption-l">Section {{ group.letter | upper }}</span>
+<h1 class="govuk-heading-xl govuk-!-margin-bottom-3">{{ group.title }}</h1>
+<p class="govuk-body-l">{{ group.description }}</p>
+
+{% set groupUnits = collections.unit | unitsByGroup(group.slug) %}
+{% if groupUnits.length %}
+<ul class="govuk-list">
+  {% for unit in groupUnits %}
+  <li class="alc-search__item" data-unit-list-item="{{ unit.data.id }}">
+    <h2 class="govuk-heading-m govuk-!-margin-bottom-1">
+      <a class="govuk-link" href="{{ unit.url }}">{{ unit.data.title }}</a>
+    </h2>
+    <p class="govuk-body-s govuk-!-margin-bottom-1">
+      <strong>Unit ID:</strong> {{ unit.data.id }}
+      {% if unit.data.sections and unit.data.sections.length %}
+        &middot; <strong>Sections:</strong> {{ unit.data.sections | join(", ") }}
+      {% endif %}
+    </p>
+    <p class="govuk-body-s govuk-!-margin-bottom-0">
+      {% if unit.data.status == "verified" %}
+        <strong class="govuk-tag govuk-tag--green">Verified</strong>
+      {% elif unit.data.status == "under-review" %}
+        <strong class="govuk-tag govuk-tag--yellow">Under review</strong>
+      {% else %}
+        <strong class="govuk-tag govuk-tag--grey">Draft</strong>
+      {% endif %}
+      <span class="alc-progress-pill" data-unit-progress-badge="{{ unit.data.id }}"></span>
+    </p>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="govuk-body">No units have been added to this section yet.</p>
+{% endif %}
+
+<p class="govuk-!-margin-top-6">
+  <a class="govuk-back-link" href="/">Back to all sections</a>
+</p>

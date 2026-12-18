@@ -1,0 +1,16 @@
+node_modules/
+dist/
+scripts/
+sources/
+.github/
+README.md
+CONTRIBUTING.md
+LICENSE
+package.json
+package-lock.json
+eleventy.config.js
+.editorconfig
+.gitignore
+content/coverage-map.csv
+src/styles/
+src/assets/

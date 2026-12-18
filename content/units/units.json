@@ -1,0 +1,5 @@
+{
+  "layout": "unit.njk",
+  "tags": ["unit"],
+  "permalink": "/units/{{ id }}/index.html"
+}
