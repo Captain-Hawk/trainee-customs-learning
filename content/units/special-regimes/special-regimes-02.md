@@ -45,7 +45,7 @@ Officer can:
 - Apply the same coasting trade laws and regulations, including rules on crew stores, to foreign aircraft and ships as to Mauritian aircraft and ships (s.112).
 
 Officer cannot:
-- This section gives no power to exempt a foreign aircraft or ship in coasting trade from Mauritian coasting laws (s.112). The law is silent on whether another provision does.
+- Cannot exempt a foreign aircraft or ship in coasting trade from Mauritian coasting laws (s.112).
 
 {% law "Customs Act", "s.113", "customs-act.txt" %}
 113. Officers may board
@@ -65,7 +65,7 @@ Officer can:
 - Require the production of all documents that ought to be on board the aircraft or ship (s.113).
 
 Officer cannot:
-- This section gives no power to demand documents that are not documents which ought to be on board the coasting aircraft or ship (s.113). The law is silent on whether another provision does.
+- Cannot demand documents under this section that are not documents which ought to be on board the coasting aircraft or ship (s.113).
 
 {% law "Customs Act", "s.114", "customs-act.txt" %}
 114. Goods entered outwards without landing
@@ -85,7 +85,7 @@ Officer can:
 - Authorise the master of an aircraft or ship to enter outwards both the vessel or aircraft and non-dutiable coastwise goods for a voyage beyond the seas without first landing them (s.114).
 
 Officer cannot:
-- This section gives no power to allow dutiable coastwise goods to be entered outwards before being landed (s.114). The law is silent on whether another provision does.
+- Cannot allow dutiable coastwise goods to be entered outwards before being landed (s.114).
 
 {% law "Customs Act", "s.115", "customs-act.txt" %}
 115. Bond for stores
@@ -114,7 +114,7 @@ Officer can:
 - Assess whether any deficiency in remaining stores on return to the Island of Mauritius exceeds what is reasonable and hold the master liable for treble the duty, excise duty, and taxes on the excess (s.115(2)).
 
 Officer cannot:
-- This section gives no power to impose treble duty on a store deficiency that the Director-General considers reasonable (s.115(2)). The law is silent on whether another provision does.
+- Cannot impose treble duty on a store deficiency that the Director-General considers reasonable (s.115(2)).
 
 {% law "Customs Act", "s.116", "customs-act.txt" %}
 116. Goods to be carried coastwise

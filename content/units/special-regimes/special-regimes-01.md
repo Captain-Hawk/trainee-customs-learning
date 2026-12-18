@@ -145,7 +145,7 @@ Officer can:
 - Enter goods intended for sale in an approved Deferred Duty and Tax Scheme shop or place (other than at the port or airport) with duty, excise duty, and taxes deferred, subject to prescribed conditions (s.22(1)(b), s.22(2)).
 
 Officer cannot:
-- This section gives no power to apply Deferred Duty and Tax Scheme entry to a shop at the port or airport or to an unapproved place (s.22(1)(b)). The law is silent on whether another provision does.
+- Cannot apply Deferred Duty and Tax Scheme entry to a shop at the port or airport or to an unapproved place (s.22(1)(b)).
 
 {% law "Customs Act", "s.110", "customs-act.txt" %}
 110. Transit or transhipment
@@ -184,7 +184,7 @@ Officer can:
 - Treat goods as liable to forfeiture where a person tranships or attempts to tranship them, or attempts to take them out of Customs control, without prior authorisation (s.110(4)).
 
 Officer cannot:
-- This section gives no power to permit transit or transhipment for goods that were not specifically manifested for transit or transhipment at import or before the appropriate entry is passed (s.110(1)–(2)). The law is silent on whether another provision does.
+- Cannot permit transit or transhipment for goods that were not specifically manifested for transit or transhipment at import or before the appropriate entry is passed (s.110(1)–(2)).
 
 {% law "Customs Act", "s.111", "customs-act.txt" %}
 111. Coasting aircraft or ship

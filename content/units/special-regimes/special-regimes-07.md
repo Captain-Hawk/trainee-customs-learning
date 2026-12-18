@@ -109,7 +109,7 @@ Officer can:
 - Check that a freeport certificate applicant (other than a Global Business Corporation) is a company or cooperative society not engaged in business outside the freeport zone (s.9(3)).
 
 Officer cannot:
-- This section gives no power to Customs to approve or reject a freeport certificate application, as that authority rests with the Economic Development Board (s.9(6)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Freeport Act", "s.10", "freeport-act.txt" %}
 10. Issue of freeport certificate
@@ -179,7 +179,7 @@ Officer can:
 - Note that payment of the Third Schedule annual fee to the Chief Executive Officer is a statutory condition for freeport certificates and s.7(3)(a) authorisations (s.11(1)–(3)).
 
 Officer cannot:
-- This section gives no power to Customs to collect Third Schedule freeport certificate fees, as they are payable to the Chief Executive Officer (s.11(1)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Freeport Act", "s.12", "freeport-act.txt" %}
 12. Suspension or revocation of certificate
@@ -216,7 +216,7 @@ Officer can:
 - Enforce cessation of freeport activities as from the effective date of any suspension or revocation (s.12(2)).
 
 Officer cannot:
-- This section gives no power to suspend or revoke a freeport certificate unilaterally before the statutory show-cause notice procedure and consultation with the Director-General are completed (s.12(1)). The law is silent on whether another provision does.
+- Cannot suspend or revoke a freeport certificate without completing the 30-day written show-cause notice procedure and consultation with the Director-General (s.12(1)).
 
 {% limits %}
 - Under s.9(3), except for a Global Business Corporation, an applicant for a freeport certificate must be a company or cooperative society not engaged in any business activity outside the freeport zone.

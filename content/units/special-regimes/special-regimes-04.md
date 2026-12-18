@@ -51,7 +51,7 @@ Officer can:
 - Direct how goods for transhipment are to be warehoused if they have to leave the customs area prior to transhipment (reg.73(2)).
 
 Officer cannot:
-- This section gives no power to accept a transhipment entry that bypasses electronic submission through TradeNet from the cargo community system (reg.73(1A)). The law is silent on whether another provision does.
+- Cannot accept a transhipment entry that bypasses electronic submission through TradeNet from the cargo community system (reg.73(1A)).
 
 {% law "Customs Regulations", "reg.74", "customs-regulations.txt" %}
 74. Coasting Trade.
@@ -73,7 +73,7 @@ Officer can:
 - Issue one copy of Form No. 22 as voyage clearance for a departing coasting craft once all legal requirements are complied with (reg.74(2)).
 
 Officer cannot:
-- This section gives no power to issue Form No. 22 clearance for a departing coasting craft before all requirements of the law have been complied with (reg.74(2)). The law is silent on whether another provision does.
+- Cannot issue Form No. 22 clearance for a departing coasting craft before all requirements of the law have been complied with (reg.74(2)).
 
 {% law "Customs Regulations", "reg.74A", "customs-regulations.txt" %}
 74A.Import from and export to Agalega, Rodrigues or St Brandon
@@ -89,7 +89,7 @@ Officer can:
 - Require goods imported from or exported or re-exported to Agalega, Rodrigues, or St Brandon to be entered on the appropriate Form No. 33, 34, or 35 (reg.74A).
 
 Officer cannot:
-- This section gives no power to accept an entry for trade with Agalega, Rodrigues, or St Brandon that is not on the appropriate Form No. 33, 34, or 35 (reg.74A). The law is silent on whether another provision does.
+- Cannot accept an entry for trade with Agalega, Rodrigues, or St Brandon that is not on the appropriate Form No. 33, 34, or 35 (reg.74A).
 
 {% law "Customs Regulations", "reg.75", "customs-regulations.txt" %}
 75. Coasting Trade Round the Island of Mauritius.
@@ -108,7 +108,7 @@ Officer can:
 - Require the master of a coasting vessel trading solely round the coast of Mauritius to declare the quantity, description, and loading and discharge places and dates of all goods on board (reg.75).
 
 Officer cannot:
-- This section gives no power to require Form No. 22 under reg.74 from a coasting vessel engaged solely in trade round the coast of Mauritius (reg.75). The law is silent on whether another provision does.
+- Cannot require Form No. 22 under reg.74 from a coasting vessel engaged solely in trade round the coast of Mauritius (reg.75).
 
 {% law "Customs Regulations", "reg.76", "customs-regulations.txt" %}
 76. Samples.

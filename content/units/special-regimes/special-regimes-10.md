@@ -52,7 +52,7 @@ Officer can:
 - Note that Freeport Act offences may be tried by a Magistrate with full penalty power under the Act, or before a Judge without a jury, Intermediate Court, or District Court at the DPP's discretion for MRA Act Fourth Schedule offences (s.23(1)–(2)).
 
 Officer cannot:
-- This section gives no power to Customs to choose the court forum for MRA Act Fourth Schedule offences, as that discretion belongs to the Director of Public Prosecutions (s.23(2)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Freeport Act", "s.24", "freeport-act.txt" %}
 24. Regulations
@@ -74,7 +74,7 @@ Officer can:
 - Enforce regulations and Schedule amendments made by the Minister under s.24 (s.24(1)–(2)).
 
 Officer cannot:
-- This section gives no power to amend the Schedules to the Freeport Act administratively, as that requires Ministerial regulations on the recommendation of the Economic Development Board (s.24(1)(b)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Freeport Act", "s.24A", "freeport-act.txt" %}
 24A. Savings
@@ -113,7 +113,7 @@ Officer can:
 - Verify whether a manufacturing freeport certificate issued before 14 June 2018 remains valid by checking that the company continues the same manufacturing activity (s.24A(1)(b)).
 
 Officer cannot:
-- This section gives no power to treat a freeport certificate issued on or after 16 October 2017 for deleted items 3(9), (13), or (16) as valid for those deleted services (s.24A(2)). The law is silent on whether another provision does.
+- Cannot treat a freeport certificate issued on or after 16 October 2017 for deleted items 3(9), (13), or (16) as valid for those deleted services (s.24A(2)).
 
 {% law "Freeport Act", "s.25", "freeport-act.txt" %}
 25. Consequential amendments
@@ -253,7 +253,7 @@ Officer can:
 - Demand production of records kept under section 31 of the repealed Freeport Act 2001 within 5 years of transaction completion (through the Director-General) (s.26(11)).
 
 Officer cannot:
-- This section gives no power to treat sureties or contracts transferred from the Mauritius Freeport Authority as discharged (s.26(8)). The law is silent on whether another provision does.
+- Cannot treat sureties or contracts transferred from the Mauritius Freeport Authority as discharged (s.26(8)).
 
 {% limits %}
 - Under s.23(2), the choice of court for MRA Act Fourth Schedule offences belongs to the Director of Public Prosecutions.

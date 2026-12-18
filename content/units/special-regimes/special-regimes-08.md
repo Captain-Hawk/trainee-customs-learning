@@ -47,7 +47,7 @@ Officer can:
 - Expect written notice and return of the freeport certificate within 15 days whenever a certificate holder ceases freeport activities or transfers its business in the freeport zone (s.13).
 
 Officer cannot:
-- This section gives no power to extend the statutory deadline for written notice and certificate return (s.13). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Freeport Act", "s.14", "freeport-act.txt" %}
 14. Obligations of freeport developers
@@ -102,7 +102,7 @@ Officer can:
 - Require annual physical stocktaking, an independent licensed auditor's certified stock statement, and immediate written reports of any operator breach (s.14(3), (5)).
 
 Officer cannot:
-- This section gives no power to excuse a freeport developer from liability for missing or unaccounted goods on the ground that an operator inside the zone handled them (s.14(2), (4)(c)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Freeport Act", "s.15", "freeport-act.txt" %}
 15. Control of freeport zones
@@ -151,7 +151,7 @@ Officer can:
 - When duly authorised in writing by the Director-General, issue access passes, deny access to unauthorised persons, and at any time stop and search any person or vehicle entering or leaving a freeport zone (s.15(2)).
 
 Officer cannot:
-- This section gives no power to issue access passes, deny access, or stop and search persons or vehicles to an officer who is not the Director-General or duly authorised in writing by the Director-General (s.15(2)). The law is silent on whether another provision does.
+- Cannot issue access passes, deny access, or stop and search persons or vehicles under this section without being the Director-General or duly authorised in writing by the Director-General (s.15(2)).
 
 {% law "Freeport Act", "s.16", "freeport-act.txt" %}
 16. Goods and services entering a freeport zone
@@ -200,7 +200,7 @@ Officer can:
 - Enforce procedures laid down by the Director-General for supplies under s.16(2) and (2A) (s.16(3)).
 
 Officer cannot:
-- This section gives no power to grant zero-rated VAT to supplies for exhibitions, trade fairs, or events in a freeport zone, or to goods and services excluded under s.21(2) or the First Schedule of the VAT Act (s.16(2)–(2A)). The law is silent on whether another provision does.
+- Cannot grant zero-rated VAT to supplies for exhibitions, trade fairs, or events in a freeport zone, or to goods and services excluded under s.21(2) or the First Schedule of the VAT Act (s.16(2)–(2A)).
 
 {% law "Freeport Act", "s.17", "freeport-act.txt" %}
 17. Goods leaving a freeport zone
@@ -226,7 +226,7 @@ Officer can:
 - Allow duty-free, excise-free, and VAT-free entry for goods removed for display at exhibitions and not intended for sale (s.17(2)).
 
 Officer cannot:
-- This section gives no power to charge duty, excise duty, and VAT on goods removed for display at exhibitions that are not intended for sale (s.17(2)). The law is silent on whether another provision does.
+- Cannot charge duty, excise duty, and VAT on goods removed for display at exhibitions that are not intended for sale (s.17(2)).
 
 {% limits %}
 - Under s.13, written notice and return of the freeport certificate must be completed within 15 days of cessation or transfer.

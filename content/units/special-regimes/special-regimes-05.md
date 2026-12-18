@@ -48,7 +48,7 @@ Officer can:
 - Dispose of unclaimed official samples in such manner as the Comptroller deems fit once one week has elapsed after the passing of the perfect entry (reg.77(2)).
 
 Officer cannot:
-- This section gives no power to refuse to return official samples where return is possible and the importer claims them within one week after the passing of the perfect entry (reg.77(1)). The law is silent on whether another provision does.
+- Cannot refuse to return official samples where return is possible and the importer claims them within one week after the passing of the perfect entry (reg.77(1)).
 
 {% law "Customs Regulations", "reg.90", "customs-regulations.txt" %}
 90. Deferred Duty and Tax Scheme, Voucher Scheme and Promotion of
@@ -271,7 +271,7 @@ Officer can:
 - Enforce the bond, record-keeping, monthly return, annual audited stocktaking, and Director-General stocktaking provisions of reg.90(4)(a)–(b), (10), (11), (12), and (18) against duty-free shops (reg.90A(3)).
 
 Officer cannot:
-- This section gives no power to permit tax-free sales at a duty-free shop to buyers outside the categories listed in reg.90A(2)(a) (reg.90A(2)). The law is silent on whether another provision does.
+- Cannot permit tax-free sales at a duty-free shop to buyers outside the categories listed in reg.90A(2)(a) (reg.90A(2)).
 
 {% law "Freeport Act", "s.1", "freeport-act.txt" %}
 1. Short title
