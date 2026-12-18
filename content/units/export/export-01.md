@@ -43,7 +43,7 @@ Officer can:
 - Require that all entries for exported goods be made on the prescribed export form (s.31).
 
 Officer cannot:
-- This section gives no power to accept an export entry made on a form other than the prescribed export form (s.31). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.91", "customs-act.txt" %}
 91. Landing place of goods for export
@@ -76,7 +76,7 @@ Officer can:
 - Enforce the conditions determined by the Director-General when outward processing of goods is allowed (s.91A).
 
 Officer cannot:
-- This section gives no power to grant outward processing on terms other than those determined by the Director-General (s.91A). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.92", "customs-act.txt" %}
 92. Conditions of export
@@ -114,7 +114,7 @@ Officer can:
 - Allow a compliant exporter authorised by the Director-General to submit a monthly consolidated bill of entry for goods exported by air on the terms determined by the Director-General (s.92(4)(a)).
 
 Officer cannot:
-- This section gives no power to require an electronic export bill of entry for passengers' baggage (s.92(1)). The law is silent on whether another provision does.
+- Cannot require an electronic export bill of entry for passengers' baggage under subsection (1) (s.92(1)).
 - Cannot allow goods to be shipped before a perfect entry under subsection (2) or (3) unless authorised by the Director-General or the Minister, respectively (s.92(2)–(3)).
 
 {% law "Customs Act", "s.93", "customs-act.txt" %}
@@ -133,7 +133,7 @@ Officer can:
 - Require an exporter whose goods were short shipped to report the fact immediately to the Director-General and amend the entry within 7 working days after clearance of the aircraft or ship (s.93).
 
 Officer cannot:
-- This section gives no power to waive the exporter's duty to report short-shipped goods immediately or to amend the entry within the statutory period after clearance (s.93). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% limits %}
 - Under s.91, unshipping or relanding export goods in Mauritius is prohibited without the prior authorisation of the Director-General.

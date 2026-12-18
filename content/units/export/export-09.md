@@ -41,7 +41,7 @@ Officer can:
 - Require every export entry for goods exported under drawback to bear the words "Exported under Drawback" under the description of the goods (reg.70).
 
 Officer cannot:
-- This section gives no power to accept an export entry for drawback goods that omits the required words "Exported under Drawback" under the goods description (reg.70). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.71", "customs-regulations.txt" %}
 71. Post Office Drawback.
@@ -57,7 +57,7 @@ Officer can:
 - Require goods to be exported under drawback through the Post Office to be produced for examination, and supervise their packing and posting (reg.71).
 
 Officer cannot:
-- This section gives no power to clear postal drawback goods that have not been produced for examination or packed and posted under the proper officer's supervision (reg.71). The law is silent on whether another provision does.
+- Cannot clear postal drawback goods that have not been produced for examination or packed and posted under the proper officer's supervision (reg.71).
 
 {% law "Customs Regulations", "reg.72", "customs-regulations.txt" %}
 72. Drawback at Standard Rates.
@@ -73,7 +73,7 @@ Officer can:
 - Process payment for drawback in respect of goods specified in the Second Schedule notwithstanding reg.67 (reg.72).
 
 Officer cannot:
-- This section gives no power to apply standard-rate drawback under this regulation to goods that are not specified in the Second Schedule (reg.72). The law is silent on whether another provision does.
+- Cannot apply standard-rate drawback under this regulation to goods that are not specified in the Second Schedule (reg.72).
 
 {% limits %}
 - Under reg.70, the required wording "Exported under Drawback" must appear specifically under the description of the goods on all entries for goods exported under drawback.

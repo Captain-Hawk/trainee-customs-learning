@@ -48,7 +48,7 @@ Officer can:
 - Verify that a departing aircraft or ship (other than one calling for bunkers, provisions, and stores) holds a certificate of clearance, and that for ships the Director-General has consented to the Director of Shipping granting clearance (s.94).
 
 Officer cannot:
-- This section gives no power to require a clearance certificate from an aircraft or ship calling for bunkers, provisions, and stores (s.94). The law is silent on whether another provision does.
+- Cannot require a clearance certificate from an aircraft or ship calling for bunkers, provisions, and stores (s.94).
 
 {% law "Customs Act", "s.95", "customs-act.txt" %}
 95. Requisites for obtaining clearance
@@ -95,7 +95,7 @@ Officer can:
 - Require the master, where required by the Director-General, to account to the Director-General's satisfaction for any manifested goods not on board (s.96(b)).
 
 Officer cannot:
-- This section gives no power to excuse a master from accounting for manifested goods missing from the vessel or aircraft when required by the Director-General (s.96(b)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.97", "customs-act.txt" %}
 97. Stores subject to seal
@@ -167,7 +167,7 @@ Officer can:
 - Enforce prescribed conditions and procedures for aircraft supplies entering and leaving a Customs-Approved Storeroom (s.97A(3)).
 
 Officer cannot:
-- This section gives no power to approve, revoke, or alter a Customs-Approved Storeroom otherwise than by notice in writing from the Director-General (s.97A(1), (4)). The law is silent on whether another provision does.
+- Cannot approve, revoke, or alter a Customs-Approved Storeroom otherwise than by notice in writing from the Director-General (s.97A(1), (4)).
 
 {% limits %}
 - Under s.94, an aircraft or ship calling for bunkers, provisions, and stores is excluded from the clearance certificate requirement, and ship clearance by the Director of Shipping requires the Director-General's consent.

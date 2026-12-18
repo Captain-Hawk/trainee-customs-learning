@@ -46,7 +46,7 @@ Officer can:
 - Require an exporter to pass an export bill of entry on Single Goods Declaration Form No. 36 before giving any permit for delivery of goods for export (reg.60(1)–(2)).
 
 Officer cannot:
-- This section gives no power to give a permit for the delivery of goods for export before an export entry has been passed (reg.60(2)). The law is silent on whether another provision does.
+- Cannot give a permit for the delivery of goods for export before an export entry has been passed (reg.60(2)).
 
 {% law "Customs Regulations", "reg.61", "customs-regulations.txt" %}
 61. Export of Rum and other spirits.
@@ -84,7 +84,7 @@ Officer can:
 - Watch unshipped spirits outside a non-Customs-Warehouse storage place specified by the Comptroller, at the exporter's expense (reg.61(6)).
 
 Officer cannot:
-- This section gives no power to grant permission for shipment of rum or other spirits before examination by the proper officer (reg.61(2)). The law is silent on whether another provision does.
+- Cannot grant permission for shipment of rum or other spirits before examination by the proper officer (reg.61(2)).
 
 {% law "Customs Regulations", "reg.62", "customs-regulations.txt" %}
 62. Aircraft’s or Ship’s Stores.
@@ -160,7 +160,7 @@ Officer can:
 - Require Form No. 19 for an application under s.100 of the Act and require a Single Goods Declaration Form No. 36 bill of entry to be passed before any stores are shipped (reg.64(1), (3)).
 
 Officer cannot:
-- This section gives no power to allow stores to be shipped before a Single Goods Declaration Form No. 36 bill of entry has been passed (reg.64(3)). The law is silent on whether another provision does.
+- Cannot allow stores to be shipped before a Single Goods Declaration Form No. 36 bill of entry has been passed (reg.64(3)).
 
 {% limits %}
 - Under reg.60(2), no permit for delivery of goods for export may be given before an export entry is passed.

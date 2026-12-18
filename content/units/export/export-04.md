@@ -54,7 +54,7 @@ Officer can:
 - Allow other stores (such as anti-fouling paint, spares, marine oil, and lubricants) to be placed on board without seal where the Director-General is satisfied they are solely for servicing or maintenance (s.104(b)).
 
 Officer cannot:
-- This section gives no power to leave duty-free tobacco, cigars, cigarettes, spirits, wine, ale, or beer unsealed on board before the aircraft or ship leaves Mauritius on the outward voyage (s.104(a)). The law is silent on whether another provision does.
+- Cannot leave duty-free tobacco, cigars, cigarettes, spirits, wine, ale, or beer unsealed on board before the aircraft or ship leaves Mauritius on the outward voyage (s.104(a)).
 
 {% law "Customs Act", "s.105", "customs-act.txt" %}
 105. Penalty for breaking the seal
@@ -93,7 +93,7 @@ Officer can:
 - Report and initiate enforcement action against the master where a lock, mark, or seal under s.97(1) or s.104(a) is unlawfully opened, altered, or broken, or where stores are unlawfully conveyed away before departure (s.105(1)–(2)).
 
 Officer cannot:
-- This section gives no power to impose a fine directly, as the penalties apply on conviction (s.105(1)–(2)). The law is silent on whether another provision does.
+- Cannot impose a fine directly under this section, as the penalties apply on conviction (s.105(1)–(2)).
 
 {% law "Customs Act", "s.105A", "customs-act.txt" %}
 105A. Bunker fuel
@@ -171,7 +171,7 @@ Officer can:
 - Verify that goods claimed for drawback meet the export or freeport-zone admission conditions before drawback is paid (s.106(1)–(4)).
 
 Officer cannot:
-- This section gives no power to pay drawback before the aircraft or ship carrying the goods has left Mauritius, other than when the goods are admitted into a freeport zone exclusively for export (s.106(3)–(4)). The law is silent on whether another provision does.
+- Cannot pay drawback before the aircraft or ship carrying the goods has left Mauritius, except when the goods are admitted into a freeport zone exclusively for export (s.106(3)–(4)).
 
 {% limits %}
 - Under s.104(b), placing non-alcohol/tobacco stores on board without seal is allowed only where the Director-General is satisfied they are solely for servicing or maintenance of the aircraft or ship.

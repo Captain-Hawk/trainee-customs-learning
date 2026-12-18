@@ -50,7 +50,7 @@ Officer can:
 - Enforce any limitation imposed by the Comptroller on other bonded stores where there is reason to believe they are being exported as merchandise under the guise of stores (reg.65(b)).
 
 Officer cannot:
-- This section gives no power to allow tobacco, wines, or spirits to be shipped as stores in quantities that bring the total on board above the regulation 66 maximum for the voyage (reg.65(a)). The law is silent on whether another provision does.
+- Cannot allow tobacco, wines, or spirits to be shipped as stores in quantities that bring the total on board above the regulation 66 maximum for the voyage (reg.65(a)).
 
 {% law "Customs Regulations", "reg.66", "customs-regulations.txt" %}
 66. Quantity of Tobacco, wines and spirits allowed.
@@ -72,7 +72,7 @@ Officer can:
 - Apply the quantities determined by the Comptroller for sugar or other Mauritian-produced goods shipped as stores (reg.66(2)).
 
 Officer cannot:
-- This section gives no power to allow tobacco, spirits, or wine as ship's or aircraft's stores above 250 gms, 1 litre, or 1 litre per person per week respectively (reg.66(1)). The law is silent on whether another provision does.
+- Cannot allow tobacco, spirits, or wine as ship's or aircraft's stores above 250 gms, 1 litre, or 1 litre per person per week respectively (reg.66(1)).
 
 {% law "Customs Regulations", "reg.67", "customs-regulations.txt" %}
 67. Drawback on Goods Exported after Manufacture.

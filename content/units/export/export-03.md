@@ -65,7 +65,7 @@ Officer can:
 - Process surplus ship's stores as entered merchandise or warehoused stores when authorised by the Director-General (s.99).
 
 Officer cannot:
-- This section gives no power to allow surplus ship's stores to be entered as merchandise or warehoused absent the authorisation of the Director-General (s.99). The law is silent on whether another provision does.
+- Cannot allow surplus ship's stores to be entered as merchandise or warehoused without the authorisation of the Director-General (s.99).
 
 {% law "Customs Act", "s.100", "customs-act.txt" %}
 100. Shipment of stores
@@ -128,7 +128,7 @@ Officer can:
 - Allow bona fide stores taken from a bonded warehouse for a departing aircraft or ship to be exported free of duty, excise duty, and taxes, while collecting any export duty prescribed under the Customs Tariff Act (s.101(1)–(2)).
 
 Officer cannot:
-- This section gives no power to exempt departing ship's or aircraft's stores from export duty prescribed in the Customs Tariff Act (s.101(2)). The law is silent on whether another provision does.
+- Cannot exempt departing ship's or aircraft's stores from export duty prescribed in the Customs Tariff Act (s.101(2)).
 
 {% law "Customs Act", "s.102", "customs-act.txt" %}
 102. Amount of stores may be restricted
@@ -149,7 +149,7 @@ Officer can:
 - Enforce any restriction imposed by the Director-General limiting the quantity of bonded stores taken free of duty, excise duty, and taxes to a fair and reasonable amount (s.102).
 
 Officer cannot:
-- This section gives no power to allow duty-free bonded stores above the restricted quantity set by the Director-General (s.102). The law is silent on whether another provision does.
+- Cannot allow duty-free bonded stores above the restricted quantity set by the Director-General (s.102).
 
 {% limits %}
 - Under s.98, ship's stores may only be used by passengers and crew for the service of the aircraft or ship, and cannot be unshipped without the Director-General's permission.

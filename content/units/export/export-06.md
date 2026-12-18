@@ -77,7 +77,7 @@ Officer can:
 - Require the outward manifest delivered under s.95 of the Act to be in accordance with Forms Nos. 2A and IMO FAL Form 2 (Form No. 39 of the First Schedule) (reg.58).
 
 Officer cannot:
-- This section gives no power to accept an outward manifest under section 95 that is not in accordance with Forms Nos. 2A and IMO FAL Form 2 (reg.58). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.58A", "customs-regulations.txt" %}
 58A Methods of delivery of outward manifest.
@@ -95,7 +95,7 @@ Officer can:
 - Require the outward manifest to be delivered electronically through SITA or by another electronic system or manner acceptable to the Director-General (reg.58A(a)–(b)).
 
 Officer cannot:
-- This section gives no power to accept delivery of an outward manifest in a manner neither through SITA nor acceptable to the Director-General (reg.58A). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.59", "customs-regulations.txt" %}
 59. Clearance of Calling Aircraft or Ship.
