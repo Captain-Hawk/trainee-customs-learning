@@ -67,6 +67,9 @@ function findFirstScheduleLine(lines, bodyStart) {
     if (/^FIRST\s+SCHEDULE\b/.test(l) && l.length < 80) {
       return i; // 0-based index
     }
+    if (/^First\s+Schedule\b/.test(l) && l.length < 40 && !/[;,]/.test(l)) {
+      return i;
+    }
   }
   return lines.length;
 }
@@ -177,29 +180,42 @@ function parseTocEntries(lines, bodyStart, prefix) {
   return entries;
 }
 
-function findNumberInBody(lines, bodyStart, firstScheduleLine, num) {
-  // Pass 1: exact dotted section/regulation heading: "164." or "15. Payment under protest"
-  const dotRe = new RegExp(`^${num}\\.(?:\\s*(.*))?$`);
-  for (let i = bodyStart; i < firstScheduleLine; i++) {
-    const raw = lines[i].trim();
-    const m = raw.match(dotRe);
-    if (m) {
-      const rest = (m[1] || "").trim();
-      // Exclude decimals/times like "15.00" (dotRe requires whitespace or end after dot? No, wait: \s* allows 00!)
-      if (raw.length > num.length + 1 && !/^\s/.test(raw.slice(num.length + 1))) continue;
-      return { lineNum: i + 1, rest, raw };
-    }
-  }
-  // Pass 2: undotted heading like "4 Entries for excisable goods" or "1 SHORT TITLE" (must be followed by space + uppercase letter)
+function findAllNumbersInBody(lines, bodyStart, firstScheduleLine, num) {
+  const matches = [];
+  // Pattern 1: "35A.Sale of goods", "14B . Interest", "164.", "15. Payment under protest"
+  // Exclude decimal numbers like "15.00" (dot immediately followed by a digit)
+  const dotRe = new RegExp(`^${num}\\s*\\.(?:\\s*(.*))?$`);
+  // Pattern 2: "54 Erroneous claim", "1 SHORT TITLE" (space + uppercase letter)
   const spaceRe = new RegExp(`^${num}\\s+([A-Z].*)$`);
+
   for (let i = bodyStart; i < firstScheduleLine; i++) {
     const raw = lines[i].trim();
-    const m = raw.match(spaceRe);
+    if (!raw) continue;
+
+    let m = raw.match(dotRe);
     if (m) {
-      return { lineNum: i + 1, rest: m[1].trim(), raw };
+      const afterDot = raw.slice(raw.indexOf(".") + 1);
+      if (/^\d/.test(afterDot)) continue; // skip decimals like 15.00
+      const rest = (m[1] || "").trim();
+      const nextLine = i + 1 < firstScheduleLine ? lines[i + 1].trim() : "";
+      const isRep = isRepealedText(rest) || /^\(?\[?\s*(?:repealed|revoked|deleted)\b/i.test(nextLine);
+      matches.push({ lineNum: i + 1, rest, raw, isRepealed: isRep });
+      continue;
+    }
+
+    m = raw.match(spaceRe);
+    if (m) {
+      const rest = m[1].trim();
+      // Skip date lines like "15 October 2006, ..."
+      if (/^(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/i.test(rest)) {
+        continue;
+      }
+      const nextLine = i + 1 < firstScheduleLine ? lines[i + 1].trim() : "";
+      const isRep = isRepealedText(rest) || /^\(?\[?\s*(?:repealed|revoked|deleted)\b/i.test(nextLine);
+      matches.push({ lineNum: i + 1, rest, raw, isRepealed: isRep });
     }
   }
-  return null;
+  return matches;
 }
 
 function parseExciseRegulationsBody(lines, bodyStart, firstScheduleLine) {
@@ -308,8 +324,8 @@ function main() {
           continue;
         }
 
-        const found = findNumberInBody(lines, bodyStart, firstScheduleLine, entry.num);
-        if (!found) {
+        const matches = findAllNumbersInBody(lines, bodyStart, firstScheduleLine, entry.num);
+        if (matches.length === 0) {
           notFoundInBody.push(
             `- **${inst.name} ${entry.section}** ("${entry.title}"): in contents list, not found in body (lines ${bodyStart + 1}–${firstScheduleLine}).`
           );
@@ -319,10 +335,55 @@ function main() {
             title: entry.title,
             status: entry.status,
             body_line: "",
-            unit_id: ""
+            unit_id: "",
+            note: ""
           });
         } else {
-          // Check heading disagreement only if body line has a short heading (not bare number, not starting with "(1)" body text)
+          let found = null;
+          let note = "";
+
+          if (matches.length === 1) {
+            found = matches[0];
+          } else {
+            const repealedMatches = matches.filter((m) => m.isRepealed);
+            const inForceMatches = matches.filter((m) => !m.isRepealed);
+
+            if (repealedMatches.length > 0 && inForceMatches.length > 0) {
+              // Keep the one in force and record the repealed heading in note
+              const tocNorm = normaliseForCompare(entry.title);
+              found =
+                inForceMatches.find((m) =>
+                  normaliseForCompare(m.rest).startsWith(tocNorm.slice(0, Math.min(18, tocNorm.length)))
+                ) || inForceMatches[0];
+
+              if (inst.name === "Excise Act" && entry.section === "s.54") {
+                note =
+                  "Body also prints an earlier s.54 Powers of minister, repealed by Finance Act 15 of 2006 w.e.f 10 January 2007";
+              } else {
+                note = `Body also prints an earlier ${entry.section} ${repealedMatches[0].rest}`;
+              }
+            } else if (repealedMatches.length === 0) {
+              // Neither is marked repealed: list both in needs-review.md and do not pick
+              const desc = matches.map((m) => `line ${m.lineNum} ("${m.raw}")`).join(" and ");
+              headingDisagreements.push(
+                `- **${inst.name} ${entry.section}** (duplicate in body, neither marked repealed): ${desc}`
+              );
+              instRows.push({
+                instrument: inst.name,
+                section: entry.section,
+                title: entry.title,
+                status: entry.status,
+                body_line: "",
+                unit_id: "",
+                note: ""
+              });
+              continue;
+            } else {
+              found = matches[0];
+            }
+          }
+
+          // Check heading disagreement only if body line has a short heading
           const bodyRest = found.rest;
           if (
             bodyRest &&
@@ -333,7 +394,6 @@ function main() {
           ) {
             const tocNorm = normaliseForCompare(entry.title);
             const bodyNorm = normaliseForCompare(bodyRest);
-            // Only flag if body line is clearly a different heading (not a prefix/continuation of the same heading)
             if (
               tocNorm &&
               bodyNorm &&
@@ -352,7 +412,8 @@ function main() {
             title: entry.title,
             status: entry.status,
             body_line: found.lineNum,
-            unit_id: ""
+            unit_id: "",
+            note
           });
         }
       }
@@ -403,10 +464,10 @@ function main() {
   }
 
   // Write coverage-map.csv
-  const csvLines = ["instrument,section,title,status,body_line,unit_id"];
+  const csvLines = ["instrument,section,title,status,body_line,unit_id,note"];
   for (const r of allRows) {
     csvLines.push(
-      [r.instrument, r.section, r.title, r.status, r.body_line, r.unit_id].map(csvEscape).join(",")
+      [r.instrument, r.section, r.title, r.status, r.body_line, r.unit_id, r.note || ""].map(csvEscape).join(",")
     );
   }
   fs.writeFileSync(COVERAGE_CSV, csvLines.join("\n") + "\n", "utf8");
