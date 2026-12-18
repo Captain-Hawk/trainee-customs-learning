@@ -45,7 +45,7 @@ Officer can:
 - Deal with the goods in accordance with an entry once it has been passed by the Director-General (s.36).
 
 Officer cannot:
-- This section does not give a power to treat an unpassed entry as the warrant to deal with goods under this section (s.36). The law is silent here on whether another provision does.
+- This section gives no power to treat an unpassed entry as the warrant to deal with goods (s.36). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.37", "customs-act.txt" %}
 37. Provisional entry
@@ -70,7 +70,7 @@ Officer can:
 - Require payment of estimated duty, excise duty, and taxes plus a deposit on a provisional entry (s.37(2)).
 
 Officer cannot:
-- This section does not give a power to authorise a provisional entry under s.37(1) without the importer's declaration that full particulars cannot be supplied immediately (s.37(1)). The law is silent here on whether another provision does.
+- This section gives no power to authorise a provisional entry in the absence of the importer's declaration that full particulars cannot be supplied immediately (s.37(1)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.38", "customs-act.txt" %}
 38. Perfect entry
@@ -101,7 +101,7 @@ Officer can:
 - Forfeit the deposit where the importer fails to make complete entry within the allowed period (s.38(1)).
 
 Officer cannot:
-- This section does not give a power to extend the time limit for making a perfect entry by more than 3 further months beyond the initial 3-month period (s.38(1)). The law is silent here on whether another provision does.
+- Cannot extend the time limit for making a perfect entry by a further period exceeding 3 months beyond the initial 3-month period (s.38(1)).
 
 {% law "Customs Act", "s.39", "customs-act.txt" %}
 39. Power to require security
@@ -136,7 +136,7 @@ Officer can:
 - Review a security during its validity period, subject to s.41 (s.39(5)).
 
 Officer cannot:
-- This section does not give a power to accept a bond under s.39(3) without at least one surety that the Director-General considers adequate (s.39(3)). The law is silent here on whether another provision does.
+- This section gives no power to accept a bond lacking at least one surety that the Director-General considers adequate (s.39(3)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.40", "customs-act.txt" %}
 40. Production of security
@@ -155,7 +155,7 @@ Officer can:
 - Produce an overdue security on or after its due date to obtain judgment for its stated liability against the subscribers without further proof, unless release or satisfaction is established (s.40).
 
 Officer cannot:
-- This section does not give a power to obtain judgment under s.40 before the security's due date or where release or satisfaction of the security is established (s.40). The law is silent here on whether another provision does.
+- This section gives no power to obtain judgment on production of a security before its due date or where release or satisfaction of the security is established (s.40). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.38(1), the initial deadline for a perfect entry is 3 months from passing the provisional entry, and any extension by the Director-General must not exceed 3 further months.

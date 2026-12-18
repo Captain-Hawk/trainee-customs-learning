@@ -82,7 +82,7 @@ Officer can:
 - Disapply the duty claim and penalty where satisfied that late submission of the receipt form was due to just or reasonable cause (reg.29(4A)).
 
 Officer cannot:
-- Impose a daily penalty exceeding 20,000 rupees in total under reg.29(3), or enforce the duty and penalty where the Director-General is satisfied of just or reasonable cause under reg.29(4A) (reg.29(3), (4A)).
+- Cannot impose a daily penalty exceeding 20,000 rupees in total, or enforce the duty and penalty where the Director-General is satisfied of just or reasonable cause (reg.29(3), (4A)).
 
 {% law "Customs Regulations", "reg.30", "customs-regulations.txt" %}
 30. Amendment of Bills of Entry.
@@ -104,7 +104,7 @@ Officer can:
 - Require bill-of-entry error amendments to be made on Single Goods Declaration Form No. 36 (reg.30(1)).
 
 Officer cannot:
-- Make a refund or a claim where an amendment under reg.30(1) results in a duty overpayment or underpayment of less than 250 rupees (reg.30(2)).
+- Cannot make a refund or a claim where an amendment results in a duty overpayment or underpayment of less than 250 rupees (reg.30(2)).
 
 {% law "Customs Regulations", "reg.31", "customs-regulations.txt" %}
 31. Passing of Bills of Entry.
@@ -120,7 +120,7 @@ Officer can:
 - Treat a bill of entry as not completely passed until it has been validated at Customs (reg.31).
 
 Officer cannot:
-- This section does not give a power to treat the passing of a bill of entry as completed before validation at Customs (reg.31). The law is silent here on whether another provision does.
+- This section gives no power to treat the passing of a bill of entry as completed before validation at Customs (reg.31). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.33", "customs-regulations.txt" %}
 33. Articles for repair.
@@ -144,7 +144,7 @@ Officer can:
 - Examine the repaired articles produced at the place of shipment on reshipment and endorse Form No. 37 (reg.33(2)).
 
 Officer cannot:
-- This section does not give a power to endorse Form No. 37 for reshipment without the repaired goods being produced at the place of shipment and examined by the officer (reg.33(2)). The law is silent here on whether another provision does.
+- This section gives no power to endorse Form No. 37 for reshipment before the repaired goods are produced at the place of shipment and examined by the officer (reg.33(2)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.29(1)(b) and (3), the beneficiary receipt must be submitted within 15 days after clearance, and the late penalty is 2,000 rupees per day capped at 20,000 rupees (disapplied if just or reasonable cause is shown under reg.29(4A)).

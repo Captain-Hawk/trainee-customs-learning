@@ -55,7 +55,7 @@ Officer can:
 - Apply the 30-day (or prescribed) payment window to Minister-approved petroleum products imported by the State Trading Corporation (s.8(2)).
 
 Officer cannot:
-- This section does not give a power to demand immediate payment under s.8(1) on goods entered to be warehoused in a bonded warehouse or goods free of duty, excise duty, and taxes (s.8(1)). The law is silent here on whether another provision does.
+- This section gives no power to require immediate payment on goods entered to be warehoused in a bonded warehouse or goods free of duty, excise duty, and taxes (s.8(1)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.9", "customs-act.txt" %}
 9. Duty rate
@@ -83,7 +83,7 @@ Officer can:
 - Apply the rates in force at the time of delivery, removal, or export for goods that do not require a bill of entry (s.9(3)).
 
 Officer cannot:
-- Apply a rate from a different date than validation for goods covered by a bill of entry, except as subject to section 3 of the Revenue (Temporary Protection) Act (s.9(1)).
+- Cannot apply a rate other than the rate in force at the time the bill of entry is validated at Customs, subject to section 3 of the Revenue (Temporary Protection) Act (s.9(1)).
 
 {% law "Customs Act", "s.9A", "customs-act.txt" %}
 9A. Time limit for proceeding with validated bill of entry by
@@ -146,8 +146,8 @@ Officer can:
 - Allow deferred monthly payment to a compliant SME or VAT-registered person who provides an adequate bond with at least one surety under ss.39 and 42 (s.9A(3)).
 
 Officer cannot:
-- Claim a total late-submission penalty exceeding 5,000 rupees under s.9A(4) (s.9A(4)).
-- This section does not give a power to grant deferred payment under s.9A(3) unless the SME or VAT-registered person provides an adequate bond with at least one surety and is compliant with a Revenue Law (s.9A(3)). The law is silent here on whether another provision does.
+- Cannot claim a total late-submission penalty exceeding 5,000 rupees (s.9A(4)).
+- This section gives no power to allow deferred payment to an SME or VAT-registered person who has not provided an adequate bond with at least one surety or is not compliant with a Revenue Law (s.9A(3)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.9C", "customs-act.txt" %}
 9C. Time limit for proceeding with validated bill of entry by exporter
@@ -170,7 +170,7 @@ Officer can:
 - Cancel an export bill of entry within 7 days of the outward manifest submission date when the goods covered by it have not been exported (s.9C(3)).
 
 Officer cannot:
-- Leave an unexported bill of entry uncancelled beyond 7 days from the date of submission of the outward manifest (s.9C(3)).
+- Cannot leave an unexported bill of entry uncancelled beyond 7 days from the date of submission of the outward manifest (s.9C(3)).
 
 {% law "Customs Act", "s.10", "customs-act.txt" %}
 10. Weights and measures
@@ -187,7 +187,7 @@ Officer can:
 - Ascertain the weight or measurement of goods for specific-duty purposes using the standard weights and measures established by Mauritian law (s.10).
 
 Officer cannot:
-- This section does not give a power to ascertain dutiable weight or measurement using non-standard units not established by the laws of Mauritius (s.10). The law is silent here on whether another provision does.
+- This section gives no power to ascertain dutiable weight or measurement using units other than the standard weights and measures established by the laws of Mauritius (s.10). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.8(2), the 30-day deferred payment period applies only to Minister-approved petroleum products imported by the State Trading Corporation.

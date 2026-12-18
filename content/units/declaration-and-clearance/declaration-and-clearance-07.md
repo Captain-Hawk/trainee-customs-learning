@@ -51,7 +51,7 @@ Officer can:
 - Grant a proportional abatement of ad valorem duty or excise duty for pre-landing damage upon the importer's written statement, or waive/refund the whole duty for totally damaged goods or goods ordered destroyed as unfit for consumption (reg.17(1)).
 
 Officer cannot:
-- This section does not give a power to waive or refund duty or excise duty where there is sufficient evidence that the goods were damaged wilfully or by neglect, or allowed to become unfit for consumption after landing (reg.17(2)). The law is silent here on whether another provision does.
+- This section gives no power to waive or refund duty or excise duty where there is sufficient evidence that the goods were damaged wilfully or by neglect, or were allowed to become unfit for consumption after landing (reg.17(2)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.17A", "customs-regulations.txt" %}
 17A. Goods defective, obsolete or not according to specifications
@@ -72,7 +72,7 @@ Officer can:
 - Refuse a refund under s.23(1A) unless written notice is given within 5 working days of clearance, the seller agrees to the return, and the goods are returned within 6 months of notification (reg.17A(a)–(c)).
 
 Officer cannot:
-- Grant a refund under reg.17A if any of the three conditions—5-working-day written notice, seller's agreement, or return within 6 months of notification—is missing (reg.17A).
+- Cannot grant a refund unless the importer gives written notice within 5 working days of clearance, the seller agrees to the return, and the goods are returned within 6 months of notification (reg.17A).
 
 {% law "Customs Regulations", "reg.18", "customs-regulations.txt" %}
 18. Unsound Food.
@@ -100,7 +100,7 @@ Officer can:
 - Detain and deal with covered potable spirits under s.14 of the Food and Drugs Act if no compliant written warranty or certificate of analysis is produced, or exempt well-known proprietary brands (reg.18(2)).
 
 Officer cannot:
-- This section does not give a power to order destruction of unsound food under reg.18(1) without the Ministry of Health officer's inspection and order (reg.18(1)). The law is silent here on whether another provision does.
+- This section gives no power to order destruction of unsound food; that order is for an officer of the Ministry of Health after inspection (reg.18(1)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.27", "customs-regulations.txt" %}
 27. Information to be given on Entries.
@@ -121,7 +121,7 @@ Officer can:
 - Require full description, quantity, value, statutory/statistical particulars, and complete commission details (beneficiary, place, and mode of payment) on every bill of entry (reg.27(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to accept an entry that omits required description, quantity, value, or commission particulars under this regulation (reg.27(1)–(2)). The law is silent here on whether another provision does.
+- This section gives no power to accept an entry that omits required description, quantity, value, or commission particulars (reg.27(1)–(2)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.28", "customs-regulations.txt" %}
 28. Form of bill of entry
@@ -140,7 +140,7 @@ Officer can:
 - Require electronic bills of entry to conform to Single Goods Declaration Form No. 36 and hard-copy bills of entry to be certified on the recto by the TradeNet User (reg.28(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to accept an uncertified hard copy of a bill of entry from a TradeNet User under reg.28(2) (reg.28(2)). The law is silent here on whether another provision does.
+- This section gives no power to accept an uncertified hard copy of a bill of entry from a TradeNet User (reg.28(2)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under reg.17(2), no duty waiver or refund is allowed where goods were damaged wilfully or by neglect or allowed to become unfit after landing.
