@@ -107,7 +107,7 @@ Officer can:
 
 Officer cannot:
 - Cannot grant the s.16B(2) facilities again to a TradeNet user before 12 months have expired from the date specified in the Director-General's written withdrawal notification (s.16B(7)).
-- This section gives no power to access a qualified TradeNet user's business premises outside reasonable times or for purposes other than examining the documents referred to in s.16B(2) (s.16B(5)). The law is silent on whether another provision does.
+- Cannot access a qualified TradeNet user's business premises outside reasonable times or for purposes other than examining the documents referred to in s.16B(2) (s.16B(5)).
 
 {% law "Customs Act", "s.16C", "customs-act.txt" %}
 16C. Agency Cooperation
@@ -143,7 +143,7 @@ Officer can:
 - Share mutually agreed information (Director-General) electronically or in another appropriate manner with another public sector agency or parastatal body for the discharge of its functions under s.16C(1)(a)–(d) (s.16C(1)).
 
 Officer cannot:
-- This section gives no power to share information with a body other than a public sector agency or parastatal body, or to share information that is not mutually agreed upon and required for the listed functions (s.16C(1)). The law is silent on whether another provision does.
+- Cannot share information with a body other than a public sector agency or parastatal body, or share information that is not mutually agreed upon and required for the listed functions (s.16C(1)).
 
 {% law "Customs Act", "s.16D", "customs-act.txt" %}
 16D. Coordinated Border Management Unit

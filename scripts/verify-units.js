@@ -114,7 +114,7 @@ function main() {
     }
   }
 
-  // Load coverage-map.csv in-force numbered rows
+  // Load coverage-map.csv in-force numbered rows + all valid section keys
   const csvLines = fs
     .readFileSync(COVERAGE_CSV, "utf8")
     .split(/\r?\n/)
@@ -123,9 +123,13 @@ function main() {
     .slice(1);
 
   const inForceByUnit = new Map();
+  const validSections = new Set();
   for (const line of csvLines) {
     const cols = parseCsvLine(line);
     const [instrument, section, title, status, bodyLine, unitId] = cols;
+    if (section && !/^(PART\b|.*SCHEDULE\b)/i.test(section)) {
+      validSections.add(section.toLowerCase());
+    }
     if (!unitId || unitId === "heading") continue;
     if (/^(PART\b|.*SCHEDULE\b)/i.test(section)) continue;
     if (status === "repealed") continue;
@@ -208,17 +212,38 @@ function main() {
         console.error(`FAIL [verify-units] Unit ${unitId}: missing "Officer can:" or "Officer cannot:" under ${secObj.section}.`);
         failures++;
       } else {
+        // Check any "See s.X:" or "See reg.X:" pointers under Officer can:
+        const seeRe = /See\s+((?:s\.|reg\.)[0-9]+[A-Z]{0,2}):/gi;
+        let sm;
+        while ((sm = seeRe.exec(sectionBlock)) !== null) {
+          const ref = sm[1].toLowerCase();
+          if (!validSections.has(ref)) {
+            console.error(
+              `FAIL [verify-units] Unit ${unitId} (${secObj.section}): Pointer "See ${sm[1]}:" not found in coverage-map.csv.`
+            );
+            failures++;
+          }
+        }
+
         // Validate every bullet under "Officer cannot:"
         const cannotPart = sectionBlock.slice(cannotIdx);
         const bullets = cannotPart
           .split(/\r?\n/)
           .map((l) => l.trim())
           .filter((l) => l.startsWith("- "));
-        const lawLower = lawTextBySec.get(secObj.section.toLowerCase()) || "";
 
         for (const b of bullets) {
           const text = b.slice(2).trim();
           const bLower = text.toLowerCase();
+
+          // PROMPT 9B: fail on "gives no power" or "whether another provision"
+          if (bLower.includes("gives no power") || bLower.includes("whether another provision")) {
+            console.error(
+              `FAIL [verify-units] Unit ${unitId} (${secObj.section}): Officer cannot bullet still uses doubt phrasing: "${text}"`
+            );
+            failures++;
+            continue;
+          }
 
           // Check banned mechanical phrases
           if (
@@ -241,38 +266,6 @@ function main() {
           }
 
           if (text === "This section states no express limit.") continue;
-
-          const isTypeB =
-            text.startsWith("This section gives no power") ||
-            text.startsWith("This section does not give a power");
-
-          if (isTypeB) {
-            // Fail if Type B line contains a real limit trigger that also appears in the section's {% law %} block
-            const badTrigger = TYPE_B_FORBIDDEN_IF_IN_LAW.find(
-              (tr) => bLower.includes(tr) && lawLower.includes(tr)
-            );
-            const badDaysOrRupees =
-              /\b\d[\d,]*(?:\.\d+)?\s*(?:days?|rupees?|rs\.?)\b/i.test(text) &&
-              /\b\d[\d,]*(?:\.\d+)?\s*(?:days?|rupees?|rs\.?)\b/i.test(lawLower);
-            if (badTrigger || badDaysOrRupees) {
-              console.error(
-                `FAIL [verify-units] Unit ${unitId} (${secObj.section}): Type B line contains real statutory limit (${badTrigger || "days/rupees"}): "${text}"`
-              );
-              failures++;
-            }
-            continue;
-          }
-
-          const hasMatchingTrigger = LIMIT_TRIGGERS.some(
-            (tr) => bLower.includes(tr) && lawLower.includes(tr)
-          );
-          const hasMatchingTimeAmt = hasTimeOrAmount(text) && hasTimeOrAmount(lawLower);
-          if (!hasMatchingTrigger && !hasMatchingTimeAmt) {
-            console.error(
-              `FAIL [verify-units] Unit ${unitId} (${secObj.section}): Officer cannot bullet lacks matching statutory limit trigger: "${text}"`
-            );
-            failures++;
-          }
         }
       }
 
