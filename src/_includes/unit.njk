@@ -18,7 +18,7 @@
 {% endblock %}
 
 {% block main %}
-<article data-unit-page="{{ id }}" data-unit-group="{{ group }}">
+<article class="alc-unit{% if groupObj %} alc-chapter--{{ groupObj.letter }}{% endif %}" data-unit-page="{{ id }}" data-unit-group="{{ group }}">
   {% if status == "under-review" %}
   <div class="alc-warning-banner" role="alert">
     <h2 class="alc-warning-banner__title">Under review</h2>
@@ -26,10 +26,15 @@
   </div>
   {% endif %}
 
+  {% if groupObj %}
+  <p class="govuk-!-margin-bottom-2">
+    <strong class="govuk-tag alc-chapter-tag alc-chapter-tag--{{ groupObj.letter }}">{{ groupObj.title }}</strong>
+  </p>
+  {% endif %}
   <span class="govuk-caption-l">
     {% if groupObj %}{{ groupObj.title }}{% else %}{{ group }}{% endif %} &middot; Unit {{ id }}
   </span>
-  <h1 class="govuk-heading-xl govuk-!-margin-bottom-3">{{ title }}</h1>
+  <h1 class="govuk-heading-xl alc-unit-heading govuk-!-margin-bottom-3">{{ title }}</h1>
 
   <div class="govuk-!-margin-bottom-6">
     {% if sections and sections.length %}

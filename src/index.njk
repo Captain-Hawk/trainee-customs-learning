@@ -25,7 +25,7 @@ permalink: /index.html
   <div class="alc-card-grid">
     {% for group in groups %}
       {% set groupUnits = collections.unit | unitsByGroup(group.slug) %}
-      <article class="alc-card" data-group-card="{{ group.slug }}">
+      <article class="alc-card alc-card--{{ group.letter }}" data-group-card="{{ group.slug }}">
         <div>
           <span class="alc-card__letter">Section {{ group.letter | upper }}</span>
           <h3 class="alc-card__title">

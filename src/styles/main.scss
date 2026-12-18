@@ -1,13 +1,98 @@
-$govuk-font-family: "Public Sans", Arial, sans-serif;
+$govuk-font-family: "Public Sans Variable", "Public Sans", Arial, sans-serif;
 $govuk-include-default-font-face: false;
 $govuk-new-organisation-colours: true;
 
 @import "govuk-frontend/dist/govuk/index";
 
-// Brand & layout overrides (no crown logo, no GOV.UK wordmark, Public Sans everywhere)
+// Self-hosted variable fonts (latin woff2)
+@font-face {
+  font-family: "Public Sans Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./fonts/public-sans-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Public Sans Variable";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./fonts/public-sans-latin-wght-italic.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Source Serif 4 Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url("./fonts/source-serif-4-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Source Serif 4 Variable";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url("./fonts/source-serif-4-latin-wght-italic.woff2") format("woff2-variations");
+}
+
+// Typography hierarchy by weight
+.govuk-heading-xl {
+  font-weight: 800;
+}
+
+.govuk-heading-l {
+  font-weight: 700;
+}
+
+.govuk-heading-m {
+  font-weight: 650;
+}
+
+.govuk-heading-s {
+  font-weight: 600;
+}
+
+.govuk-body,
+.govuk-body-l,
+.govuk-body-s,
+.govuk-list {
+  font-weight: 400;
+}
+
+.govuk-caption-xl,
+.govuk-caption-l,
+.govuk-caption-m,
+.govuk-hint {
+  font-weight: 400;
+  color: govuk-colour("dark-grey");
+}
+
+.govuk-button,
+.alc-header__nav-link {
+  font-weight: 600;
+}
+
+// Chapter colour palette (GOV.UK palette only via govuk-colour())
+$alc-chapter-colours: (
+  a: (bg: govuk-colour("blue"), text: govuk-colour("white")),
+  b: (bg: govuk-colour("turquoise"), text: govuk-colour("black")),
+  c: (bg: govuk-colour("green"), text: govuk-colour("white")),
+  d: (bg: govuk-colour("purple"), text: govuk-colour("white")),
+  e: (bg: govuk-colour("orange"), text: govuk-colour("black")),
+  f: (bg: govuk-colour("light-blue"), text: govuk-colour("black")),
+  g: (bg: govuk-colour("pink"), tag-bg: govuk-tint(govuk-colour("pink"), 80%), text: govuk-shade(govuk-colour("pink"), 40%)),
+  h: (bg: govuk-colour("yellow"), text: govuk-colour("black")),
+  i: (bg: govuk-colour("bright-purple"), text: govuk-colour("white")),
+  j: (bg: govuk-colour("red"), text: govuk-colour("white")),
+  k: (bg: govuk-colour("dark-blue"), text: govuk-colour("white")),
+  l: (bg: govuk-colour("black"), text: govuk-colour("white"))
+);
+
+// Header: GOV.UK blue background, white text, no black
 .alc-header {
-  background-color: govuk-colour("black");
-  border-bottom: 10px solid govuk-colour("blue");
+  background-color: govuk-colour("blue");
   color: govuk-colour("white");
 }
 
@@ -17,7 +102,7 @@ $govuk-new-organisation-colours: true;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 14px 0;
+  padding: 16px 0;
 }
 
 .alc-header__brand {
@@ -86,12 +171,12 @@ $govuk-new-organisation-colours: true;
   flex-direction: column;
   justify-content: space-between;
   background-color: govuk-colour("light-grey");
-  border-top: 4px solid govuk-colour("blue");
+  border-top: 5px solid govuk-colour("blue");
   padding: 20px;
   transition: background-color 0.15s ease;
 
   &:hover {
-    background-color: #e5e7e9;
+    background-color: mix(govuk-colour("black"), govuk-colour("light-grey"), 6%);
   }
 }
 
@@ -142,6 +227,37 @@ $govuk-new-organisation-colours: true;
   margin: 0;
 }
 
+// Per-chapter accents (card top border, unit chapter tag, unit heading left border, limits light tint)
+@each $letter, $spec in $alc-chapter-colours {
+  $bg: map-get($spec, bg);
+  $tag-bg: if(map-has-key($spec, tag-bg), map-get($spec, tag-bg), $bg);
+  $fg: map-get($spec, text);
+  $tint: mix(govuk-colour("white"), $bg, 90%);
+
+  .alc-card--#{$letter} {
+    border-top: 5px solid $bg;
+  }
+
+  .alc-chapter-tag--#{$letter} {
+    background-color: $tag-bg;
+    color: $fg;
+  }
+
+  .alc-chapter--#{$letter} {
+    .alc-unit-heading {
+      border-left: 5px solid $bg;
+      padding-left: 16px;
+    }
+
+    .alc-block--limits {
+      background-color: $tint;
+      border-left: 5px solid $bg;
+      padding: 20px;
+      color: govuk-colour("black");
+    }
+  }
+}
+
 // Search box & results
 .alc-search {
   background-color: govuk-colour("light-grey");
@@ -178,12 +294,20 @@ $govuk-new-organisation-colours: true;
   margin-top: 0;
 }
 
+// Floor case panel: light-grey GOV.UK panel
+.alc-block--floor-case {
+  background-color: govuk-colour("light-grey");
+  padding: 20px;
+  border-bottom: none;
+}
+
 .alc-street-rule {
-  background-color: #ebf3fa;
-  border-left: 6px solid govuk-colour("blue");
+  background-color: mix(govuk-colour("white"), govuk-colour("blue"), 90%);
+  border-left: 5px solid govuk-colour("blue");
   padding: 20px;
   font-size: 1.25rem;
   font-weight: 600;
+  color: govuk-colour("black");
 }
 
 .alc-law-meta {
@@ -193,15 +317,18 @@ $govuk-new-organisation-colours: true;
   font-weight: 600;
 }
 
+// Law text only: Source Serif 4 Variable, weight 400, line-height 1.6
 .alc-law-text {
   white-space: pre-wrap;
-  font-family: "Public Sans", Arial, sans-serif;
+  font-family: "Source Serif 4 Variable", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.6;
 }
 
 .alc-reveal-panel {
   margin-top: 12px;
   padding: 16px;
-  background-color: govuk-colour("light-grey");
+  background-color: govuk-colour("white");
   border-left: 4px solid govuk-colour("green");
 }
 
@@ -231,9 +358,10 @@ $govuk-new-organisation-colours: true;
 
 .alc-warning-banner {
   border: 5px solid govuk-colour("yellow");
-  background-color: #fff7d6;
+  background-color: mix(govuk-colour("white"), govuk-colour("yellow"), 85%);
   padding: 20px;
   margin-bottom: 28px;
+  color: govuk-colour("black");
 }
 
 .alc-warning-banner__title {
@@ -248,13 +376,14 @@ $govuk-new-organisation-colours: true;
   vertical-align: middle;
 }
 
-// Footer
+// Footer: GOV.UK light-grey
 .alc-footer {
   background-color: govuk-colour("light-grey");
   border-top: 1px solid govuk-colour("mid-grey");
   padding: 32px 0;
   margin-top: 48px;
   font-size: 0.95rem;
+  color: govuk-colour("black");
 }
 
 .alc-footer__links {
@@ -264,6 +393,18 @@ $govuk-new-organisation-colours: true;
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
+}
+
+.alc-reading {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid govuk-colour("mid-grey");
+}
+
+.alc-reading:first-of-type {
+  margin-top: 8px;
+  padding-top: 0;
+  border-top: none;
 }
 
 // Print-specific helpers
@@ -290,20 +431,8 @@ $govuk-new-organisation-colours: true;
   }
 
   .alc-go-deeper-print {
-    border: 2px solid #0b0c0c;
+    border: 2px solid govuk-colour("black");
     padding: 12px 16px;
     margin: 16px 0;
   }
-}
-
-.alc-reading {
-  margin-top: 16px;
-  padding-top: 12px;
-  border-top: 1px solid govuk-colour("mid-grey");
-}
-
-.alc-reading:first-of-type {
-  margin-top: 8px;
-  padding-top: 0;
-  border-top: none;
 }

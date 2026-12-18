@@ -1,0 +1,141 @@
+const fs = require("fs");
+const path = require("path");
+const sass = require("sass");
+
+const ROOT = process.cwd();
+const SCSS_PATH = path.join(ROOT, "src/styles/main.scss");
+
+function hexToRgb(hex) {
+  let h = String(hex || "").trim().replace(/^#/, "");
+  if (h.length === 3) h = h.split("").map((c) => c + c).join("");
+  if (h.length !== 6) return null;
+  return [
+    parseInt(h.slice(0, 2), 16),
+    parseInt(h.slice(2, 4), 16),
+    parseInt(h.slice(4, 6), 16)
+  ];
+}
+
+function relativeLuminance([r, g, b]) {
+  const srgb = [r, g, b].map((v) => {
+    const c = v / 255;
+    return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+  });
+  return 0.2126 * srgb[0] + 0.7152 * srgb[1] + 0.0722 * srgb[2];
+}
+
+function parseColorToRgb(val) {
+  if (!val) return null;
+  const s = String(val).trim().toLowerCase();
+  if (s === "white") return [255, 255, 255];
+  if (s === "black") return [0, 0, 0];
+  const rgbM = s.match(/^rgb\(\s*(\d+(?:\.\d+)?)(%?)\s*,\s*(\d+(?:\.\d+)?)(%?)\s*,\s*(\d+(?:\.\d+)?)(%?)\s*\)$/);
+  if (rgbM) {
+    const ch = (v, isPct) => Math.round(isPct ? (parseFloat(v) / 100) * 255 : parseFloat(v));
+    return [ch(rgbM[1], rgbM[2] === "%"), ch(rgbM[3], rgbM[4] === "%"), ch(rgbM[5], rgbM[6] === "%")];
+  }
+  return hexToRgb(s);
+}
+
+function contrastRatio(c1, c2) {
+  const rgb1 = parseColorToRgb(c1);
+  const rgb2 = parseColorToRgb(c2);
+  if (!rgb1 || !rgb2) return null;
+  const l1 = relativeLuminance(rgb1);
+  const l2 = relativeLuminance(rgb2);
+  const lighter = Math.max(l1, l2);
+  const darker = Math.min(l1, l2);
+  return (lighter + 0.05) / (darker + 0.05);
+}
+
+function extractColorFromRule(css, selector) {
+  const esc = selector.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const re = new RegExp(`(?:^|[},\\s])${esc}\\s*\\{([^}]*)\\}`, "i");
+  const m = css.match(re);
+  if (!m) return { color: null, bg: null };
+  const body = m[1];
+  const colorM = body.match(/(?:^|;)\s*color:\s*(#[0-9a-fA-F]{3,6}|rgb\([^)]+\)|white|black)/i);
+  const bgM = body.match(/background-color:\s*(#[0-9a-fA-F]{3,6}|rgb\([^)]+\)|white|black)/i);
+  return {
+    color: colorM ? colorM[1].trim() : null,
+    bg: bgM ? bgM[1].trim() : null
+  };
+}
+
+function main() {
+  const compiled = sass.compile(SCSS_PATH, {
+    loadPaths: [path.join(ROOT, "node_modules")],
+    quietDeps: true
+  });
+  const css = compiled.css;
+
+  const pairs = [];
+  const pushPair = (label, fg, bg) => pairs.push({ label, fg, bg });
+
+  // Core UI surfaces
+  const header = extractColorFromRule(css, ".alc-header");
+  pushPair("Header (.alc-header)", header.color, header.bg);
+
+  const footer = extractColorFromRule(css, ".alc-footer");
+  pushPair("Footer (.alc-footer)", footer.color, footer.bg);
+
+  const card = extractColorFromRule(css, ".alc-card");
+  const cardDesc = extractColorFromRule(css, ".alc-card__desc");
+  const cardLink = extractColorFromRule(css, ".alc-card__link");
+  const cardMeta = extractColorFromRule(css, ".alc-card__meta");
+  pushPair("Card body (.alc-card__desc on .alc-card)", cardDesc.color, card.bg);
+  pushPair("Card link (.alc-card__link on .alc-card)", cardLink.color, card.bg);
+  pushPair("Card meta (.alc-card__meta on .alc-card)", cardMeta.color, card.bg);
+
+  const floorCase = extractColorFromRule(css, ".alc-block--floor-case");
+  pushPair("Floor case panel (.alc-block--floor-case)", "#0b0c0c", floorCase.bg);
+
+  const streetRule = extractColorFromRule(css, ".alc-street-rule");
+  pushPair("Street rule box (.alc-street-rule)", streetRule.color, streetRule.bg);
+
+  const warning = extractColorFromRule(css, ".alc-warning-banner");
+  pushPair("Warning banner (.alc-warning-banner)", warning.color, warning.bg);
+
+  // All 12 chapter tags and limits boxes
+  for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"]) {
+    const tag = extractColorFromRule(css, `.alc-chapter-tag--${letter}`);
+    pushPair(`Chapter ${letter} tag (.alc-chapter-tag--${letter})`, tag.color, tag.bg);
+
+    const lim = extractColorFromRule(css, `.alc-chapter--${letter} .alc-block--limits`);
+    pushPair(`Chapter ${letter} limits box`, lim.color, lim.bg);
+  }
+
+  let failures = 0;
+  let minRatio = Infinity;
+  let minLabel = "";
+
+  for (const p of pairs) {
+    const ratio = contrastRatio(p.fg, p.bg);
+    if (ratio === null) {
+      console.error(`FAIL [verify-contrast] ${p.label}: missing colour (fg=${p.fg}, bg=${p.bg})`);
+      failures++;
+      continue;
+    }
+    if (ratio < minRatio) {
+      minRatio = ratio;
+      minLabel = p.label;
+    }
+    if (ratio < 4.5) {
+      console.error(
+        `FAIL [verify-contrast] ${p.label}: ${ratio.toFixed(2)}:1 < 4.5:1 (fg=${p.fg}, bg=${p.bg})`
+      );
+      failures++;
+    }
+  }
+
+  if (failures > 0) {
+    console.error(`verify-contrast failed with ${failures} error(s).`);
+    process.exit(1);
+  }
+
+  console.log(
+    `verify-contrast passed (${pairs.length} colour pairs checked; minimum ${minRatio.toFixed(2)}:1 on ${minLabel}, all >= 4.5:1).`
+  );
+}
+
+main();

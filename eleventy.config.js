@@ -33,6 +33,12 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({
     "node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.js": "assets/govuk-frontend.min.js"
   });
+  eleventyConfig.addPassthroughCopy({
+    "node_modules/@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2": "assets/fonts/public-sans-latin-wght-normal.woff2",
+    "node_modules/@fontsource-variable/public-sans/files/public-sans-latin-wght-italic.woff2": "assets/fonts/public-sans-latin-wght-italic.woff2",
+    "node_modules/@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2": "assets/fonts/source-serif-4-latin-wght-normal.woff2",
+    "node_modules/@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-italic.woff2": "assets/fonts/source-serif-4-latin-wght-italic.woff2"
+  });
 
   eleventyConfig.addFilter("formatDate", formatDate);
 

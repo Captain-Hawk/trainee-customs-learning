@@ -13,12 +13,15 @@
     "verify:coverage": "node scripts/verify-coverage.js",
     "verify:sources": "node scripts/verify-sources.js",
     "verify:units": "node scripts/verify-units.js",
-    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units",
+    "verify:contrast": "node scripts/verify-contrast.js",
+    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units && npm run verify:contrast",
     "build:site": "npm run verify && npm run build:css && eleventy",
     "build:pdf": "node scripts/build-pdf.js",
     "build": "npm run build:site"
   },
   "dependencies": {
+    "@fontsource-variable/public-sans": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
     "govuk-frontend": "^5.8.0"
   },
   "devDependencies": {
