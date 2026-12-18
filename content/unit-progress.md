@@ -3,21 +3,21 @@
 ## A. Foundations
 
 - [done] foundations-records-and-computers (3 sections): Customs Act s.127, Customs Act s.127A, Customs Act s.127B
-- [todo] foundations-01 (5 sections): Customs Act s.1, Customs Act s.2, Customs Act s.3, Customs Act s.4, Customs Act s.4A
-- [todo] foundations-02 (5 sections): Customs Act s.4B, Customs Act s.5, Customs Act s.6, Customs Act s.7, Customs Act s.7A
-- [todo] foundations-03 (5 sections): Customs Act s.117, Customs Act s.118, Customs Act s.119, Customs Act s.119A, Customs Act s.119B
-- [todo] foundations-04 (5 sections): Customs Act s.120, Customs Act s.121, Customs Act s.122, Customs Act s.123, Customs Act s.124
-- [todo] foundations-05 (5 sections): Customs Act s.125, Customs Act s.125A, Customs Act s.125B, Customs Act s.126, Customs Act s.150
-- [todo] foundations-06 (5 sections): Customs Act s.163, Customs Act s.164, Customs Act s.165, Customs Act s.166, Customs Act s.167
-- [todo] foundations-07 (5 sections): Customs Act s.168, Customs Act s.169, Customs Act s.170, Customs Regulations reg.1, Customs Regulations reg.2
-- [todo] foundations-08 (5 sections): Customs Regulations reg.3, Customs Regulations reg.3A, Customs Regulations reg.3B, Customs Regulations reg.4, Customs Regulations reg.5
-- [todo] foundations-09 (5 sections): Customs Regulations reg.6, Customs Regulations reg.7, Customs Regulations reg.8, Customs Regulations reg.8A, Customs Regulations reg.8B
-- [todo] foundations-10 (5 sections): Customs Regulations reg.8C, Customs Regulations reg.8D, Customs Regulations reg.19, Customs Regulations reg.91, Customs Regulations reg.92
-- [todo] foundations-11 (5 sections): Customs Regulations reg.93, Customs Regulations reg.93A, Customs Regulations reg.94, Customs Regulations reg.94A, Customs Regulations reg.95
-- [todo] foundations-12 (5 sections): Excise Act s.1, Excise Act s.2, Excise Act s.51, Excise Act s.53, Excise Act s.54
-- [todo] foundations-13 (5 sections): Excise Act s.55, Excise Act s.56, Excise Act s.57, Excise Act s.57A, Excise Act s.58
-- [todo] foundations-14 (5 sections): Excise Act s.59, Excise Regulations reg.1, Excise Regulations reg.2, Excise Regulations reg.100, Excise Regulations reg.101
-- [todo] foundations-15 (4 sections): Excise Regulations reg.102, Excise Regulations reg.103, Excise Regulations reg.104, Excise Regulations reg.105
+- [done] foundations-01 (5 sections): Customs Act s.1, Customs Act s.2, Customs Act s.3, Customs Act s.4, Customs Act s.4A
+- [done] foundations-02 (5 sections): Customs Act s.4B, Customs Act s.5, Customs Act s.6, Customs Act s.7, Customs Act s.7A
+- [done] foundations-03 (5 sections): Customs Act s.117, Customs Act s.118, Customs Act s.119, Customs Act s.119A, Customs Act s.119B
+- [done] foundations-04 (5 sections): Customs Act s.120, Customs Act s.121, Customs Act s.122, Customs Act s.123, Customs Act s.124
+- [done] foundations-05 (5 sections): Customs Act s.125, Customs Act s.125A, Customs Act s.125B, Customs Act s.126, Customs Act s.150
+- [done] foundations-06 (5 sections): Customs Act s.163, Customs Act s.164, Customs Act s.165, Customs Act s.166, Customs Act s.167
+- [done] foundations-07 (5 sections): Customs Act s.168, Customs Act s.169, Customs Act s.170, Customs Regulations reg.1, Customs Regulations reg.2
+- [done] foundations-08 (5 sections): Customs Regulations reg.3, Customs Regulations reg.3A, Customs Regulations reg.3B, Customs Regulations reg.4, Customs Regulations reg.5
+- [done] foundations-09 (5 sections): Customs Regulations reg.6, Customs Regulations reg.7, Customs Regulations reg.8, Customs Regulations reg.8A, Customs Regulations reg.8B
+- [done] foundations-10 (5 sections): Customs Regulations reg.8C, Customs Regulations reg.8D, Customs Regulations reg.19, Customs Regulations reg.91, Customs Regulations reg.92
+- [done] foundations-11 (5 sections): Customs Regulations reg.93, Customs Regulations reg.93A, Customs Regulations reg.94, Customs Regulations reg.94A, Customs Regulations reg.95
+- [done] foundations-12 (5 sections): Excise Act s.1, Excise Act s.2, Excise Act s.51, Excise Act s.53, Excise Act s.54
+- [done] foundations-13 (5 sections): Excise Act s.55, Excise Act s.56, Excise Act s.57, Excise Act s.57A, Excise Act s.58
+- [done] foundations-14 (5 sections): Excise Act s.59, Excise Regulations reg.1, Excise Regulations reg.2, Excise Regulations reg.100, Excise Regulations reg.101
+- [done] foundations-15 (4 sections): Excise Regulations reg.102, Excise Regulations reg.103, Excise Regulations reg.104, Excise Regulations reg.105
 
 ## B. Before arrival
 
