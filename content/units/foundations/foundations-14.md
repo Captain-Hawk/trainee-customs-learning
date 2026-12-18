@@ -12,9 +12,9 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
   - title: "Excise Regulations 1994 (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -43,7 +43,7 @@ Officer can:
 - Record that section 59 has no printed operative text in the consolidated MRA copy of the Excise Act (s.59).
 
 Officer cannot:
-- Rely on section 59 as legal authority for any customs or excise action (s.59).
+- This section does not give a power to rely on section 59 as legal authority for any customs or excise action (s.59). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.1", "excise-regulations.txt" %}
 1. These regulations may be cited as the Excise Regulations 1994.
@@ -57,7 +57,7 @@ Officer can:
 - Cite the subsidiary legislation as the Excise Regulations 1994 in official notices and reports (reg.1).
 
 Officer cannot:
-- Derive any operational enforcement power from reg.1 alone (reg.1).
+- This section does not give a power to derive any operational enforcement power from reg.1 alone (reg.1). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.2", "excise-regulations.txt" %}
 2. In these regulations —
@@ -133,7 +133,7 @@ Officer can:
 - Apply the reg.2 definitions when checking excise stamps, liquor depots, certificates of age, or prohibited preservatives under the Excise Regulations 1994 (reg.2).
 
 Officer cannot:
-- Treat sugar, glycerine, herbs, spices, or essential oils used for flavouring purposes as a "preservative" under the Excise Regulations 1994 (reg.2).
+- This section does not give a power to treat sugar, glycerine, herbs, spices, or essential oils used for flavouring purposes as a "preservative" under the Excise Regulations 1994 (reg.2). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.100", "excise-regulations.txt" %}
 100. A warrant issued under section 30 of the Act shall be in the form set out in the Thirteenth
@@ -148,7 +148,7 @@ Officer can:
 - Prepare and execute a s.30 Excise Act search warrant in the form set out in the Thirteenth Schedule (reg.100).
 
 Officer cannot:
-- Use an unprescribed warrant form in place of the Thirteenth Schedule form for a s.30 Excise Act warrant (reg.100).
+- This section does not give a power to use an unprescribed warrant form in place of the Thirteenth Schedule form for a s.30 Excise Act warrant (reg.100). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.101", "excise-regulations.txt" %}
 101. (1) Subject to paragraph (2), no liquor, rum, local rum or compounded spirits shall be sold
@@ -170,7 +170,7 @@ Officer can:
 - Enforce the election-period prohibition on selling liquor, rum, local rum, or compounded spirits on the day before polling, polling day, and vote-counting day against non-exempt establishments (reg.101(1)).
 
 Officer cannot:
-- Grant an exemption from the election-period alcohol sale prohibition, as only the Minister may exempt establishments (reg.101(2)).
+- This section does not give a power to grant an exemption from the election-period alcohol sale prohibition, as only the Minister may exempt establishments (reg.101(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.2, "preservative" excludes sugar, glycerine, herbs, spices, and essential oils used for flavouring purposes.

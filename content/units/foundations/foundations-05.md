@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -62,7 +62,7 @@ Officer can:
 - Seek police assistance through the Director-General when needed to enforce customs laws (s.125(3)).
 
 Officer cannot:
-- Use s.125 to enforce enactments unrelated to customs laws or the import or export of goods (s.125(1)–(2)).
+- This section does not give a power to use s.125 to enforce enactments unrelated to customs laws or the import or export of goods (s.125(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.125A", "customs-act.txt" %}
 125A. Power to waive penalty, interest, surcharge or rent
@@ -82,8 +82,8 @@ Officer can:
 - Forward a trader's waiver request and supporting evidence of just or reasonable cause to the Director-General for decision (s.125A(1)).
 
 Officer cannot:
-- Waive penalty, interest, surcharge, or rent on their own authority or without the Director-General recording the reason in writing (s.125A(1)–(2)).
-- Waive principal duty, excise duty, or taxes under s.125A, which covers only penalty, interest, surcharge, or rent (s.125A(1)).
+- This section does not give a power to waive penalty, interest, surcharge, or rent on their own authority or without the Director-General recording the reason in writing (s.125A(1)–(2)). The law is silent here on whether another provision does.
+- This section does not give a power to waive principal duty, excise duty, or taxes under s.125A, which covers only penalty, interest, surcharge, or rent (s.125A(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.125B", "customs-act.txt" %}
 125B. Statements of Practice
@@ -99,7 +99,7 @@ Officer can:
 - Consult published Statements of Practice issued by the Director-General when applying specific provisions of the customs laws (s.125B).
 
 Officer cannot:
-- Issue or publish a Statement of Practice independently under s.125B, as that duty rests with the Director-General (s.125B).
+- This section does not give a power to issue or publish a Statement of Practice independently under s.125B, as that duty rests with the Director-General (s.125B). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.126", "customs-act.txt" %}
 126. Power of officers to enforce laws relating to customs
@@ -117,7 +117,7 @@ Officer can:
 - Enforce the Customs Act, the Customs Tariff Act, and import/export provisions of other enactments where Customs assistance is required (s.126).
 
 Officer cannot:
-- Enforce provisions of other enactments that do not concern import or export or do not require Customs assistance (s.126).
+- This section does not give a power to enforce provisions of other enactments that do not concern import or export or do not require Customs assistance (s.126). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.150", "customs-act.txt" %}
 150.
@@ -131,7 +131,7 @@ Officer can:
 - Note that s.150 is listed under Subpart III (Protection to Officers) without printed statutory text in the MRA copy (s.150).
 
 Officer cannot:
-- Cite s.150 for any specific immunity or operational power not printed in the Act (s.150).
+- This section does not give a power to cite s.150 for any specific immunity or operational power not printed in the Act (s.150). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.125(1), exclusive enforcement power is geographically bounded to the customs area, port premises, airport, or freeport zone, and applies to customs laws and other enactments only so far as import or export of goods is concerned.

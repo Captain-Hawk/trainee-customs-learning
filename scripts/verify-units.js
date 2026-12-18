@@ -16,8 +16,29 @@ const BANNED_RECALL_PHRASES = [
 
 const FIXED_ALLOWED_SENTENCES = new Set([
   "the law is silent on this",
-  "the act does not state its purpose"
+  "the act does not state its purpose",
+  "the regulations do not state their purpose",
+  "this section states no express limit",
+  "the law is silent here on whether another provision does"
 ]);
+
+const LIMIT_TRIGGERS = [
+  "shall not",
+  "no person shall",
+  "not exceed",
+  "not later than",
+  "only",
+  "unless",
+  "except",
+  "without",
+  "subject to"
+];
+
+function hasTimeOrAmount(str) {
+  return /\b\d[\d,]*(?:\.\d+)?\s*(?:days?|months?|years?|hours?|minutes?|rupees?|rs\.?|per\s*cent|%)\b/i.test(
+    String(str || "")
+  );
+}
 
 function walkMarkdown(dir) {
   const results = [];
@@ -117,8 +138,41 @@ function main() {
 
     const inForceSecs = inForceByUnit.get(unitId) || [];
     if (inForceSecs.length === 0) {
-      // Repealed-only unit: skip teaching checks
+      // Repealed-only unit: still check url: "" in front matter
+      const rawFile = fs.readFileSync(file, "utf8");
+      if (/^\s*url:\s*""\s*$/m.test(rawFile)) {
+        console.error(`FAIL [verify-units] Unit ${unitId}: front matter contains empty url: "".`);
+        failures++;
+      }
       continue;
+    }
+
+    // Check no url: "" left in front matter
+    const rawFile = fs.readFileSync(file, "utf8");
+    if (/^\s*url:\s*""\s*$/m.test(rawFile)) {
+      console.error(`FAIL [verify-units] Unit ${unitId}: front matter contains empty url: "".`);
+      failures++;
+    }
+
+    // Check {% why %} does not contain "states its purpose: for the purpose" or "states their purpose: for the purpose"
+    const whyMatch = body.match(/\{%\s*why\s*%\}([\s\S]*?)\{%\s*endwhy\s*%\}/i);
+    if (whyMatch) {
+      const whyLower = whyMatch[1].toLowerCase();
+      if (
+        whyLower.includes("states its purpose: for the purpose") ||
+        whyLower.includes("states their purpose: for the purpose")
+      ) {
+        console.error(`FAIL [verify-units] Unit ${unitId}: {% why %} treats a cross-reference ("for the purpose...") as a purpose.`);
+        failures++;
+      }
+    }
+
+    // Extract {% law %} blocks by section for trigger matching
+    const lawTextBySec = new Map();
+    const lawRe = /\{%\s*law\s+"[^"]*",\s*"([^"]+)",\s*"[^"]*"\s*%\}([\s\S]*?)\{%\s*endlaw\s*%\}/gi;
+    let lm;
+    while ((lm = lawRe.exec(body)) !== null) {
+      lawTextBySec.set(lm[1].trim().toLowerCase(), lm[2].toLowerCase());
     }
 
     // 2. Check every in-force section has "### What s.<n> means" (or reg.<n>) with >= 2 sentences + Officer can/cannot
@@ -142,6 +196,31 @@ function main() {
       if (canIdx === -1 || cannotIdx === -1) {
         console.error(`FAIL [verify-units] Unit ${unitId}: missing "Officer can:" or "Officer cannot:" under ${secObj.section}.`);
         failures++;
+      } else {
+        // Validate every bullet under "Officer cannot:"
+        const cannotPart = sectionBlock.slice(cannotIdx);
+        const bullets = cannotPart
+          .split(/\r?\n/)
+          .map((l) => l.trim())
+          .filter((l) => l.startsWith("- "));
+        const lawLower = lawTextBySec.get(secObj.section.toLowerCase()) || "";
+
+        for (const b of bullets) {
+          const text = b.slice(2).trim();
+          if (text.startsWith("This section does not give a power")) continue;
+          if (text === "This section states no express limit.") continue;
+          const bLower = text.toLowerCase();
+          const hasMatchingTrigger = LIMIT_TRIGGERS.some(
+            (tr) => bLower.includes(tr) && lawLower.includes(tr)
+          );
+          const hasMatchingTimeAmt = hasTimeOrAmount(text) && hasTimeOrAmount(lawLower);
+          if (!hasMatchingTrigger && !hasMatchingTimeAmt) {
+            console.error(
+              `FAIL [verify-units] Unit ${unitId} (${secObj.section}): Officer cannot bullet lacks matching statutory limit trigger: "${text}"`
+            );
+            failures++;
+          }
+        }
       }
 
       const explanationText = (canIdx === -1 ? sectionBlock : sectionBlock.slice(0, canIdx)).trim();

@@ -11,7 +11,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations 1994 (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -46,7 +46,7 @@ Officer can:
 - Act against any manufacturer using a preservative in rum, local rum, or compounded spirits, or any person selling or storing them above the reg.102(2) limits for lead, copper, or arsenic (reg.102(1)–(2)).
 
 Officer cannot:
-- Permit the sale or storage of rum, local rum, or compounded spirits exceeding 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic (reg.102(2)).
+- This section does not give a power to permit the sale or storage of rum, local rum, or compounded spirits exceeding 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic (reg.102(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.103", "excise-regulations.txt" %}
 103. Subject to regulation 49 (1) (a), no excisable goods shall contain any colouring matter which
@@ -61,7 +61,7 @@ Officer can:
 - Challenge or report excisable goods containing colouring matter that lacks approval from the Permanent Secretary, subject to reg.49(1)(a) (reg.103).
 
 Officer cannot:
-- Approve colouring matter for excisable goods in place of the Permanent Secretary (reg.103).
+- This section does not give a power to approve colouring matter for excisable goods in place of the Permanent Secretary (reg.103). The law is silent here on whether another provision does.
 
 Repealed: Excise Regulations reg.104 (Excise Regulations 1975 repealed).
 
@@ -78,7 +78,7 @@ Officer can:
 - Reference 18 June 1994 as the date the Excise Regulations 1994 came into operation (reg.105).
 
 Officer cannot:
-- Apply the Excise Regulations 1994 to events before 18 June 1994 under reg.105 (reg.105).
+- This section does not give a power to apply the Excise Regulations 1994 to events before 18 June 1994 under reg.105 (reg.105). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.102(1), the preservative ban applies to the manufacture of rum, local rum, or compounded spirits.

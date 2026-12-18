@@ -12,9 +12,9 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
   - title: "Customs Regulations 1989 (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -84,7 +84,7 @@ Officer can:
 - Apply the s.168(3A) penalty exemption for late bill-of-entry submissions during the period from 10 March 2021 to 30 June 2028 (s.168(3A)).
 
 Officer cannot:
-- Impose a penalty on an importer for missing the 5-working-day bill-of-entry window during the period 10 March 2021 to 30 June 2028 (s.168(3A)).
+- This section does not give a power to impose a penalty on an importer for missing the 5-working-day bill-of-entry window during the period 10 March 2021 to 30 June 2028 (s.168(3A)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.169", "customs-act.txt" %}
 169. Consequential amendments
@@ -98,7 +98,7 @@ Officer can:
 - Note that s.169 has no printed operative text in the consolidated MRA copy (s.169).
 
 Officer cannot:
-- Cite s.169 for any operational rule or amendment not printed in the Act (s.169).
+- This section does not give a power to cite s.169 for any operational rule or amendment not printed in the Act (s.169). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.170", "customs-act.txt" %}
 170. Commencement
@@ -118,7 +118,7 @@ Officer can:
 - Reference 1 January 1989 as the date the Customs Act came into force (s.170).
 
 Officer cannot:
-- Apply the Customs Act retroactively to dates before 1 January 1989 under s.170 (s.170).
+- This section does not give a power to apply the Customs Act retroactively to dates before 1 January 1989 under s.170 (s.170). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.1", "customs-regulations.txt" %}
 1. Short Title.
@@ -133,7 +133,7 @@ Officer can:
 - Cite the regulations as the Customs Regulations 1989 in official correspondence and reports (reg.1).
 
 Officer cannot:
-- Derive any substantive enforcement power from reg.1 alone (reg.1).
+- This section does not give a power to derive any substantive enforcement power from reg.1 alone (reg.1). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.2", "customs-regulations.txt" %}
 2. Definition.
@@ -168,7 +168,7 @@ Officer can:
 - Apply the definitions in reg.2 when interpreting terms such as "house manifest", "Agreement", and "goods of the same class or kind" across the Customs Regulations 1989 (reg.2).
 
 Officer cannot:
-- Treat an airport not specified in the Third Schedule as an "airport" under the Customs Regulations 1989 (reg.2).
+- This section does not give a power to treat an airport not specified in the Third Schedule as an "airport" under the Customs Regulations 1989 (reg.2). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under Customs Act s.168(3A), the exemption from late bill-of-entry penalty applies specifically to the period starting on 10 March 2021 and ending on 30 June 2028.

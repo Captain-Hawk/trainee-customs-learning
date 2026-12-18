@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Firearms require police-approved light weapons, training or a competency test, a
 {% endstreetRule %}
 
 {% why %}
-Section 4B(1) states its purpose: for the effective discharge or the safe exercise, by the officer, of his duties and powers. Section 5(2) states its purpose: for the purposes of this Act. For sections 6, 7, and 7A, the Act does not state its purpose.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.4B", "customs-act.txt" %}
@@ -62,8 +62,8 @@ Officer can:
 - Receive and use approved light firearms, ammunition, and defensive weapons in the discharge of duties and exercise of powers once trained or tested and holding valid written authorisation from the Director-General (s.4B(1), (4), (5)).
 
 Officer cannot:
-- Be provided with a firearm, ammunition, or defensive weapon for any purpose other than discharging duties and exercising powers (s.4B(5)(a)).
-- Be provided with a firearm without weapon-handling training or a Commissioner of Police competency test, or without a valid written authorisation from the Director-General (s.4B(5)(b)–(c)).
+- This section does not give a power to be provided with a firearm, ammunition, or defensive weapon for any purpose other than discharging duties and exercising powers (s.4B(5)(a)). The law is silent here on whether another provision does.
+- This section does not give a power to be provided with a firearm without weapon-handling training or a Commissioner of Police competency test, or without a valid written authorisation from the Director-General (s.4B(5)(b)–(c)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.5", "customs-act.txt" %}
 5. Power to hold inquiries
@@ -101,7 +101,7 @@ Officer can:
 - Conduct an inquiry when directed to do so by the Director-General into a matter under the Director-General's responsibility or into an officer's conduct (s.5(1)).
 
 Officer cannot:
-- Issue a compulsory witness or document Order under s.5(2) in their own right, as that power is given to the Director-General (s.5(2)).
+- This section does not give a power to issue a compulsory witness or document Order under s.5(2) in their own right, as that power is given to the Director-General (s.5(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.6", "customs-act.txt" %}
 6. Working days and hours
@@ -120,7 +120,7 @@ Officer can:
 - Supervise cargo discharge, landing, loading, or receipt outside prescribed working days and hours when the Director-General has granted permission (s.6).
 
 Officer cannot:
-- Allow cargo discharge, landing, loading, or receipt outside prescribed working days and hours without the Director-General's permission (s.6).
+- This section does not give a power to allow cargo discharge, landing, loading, or receipt outside prescribed working days and hours without the Director-General's permission (s.6). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.7", "customs-act.txt" %}
 7. Overtime and other charges
@@ -141,7 +141,7 @@ Officer can:
 - Receive a meal or a prescribed meal allowance when continued presence is required up to prescribed hours or beyond during permitted out-of-hours work (s.7(b)).
 
 Officer cannot:
-- Charge an arbitrary overtime or meal rate, as both the service charge and meal allowance must be at prescribed rates (s.7(a)–(b)).
+- This section does not give a power to charge an arbitrary overtime or meal rate, as both the service charge and meal allowance must be at prescribed rates (s.7(a)–(b)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.7A", "customs-act.txt" %}
 7A. Act or thing in respect of a validated bill of entry passed before 2 years

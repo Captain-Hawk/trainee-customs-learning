@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -58,7 +58,7 @@ Officer can:
 - Refuse to transact Customs business with a person acting as a customs clerk who is not registered with the Director-General (s.120(3)).
 
 Officer cannot:
-- Suspend or cancel a customs clerk's registration without first giving the clerk an opportunity to answer the charge in writing (s.120(5)).
+- This section does not give a power to suspend or cancel a customs clerk's registration without first giving the clerk an opportunity to answer the charge in writing (s.120(5)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.121", "customs-act.txt" %}
 121. No entry of goods by unauthorised persons
@@ -83,7 +83,7 @@ Officer can:
 - Report for prosecution any person who makes or causes an entry of goods without being duly authorised by the importer, exporter, or consignee (s.121).
 
 Officer cannot:
-- Accept an entry of goods made by a person lacking due authorisation from the importer, exporter, or consignee (s.121).
+- This section does not give a power to accept an entry of goods made by a person lacking due authorisation from the importer, exporter, or consignee (s.121). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.122", "customs-act.txt" %}
 122. Authority may be required
@@ -105,7 +105,7 @@ Officer can:
 - Request written authority specifying the business and reasonable details when acting for the Director-General on an application to transact business for another person, and reject the application if it is not produced (s.122(1)–(2)).
 
 Officer cannot:
-- Demand unreasonable information beyond the business and reasonable details determined by the Director-General under s.122(2) (s.122(2)).
+- This section does not give a power to demand unreasonable information beyond the business and reasonable details determined by the Director-General under s.122(2) (s.122(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.123", "customs-act.txt" %}
 123. Liability of agents and brokers

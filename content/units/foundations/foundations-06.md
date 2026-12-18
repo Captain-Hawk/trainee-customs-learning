@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ The Minister makes regulations and amends Schedules with penalties up to 200,000
 {% endstreetRule %}
 
 {% why %}
-Section 163(1)(a) states its purpose: for the purpose of this Act and generally for the better carrying out of the objects and purposes of this Act, and for the proper implementation of international conventions, treaties, or customs agreements. For sections 164, 165, 166, and 167, the Act does not state its purpose.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.163", "customs-act.txt" %}
@@ -72,7 +72,7 @@ Officer can:
 - Enforce regulations made by the Minister under s.163, including prescribed fees, licensing rules, and forfeiture provisions (s.163(1)–(5)).
 
 Officer cannot:
-- Make or amend regulations or Schedules, as that power belongs solely to the Minister (s.163(1)).
+- This section does not give a power to make or amend regulations or Schedules, as that power belongs solely to the Minister (s.163(1)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.164", "customs-act.txt" %}
 164.
@@ -86,7 +86,7 @@ Officer can:
 - Record that section 164 contains no operative text in the consolidated MRA copy of the Act (s.164).
 
 Officer cannot:
-- Rely on section 164 as legal authority for any customs action (s.164).
+- This section does not give a power to rely on section 164 as legal authority for any customs action (s.164). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.165", "customs-act.txt" %}
 165. Commissioned aircraft or ships
@@ -113,7 +113,7 @@ Officer can:
 - Board and search such a foreign commissioned aircraft or ship as a proper officer and bring those non-stores goods ashore to place them in a customs warehouse (s.165(2)).
 
 Officer cannot:
-- Use s.165 to treat aircraft or ship's stores as non-stores cargo subject to landing into a customs warehouse (s.165(1)–(2)).
+- This section does not give a power to use s.165 to treat aircraft or ship's stores as non-stores cargo subject to landing into a customs warehouse (s.165(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.166", "customs-act.txt" %}
 166. Rewards
@@ -127,7 +127,7 @@ Officer can:
 - Note that section 166 appears only as a heading without printed operative text in the MRA copy (s.166).
 
 Officer cannot:
-- Award or promise any monetary reward relying on s.166 alone (s.166).
+- This section does not give a power to award or promise any monetary reward relying on s.166 alone (s.166). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.167", "customs-act.txt" %}
 167. Application of penalties
@@ -143,7 +143,7 @@ Officer can:
 - Account for recovered penalties so that the net amount after deducting costs and expenses is paid into the Consolidated Fund (s.167).
 
 Officer cannot:
-- Retain recovered penalties outside the Consolidated Fund except for the deduction of costs and expenses (s.167).
+- This section does not give a power to retain recovered penalties outside the Consolidated Fund except for the deduction of costs and expenses (s.167). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.163(2), offences created by Ministerial regulations cannot exceed a fine of 200,000 rupees and imprisonment for 5 years (plus forfeiture of goods).

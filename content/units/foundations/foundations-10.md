@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations 1989 (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -43,7 +43,7 @@ Officer can:
 - Require transport facilities in accordance with the Thirteenth Schedule from the person who applied for attendance under reg.5(2) (reg.8C).
 
 Officer cannot:
-- Demand transport arrangements beyond what is specified in the Thirteenth Schedule under reg.8C (reg.8C).
+- This section does not give a power to demand transport arrangements beyond what is specified in the Thirteenth Schedule under reg.8C (reg.8C). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.8D", "customs-regulations.txt" %}
 8D. Meal and meal allowance
@@ -60,7 +60,7 @@ Officer can:
 - Claim a meal or meal allowance under the Fourteenth Schedule when continued presence under reg.5(2) extends up to 6 p.m. or after (reg.8D).
 
 Officer cannot:
-- Claim a meal or meal allowance under reg.8D where attendance finishes before 6 p.m. (reg.8D).
+- This section does not give a power to claim a meal or meal allowance under reg.8D where attendance finishes before 6 p.m. (reg.8D). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.19", "customs-regulations.txt" %}
 19. Freight forwarding agent or broker
@@ -280,8 +280,8 @@ Officer can:
 - Check that a broker holds per-consignment written authorisation and submits monthly returns by the 15th of each month (reg.19(9)(b)(iv), (xiii)).
 
 Officer cannot:
-- Require a freight forwarding agent authorised before March 2006 to hire or employ a customs broker to make bills of entry on their behalf (reg.19(8)).
-- Allow a company director or authorised employee to make a bill of entry under reg.19(14)(b) for goods not imported or exported by their company (reg.19(14)(b)).
+- This section does not give a power to require a freight forwarding agent authorised before March 2006 to hire or employ a customs broker to make bills of entry on their behalf (reg.19(8)). The law is silent here on whether another provision does.
+- This section does not give a power to allow a company director or authorised employee to make a bill of entry under reg.19(14)(b) for goods not imported or exported by their company (reg.19(14)(b)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.91", "customs-regulations.txt" %}
 91. Issue of Certificates of Landing etc.
@@ -299,7 +299,7 @@ Officer can:
 - Process a request for a certificate of landing or similar certificate once the Director-General approves it and the prescribed stamp duties and any extra-work fees are paid (reg.91).
 
 Officer cannot:
-- Issue a certificate under reg.91 for goods that have never been under customs control or without payment of required stamp duties and fees (reg.91).
+- This section does not give a power to issue a certificate under reg.91 for goods that have never been under customs control or without payment of required stamp duties and fees (reg.91). The law is silent here on whether another provision does.
 
 Repealed: Customs Regulations reg.92 (Revoked GN 84 of 2014).
 

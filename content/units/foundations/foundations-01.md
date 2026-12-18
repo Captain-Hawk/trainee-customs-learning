@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -43,7 +43,7 @@ Officer can:
 - Cite the legislation as the Customs Act in official records and notices (s.1).
 
 Officer cannot:
-- Derive any operational enforcement power from s.1 alone (s.1).
+- This section does not give a power to derive any operational enforcement power from s.1 alone (s.1). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.2", "customs-act.txt" %}
 2. Interpretation
@@ -431,8 +431,8 @@ Officer can:
 - Act as a "proper officer" for a specific provision when instructed by the Director-General to carry out that provision (s.2).
 
 Officer cannot:
-- Treat restricted goods as outside "prohibited goods" or treat aircraft or ships as "vehicles" under the Act (s.2).
-- Treat a ship's pilot appointed to conduct ships into or out of a port as the "master" of the ship (s.2).
+- This section does not give a power to treat restricted goods as outside "prohibited goods" or treat aircraft or ships as "vehicles" under the Act (s.2). The law is silent here on whether another provision does.
+- This section does not give a power to treat a ship's pilot appointed to conduct ships into or out of a port as the "master" of the ship (s.2). The law is silent here on whether another provision does.
 
 Repealed: Customs Act s.3 (Comptroller [repealed]).
 
@@ -451,7 +451,7 @@ Officer can:
 - Refer a person to the Director-General when a law requires an oath to be administered in a Customs matter (s.4).
 
 Officer cannot:
-- Administer a statutory oath under s.4 in their own name, as the entitlement is vested in the Director-General (s.4).
+- This section does not give a power to administer a statutory oath under s.4 in their own name, as the entitlement is vested in the Director-General (s.4). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.4A", "customs-act.txt" %}
 4A. Uniform
@@ -467,7 +467,7 @@ Officer can:
 - Work out of prescribed uniform on duty only if authorised by the Director-General (s.4A).
 
 Officer cannot:
-- Perform duty out of the prescribed uniform without authorisation from the Director-General (s.4A).
+- This section does not give a power to perform duty out of the prescribed uniform without authorisation from the Director-General (s.4A). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.2, "proper officer" is limited to an officer instructed by the Director-General to carry out a specific provision of customs laws or another enactment.

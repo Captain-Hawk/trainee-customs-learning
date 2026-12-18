@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Regulations 1989 (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsRegulations1989.pdf"
 ---
 
 {% floorCase %}
@@ -44,7 +44,7 @@ Officer can:
 - Verify that any security submitted under the Customs Regulations matches the form and manner approved by the Director-General (reg.93).
 
 Officer cannot:
-- Accept a security in a form or manner not approved by the Director-General (reg.93).
+- This section does not give a power to accept a security in a form or manner not approved by the Director-General (reg.93). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.93A", "customs-regulations.txt" %}
 93A.Transitional provisions
@@ -82,7 +82,7 @@ Officer can:
 - Apply the specified provisions of reg.90 to a non-electing off-port duty-free shop operating under reg.93A(3)–(4) (reg.93A(4)).
 
 Officer cannot:
-- Treat a non-electing off-port duty-free shop under reg.93A(3) as liable for duty, excise duty, and taxes on imported goods intended for sale in that shop (reg.93A(3)).
+- This section does not give a power to treat a non-electing off-port duty-free shop under reg.93A(3) as liable for duty, excise duty, and taxes on imported goods intended for sale in that shop (reg.93A(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.94", "customs-regulations.txt" %}
 94. Penalty.
@@ -102,7 +102,7 @@ Officer can:
 - Report any contravention of the Customs Regulations for prosecution under reg.94(1)–(2) where no specific penalty is provided (reg.94(1)–(2)).
 
 Officer cannot:
-- Order forfeiture of goods personally under reg.94(3), as forfeiture under that paragraph is ordered by the convicting court (reg.94(3)).
+- This section does not give a power to order forfeiture of goods personally under reg.94(3), as forfeiture under that paragraph is ordered by the convicting court (reg.94(3)). The law is silent here on whether another provision does.
 
 {% law "Customs Regulations", "reg.94A", "customs-regulations.txt" %}
 94A. Transitional provision
@@ -122,7 +122,7 @@ Officer can:
 - Apply the reg.94A penalty exemption for late manifest amendments during the period 2 February 2022 to 30 June 2028 (reg.94A).
 
 Officer cannot:
-- Impose a penalty on a master or agent for late manifest amendments occurring between 2 February 2022 and 30 June 2028 (reg.94A).
+- This section does not give a power to impose a penalty on a master or agent for late manifest amendments occurring between 2 February 2022 and 30 June 2028 (reg.94A). The law is silent here on whether another provision does.
 
 Repealed: Customs Regulations reg.95 (The Customs Regulations 1947 are repealed).
 

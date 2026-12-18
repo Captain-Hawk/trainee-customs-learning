@@ -10,7 +10,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -24,7 +24,7 @@ Officers may examine goods at the owner's risk and expense (s.127), require prod
 {% endstreetRule %}
 
 {% why %}
-Section 127A(1) states its purpose: for the purpose of enforcing customs laws, including through audit-based control. Section 127B states its purpose: for the purposes of section 127A. For section 127, the Act does not state its purpose.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.127", "customs-act.txt" %}
@@ -118,7 +118,7 @@ Officer can:
 
 Officer cannot:
 - Retain produced records or documents for more than 2 months (s.127A(1)(a)(ii)).
-- Require documents that do not relate to the entry of goods or are not in the possession, custody, or control of the importer or exporter (s.127A(1)(a)(i)).
+- This section does not give a power to require documents that do not relate to the entry of goods or are not in the possession, custody, or control of the importer or exporter (s.127A(1)(a)(i)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.127B", "customs-act.txt" %}
 127B. Power to access computers and other electronic devices
@@ -154,7 +154,7 @@ Officer can:
 - Require the operator or any person concerned with operating the equipment to give necessary assistance, and require any person holding decryption information to grant access to it (s.127B(c)–(d)).
 
 Officer cannot:
-- Exercise computer access powers under s.127B outside a reasonable time or for purposes other than s.127A (s.127B).
+- This section does not give a power to exercise computer access powers under s.127B outside a reasonable time or for purposes other than s.127A (s.127B). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.127(1) and (2), examination is limited to goods subject to the control of Customs, and is at the risk and expense of the owner.

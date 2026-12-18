@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
 ---
 
 {% floorCase %}
@@ -43,7 +43,7 @@ Officer can:
 - Refer to the legislation as the Excise Act in official notices and records (s.1).
 
 Officer cannot:
-- Claim any substantive excise power solely from s.1 (s.1).
+- This section does not give a power to claim any substantive excise power solely from s.1 (s.1). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.2", "excise-act.txt" %}
 2 INTERPRETATION
@@ -537,7 +537,7 @@ Officer can:
 - Apply the exact product, strength, and premises definitions in s.2 when classifying excisable goods and inspecting factories or licensed premises (s.2).
 
 Officer cannot:
-- Classify beer or spirit cooler as an "alcoholic beverage" or classify alcoholic products as "liquor" under the Excise Act definitions (s.2).
+- This section does not give a power to classify beer or spirit cooler as an "alcoholic beverage" or classify alcoholic products as "liquor" under the Excise Act definitions (s.2). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.51", "excise-act.txt" %}
 51. Cessation of business
