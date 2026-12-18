@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
 ---
 
 {% floorCase %}
@@ -76,7 +76,7 @@ Officer can:
 - Remit excise duty where goods under customs control were destroyed with written authorisation and officer supervision, or accidentally destroyed in a factory or during controlled transport/export (s.25(3)).
 
 Officer cannot:
-- Remit excise duty under s.25(3)(a) for deliberate destruction carried out without the Director-General's written authorisation and officer supervision (s.25(3)(a)).
+- This section does not give a power to remit excise duty under s.25(3)(a) for deliberate destruction carried out without the Director-General's written authorisation and officer supervision (s.25(3)(a)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.26", "excise-act.txt" %}
 26 Power to require information
@@ -95,7 +95,7 @@ Officer can:
 - Demand oral or written information from any person within a fixed time for the purpose of collecting excise duty (s.26).
 
 Officer cannot:
-- Use s.26 to demand information for a purpose unrelated to enabling the Director-General to collect excise duty (s.26).
+- This section does not give a power to use s.26 to demand information for a purpose unrelated to enabling the Director-General to collect excise duty (s.26). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.27", "excise-act.txt" %}
 27 Power of inspection
@@ -120,7 +120,7 @@ Officer can:
 - Exercise Customs Act s.127A and s.127B powers (including computer and decryption access) in relation to a manufacturer (s.27(2)).
 
 Officer cannot:
-- Exercise s.27(1) inspection orders for a purpose other than ascertaining the excise duty payable on goods (s.27(1)).
+- This section does not give a power to exercise s.27(1) inspection orders for a purpose other than ascertaining the excise duty payable on goods (s.27(1)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.28", "excise-act.txt" %}
 28. Power to examine goods, apparatus or equipment
@@ -166,7 +166,7 @@ Officer can:
 - Enter a factory, licensed premises, or other business premises of an authorised dealer/user of excisable goods at any time without a warrant, using necessary force, to detect a suspected offence under the Act (s.29).
 
 Officer cannot:
-- Use s.29 warrantless entry on private residences or premises unconnected to a factory, licensed premises, or an authorised excisable-goods business, or use force beyond what is necessary to obtain access (s.29).
+- This section does not give a power to use s.29 warrantless entry on private residences or premises unconnected to a factory, licensed premises, or an authorised excisable-goods business, or use force beyond what is necessary to obtain access (s.29). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.25(3)(a), remission for deliberate destruction requires both the Director-General's written authorisation and supervision by an officer while under customs control.

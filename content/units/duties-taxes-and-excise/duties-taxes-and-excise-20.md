@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Manufacturers must keep approved records of raw materials, production, and wareh
 {% endstreetRule %}
 
 {% why %}
-Regulation 30 states its purpose: for the purposes of the Act. For regulations 30A to 33, the Regulations do not state their purpose.
+The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.30", "excise-regulations.txt" %}
@@ -46,7 +46,7 @@ Officer can:
 - Require manufacturers to keep records in the Director-General's approved form covering raw materials received, excisable goods manufactured, and excise warehouse deposits and removals (reg.30).
 
 Officer cannot:
-- Accept unapproved record formats where the Director-General has specified an approved manner and form under this regulation (reg.30).
+- This section does not give a power to accept unapproved record formats where the Director-General has specified an approved manner and form under this regulation (reg.30). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.30A", "excise-regulations.txt" %}
 30A. Every manufacturer shall –
@@ -65,7 +65,7 @@ Officer can:
 - Require a manufacturer to conduct an annual physical stocktaking within one month after each 12-month period and submit a qualified auditor's certified statement within one month after the stocktaking month (reg.30A(a)–(b)).
 
 Officer cannot:
-- Accept an uncertified stock statement in place of one duly certified by a qualified auditor (reg.30A(b)).
+- This section does not give a power to accept an uncertified stock statement in place of one duly certified by a qualified auditor (reg.30A(b)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.31", "excise-regulations.txt" %}
 31. No person shall remove alcohol deposited in the store room of a factory except for the
@@ -80,7 +80,7 @@ Officer can:
 - Prevent the removal of alcohol from the factory store room for any purpose other than manufacturing medicinal tinctures or drugs (reg.31).
 
 Officer cannot:
-- Authorise removal of alcohol from the store room under this regulation for purposes other than manufacturing medicinal tinctures or drugs (reg.31).
+- This section does not give a power to authorise removal of alcohol from the store room under this regulation for purposes other than manufacturing medicinal tinctures or drugs (reg.31). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.32", "excise-regulations.txt" %}
 32. No person shall manufacture a medicinal tincture or drug —
@@ -97,7 +97,7 @@ Officer can:
 - Verify that manufacture of a medicinal tincture or drug is directly supervised by a pharmacist and has prior approval from the Permanent Secretary (reg.32(a)–(b)).
 
 Officer cannot:
-- Permit manufacture of a medicinal tincture or drug without both direct pharmacist supervision and prior Permanent Secretary approval (reg.32(a)–(b)).
+- This section does not give a power to permit manufacture of a medicinal tincture or drug without both direct pharmacist supervision and prior Permanent Secretary approval (reg.32(a)–(b)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.33", "excise-regulations.txt" %}
 33. (1) No person shall remove a medicinal tincture or drug from a factory unless it is
@@ -118,7 +118,7 @@ Officer can:
 - Withhold delivery of a medicinal tincture or drug until a Chief Government Analyst certificate confirms it cannot be used as a substitute for rum or local rum (reg.33(2)).
 
 Officer cannot:
-- Allow delivery of a medicinal tincture or drug without the Chief Government Analyst's non-substitute certificate (reg.33(2)).
+- This section does not give a power to allow delivery of a medicinal tincture or drug without the Chief Government Analyst's non-substitute certificate (reg.33(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.30A(a), annual physical stocktaking must be carried out not later than one month after the end of every 12-month period.

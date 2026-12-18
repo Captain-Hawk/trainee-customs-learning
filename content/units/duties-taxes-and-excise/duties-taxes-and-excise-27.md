@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -46,7 +46,7 @@ Officer can:
 - Register a transferee who has made a declaration under reg.63(3)(b) to authorise possession of the still once reg.65 is satisfied (reg.64(1)).
 
 Officer cannot:
-- Register a person in possession of a still without complying with reg.65 (reg.64(1)).
+- This section does not give a power to register a person in possession of a still without complying with reg.65 (reg.64(1)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.65", "excise-regulations.txt" %}
 65. (1) No person in possession of a still shall be registered unless seals have been affixed to
@@ -67,7 +67,7 @@ Officer can:
 - Affix seals to a still whenever the possessor's registration is cancelled (reg.65(2)).
 
 Officer cannot:
-- Register a person in possession of an unsealed still (reg.65(1)).
+- This section does not give a power to register a person in possession of an unsealed still (reg.65(1)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.66", "excise-regulations.txt" %}
 66. Every person licensed or authorised to possess a still shall, within 7 days of the issue of the
@@ -84,7 +84,7 @@ Officer can:
 - Require a still holder to mark, stamp, or affix the Director-General's directed stamp or impression within 7 days of licence or authorisation issue (reg.66).
 
 Officer cannot:
-- Waive the 7-day deadline for stamping or marking the still under this regulation (reg.66).
+- This section does not give a power to waive the 7-day deadline for stamping or marking the still under this regulation (reg.66). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.67", "excise-regulations.txt" %}
 67. Any person who wishes to remove molasses from a sugar factory or residue of wash from the
@@ -101,7 +101,7 @@ Officer can:
 - Require prior written notice stating the quantity required before molasses or wash residue is removed from a sugar factory or distillery wash vats (reg.67).
 
 Officer cannot:
-- Accept oral notice in place of prior written notice under this regulation (reg.67).
+- This section does not give a power to accept oral notice in place of prior written notice under this regulation (reg.67). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.68", "excise-regulations.txt" %}
 68. (1) Except with the Director-General's written authorisation the distillery and its storeroom
@@ -123,7 +123,7 @@ Officer can:
 - Require the transparent discharge box to be constructed to the Director-General's satisfaction and connected to fixed pipes for alcohol and feints or low wines (reg.68(2)–(3)).
 
 Officer cannot:
-- Dispense with dual-lock fastenings on the distillery or storeroom without the Director-General's written authorisation (reg.68(1)).
+- This section does not give a power to dispense with dual-lock fastenings on the distillery or storeroom without the Director-General's written authorisation (reg.68(1)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.65(1), no person in possession of a still may be registered unless seals have been affixed.

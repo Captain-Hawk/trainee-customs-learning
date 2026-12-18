@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -45,7 +45,7 @@ Officer can:
 - Permit contract bottling of another person's liquor at a liquor depot when the labels state the importer's or purchaser's name and Director-General conditions are met (reg.93(a)–(b)).
 
 Officer cannot:
-- Allow contract bottling at a liquor depot where the labels omit the importer's or purchaser's name (reg.93(a)).
+- This section does not give a power to allow contract bottling at a liquor depot where the labels omit the importer's or purchaser's name (reg.93(a)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.94", "excise-regulations.txt" %}
 94. Subject to such conditions as the Director-General may determine to impose, a bottler of
@@ -60,7 +60,7 @@ Officer can:
 - Impose and enforce Director-General conditions on a bottler of imported liquor who blends or mixes different types of liquor (reg.94).
 
 Officer cannot:
-- Permit blending or mixing of different liquor types in breach of conditions determined by the Director-General (reg.94).
+- This section does not give a power to permit blending or mixing of different liquor types in breach of conditions determined by the Director-General (reg.94). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.95", "excise-regulations.txt" %}
 95. (1) Any person who requires alcohol for a purpose which is not otherwise specified in
@@ -89,7 +89,7 @@ Officer can:
 - Review applications for special-purpose alcohol against all five mandatory criteria in reg.95(2) before the Director-General grants the application on determined conditions (reg.95(1)–(2)).
 
 Officer cannot:
-- Grant a special-purpose alcohol application if denatured alcohol could be used or if the finished product could be used as a substitute for rum or local rum (reg.95(2)(a), reg.95(2)(d)).
+- This section does not give a power to grant a special-purpose alcohol application if denatured alcohol could be used or if the finished product could be used as a substitute for rum or local rum (reg.95(2)(a), reg.95(2)(d)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.96", "excise-regulations.txt" %}
 96. No person licensed to sell liquor, rum, local rum and compounded spirits by retail shall obtain
@@ -105,7 +105,7 @@ Officer can:
 - Enforce the rule that licensed retailers obtain liquor, rum, local rum, and compounded spirits exclusively from a wholesale dealer (reg.96).
 
 Officer cannot:
-- Permit a licensed retailer to obtain liquor, rum, local rum, or compounded spirits from a non-wholesale source under this regulation (reg.96).
+- This section does not give a power to permit a licensed retailer to obtain liquor, rum, local rum, or compounded spirits from a non-wholesale source under this regulation (reg.96). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.97", "excise-regulations.txt" %}
 97. No person licensed to sell rum, local rum or compounded spirits shall sell, store or have on his

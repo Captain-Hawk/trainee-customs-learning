@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Factories operate 8 a.m.–4 p.m. weekdays and 8 a.m.–1 p.m. Saturdays, with o
 {% endstreetRule %}
 
 {% why %}
-Regulation 18(1) states its purpose: for the purpose of exercising control over excisable goods. For regulations 17 and 19, the Regulations do not state their purpose; their direct effect is to fix standard factory operating hours with advance notice for overtime, and to recover officer travelling expenses from manufacturers.
+The Regulations do not state their purpose.
 {% endwhy %}
 
 ### reg.15
@@ -88,7 +88,7 @@ Officer can:
 - Station officers at a factory, supervise alcohol mixing, or escort alcohol removed from a distillery, and charge the licensee the Eighth Schedule fee per officer where reg.18(2) applies (reg.18(1)–(2)).
 
 Officer cannot:
-- Charge the reg.18(2) fee for officers simply stationed during standard reg.17(1) weekday/Saturday hours outside meal breaks when not performing reg.18(1)(b) or (c) duties (reg.18(2)).
+- This section does not give a power to charge the reg.18(2) fee for officers simply stationed during standard reg.17(1) weekday/Saturday hours outside meal breaks when not performing reg.18(1)(b) or (c) duties (reg.18(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.19", "excise-regulations.txt" %}
 19. (1) Subject to paragraph (2), every manufacturer shall, in respect of the travelling expenses
@@ -106,7 +106,7 @@ Officer can:
 - Collect the Eighth Schedule travelling-expense fee for every officer stationed or required at a factory, unless the Director-General has authorised manufacturer-provided transport and granted an exemption (reg.19(1)–(2)).
 
 Officer cannot:
-- Exempt a manufacturer from the reg.19(1) travelling fee without the Director-General's authorisation for the manufacturer to provide transport at its own expense (reg.19(2)).
+- This section does not give a power to exempt a manufacturer from the reg.19(1) travelling fee without the Director-General's authorisation for the manufacturer to provide transport at its own expense (reg.19(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.17(1)–(2), standard hours are 8 a.m.–4 p.m. (weekdays) and 8 a.m.–1 p.m. (Saturdays), and out-of-hours operation requires written notification not less than 2 days in advance.

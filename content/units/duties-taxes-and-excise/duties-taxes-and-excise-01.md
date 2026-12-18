@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -91,7 +91,7 @@ Officer can:
 
 Officer cannot:
 - Grant VAT deferral under s.9B where the duty-paid value of the capital goods is less than 500,000 rupees or any other condition in s.9B(2) is not met (s.9B(2)).
-- Deny the VAT-registered person the right to object to a s.9B(2A)(b) penalty notice under s.24A(3)–(4) or appeal to the Tribunal under s.6 of the Revenue Tribunal Act 2025 (s.9B(2A)(c)).
+- This section does not give a power to deny the VAT-registered person the right to object to a s.9B(2A)(b) penalty notice under s.24A(3)–(4) or appeal to the Tribunal under s.6 of the Revenue Tribunal Act 2025 (s.9B(2A)(c)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.14", "customs-act.txt" %}
 14. Recovery of duty, excise duty and taxes
@@ -143,8 +143,8 @@ Officer can:
 - Retain possession of the goods under the right of retention (Article 2150-1° of the Code Civil Mauricien) until the debt due to the Authority is paid (s.14(2), (3)).
 
 Officer cannot:
-- Charge a penalty exceeding 50% of the underpaid amount under s.14(1A) (s.14(1A)).
-- Apply Part IVC of the Mauritius Revenue Authority Act to unpaid amounts before determination of any objection appeal made before the Tribunal under the Revenue Tribunal Act 2025 (s.14(2A)).
+- This section does not give a power to charge a penalty exceeding 50% of the underpaid amount under s.14(1A) (s.14(1A)). The law is silent here on whether another provision does.
+- This section does not give a power to apply Part IVC of the Mauritius Revenue Authority Act to unpaid amounts before determination of any objection appeal made before the Tribunal under the Revenue Tribunal Act 2025 (s.14(2A)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.14A", "customs-act.txt" %}
 14A. Penalty for late payment of unpaid duty, excise duty and taxes
@@ -163,7 +163,7 @@ Officer can:
 - Require payment of a 5% late payment penalty in addition to unpaid duty, excise duty, and taxes when a person fails to pay (s.14A(1)–(2)).
 
 Officer cannot:
-- Impose a late payment penalty under s.14A at a rate other than 5% of the unpaid duty, excise duty, and taxes (s.14A(2)).
+- This section does not give a power to impose a late payment penalty under s.14A at a rate other than 5% of the unpaid duty, excise duty, and taxes (s.14A(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.14B", "customs-act.txt" %}
 14B . Interest on late payment of unpaid duty, excise duty and taxes
@@ -184,7 +184,7 @@ Officer can:
 - Charge interest at 0.5% of unpaid duty, excise duty, and taxes for each month or part of a month during which the amount remains unpaid (s.14B(1)–(2)).
 
 Officer cannot:
-- Charge interest under s.14B at a rate other than 0.5% per month or part of a month (s.14B(2)).
+- This section does not give a power to charge interest under s.14B at a rate other than 0.5% per month or part of a month (s.14B(2)). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.14C", "customs-act.txt" %}
 14C. Duty, excise duty and tax liability of principal officer of private company
@@ -214,7 +214,7 @@ Officer can:
 - Enforce personal liability against the principal officer for the company's payable duty, excise duty, and taxes to the extent of any amount the officer retained or should have retained under s.14C(1)(b) (s.14C(1)(c)).
 
 Officer cannot:
-- Hold a person personally liable under s.14C if they are not the principal officer of a private company as defined in s.14C(2), or for an amount exceeding what they retained or should have retained (s.14C(1)(c), (2)).
+- This section does not give a power to hold a person personally liable under s.14C if they are not the principal officer of a private company as defined in s.14C(2), or for an amount exceeding what they retained or should have retained (s.14C(1)(c), (2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.9B(2), VAT deferral applies only to plant and machinery cleared by a VAT-registered person where the duty-paid value is at least 500,000 rupees and all six listed conditions are met.

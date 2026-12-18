@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -45,7 +45,7 @@ Officer can:
 - Require every container or cask of listed wine or fortified wine removed from a factory to be marked at each end with the manufacturer's name, a serial number, and the quantity (reg.39).
 
 Officer cannot:
-- Accept markings on only one end of a container or cask removed from a factory under this regulation (reg.39).
+- This section does not give a power to accept markings on only one end of a container or cask removed from a factory under this regulation (reg.39). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.40", "excise-regulations.txt" %}
 40. Every manufacturer shall cause every vat or cask —
@@ -67,7 +67,7 @@ Officer can:
 - Require storage vats or casks to be kept in the place and manner approved by the Director-General (reg.40(b)).
 
 Officer cannot:
-- Permit unnumbered vats or casks for wine manufacture or storage under this regulation (reg.40(a)).
+- This section does not give a power to permit unnumbered vats or casks for wine manufacture or storage under this regulation (reg.40(a)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.41", "excise-regulations.txt" %}
 41. No fruit wine, island wine, made wine, admixed wine or wine shall contain any —
@@ -84,7 +84,7 @@ Officer can:
 - Enforce the absolute prohibition on antimony, cadmium, chromium, zinc, mercury (and their compounds), gamboge, and picric acid, victoria yellow, manchester yellow, aurantia, or aurine in listed wines (reg.41(a)–(c)).
 
 Officer cannot:
-- Allow any tolerance level for the substances banned under this regulation (reg.41).
+- This section does not give a power to allow any tolerance level for the substances banned under this regulation (reg.41). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.42", "excise-regulations.txt" %}
 42. Any person who —
@@ -106,7 +106,7 @@ Officer can:
 - Treat any person carrying out any of the processes in reg.42(a)–(e) as manufacturing cider, perry, or alcoholic beverages (reg.42).
 
 Officer cannot:
-- Exclude blending, filtering, pasteurising, or carbonating from the definition of manufacture under this regulation (reg.42(c)–(e)).
+- This section does not give a power to exclude blending, filtering, pasteurising, or carbonating from the definition of manufacture under this regulation (reg.42(c)–(e)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.43", "excise-regulations.txt" %}
 43. The excise duty on cider, perry and other alcoholic beverages shall be due at the time any of the
@@ -121,7 +121,7 @@ Officer can:
 - Treat excise duty on cider, perry, and other alcoholic beverages as due as soon as any process in reg.42 has taken place (reg.43).
 
 Officer cannot:
-- Treat excise duty as not yet due once a process specified in reg.42 has occurred (reg.43).
+- This section does not give a power to treat excise duty as not yet due once a process specified in reg.42 has occurred (reg.43). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.39, every container or cask of listed wine removed from a factory must be marked at each end with the manufacturer's name, serial number, and quantity.

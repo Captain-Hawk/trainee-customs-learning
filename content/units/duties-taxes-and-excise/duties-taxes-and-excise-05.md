@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ During a controlled period (1 April to the day after the National Budget), entri
 {% endstreetRule %}
 
 {% why %}
-Section 3F(1) states its purpose: for the purpose of combatting excise duty forestalling in respect of imported or manufactured excisable goods specified in Part I of the Eighth Schedule. For sections 4, 4A, and 5, the Act does not state its purpose.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.3F", "excise-act.txt" %}
@@ -89,7 +89,7 @@ Officer can:
 - Prevent any importer, manufacturer, or new entrant from entering quantities exceeding their allocated allowable quantity during the controlled period (s.3F(5)).
 
 Officer cannot:
-- Apply s.3F anti-forestalling caps to goods outside Part I of the Eighth Schedule or outside a controlled period (s.3F(1), (6)).
+- This section does not give a power to apply s.3F anti-forestalling caps to goods outside Part I of the Eighth Schedule or outside a controlled period (s.3F(1), (6)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.4", "excise-act.txt" %}
 4 Entries for excisable goods
@@ -158,7 +158,7 @@ Officer can:
 - Apply sections 71 and 71A of the Customs Act (with necessary modifications, adaptations, and exceptions) to account for goods warehoused in an excise warehouse (s.4A).
 
 Officer cannot:
-- Exempt goods in an excise warehouse from the adapted s.71 and s.71A Customs Act accounting requirements (s.4A).
+- This section does not give a power to exempt goods in an excise warehouse from the adapted s.71 and s.71A Customs Act accounting requirements (s.4A). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.5", "excise-act.txt" %}
 5 Payment under protest

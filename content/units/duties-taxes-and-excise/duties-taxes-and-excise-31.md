@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -52,7 +52,7 @@ Officer can:
 - Require legible markings at both ends of denaturing casks before and immediately after denaturing (reg.83(2)–(3)).
 
 Officer cannot:
-- Allow denatured alcohol casks to remain marked only as "alcohol" after denaturing is completed (reg.83(3)).
+- This section does not give a power to allow denatured alcohol casks to remain marked only as "alcohol" after denaturing is completed (reg.83(3)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.84", "excise-regulations.txt" %}
 84. Every distiller-bottler shall keep at his distillery a register in which he shall record particulars
@@ -67,7 +67,7 @@ Officer can:
 - Inspect the distiller-bottler's distillery register of all denatured alcohol manufactured and delivered (reg.84).
 
 Officer cannot:
-- Exempt a distiller-bottler from keeping the denatured alcohol register at the distillery under this regulation (reg.84).
+- This section does not give a power to exempt a distiller-bottler from keeping the denatured alcohol register at the distillery under this regulation (reg.84). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.85", "excise-regulations.txt" %}
 85. (1) Every distiller-bottler shall record in separate registers —
@@ -107,7 +107,7 @@ Officer can:
 - Require received alcohol at bottling premises to be transferred to a vat or cask unless the Director-General authorises storage in original sealed containers (reg.86(2)).
 
 Officer cannot:
-- Allow storage in original sealed containers at bottling premises without Director-General authorisation (reg.86(2)).
+- This section does not give a power to allow storage in original sealed containers at bottling premises without Director-General authorisation (reg.86(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.87", "excise-regulations.txt" %}
 87. No distiller-bottler or manufacturer of local rum and compounded spirits made from local rum
@@ -123,7 +123,7 @@ Officer can:
 - Prohibit the manufacture, sale, or storage of compounded spirits that do not have a density less than that of water (reg.87).
 
 Officer cannot:
-- Permit compounded spirits with a density equal to or greater than water under this regulation (reg.87).
+- This section does not give a power to permit compounded spirits with a density equal to or greater than water under this regulation (reg.87). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.83(3), "Denatured" must be marked immediately before "alcohol" at each end of the cask once denaturing is completed.

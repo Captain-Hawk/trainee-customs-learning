@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
 ---
 
 {% floorCase %}
@@ -48,7 +48,7 @@ Officer can:
 - Offer to buy tobacco products, spirits, alcoholic products, wine, ale, or beer in the discharge of functions to detect an Excise Act offence without that act being rendered unlawful by the Act (s.38A).
 
 Officer cannot:
-- Rely on s.38A for test purchases made outside the discharge of functions for detecting an offence under the Excise Act (s.38A).
+- This section does not give a power to rely on s.38A for test purchases made outside the discharge of functions for detecting an offence under the Excise Act (s.38A). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.38B", "excise-act.txt" %}
 38B. Photograph, video or other image of goods as evidence
@@ -64,7 +64,7 @@ Officer can:
 - Use photographs, videos, or other images of excisable goods as evidence in accordance with Customs Act s.158B as adapted (s.38B).
 
 Officer cannot:
-- Bypass the evidentiary conditions of Customs Act s.158B when relying on photographs, videos, or images of excisable goods (s.38B).
+- This section does not give a power to bypass the evidentiary conditions of Customs Act s.158B when relying on photographs, videos, or images of excisable goods (s.38B). The law is silent here on whether another provision does.
 
 ### s.39
 
@@ -150,7 +150,7 @@ Officer can:
 
 Officer cannot:
 - Make an excise duty refund below the Fifth Schedule minimum or on an application made after 3 years from payment (s.52(1), (3)).
-- Withhold tax-free Bank of Mauritius Key Rate interest on a refund granted under s.52 (s.52(9)).
+- This section does not give a power to withhold tax-free Bank of Mauritius Key Rate interest on a refund granted under s.52 (s.52(9)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.38A, protection for test purchases applies only to an officer acting in the discharge of functions to detect an Excise Act offence, for tobacco products, spirits, alcoholic products, wine, ale, or beer.

@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Excisable goods other than leaf tobacco may be manufactured only in a factory by
 {% endstreetRule %}
 
 {% why %}
-Section 20(1) states its purpose: for the purposes of analysis or control. For sections 16, 17, 18, and 19, the Act does not state its purpose; their direct effect is to keep excisable manufacture, raw materials, stills, and transfers strictly under excise supervision.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.16", "excise-act.txt" %}
@@ -47,7 +47,7 @@ Officer can:
 - Prohibit manufacture of excisable goods (other than leaf tobacco) outside a factory or outside a prescribed or Director-General-approved process (s.16).
 
 Officer cannot:
-- Apply s.16's factory and process restriction to leaf tobacco (s.16).
+- This section does not give a power to apply s.16's factory and process restriction to leaf tobacco (s.16). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.17", "excise-act.txt" %}
 17 Interference with factory, apparatus and excisable goods
@@ -66,7 +66,7 @@ Officer can:
 - Require the Director-General's written authorisation before any alteration to a factory or any movement or interference with factory apparatus other than a cask (s.17).
 
 Officer cannot:
-- Treat moving a cask in a factory as a breach of s.17(b) (s.17(b)).
+- This section does not give a power to treat moving a cask in a factory as a breach of s.17(b) (s.17(b)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.18", "excise-act.txt" %}
 18 Possession of molasses, sugar cane juice and wash
@@ -88,7 +88,7 @@ Officer can:
 - Enforce that molasses and sugar cane juice are kept only at a distillery, sugar factory premises, or a Director-General-approved storage place, and wash only at an authorised manufacturing factory (s.18).
 
 Officer cannot:
-- Restrict possession of molasses or sugar cane juice at a distillery, sugar factory premises, or Director-General-approved storage place under s.18(a) (s.18(a)).
+- This section does not give a power to restrict possession of molasses or sugar cane juice at a distillery, sugar factory premises, or Director-General-approved storage place under s.18(a) (s.18(a)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.19", "excise-act.txt" %}
 19 Use of Still and transfer of excisable goods and still
@@ -112,7 +112,7 @@ Officer can:
 - Require prescribed supporting documents for transfers of molasses, sugar cane juice, wash, residue of wash, stills, or alcohol from a distillery (s.19(2)).
 
 Officer cannot:
-- Allow possession or use of a still without one of the two licences in s.19(1), or allow listed transfers without prescribed documents (s.19(1)–(2)).
+- This section does not give a power to allow possession or use of a still without one of the two licences in s.19(1), or allow listed transfers without prescribed documents (s.19(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.20", "excise-act.txt" %}
 20 Sampling of excisable goods
@@ -137,7 +137,7 @@ Officer can:
 - Authorise duty-free removal of factory samples for display or experimental purposes, or (on Tobacco Board recommendation) leaf tobacco packages not exceeding 5 kg for experimental purposes, subject to conditions (s.20(2)–(3)).
 
 Officer cannot:
-- Take an unreasonable quantity or take leaf tobacco as a free sample under s.20(1), or authorise experimental leaf tobacco removal in packages exceeding 5 kg or without the Tobacco Board's recommendation under s.20(3) (s.20(1), (3)).
+- This section does not give a power to take an unreasonable quantity or take leaf tobacco as a free sample under s.20(1), or authorise experimental leaf tobacco removal in packages exceeding 5 kg or without the Tobacco Board's recommendation under s.20(3) (s.20(1), (3)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.16, the factory and approved-process requirement excludes leaf tobacco.

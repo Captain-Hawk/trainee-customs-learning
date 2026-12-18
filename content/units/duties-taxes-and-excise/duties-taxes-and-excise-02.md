@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/CustomsAct1988.pdf"
 ---
 
 {% floorCase %}
@@ -46,7 +46,7 @@ Officer can:
 - Require an appointed administrator, executor, receiver, or liquidator of a Customs trader to submit notice of appointment within 15 days in the Director-General's approved form and manner (s.14D).
 
 Officer cannot:
-- Shorten the 15-day statutory period given to the appointee to notify the Director-General (s.14D).
+- This section does not give a power to shorten the 15-day statutory period given to the appointee to notify the Director-General (s.14D). The law is silent here on whether another provision does.
 
 {% law "Customs Act", "s.15", "customs-act.txt" %}
 15. Payment under protest
@@ -181,7 +181,7 @@ Officer can:
 - Treat an objection as lapsed with written notice if the owner fails to specify detailed grounds for each item (s.15(2)(b)–(ba)).
 
 Officer cannot:
-- Fail to clear the goods once payment under protest is made, or issue the s.15(1A) notice of assessment later than 5 working days from payment (s.15(1A)(a)).
+- This section does not give a power to fail to clear the goods once payment under protest is made, or issue the s.15(1A) notice of assessment later than 5 working days from payment (s.15(1A)(a)). The law is silent here on whether another provision does.
 - Issue a post-clearance assessment after 2 years (or 3 years for undisclosed valuation information) from the validated bill of entry (s.15(1B)(a)–(b)).
 - Let the objection directorate take more than 4 months from receipt to determine an objection without it being considered allowed (s.15(2A)(b)–(c)).
 
@@ -496,7 +496,7 @@ Officer can:
 
 Officer cannot:
 - Issue a s.24A(1) notice for a validated bill of entry passed before a period of 2 years, except under s.7A or the 3-year undisclosed-valuation exception in s.24A(2A) (s.24A(2), (2A)).
-- Delay issuing a post-agreement or post-decision payment notice beyond 5 working days of notification from the Committee or Tribunal (s.24A(6)(a)).
+- This section does not give a power to delay issuing a post-agreement or post-decision payment notice beyond 5 working days of notification from the Committee or Tribunal (s.24A(6)(a)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.14D, an administrator, executor, receiver, or liquidator has 15 days from appointment to notify the Director-General.

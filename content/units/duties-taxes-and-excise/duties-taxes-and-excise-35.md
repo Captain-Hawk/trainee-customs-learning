@@ -10,7 +10,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -24,7 +24,7 @@ Manufacturers and importers must keep daily excise stamp records with monthly su
 {% endstreetRule %}
 
 {% why %}
-Regulation 99E(1) states its purpose: for the purposes of section 3E of, and Part IV of the First Schedule to, the Act. For regulations 99D and 99F, the Regulations do not state their purpose.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.99D", "excise-regulations.txt" %}
@@ -49,7 +49,7 @@ Officer can:
 - Inspect daily excise stamp records and monthly summaries (including serial numbers by type and colour) as part of section 24 statutory records (reg.99D(1)–(2)).
 
 Officer cannot:
-- Reject computer-kept excise stamp records solely because they are electronic (reg.99D(1)).
+- This section does not give a power to reject computer-kept excise stamp records solely because they are electronic (reg.99D(1)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.99E", "excise-regulations.txt" %}
 99E. (1) For the purposes of section 3E of, and Part IV of the First Schedule to, the Act,
@@ -112,7 +112,7 @@ Officer can:
 - Seek Mauritius Standards Bureau testing where an appliance appears not to match its certificate (reg.99E(3)), and clear untestable personal-use appliances under the subheading attracting the highest excise duty rate (reg.99E(3A)(b)(ii)).
 
 Officer cannot:
-- Apply reg.99E to electrical appliances shipped on or before 31 August 2013 or imported under the listed Customs Tariff Act or Mauritian Diaspora Scheme exemptions (reg.99E(4)(a)–(c)).
+- This section does not give a power to apply reg.99E to electrical appliances shipped on or before 31 August 2013 or imported under the listed Customs Tariff Act or Mauritian Diaspora Scheme exemptions (reg.99E(4)(a)–(c)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.99F", "excise-regulations.txt" %}
 99F. (1) Where excisable goods contained in plant-based bottles are put for home consumption
@@ -197,7 +197,7 @@ Officer can:
 - Suspend clearance on reasonable doubt, take samples for National Environmental Laboratory FTIR testing, allow clearance against security, and within 5 working days of a plastic test result demand s.24A underpayment plus testing costs (reg.99F(4)–(5)).
 
 Officer cannot:
-- Apply reg.99F to non-commercial bottles up to 10 units, listed Customs Tariff Act or Mauritian Diaspora Scheme imports, re-export processing imports, or relief consignments (reg.99F(7)(a)–(e)).
+- This section does not give a power to apply reg.99F to non-commercial bottles up to 10 units, listed Customs Tariff Act or Mauritian Diaspora Scheme imports, re-export processing imports, or relief consignments (reg.99F(7)(a)–(e)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.99E(4), the energy consumption levy certificate rules do not apply to appliances shipped on or before 31 August 2013 or covered by the listed exemptions.

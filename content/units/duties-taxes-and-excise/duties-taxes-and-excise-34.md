@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Consumers may only buy rum or compounded spirits from licensed retailers (reg.98
 {% endstreetRule %}
 
 {% why %}
-Regulation 99A(1) states its purpose: for the purpose of section 25(2)(d) of the Act. For regulations 98, 99, 99B, and 99C, the Regulations do not state their purpose.
+The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.98", "excise-regulations.txt" %}
@@ -44,7 +44,7 @@ Officer can:
 - Enforce the prohibition against non-licensees purchasing or procuring rum, local rum, or compounded spirits from any source other than a licensed retailer (reg.98).
 
 Officer cannot:
-- Apply this restriction to a licensee who is authorised by licence to receive rum, local rum, and compounded spirits (reg.98).
+- This section does not give a power to apply this restriction to a licensee who is authorised by licence to receive rum, local rum, and compounded spirits (reg.98). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.99", "excise-regulations.txt" %}
 99. (1) No person licensed to sell liquor, rum, local rum or compounded spirits for
@@ -75,7 +75,7 @@ Officer can:
 - Enforce the under-18 sale ban, the under-18 admission ban (outside the four hospitality licence exceptions), the ban on drunk or disorderly persons, the adjoining access-room ban, and the infectious-disease employment ban (reg.99(1)–(5)).
 
 Officer cannot:
-- Enforce the under-18 admission ban under reg.99(2)(a) against holders of Hotel, Boarding House, Restaurant, or Restaurant (Extension) licences (reg.99(2)(b)).
+- This section does not give a power to enforce the under-18 admission ban under reg.99(2)(a) against holders of Hotel, Boarding House, Restaurant, or Restaurant (Extension) licences (reg.99(2)(b)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.99A", "excise-regulations.txt" %}
 99A. (1) For the purpose of section 25(2)(d) of the Act, no excisable goods specified in the
@@ -118,7 +118,7 @@ Officer can:
 - Require Twelfth Schedule excisable goods manufactured in or imported into Mauritius to bear properly affixed, compliant MRA excise stamps unless one of the seven reg.99A(3) exemptions applies (reg.99A(1)–(4)).
 
 Officer cannot:
-- Require excise stamps on goods falling within the exemptions in reg.99A(3)(a)–(g) (reg.99A(3)).
+- This section does not give a power to require excise stamps on goods falling within the exemptions in reg.99A(3)(a)–(g) (reg.99A(3)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.99B", "excise-regulations.txt" %}
 99B. (1) No person shall, in the course of his business, sell or otherwise transfer excisable goods
@@ -152,7 +152,7 @@ Officer can:
 - Treat unstamped Twelfth Schedule goods (outside reg.99A(3) exemptions) as presumed unpaid unless the contrary is proved, and seize them as liable to forfeiture (reg.99B(3)).
 
 Officer cannot:
-- Seize goods as unstamped under reg.99B(3) if they are exempt under reg.99A(3) or if the contrary is proved (reg.99B(3)).
+- This section does not give a power to seize goods as unstamped under reg.99B(3) if they are exempt under reg.99A(3) or if the contrary is proved (reg.99B(3)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.99C", "excise-regulations.txt" %}
 99C. (1) Every manufacturer or importer of excisable goods specified in the Twelfth Schedule

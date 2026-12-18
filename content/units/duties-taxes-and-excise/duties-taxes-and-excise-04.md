@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
 ---
 
 {% floorCase %}
@@ -44,7 +44,7 @@ Officer can:
 - Allow the State Trading Corporation 30 days from the date of importation (or another prescribed period) to pay MID levy on imported petroleum products and LPG (s.3B).
 
 Officer cannot:
-- Apply the s.3B 30-day payment period to importers other than the State Trading Corporation or to goods other than petroleum products and LPG (s.3B).
+- This section does not give a power to apply the s.3B 30-day payment period to importers other than the State Trading Corporation or to goods other than petroleum products and LPG (s.3B). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.3C", "excise-act.txt" %}
 3C. CO 2 levy or CO 2 rebate on motor cars
@@ -125,8 +125,8 @@ Officer can:
 - Apply the fallback column 2 or column 5 rate where a Regulation No. 101-compliant certificate from the manufacturer or prescribed accredited laboratory is not submitted (s.3C(6)(d)–(e)).
 
 Officer cannot:
-- Grant a CO2 rebate exceeding the excise duty payable on the motor car (s.3C(5)(b)).
-- Apply s.3C to a classic or vintage motor car, or a second-hand motor car manufactured before 1 July 2005 belonging to a returning citizen (s.3C(9)).
+- This section does not give a power to grant a CO2 rebate exceeding the excise duty payable on the motor car (s.3C(5)(b)). The law is silent here on whether another provision does.
+- This section does not give a power to apply s.3C to a classic or vintage motor car, or a second-hand motor car manufactured before 1 July 2005 belonging to a returning citizen (s.3C(9)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.3CA", "excise-act.txt" %}
 3CA. Suspension of CO2 Levy or CO2 rebate on motor cars
@@ -151,7 +151,7 @@ Officer can:
 - Treat s.3C as suspended unless and until an Act of Parliament lifts the suspension or makes other provisions (s.3CA(1)).
 
 Officer cannot:
-- Charge a CO2 levy or grant a CO2 rebate under s.3C while the s.3CA(1) suspension remains in force (outside the expired 31 October 2016 transitional window) (s.3CA(1)–(2)).
+- This section does not give a power to charge a CO2 levy or grant a CO2 rebate under s.3C while the s.3CA(1) suspension remains in force (outside the expired 31 October 2016 transitional window) (s.3CA(1)–(2)). The law is silent here on whether another provision does.
 
 ### s.3D
 
@@ -171,7 +171,7 @@ Officer can:
 - Charge the energy consumption levy on electrical appliances specified in Part IV of the First Schedule when removed for home consumption (s.3E).
 
 Officer cannot:
-- Charge the s.3E levy on appliances not listed in Part IV of the First Schedule or not removed for home consumption (s.3E).
+- This section does not give a power to charge the s.3E levy on appliances not listed in Part IV of the First Schedule or not removed for home consumption (s.3E). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.3B, the 30-day MID levy payment window applies only to petroleum products and LPG imported by the State Trading Corporation (unless another period is prescribed).

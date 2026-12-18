@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -42,7 +42,7 @@ Officer can:
 - Require excisable goods intended for export or delivery free of excise duty to bear a distinctive mark approved by the Director-General (reg.25).
 
 Officer cannot:
-- Require a distinctive mark under this regulation on goods that are neither intended for export nor for delivery free of excise duty (reg.25).
+- This section does not give a power to require a distinctive mark under this regulation on goods that are neither intended for export nor for delivery free of excise duty (reg.25). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.26", "excise-regulations.txt" %}
 26. (1) Where excisable goods are authorised to be removed from a factory free of excise duty
@@ -71,7 +71,7 @@ Officer can:
 - Hold a manufacturer liable for the full rate of excise duty if the recipient's acknowledgement is not produced within 7 days of removal (reg.26(1)(c), reg.26(2)).
 
 Officer cannot:
-- Waive the requirement for an accompanying declaration or approved form on duty-free or reduced-rate removals under this regulation (reg.26(1)(a)).
+- This section does not give a power to waive the requirement for an accompanying declaration or approved form on duty-free or reduced-rate removals under this regulation (reg.26(1)(a)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.27", "excise-regulations.txt" %}
 27. (1) Subject to paragraphs (2) and (3), no licensed premises in respect of which a licence
@@ -94,8 +94,8 @@ Officer can:
 - Enforce opening-time restrictions on premises licensed under column 1 of the Second Schedule (reg.27(1)).
 
 Officer cannot:
-- Prevent a licensee from keeping premises open for another lawful trade or business carried on there under another enactment (reg.27(2)).
-- Prevent holders of licences under items 1, 2, 3, 4, and 7 of the Second Schedule from staying open until 9 p.m. daily from 23 December to 4 January (reg.27(3)).
+- This section does not give a power to prevent a licensee from keeping premises open for another lawful trade or business carried on there under another enactment (reg.27(2)). The law is silent here on whether another provision does.
+- This section does not give a power to prevent holders of licences under items 1, 2, 3, 4, and 7 of the Second Schedule from staying open until 9 p.m. daily from 23 December to 4 January (reg.27(3)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.28", "excise-regulations.txt" %}
 28. (1) No person shall, on any premises to which a licence specified in column 1 of the
@@ -117,7 +117,7 @@ Officer can:
 - Enforce the prohibition against persons other than the licensee, agent, or servant being or remaining on licensed premises outside opening time (reg.28(2)).
 
 Officer cannot:
-- Treat the licensee, or the licensee's agent or servant, as prohibited from being on the licensed premises outside opening time under reg.28(2) (reg.28(2)).
+- This section does not give a power to treat the licensee, or the licensee's agent or servant, as prohibited from being on the licensed premises outside opening time under reg.28(2) (reg.28(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.29", "excise-regulations.txt" %}
 29. (1) The Director-General shall cause a stocktaking of the excisable goods in a factory to
@@ -154,7 +154,7 @@ Officer can:
 - Disregard manufacturing deficits up to the lesser of the actual deficit or the applicable percentage cap (2%, 1.5%, 1%, or another percentage determined by the Director-General) (reg.29(2)).
 
 Officer cannot:
-- Disregard a deficit under reg.29(2) that exceeds the actual deficit or the applicable percentage ceiling unless another percentage has been determined by the Director-General (reg.29(2)).
+- This section does not give a power to disregard a deficit under reg.29(2) that exceeds the actual deficit or the applicable percentage ceiling unless another percentage has been determined by the Director-General (reg.29(2)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.26(1)(c) and (2), the manufacturer must produce the recipient's acknowledgement within 7 days of removal or become liable for the full rate of excise duty.

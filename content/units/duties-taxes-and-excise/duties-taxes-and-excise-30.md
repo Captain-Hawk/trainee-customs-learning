@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -83,7 +83,7 @@ Officer can:
 - Require export packages of matured rum to be wired, sealed, and legibly marked with bottle count, total litre contents, and owner's name (reg.80(a)–(b)).
 
 Officer cannot:
-- Clear unwired, unsealed, or unmarked export packages of matured rum under this regulation (reg.80).
+- This section does not give a power to clear unwired, unsealed, or unmarked export packages of matured rum under this regulation (reg.80). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.80A", "excise-regulations.txt" %}
 80A. (1) The Director-General may issue a certificate of age in respect of –
@@ -121,7 +121,7 @@ Officer can:
 - Process manufacturer applications for certificates of age and issue them subject to the Director-General's records when eligibility criteria are met (reg.80A(1)–(3)).
 
 Officer cannot:
-- Issue a certificate of age for imported matured rum that has not undergone at least one year of further maturation in Mauritius or lacks a competent-authority age certificate from the exporting country (reg.80A(1)(b), reg.80A(4)).
+- This section does not give a power to issue a certificate of age for imported matured rum that has not undergone at least one year of further maturation in Mauritius or lacks a competent-authority age certificate from the exporting country (reg.80A(1)(b), reg.80A(4)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.81", "excise-regulations.txt" %}
 81. (1) The strength of alcohol, the materials used and the proportion in which they shall be
@@ -142,7 +142,7 @@ Officer can:
 - Enforce Eleventh Schedule denaturing formulas and the purity limits for power alcohol (red) (reg.81(1)–(2)).
 
 Officer cannot:
-- Permit manufacture, sale, or storage of power alcohol (red) from base alcohol exceeding the dry matter or acid ceilings in reg.81(2) (reg.81(2)).
+- This section does not give a power to permit manufacture, sale, or storage of power alcohol (red) from base alcohol exceeding the dry matter or acid ceilings in reg.81(2) (reg.81(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.82", "excise-regulations.txt" %}
 82. The Director-General may, in writing, authorise a distiller-bottler to denature alcohol in
@@ -157,7 +157,7 @@ Officer can:
 - Authorise a distiller-bottler in writing to denature alcohol in batches of at least 100 litres on determined conditions (reg.82).
 
 Officer cannot:
-- Authorise denaturing in quantities of less than 100 litres at a time under this regulation (reg.82).
+- This section does not give a power to authorise denaturing in quantities of less than 100 litres at a time under this regulation (reg.82). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.79(1)–(2), matured rum cannot contain any preservative and must not exceed 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic.

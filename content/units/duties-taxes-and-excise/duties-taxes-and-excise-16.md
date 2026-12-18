@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Registration as a holder of a still and transfers of excisable goods under s.19 
 {% endstreetRule %}
 
 {% why %}
-Regulation 10 states its purpose: for the purpose of section 19 of the Act. For regulation 11, the Regulations do not state its purpose; its direct effect is to ensure every movement of transferred excisable goods is backed by either a customs declaration copy or a jointly completed approved form.
+The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.10", "excise-regulations.txt" %}
@@ -44,7 +44,7 @@ Officer can:
 - Enforce the Director-General's procedures and conditions—including requiring security for possessing and using a still—for registration of a still holder or transfer of excisable goods under s.19 (reg.10).
 
 Officer cannot:
-- Register a holder of a still or authorise a s.19 transfer without compliance with the procedures and conditions determined by the Director-General (reg.10).
+- This section does not give a power to register a holder of a still or authorise a s.19 transfer without compliance with the procedures and conditions determined by the Director-General (reg.10). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.11", "excise-regulations.txt" %}
 11. Where excisable goods are transferred, the transfer shall be accompanied by a copy of the
@@ -60,7 +60,7 @@ Officer can:
 - Require any transfer of excisable goods to be accompanied by a copy of the relevant customs declaration or, where none exists, an approved form duly filled in by both transferor and transferee (reg.11).
 
 Officer cannot:
-- Accept an undocumented transfer of excisable goods, or a substitute form that has not been approved by the Director-General or duly filled in by both transferor and transferee (reg.11).
+- This section does not give a power to accept an undocumented transfer of excisable goods, or a substitute form that has not been approved by the Director-General or duly filled in by both transferor and transferee (reg.11). The law is silent here on whether another provision does.
 
 ### reg.12
 

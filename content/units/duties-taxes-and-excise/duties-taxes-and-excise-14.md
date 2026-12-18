@@ -12,9 +12,9 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -116,7 +116,7 @@ Officer can:
 - Process quarterly waste tyre export or recycling claims exceeding 1,000 kg under the Sixth Schedule formula and effect payment within 15 days of receipt (s.52B(1)–(5)).
 
 Officer cannot:
-- Entertain a s.52B claim where the calendar-year weight does not exceed 1,000 kg (s.52B(3)).
+- This section does not give a power to entertain a s.52B claim where the calendar-year weight does not exceed 1,000 kg (s.52B(3)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.52C", "excise-act.txt" %}
 52C. Claim on electric motor vehicle or car
@@ -243,7 +243,7 @@ Officer can:
 - Refuse a Part I licence on any ground in reg.3(2)(a)–(g) or if a required Fourth Schedule security bond is not furnished or in force (reg.3(2)–(3)).
 
 Officer cannot:
-- Grant a Fourth Schedule licence issue, renewal, or transfer without an adequate security bond with at least one surety in force (reg.3(3)(a)–(b)).
+- This section does not give a power to grant a Fourth Schedule licence issue, renewal, or transfer without an adequate security bond with at least one surety in force (reg.3(3)(a)–(b)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.4", "excise-regulations.txt" %}
 4. (1) (a) Every application for the issue or transfer of a Part II licence shall be made to
@@ -314,7 +314,7 @@ Officer can:
 - Refuse a Part II application on any ground in reg.3(2) (reg.4(4)).
 
 Officer cannot:
-- Transfer a Part II licence to premises in a different district, town, or village, or entertain an objection received outside the 21-day time limits in reg.4(3)(b) (reg.4(1)(b), (3)(b)).
+- This section does not give a power to transfer a Part II licence to premises in a different district, town, or village, or entertain an objection received outside the 21-day time limits in reg.4(3)(b) (reg.4(1)(b), (3)(b)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under Excise Act s.52A(2)–(5) and s.52B(2)–(5), waste plastic and waste tyre claims require exceeding 1,000 kg in the calendar year, filing within 15 days of quarter-end, and payment within 15 days of receipt.

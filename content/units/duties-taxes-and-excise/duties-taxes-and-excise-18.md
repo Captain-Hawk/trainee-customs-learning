@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Regulations (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseRegulations1994.pdf"
 ---
 
 {% floorCase %}
@@ -43,7 +43,7 @@ Officer can:
 - Require advance payment of payable fees, or accept a deposit, bank guarantee, or other guarantee that the Director-General considers adequate in lieu of advance payment (reg.20(1)–(2)).
 
 Officer cannot:
-- Accept a guarantee in lieu of advance payment unless the Director-General considers it adequate (reg.20(2)).
+- This section does not give a power to accept a guarantee in lieu of advance payment unless the Director-General considers it adequate (reg.20(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.21", "excise-regulations.txt" %}
 21. (1) No person shall —
@@ -66,7 +66,7 @@ Officer can:
 - Prohibit use of another manufacturer's branded containers or ungauged/uncertified vats or casks, and direct vat placement and verify glass tubes with cocks on a legible graduated scale (reg.21(1)–(2)).
 
 Officer cannot:
-- Allow use of a vat or cask that has not been gauged and marked by the Mauritius Standards Bureau or another competent body with a certificate received (reg.21(1)(b)).
+- This section does not give a power to allow use of a vat or cask that has not been gauged and marked by the Mauritius Standards Bureau or another competent body with a certificate received (reg.21(1)(b)). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.22", "excise-regulations.txt" %}
 22. No person shall store water in a factory except with the Director-General's written
@@ -81,7 +81,7 @@ Officer can:
 - Enforce that no water is stored in a factory without the Director-General's written authorisation (reg.22).
 
 Officer cannot:
-- Permit water storage in a factory on oral approval alone, as reg.22 requires written authorisation from the Director-General (reg.22).
+- This section does not give a power to permit water storage in a factory on oral approval alone, as reg.22 requires written authorisation from the Director-General (reg.22). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.23", "excise-regulations.txt" %}
 23. No alcohol, molasses or sugar cane juice removed from a factory for delivery shall be
@@ -99,7 +99,7 @@ Officer can:
 - Check that any transport or delivery of alcohol, molasses, or sugar cane juice from a factory is accompanied by an endorsed customs declaration or an approved form duly filled in by the transferor (reg.23).
 
 Officer cannot:
-- Allow transport or delivery of alcohol, molasses, or sugar cane juice from a factory without the required endorsed customs declaration or approved transferor-completed form (reg.23).
+- This section does not give a power to allow transport or delivery of alcohol, molasses, or sugar cane juice from a factory without the required endorsed customs declaration or approved transferor-completed form (reg.23). The law is silent here on whether another provision does.
 
 {% law "Excise Regulations", "reg.24", "excise-regulations.txt" %}
 24. No excisable goods shall be removed from a factory, sold, stored, exposed or offered for sale
@@ -120,7 +120,7 @@ Officer can:
 - Verify that excisable goods removed from a factory, sold, stored, or offered for sale are in containers labelled with specific name, quantity/weight, and (where appropriate) alcoholic strength, and that a label sample was forwarded to the Director-General before removal (reg.24).
 
 Officer cannot:
-- Permit removal of excisable goods from a factory when a sample of the label has not been forwarded to the Director-General beforehand or when required label details are missing (reg.24).
+- This section does not give a power to permit removal of excisable goods from a factory when a sample of the label has not been forwarded to the Director-General beforehand or when required label details are missing (reg.24). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under reg.20(1)–(2), fees must be paid in advance unless the Director-General accepts an adequate deposit, bank guarantee, or other guarantee.

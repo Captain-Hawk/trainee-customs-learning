@@ -12,7 +12,7 @@ law_checked: 2026-10-01
 status: verified
 sources:
   - title: "Excise Act (MRA copy dated 1 October 2026)"
-    url: ""
+    url: "sources/pdf/ExciseAct.pdf"
 ---
 
 {% floorCase %}
@@ -26,7 +26,7 @@ Distiller-bottler goods are controlled like imported goods (s.21); risk manageme
 {% endstreetRule %}
 
 {% why %}
-Section 21A(1) states its purpose: for the purpose of enforcing control on excisable goods imported or manufactured locally, to systematically identify risk and implement necessary measures to limit exposure to such risk. Section 23(1)–(2) states its purpose: ensuring payment of excise duty payable and compliance with the Act. For sections 21, 22, and 24, the Act does not state its purpose.
+The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.21", "excise-act.txt" %}
@@ -43,7 +43,7 @@ Officer can:
 - Apply the same control measures to excisable goods manufactured by a distiller-bottler as apply to imported goods of the like nature (s.21).
 
 Officer cannot:
-- Treat distiller-bottler manufactured excisable goods under a looser control standard than imported goods of the like nature (s.21).
+- This section does not give a power to treat distiller-bottler manufactured excisable goods under a looser control standard than imported goods of the like nature (s.21). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.21A", "excise-act.txt" %}
 21A. Risk management
@@ -62,7 +62,7 @@ Officer can:
 - Use risk management to systematically identify risk and implement control measures on imported and locally manufactured excisable goods at the border and in Mauritius (s.21A(1)–(2)).
 
 Officer cannot:
-- Restrict excise risk management solely to the border, as s.21A(2) requires its use both at the border and in Mauritius (s.21A(2)).
+- This section does not give a power to restrict excise risk management solely to the border, as s.21A(2) requires its use both at the border and in Mauritius (s.21A(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.22", "excise-act.txt" %}
 22 Stocktaking and excise duty unpaid
@@ -141,7 +141,7 @@ Officer can:
 - Issue a written notice claiming unpaid excise duty (based on inputs, weighing/measuring, excise seals, or other circumstances) plus up to 50% penalty and 0.5% monthly interest, payable within 28 days (s.22(3)).
 
 Officer cannot:
-- Charge a penalty exceeding 50% of the unpaid excise duty under s.22(3) (s.22(3)).
+- This section does not give a power to charge a penalty exceeding 50% of the unpaid excise duty under s.22(3) (s.22(3)). The law is silent here on whether another provision does.
 - Fail to determine an objection within 4 months of receipt without it being considered allowed (s.22(6)(b)–(c)).
 
 {% law "Excise Act", "s.23", "excise-act.txt" %}
@@ -170,7 +170,7 @@ Officer can:
 - Direct the manner of export for excisable goods meant for export on which excise duty has not been paid (s.23(3)).
 
 Officer cannot:
-- Accept a s.23(1) or (2) security bond without one sufficient surety (s.23(1)–(2)).
+- This section does not give a power to accept a s.23(1) or (2) security bond without one sufficient surety (s.23(1)–(2)). The law is silent here on whether another provision does.
 
 {% law "Excise Act", "s.24", "excise-act.txt" %}
 24 Record
@@ -193,7 +193,7 @@ Officer can:
 - Require a business to keep full and true written records in English or French of every transaction and any additional records required by the Director-General, retained for 5 years after transaction completion (s.24(1)–(2)).
 
 Officer cannot:
-- Require records under s.24(1)(a) to be kept in a language other than English or French (s.24(1)(a)).
+- This section does not give a power to require records under s.24(1)(a) to be kept in a language other than English or French (s.24(1)(a)). The law is silent here on whether another provision does.
 
 {% limits %}
 - Under s.22(3), penalty on unpaid excise duty cannot exceed 50% and interest is 0.5% per month or part of a month; payment is due within 28 days of the written notice.
