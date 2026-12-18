@@ -120,8 +120,8 @@ Officer can:
 - Issue a written notice claiming rent or charges for export, disposal, or destruction of s.66, abandoned, or condemned goods (s.61(8)(b)–(c)).
 
 Officer cannot:
-- This section gives no power to sell unclaimed goods under subsection (1) before giving public notice of the sale (s.61(1)). The law is silent on whether another provision does.
-- This section gives no power to reserve seized goods for a Ministry or charitable institution under subsection (6)(a) (s.61(6)(a)). The law is silent on whether another provision does.
+- Cannot sell unclaimed goods under subsection (1) before giving public notice of the sale (s.61(1)).
+- Cannot reserve seized goods for a Ministry or charitable institution under subsection (6)(a) (s.61(6)(a)).
 
 {% law "Customs Regulations", "reg.14A", "customs-regulations.txt" %}
 14A Customs Control of goods
@@ -165,7 +165,7 @@ Officer can:
 - Allow goods to be transferred under an electronic seal affixed by the Director-General on determined terms and conditions, and levy the Eleventh Schedule fee (reg.14B(1)–(2)).
 
 Officer cannot:
-- This section gives no power to waive the Eleventh Schedule fee when transferring goods under an electronic seal (reg.14B(2)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.20", "customs-regulations.txt" %}
 20. Report of inward cargo.
@@ -204,7 +204,7 @@ Officer can:
 - Require laden manifests to specify all five items in reg.20(3)(a)–(e) and show recto-only landing particulars, weight, measurement, and freight, plus a written declaration of the location of any arms, ammunition, explosives, or allied products (reg.20(3)–(5)).
 
 Officer cannot:
-- This section gives no power to waive the master's written declaration of the location of arms, ammunition, explosives, or allied products on board (reg.20(5)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.21", "customs-regulations.txt" %}
 21. Goods Imported in Containers.
@@ -221,7 +221,7 @@ Officer can:
 - Refuse (through the Comptroller) to accept any entry for goods in a container if the consignee fails to produce a complete and certified list of the goods consigned to them in that container (reg.21).
 
 Officer cannot:
-- This section gives no power to refuse an entry where the consignee has produced a complete and certified list of the goods consigned to them in the container (reg.21). The law is silent on whether another provision does.
+- Cannot refuse an entry under this regulation where the consignee has produced a complete and certified list of the goods consigned to them in the container (reg.21).
 
 {% limits %}
 - Under s.61(1), ordinary sale of unclaimed landed goods applies after 2 months from landing and requires public notice.

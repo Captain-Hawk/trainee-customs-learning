@@ -44,7 +44,7 @@ Officer can:
 - Verify whether a person acting as master has been admitted by the Director of Shipping with their name inserted in or endorsed on the ship's certificate of registry (s.53).
 
 Officer cannot:
-- This section gives no power to a Customs officer to refuse to admit a person to act as master, as that power belongs to the Director of Shipping (s.53). The law is silent on whether another provision does.
+- Cannot refuse to admit a person to act as master, as that power belongs to the Director of Shipping (s.53).
 
 {% law "Customs Act", "s.54", "customs-act.txt" %}
 54. Landing of goods
@@ -63,7 +63,7 @@ Officer can:
 - Require all unloaded goods to be landed at a place directed by the Director-General, or transhipped/removed directly to the onward ship or aircraft (s.54(a)–(b)).
 
 Officer cannot:
-- This section gives no power to permit unloaded goods to be placed somewhere neither directed by the Director-General nor part of direct transhipment or removal to the onward vessel or aircraft (s.54). The law is silent on whether another provision does.
+- Cannot permit unloaded goods to be placed anywhere other than a place directed by the Director-General or for direct transhipment or removal to the onward ship or aircraft (s.54).
 
 {% law "Customs Act", "s.55", "customs-act.txt" %}
 55. Loading and unloading of goods
@@ -86,7 +86,7 @@ Officer can:
 
 Officer cannot:
 - Cannot permit loading or unloading of goods outside a port, quay, wharf, or airport except with the written authorisation of the Director-General (s.55(1)).
-- This section gives no power to prohibit loading, unloading, or delivery orally or for a purpose other than ensuring compliance with the Act (s.55(2)). The law is silent on whether another provision does.
+- Cannot prohibit loading, unloading, or delivery orally or for a purpose other than ensuring compliance with the Act (s.55(2)).
 
 {% law "Customs Act", "s.56", "customs-act.txt" %}
 56. Accommodation at ports and airports
@@ -129,7 +129,7 @@ Officer can:
 - Require the Mauritius Ports Authority to submit an electronic or otherwise determined return covering all four cargo categories in s.57(a)–(d) when a ship enters a port under its management or that of another duly authorised authority (s.57).
 
 Officer cannot:
-- This section gives no power to accept a Mauritius Ports Authority cargo return as complete if it omits any of the four required categories in paragraphs (a) to (d) (s.57(a)–(d)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% limits %}
 - Under s.53, the power to refuse to admit a person to act as master is vested in the Director of Shipping, not Customs officers.

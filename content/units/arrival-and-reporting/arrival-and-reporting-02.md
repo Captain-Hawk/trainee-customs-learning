@@ -65,7 +65,7 @@ Officer can:
 - Enforce the requirement that ships from beyond the seas enter only a port unless stress of weather, other reasonable cause, or a Director-General authorisation for a pleasure boat applies (s.44(1)–(2)).
 
 Officer cannot:
-- This section gives no power to authorise a non-pleasure ship to proceed to a place other than a port (s.44(2)). The law is silent on whether another provision does.
+- Cannot authorise a ship other than a pleasure boat to proceed to a place other than a port (s.44(2)).
 
 {% law "Customs Act", "s.45", "customs-act.txt" %}
 45. Ship to bring to on being signaled
@@ -84,7 +84,7 @@ Officer can:
 - Approach, hail, or signal an arriving ship within territorial waters from a Customs or Government vessel flying the proper ensign so that the master must bring the ship to for boarding (s.45).
 
 Officer cannot:
-- This section gives no power to require a ship to bring to when it is outside territorial waters or when the signalling Customs or Government vessel is not flying the proper ensign (s.45). The law is silent on whether another provision does.
+- Cannot require a ship to bring to outside territorial waters or when the signalling Customs or Government vessel is not flying the proper ensign (s.45).
 
 {% law "Customs Act", "s.46", "customs-act.txt" %}
 46. Ship or aircraft to bring to at boarding station
@@ -108,7 +108,7 @@ Officer can:
 - Board any ship or aircraft on a risk management basis, provided the master and every crew member have complied with regulation 62 of the Customs Regulations 1989 (s.46(2)).
 
 Officer cannot:
-- This section gives no power to board on a risk management basis where the master and every crew member have not complied with regulation 62 of the Customs Regulations 1989 (s.46(2)). The law is silent on whether another provision does.
+- Cannot board on a risk management basis where the master and every crew member have not complied with regulation 62 of the Customs Regulations 1989 (s.46(2)).
 
 {% law "Customs Act", "s.47", "customs-act.txt" %}
 47. Unauthorised boarding
@@ -125,7 +125,7 @@ Officer can:
 - Prevent any unauthorised person from boarding a ship or aircraft before the proper officer (s.47).
 
 Officer cannot:
-- This section gives no power to prevent the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry from boarding before the proper officer (s.47). The law is silent on whether another provision does.
+- Cannot prevent the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry from boarding before the proper officer (s.47).
 
 {% limits %}
 - Under s.32, exemption from entry applies only to bona fide personal goods that are luggage of passengers, master, and crew, and is subject to any prescribed conditions.

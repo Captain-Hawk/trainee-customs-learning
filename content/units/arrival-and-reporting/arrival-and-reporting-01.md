@@ -45,7 +45,7 @@ Officer can:
 - Charge the same duty on derelict, flotsam, jetsam, or lagan landed, saved, or coming ashore from a wreck as applies to like goods imported into Mauritius (s.12).
 
 Officer cannot:
-- This section gives no power to apply a different duty rate than that for like goods imported into Mauritius (s.12). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.26", "customs-act.txt" %}
 26. Minimum size of ships
@@ -84,7 +84,7 @@ Officer can:
 - Require the importer or exporter to perform and pay for handling, moving, measuring, weighing, counting, unpacking, repacking, and opening and closing packages, including passengers' baggage (s.27(2)).
 
 Officer cannot:
-- This section gives no power to examine goods that are not subject to Customs control (s.27(1)). The law is silent on whether another provision does.
+- Cannot examine goods that are not subject to Customs control (s.27(1)).
 
 {% law "Customs Act", "s.28", "customs-act.txt" %}
 28. No Customs liability
@@ -100,7 +100,7 @@ Officer can:
 - Rely on the statutory protection against Customs liability for loss of or damage to goods under Customs control where no officer acted wilfully or negligently (s.28).
 
 Officer cannot:
-- This section gives no power to avoid Customs liability where loss of or damage to controlled goods was caused by the wilful act or negligence of an officer (s.28). The law is silent on whether another provision does.
+- Cannot avoid Customs liability where loss of or damage to controlled goods was caused by the wilful act or negligence of an officer (s.28).
 
 {% law "Customs Act", "s.29", "customs-act.txt" %}
 29. Goods imported or exported by post or courier
@@ -117,7 +117,7 @@ Officer can:
 - Exercise Customs control over goods imported or exported through persons holding a postal service licence or courier service licence under the Postal Services Act (s.29).
 
 Officer cannot:
-- This section gives no power to exempt goods imported or exported through licensed postal or courier operators from Customs control (s.29). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% limits %}
 - Under s.26, importing or exporting goods in a ship of less than 50 tons net tonnage is prohibited unless the Director-General grants permission in writing.

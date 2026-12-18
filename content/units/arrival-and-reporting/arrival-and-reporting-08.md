@@ -63,7 +63,7 @@ Officer can:
 - Require landed cargo to be stacked according to marks in a manner allowing a complete check of all packages, and require transhipment or other-port cargo to be stacked separately from Mauritius cargo (reg.34(1), (3)).
 
 Officer cannot:
-- This section gives no power to accept mixed stacking of transhipment or other-port cargo with cargo destined for Mauritius (reg.34(3)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.35", "customs-regulations.txt" %}
 35. Abandoned Goods.
@@ -84,7 +84,7 @@ Officer can:
 - Require written notice with full particulars from an importer abandoning goods, and supervise the destruction or disposal of abandoned goods at the owner's expense (reg.35(1)–(2)).
 
 Officer cannot:
-- This section gives no power to allow abandoned goods to be destroyed or disposed of in the absence of an officer (reg.35(2)). The law is silent on whether another provision does.
+- Cannot allow abandoned goods to be destroyed or disposed of in the absence of an officer (reg.35(2)).
 
 {% law "Customs Regulations", "reg.35A", "customs-regulations.txt" %}
 35A.Sale of goods under section 61, 77, or 144 of the Act
@@ -176,7 +176,7 @@ Officer can:
 - Require a section 70 bond to have at least one surety deemed adequate by the Director-General and to be in the approved form and manner (reg.35B(1)–(2)).
 
 Officer cannot:
-- This section gives no power to accept a section 70 bond lacking at least one adequate surety or in a form not approved by the Director-General (reg.35B(1)–(2)). The law is silent on whether another provision does.
+- Cannot accept a section 70 bond lacking at least one adequate surety or in a form not approved by the Director-General (reg.35B(1)–(2)).
 
 {% limits %}
 - Under reg.32, landing and removal of corpses or human remains without entry or examination requires production of a permit from the Permanent Secretary of the Ministry of Health.

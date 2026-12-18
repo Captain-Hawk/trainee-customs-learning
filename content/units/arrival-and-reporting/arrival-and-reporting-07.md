@@ -89,7 +89,7 @@ Officer can:
 - Require the master of any ship or aircraft to submit an electronic or otherwise acceptable declaration listing all small addressed packages not borne on the manifest (reg.23(1)–(2)).
 
 Officer cannot:
-- This section gives no power to exempt small addressed packages not borne on the manifest from declaration (reg.23(1)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.24", "customs-regulations.txt" %}
 24. Discharge of Cargo before Report.
