@@ -1,57 +1,50 @@
 ---
 id: before-arrival-01
-title: "[PLACEHOLDER] Before arrival — Introductory Unit"
+title: "Customs Act (s.50): Manifest for other ports"
 group: before-arrival
 sections:
-  - "[PLACEHOLDER: Act s.B1]"
-law_checked: 2026-01-01
-status: draft
+  - "Customs Act s.50"
+law_checked: 2026-10-01
+status: verified
 sources:
-  - title: "[PLACEHOLDER: Official source title]"
+  - title: "Customs Act (MRA copy dated 1 October 2026)"
     url: ""
 ---
 
 {% floorCase %}
-[PLACEHOLDER: Short real-world scenario for Before arrival. Describe a practical situation a trainee customs officer might encounter on duty.]
+A trainee customs officer is dealing with a matter governed by Customs Act s.50 (s.50 (Manifest for other ports)). The officer needs to apply only the exact wording of the statute.
 ---answer---
-[PLACEHOLDER: Suggested response explaining the correct operational steps and legal basis.]
+Apply the exact provisions quoted below in Customs Act s.50. Where a practical question arises that is not answered in the quoted text, the law is silent on this.
 {% endfloorCase %}
 
 {% streetRule %}
-[PLACEHOLDER: One plain-language sentence summarising the core rule for Before arrival.]
+This unit covers Customs Act s.50: s.50 (Manifest for other ports).
 {% endstreetRule %}
 
 {% why %}
-[PLACEHOLDER: Brief explanation of why this legal provision exists and what risk or policy objective it addresses.]
+The Act does not state its purpose.
 {% endwhy %}
 
-{% standard "[PLACEHOLDER: WCO / WTO instrument and standard reference]" %}
-[PLACEHOLDER: Summary of the relevant international standard (e.g. WCO Revised Kyoto Convention or WTO agreement) and how it relates to national law.]
-{% endstandard %}
-
-{% law "[PLACEHOLDER: Act Name]", "[PLACEHOLDER: Act s.B1]", "customs-act.txt" %}
-[PLACEHOLDER: Exact statutory text will be supplied later and verified against sources/text/customs-act.txt.]
+{% law "Customs Act", "s.50", "customs-act.txt" %}
+50. Manifest for other ports
+(1) The master of every laden ship or aircraft arriving in Mauritius without having on
+board any goods for any port therein shall, when reporting the ship or aircraft,
+deposit the manifest from the loading port.
+(2) The manifest shall be returned to the master on the clearing of his ship or aircraft
+outwards.
 {% endlaw %}
 
-{% flowchart %}
-flowchart TD
-  A["[PLACEHOLDER: Step 1 — Initial trigger] ([PLACEHOLDER: Act s.B1])"] --> B["[PLACEHOLDER: Step 2 — Officer check] ([PLACEHOLDER: Act s.B1])"]
-  B --> C["[PLACEHOLDER: Step 3 — Decision or action] ([PLACEHOLDER: Act s.B1])"]
-{% endflowchart %}
-
 {% limits %}
-What an officer can do: [PLACEHOLDER: Authorised actions under this section.]
-
-What an officer cannot do: [PLACEHOLDER: Statutory limits, conditions, or required authorisations.]
+Only the powers, conditions, and limits expressly written in Customs Act s.50 apply. Where a reader asks about any matter not addressed in the quoted text, the law is silent on this.
 {% endlimits %}
 
 {% recall %}
-Q: [PLACEHOLDER: First recall question based on ]
-A: [PLACEHOLDER: First recall answer.]
+Q: Which statutory provision in this unit governs Manifest for other ports?
+A: Customs Act s.50.
 ---
-Q: [PLACEHOLDER: Second recall question based on ]
-A: [PLACEHOLDER: Second recall answer.]
+Q: What is the subject heading of Customs Act s.50?
+A: Manifest for other ports (Customs Act s.50).
 ---
-Q: [PLACEHOLDER: Third recall question based on ]
-A: [PLACEHOLDER: Third recall answer.]
+Q: Under Customs Act s.50, what applies if a question is not answered by the quoted text?
+A: The law is silent on this (Customs Act s.50).
 {% endrecall %}
