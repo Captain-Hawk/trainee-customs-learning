@@ -98,7 +98,7 @@ Officer can:
 - Note that s.169 has no printed operative text in the consolidated MRA copy (s.169).
 
 Officer cannot:
-- This section gives no power for any operational rule or amendment, as no operative text is printed under it (s.169). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.170", "customs-act.txt" %}
 170. Commencement
@@ -118,7 +118,7 @@ Officer can:
 - Reference 1 January 1989 as the date the Customs Act came into force (s.170).
 
 Officer cannot:
-- This section gives no power to apply the Customs Act retroactively to dates before 1 January 1989 (s.170). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.1", "customs-regulations.txt" %}
 1. Short Title.
@@ -133,7 +133,7 @@ Officer can:
 - Cite the regulations as the Customs Regulations 1989 in official correspondence and reports (reg.1).
 
 Officer cannot:
-- This section gives no power to take any substantive enforcement action (reg.1). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.2", "customs-regulations.txt" %}
 2. Definition.
@@ -168,7 +168,7 @@ Officer can:
 - Apply the definitions in reg.2 when interpreting terms such as "house manifest", "Agreement", and "goods of the same class or kind" across the Customs Regulations 1989 (reg.2).
 
 Officer cannot:
-- This section gives no power to treat an airport not specified in the Third Schedule as an "airport" under the Customs Regulations 1989 (reg.2). The law is silent on whether another provision does.
+- Cannot treat an airport not specified in the Third Schedule as an "airport" under the Customs Regulations 1989 (reg.2).
 
 {% limits %}
 - Under Customs Act s.168(3A), the exemption from late bill-of-entry penalty applies specifically to the period starting on 10 March 2021 and ending on 30 June 2028.

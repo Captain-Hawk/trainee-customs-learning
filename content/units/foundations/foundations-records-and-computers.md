@@ -50,7 +50,7 @@ Officer can:
 - Carry out physical or chemical testing, drilling into, or dismantling of the goods, using chemical substances, detector dogs, x-ray scanning, imaging equipment, or mechanical, electrical, or electronic devices (s.127(1A)).
 
 Officer cannot:
-- This section gives no power to examine goods that are not subject to the control of Customs (s.127(1)). The law is silent on whether another provision does.
+- Cannot examine goods under s.127(1) unless they are subject to the control of Customs (s.127(1)).
 
 {% law "Customs Act", "s.127A", "customs-act.txt" %}
 127A. Production of books and records
@@ -118,7 +118,7 @@ Officer can:
 
 Officer cannot:
 - Cannot retain produced records or documents for a period exceeding 2 months (s.127A(1)(a)(ii)).
-- This section gives no power to require documents that do not relate to the entry of goods or are not in the possession, custody, or control of the importer or exporter (s.127A(1)(a)(i)). The law is silent on whether another provision does.
+- Cannot require documents under s.127A(1)(a)(i) that do not relate to the entry of goods or are not in the possession, custody, or control of the importer or exporter (s.127A(1)(a)(i)).
 
 {% law "Customs Act", "s.127B", "customs-act.txt" %}
 127B. Power to access computers and other electronic devices
@@ -154,7 +154,7 @@ Officer can:
 - Require the operator or any person concerned with operating the equipment to give necessary assistance, and require any person holding decryption information to grant access to it (s.127B(c)–(d)).
 
 Officer cannot:
-- This section gives no power to access computers or electronic devices outside a reasonable time or for purposes other than s.127A (s.127B). The law is silent on whether another provision does.
+- Cannot access computers or electronic devices under s.127B outside a reasonable time or for purposes other than s.127A (s.127B).
 
 {% limits %}
 - Under s.127(1) and (2), examination is limited to goods subject to the control of Customs, and is at the risk and expense of the owner.

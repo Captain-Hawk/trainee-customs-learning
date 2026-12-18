@@ -58,11 +58,11 @@ section 131A.
 Within any customs area, port premises, airport, or freeport zone, the Director-General holds exclusive power to enforce customs laws and import/export provisions of other enactments, including security checks and questioning, detaining, and searching persons, luggage, and goods. The Director-General can also enforce those laws anywhere in Mauritius, request police assistance, and exercise these powers where currency, bearer negotiable instruments, precious stones or metals, or high-value goods may involve money laundering, terrorism financing, or an offence under s.131A.
 
 Officer can:
-- Exercise delegated enforcement powers within customs areas, port premises, airports, and freeport zones, as well as anywhere in Mauritius, in relation to import or export of goods and s.131A high-value or currency risks (s.125(1), (2), (4)).
+- Enforce customs laws and any other enactment "in so far as import or export of goods is concerned" — with exclusive power inside any customs area, port premises, airport, or freeport zone (including security checks, questioning, detaining, and searching persons, luggage, and goods) and power anywhere in Mauritius, including for currency, bearer negotiable instruments, precious stones or metals, or high-value goods that may involve money laundering, terrorism financing, or a s.131A offence (s.125(1), (2), (4)).
 - Seek police assistance through the Director-General when needed to enforce customs laws (s.125(3)).
 
 Officer cannot:
-- This section gives no power to enforce enactments unrelated to customs laws or the import or export of goods (s.125(1)–(2)). The law is silent on whether another provision does.
+- Cannot enforce another enactment under s.125 except in so far as import or export of goods is concerned (s.125(1)–(2)).
 
 {% law "Customs Act", "s.125A", "customs-act.txt" %}
 125A. Power to waive penalty, interest, surcharge or rent
@@ -82,8 +82,7 @@ Officer can:
 - Forward a trader's waiver request and supporting evidence of just or reasonable cause to the Director-General for decision (s.125A(1)).
 
 Officer cannot:
-- This section gives no power to an officer other than the Director-General to waive penalty, interest, surcharge, or rent, and requires the Director-General to record the reason in writing (s.125A(1)–(2)). The law is silent on whether another provision does.
-- This section gives no power to waive principal duty, excise duty, or taxes (s.125A(1)). The law is silent on whether another provision does.
+- Cannot waive penalty, interest, surcharge, or rent without the Director-General being satisfied of a just or reasonable cause and recording the reason in writing (s.125A(1)–(2)).
 
 {% law "Customs Act", "s.125B", "customs-act.txt" %}
 125B. Statements of Practice
@@ -99,7 +98,7 @@ Officer can:
 - Consult published Statements of Practice issued by the Director-General when applying specific provisions of the customs laws (s.125B).
 
 Officer cannot:
-- This section gives no power to an officer other than the Director-General to issue or publish a Statement of Practice (s.125B). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.126", "customs-act.txt" %}
 126. Power of officers to enforce laws relating to customs
@@ -114,10 +113,10 @@ as the assistance of Customs is required for the implementation of such enactmen
 This section directly empowers every customs officer to enforce the Customs Act and the Customs Tariff Act. It also empowers every officer to enforce other enactments to the extent that they concern imports or exports and require Customs assistance for their implementation.
 
 Officer can:
-- Enforce the Customs Act, the Customs Tariff Act, and import/export provisions of other enactments where Customs assistance is required (s.126).
+- Enforce the Customs Act, the Customs Tariff Act, and any other enactment "in so far as import or export is concerned" and "in so far as the assistance of Customs is required" for its implementation (s.126).
 
 Officer cannot:
-- This section gives no power to enforce provisions of other enactments that do not concern import or export or do not require Customs assistance (s.126). The law is silent on whether another provision does.
+- Cannot enforce another enactment under s.126 except in so far as import or export is concerned and in so far as the assistance of Customs is required for its implementation (s.126).
 
 {% law "Customs Act", "s.150", "customs-act.txt" %}
 150.
@@ -131,7 +130,7 @@ Officer can:
 - Note that s.150 is listed under Subpart III (Protection to Officers) without printed statutory text in the MRA copy (s.150).
 
 Officer cannot:
-- This section gives no power or immunity, as no operative text is printed under it in the Act (s.150). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% limits %}
 - Under s.125(1), exclusive enforcement power is geographically bounded to the customs area, port premises, airport, or freeport zone, and applies to customs laws and other enactments only so far as import or export of goods is concerned.

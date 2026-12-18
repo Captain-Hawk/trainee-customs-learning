@@ -43,7 +43,7 @@ Officer can:
 - Identify and fly the official square blue flag bearing "MAURITIUS Customs" in bold white characters (reg.3).
 
 Officer cannot:
-- This section gives no power to substitute an unofficial flag design as the Customs flag (reg.3). The law is silent on whether another provision does.
+- Cannot use a flag design other than the square blue flag with "MAURITIUS Customs" printed in white bold characters as the Customs flag (reg.3).
 
 {% law "Customs Regulations", "reg.3A", "customs-regulations.txt" %}
 3A. Use of seal, stamp or mark
@@ -59,7 +59,7 @@ Officer can:
 - Apply any identifiable seal, stamp, or mark determined by the Director-General in performing Customs duties (reg.3A).
 
 Officer cannot:
-- This section gives no power to an officer other than the Director-General to determine an official Customs seal, stamp, or mark (reg.3A). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Regulations", "reg.3B", "customs-regulations.txt" %}
 3B. Wearing of uniform by proper officer
@@ -75,7 +75,7 @@ Officer can:
 - Wear the uniform specified in the Tenth Schedule when performing duty as a proper officer (reg.3B).
 
 Officer cannot:
-- This section gives no power to wear a uniform other than the one set out in the Tenth Schedule (reg.3B). The law is silent on whether another provision does.
+- Cannot wear a uniform other than the one set out in the Tenth Schedule unless otherwise authorised under s.4A (reg.3B).
 
 {% law "Customs Regulations", "reg.4", "customs-regulations.txt" %}
 4. Attendance Hours.

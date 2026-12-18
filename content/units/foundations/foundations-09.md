@@ -65,7 +65,7 @@ Officer can:
 - Bill each officer's overtime at the Seventh Schedule rate and apply the 4-hour minimum for any Sunday or public holiday work (reg.7(1)–(2)).
 
 Officer cannot:
-- This section gives no power to charge less than the minimum rate equivalent to four hours for overtime work performed on a Sunday or public holiday (reg.7(2)). The law is silent on whether another provision does.
+- Cannot charge less than the minimum rate equivalent to four hours for overtime work performed on a Sunday or public holiday (reg.7(2)).
 
 {% law "Customs Regulations", "reg.8", "customs-regulations.txt" %}
 8. Special Attendance Rates.
@@ -82,7 +82,7 @@ Officer can:
 - Charge the Seventh Schedule rate for each officer providing requested special attendance during reg.4 working hours (reg.8).
 
 Officer cannot:
-- This section gives no power to apply a rate for special attendance other than the rate specified in the Seventh Schedule (reg.8). The law is silent on whether another provision does.
+- Cannot apply a rate for special attendance other than the rate specified in the Seventh Schedule (reg.8).
 
 {% law "Customs Regulations", "reg.8A", "customs-regulations.txt" %}
 8A. Fees for access pass.
@@ -99,7 +99,7 @@ Officer can:
 - Require payment of the Eighth Schedule fee before issuing, renewing, or replacing an access pass for any person transacting entry-of-goods business (reg.8A).
 
 Officer cannot:
-- This section gives no power to issue, renew, or replace an access pass at a fee other than the rate specified in the Eighth Schedule (reg.8A). The law is silent on whether another provision does.
+- Cannot issue, renew, or replace an access pass at a fee other than the rate specified in the Eighth Schedule (reg.8A).
 
 {% law "Customs Regulations", "reg.8B", "customs-regulations.txt" %}
 8B. Fees for rulings.
@@ -115,7 +115,7 @@ Officer can:
 - Collect the Ninth Schedule fee for a ruling on the classification or origin of goods (reg.8B).
 
 Officer cannot:
-- This section gives no power to charge a fee for a classification or origin ruling other than the rate specified in the Ninth Schedule (reg.8B). The law is silent on whether another provision does.
+- Cannot charge a fee for a classification or origin ruling other than the rate specified in the Ninth Schedule (reg.8B).
 
 {% limits %}
 - Under reg.6, stopping an overtime charge at the time of cancellation applies only if the cancellation notice is received before midnight.

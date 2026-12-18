@@ -100,7 +100,7 @@ Officer can:
 - Conduct an inquiry when directed to do so by the Director-General into a matter under the Director-General's responsibility or into an officer's conduct (s.5(1)).
 
 Officer cannot:
-- This section gives no power to an officer other than the Director-General to issue a compulsory witness or document Order (s.5(2)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.6", "customs-act.txt" %}
 6. Working days and hours
@@ -140,7 +140,7 @@ Officer can:
 - Receive a meal or a prescribed meal allowance when continued presence is required up to prescribed hours or beyond during permitted out-of-hours work (s.7(b)).
 
 Officer cannot:
-- This section gives no power to charge an overtime or meal allowance rate other than the prescribed rates (s.7(a)–(b)). The law is silent on whether another provision does.
+- Cannot charge an overtime or meal allowance rate other than the prescribed rates (s.7(a)–(b)).
 
 {% law "Customs Act", "s.7A", "customs-act.txt" %}
 7A. Act or thing in respect of a validated bill of entry passed before 2 years

@@ -43,7 +43,7 @@ Officer can:
 - Cite the legislation as the Customs Act in official records and notices (s.1).
 
 Officer cannot:
-- This section gives no power to take any operational enforcement action (s.1). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.2", "customs-act.txt" %}
 2. Interpretation
@@ -431,8 +431,8 @@ Officer can:
 - Act as a "proper officer" for a specific provision when instructed by the Director-General to carry out that provision (s.2).
 
 Officer cannot:
-- This section gives no power to treat restricted goods as outside "prohibited goods" or treat aircraft or ships as "vehicles" (s.2). The law is silent on whether another provision does.
-- This section gives no power to treat a ship's pilot appointed to conduct ships into or out of a port as the "master" of the ship (s.2). The law is silent on whether another provision does.
+- Cannot treat restricted goods as outside "prohibited goods" or treat aircraft or ships as "vehicles" (s.2).
+- Cannot treat a person appointed for the conduct of ships into or out of a port as the "master" of the ship (s.2).
 
 Repealed: Customs Act s.3 (Comptroller [repealed]).
 
@@ -451,7 +451,7 @@ Officer can:
 - Refer a person to the Director-General when a law requires an oath to be administered in a Customs matter (s.4).
 
 Officer cannot:
-- This section gives no power to an officer other than the Director-General to administer a statutory oath (s.4). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.4A", "customs-act.txt" %}
 4A. Uniform

@@ -43,7 +43,7 @@ Officer can:
 - Refer to the legislation as the Excise Act in official notices and records (s.1).
 
 Officer cannot:
-- This section gives no power to take any substantive excise action (s.1). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Excise Act", "s.2", "excise-act.txt" %}
 2 INTERPRETATION
@@ -537,7 +537,7 @@ Officer can:
 - Apply the exact product, strength, and premises definitions in s.2 when classifying excisable goods and inspecting factories or licensed premises (s.2).
 
 Officer cannot:
-- This section gives no power to classify beer or spirit cooler as an "alcoholic beverage" or classify alcoholic products as "liquor" (s.2). The law is silent on whether another provision does.
+- Cannot classify beer or spirit cooler as an "alcoholic beverage" or classify alcoholic products as "liquor" (s.2).
 
 {% law "Excise Act", "s.51", "excise-act.txt" %}
 51. Cessation of business

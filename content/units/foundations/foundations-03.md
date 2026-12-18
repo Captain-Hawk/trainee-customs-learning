@@ -46,7 +46,7 @@ Officer can:
 - Verify that an agent or broker holds written authorisation from the Director-General before accepting business for entering or clearing aircraft, ships, goods, or manifested baggage (s.117).
 
 Officer cannot:
-- This section gives no power to authorise an agent or broker for the accompanied non-manifested personal baggage of persons travelling by air or sea (s.117). The law is silent on whether another provision does.
+- Cannot authorise an agent or broker for the accompanied non-manifested personal baggage of persons travelling by air or sea (s.117).
 
 {% law "Customs Act", "s.118", "customs-act.txt" %}
 118. Execution of bond
@@ -143,7 +143,7 @@ Officer can:
 
 Officer cannot:
 - Cannot allow a suspended agent or broker to carry out duties during the period of suspension unless authorised by the Director-General under s.119(5B) (s.119(5A)–(5B)).
-- This section gives no power to treat shipping or aircraft agents entering or clearing the aircraft or ship as "agents or brokers" under Part XIV (s.119(6)). The law is silent on whether another provision does.
+- Cannot treat shipping or aircraft agents entering or clearing the aircraft or ship as "agents or brokers" under Part XIV (s.119(6)).
 
 {% law "Customs Act", "s.119A", "customs-act.txt" %}
 119A. Duties and obligations of a freight forwarding agent or broker
@@ -160,7 +160,7 @@ Officer can:
 - Enforce prescribed regulatory duties and obligations relating to the entry of goods against freight forwarding agents and brokers alongside Act requirements (s.119A).
 
 Officer cannot:
-- This section gives no power to impose entry duties on a freight forwarding agent or broker beyond those under this Act or prescribed by regulations (s.119A). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.119B", "customs-act.txt" %}
 119B . Fees and charges leviable by agent
@@ -178,7 +178,7 @@ Officer can:
 - Check that fees and charges levied by an agent for consolidated cargo services match the prescribed rates (s.119B).
 
 Officer cannot:
-- This section gives no power to approve or levy agent fee rates for consolidated cargo other than the prescribed rates (s.119B). The law is silent on whether another provision does.
+- Cannot approve or levy agent fee rates for consolidated cargo other than the prescribed rates (s.119B).
 
 {% limits %}
 - Under s.117, agent or broker authorisation does not extend to accompanied non-manifested personal baggage of air or sea travellers.

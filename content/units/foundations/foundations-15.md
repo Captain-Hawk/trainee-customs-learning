@@ -61,7 +61,7 @@ Officer can:
 - Challenge or report excisable goods containing colouring matter that lacks approval from the Permanent Secretary, subject to reg.49(1)(a) (reg.103).
 
 Officer cannot:
-- This section gives no power to an officer to approve colouring matter for excisable goods in place of the Permanent Secretary (reg.103). The law is silent on whether another provision does.
+- Cannot allow excisable goods to contain colouring matter that has not been approved by the Permanent Secretary, subject to reg.49(1)(a) (reg.103).
 
 Repealed: Excise Regulations reg.104 (Excise Regulations 1975 repealed).
 
@@ -78,7 +78,7 @@ Officer can:
 - Reference 18 June 1994 as the date the Excise Regulations 1994 came into operation (reg.105).
 
 Officer cannot:
-- This section gives no power to apply the Excise Regulations 1994 to events before 18 June 1994 (reg.105). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% limits %}
 - Under reg.102(1), the preservative ban applies to the manufacture of rum, local rum, or compounded spirits.

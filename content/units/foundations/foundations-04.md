@@ -59,7 +59,7 @@ Officer can:
 
 Officer cannot:
 - Cannot allow any person to act as a customs clerk unless registered with the Director-General (s.120(3)).
-- This section gives no power to suspend or cancel a customs clerk's registration before giving the clerk an opportunity to answer the charge in writing (s.120(5)). The law is silent on whether another provision does.
+- Cannot suspend or cancel a customs clerk's registration before giving the clerk an opportunity to answer the charge in writing (s.120(5)).
 
 {% law "Customs Act", "s.121", "customs-act.txt" %}
 121. No entry of goods by unauthorised persons
@@ -84,7 +84,7 @@ Officer can:
 - Report for prosecution any person who makes or causes an entry of goods without being duly authorised by the importer, exporter, or consignee (s.121).
 
 Officer cannot:
-- This section gives no power to accept an entry of goods from a person who lacks due authorisation from the importer, exporter, or consignee (s.121). The law is silent on whether another provision does.
+- Cannot accept an entry of goods from a person who lacks due authorisation from the importer, exporter, or consignee (s.121).
 
 {% law "Customs Act", "s.122", "customs-act.txt" %}
 122. Authority may be required
@@ -106,7 +106,7 @@ Officer can:
 - Request written authority specifying the business and reasonable details when acting for the Director-General on an application to transact business for another person, and reject the application if it is not produced (s.122(1)–(2)).
 
 Officer cannot:
-- This section gives no power to demand information beyond the business and reasonable details determined by the Director-General (s.122(2)). The law is silent on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.123", "customs-act.txt" %}
 123. Liability of agents and brokers
