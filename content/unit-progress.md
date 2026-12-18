@@ -57,41 +57,41 @@
 
 ## F. Duties, taxes and excise
 
-- [todo] duties-taxes-and-excise-01 (5 sections): Customs Act s.9B, Customs Act s.14, Customs Act s.14A, Customs Act s.14B, Customs Act s.14C
-- [todo] duties-taxes-and-excise-02 (5 sections): Customs Act s.14D, Customs Act s.15, Customs Act s.23, Customs Act s.24, Customs Act s.24A
-- [todo] duties-taxes-and-excise-03 (5 sections): Customs Act s.148, Customs Act s.149, Excise Act s.3, Excise Act s.3A, Excise Act s.3AA
-- [todo] duties-taxes-and-excise-04 (5 sections): Excise Act s.3B, Excise Act s.3C, Excise Act s.3CA, Excise Act s.3D, Excise Act s.3E
-- [todo] duties-taxes-and-excise-05 (5 sections): Excise Act s.3F, Excise Act s.4, Excise Act s.4A, Excise Act s.5, Excise Act s.6
-- [todo] duties-taxes-and-excise-06 (5 sections): Excise Act s.7, Excise Act s.7A, Excise Act s.8, Excise Act s.9, Excise Act s.10
-- [todo] duties-taxes-and-excise-07 (5 sections): Excise Act s.11, Excise Act s.12, Excise Act s.13, Excise Act s.14, Excise Act s.15
-- [todo] duties-taxes-and-excise-08 (5 sections): Excise Act s.16, Excise Act s.17, Excise Act s.18, Excise Act s.19, Excise Act s.20
-- [todo] duties-taxes-and-excise-09 (5 sections): Excise Act s.21, Excise Act s.21A, Excise Act s.22, Excise Act s.23, Excise Act s.24
-- [todo] duties-taxes-and-excise-10 (5 sections): Excise Act s.25, Excise Act s.26, Excise Act s.27, Excise Act s.28, Excise Act s.29
-- [todo] duties-taxes-and-excise-11 (5 sections): Excise Act s.30, Excise Act s.31, Excise Act s.32, Excise Act s.33, Excise Act s.34
-- [todo] duties-taxes-and-excise-12 (5 sections): Excise Act s.34A, Excise Act s.35, Excise Act s.36, Excise Act s.37, Excise Act s.37A
-- [todo] duties-taxes-and-excise-13 (5 sections): Excise Act s.38, Excise Act s.38A, Excise Act s.38B, Excise Act s.39, Excise Act s.52
-- [todo] duties-taxes-and-excise-14 (5 sections): Excise Act s.52A, Excise Act s.52B, Excise Act s.52C, Excise Regulations reg.3, Excise Regulations reg.4
-- [todo] duties-taxes-and-excise-15 (5 sections): Excise Regulations reg.5, Excise Regulations reg.6, Excise Regulations reg.7, Excise Regulations reg.8, Excise Regulations reg.9
-- [todo] duties-taxes-and-excise-16 (5 sections): Excise Regulations reg.10, Excise Regulations reg.11, Excise Regulations reg.12, Excise Regulations reg.13, Excise Regulations reg.14
-- [todo] duties-taxes-and-excise-17 (5 sections): Excise Regulations reg.15, Excise Regulations reg.16, Excise Regulations reg.17, Excise Regulations reg.18, Excise Regulations reg.19
-- [todo] duties-taxes-and-excise-18 (5 sections): Excise Regulations reg.20, Excise Regulations reg.21, Excise Regulations reg.22, Excise Regulations reg.23, Excise Regulations reg.24
-- [todo] duties-taxes-and-excise-19 (5 sections): Excise Regulations reg.25, Excise Regulations reg.26, Excise Regulations reg.27, Excise Regulations reg.28, Excise Regulations reg.29
-- [todo] duties-taxes-and-excise-20 (5 sections): Excise Regulations reg.30, Excise Regulations reg.30A, Excise Regulations reg.31, Excise Regulations reg.32, Excise Regulations reg.33
-- [todo] duties-taxes-and-excise-21 (5 sections): Excise Regulations reg.34, Excise Regulations reg.35, Excise Regulations reg.36, Excise Regulations reg.37, Excise Regulations reg.38
-- [todo] duties-taxes-and-excise-22 (5 sections): Excise Regulations reg.39, Excise Regulations reg.40, Excise Regulations reg.41, Excise Regulations reg.42, Excise Regulations reg.43
-- [todo] duties-taxes-and-excise-23 (5 sections): Excise Regulations reg.44, Excise Regulations reg.45, Excise Regulations reg.46, Excise Regulations reg.47, Excise Regulations reg.48
-- [todo] duties-taxes-and-excise-24 (5 sections): Excise Regulations reg.49, Excise Regulations reg.50, Excise Regulations reg.51, Excise Regulations reg.52, Excise Regulations reg.53
-- [todo] duties-taxes-and-excise-25 (5 sections): Excise Regulations reg.54, Excise Regulations reg.55, Excise Regulations reg.56, Excise Regulations reg.57, Excise Regulations reg.58
-- [todo] duties-taxes-and-excise-26 (5 sections): Excise Regulations reg.59, Excise Regulations reg.60, Excise Regulations reg.61, Excise Regulations reg.62, Excise Regulations reg.63
-- [todo] duties-taxes-and-excise-27 (5 sections): Excise Regulations reg.64, Excise Regulations reg.65, Excise Regulations reg.66, Excise Regulations reg.67, Excise Regulations reg.68
-- [todo] duties-taxes-and-excise-28 (5 sections): Excise Regulations reg.69, Excise Regulations reg.70, Excise Regulations reg.71, Excise Regulations reg.72, Excise Regulations reg.73
-- [todo] duties-taxes-and-excise-29 (5 sections): Excise Regulations reg.74, Excise Regulations reg.75, Excise Regulations reg.76, Excise Regulations reg.77, Excise Regulations reg.78
-- [todo] duties-taxes-and-excise-30 (5 sections): Excise Regulations reg.79, Excise Regulations reg.80, Excise Regulations reg.80A, Excise Regulations reg.81, Excise Regulations reg.82
-- [todo] duties-taxes-and-excise-31 (5 sections): Excise Regulations reg.83, Excise Regulations reg.84, Excise Regulations reg.85, Excise Regulations reg.86, Excise Regulations reg.87
-- [todo] duties-taxes-and-excise-32 (5 sections): Excise Regulations reg.88, Excise Regulations reg.89, Excise Regulations reg.90, Excise Regulations reg.91, Excise Regulations reg.92
-- [todo] duties-taxes-and-excise-33 (5 sections): Excise Regulations reg.93, Excise Regulations reg.94, Excise Regulations reg.95, Excise Regulations reg.96, Excise Regulations reg.97
-- [todo] duties-taxes-and-excise-34 (5 sections): Excise Regulations reg.98, Excise Regulations reg.99, Excise Regulations reg.99A, Excise Regulations reg.99B, Excise Regulations reg.99C
-- [todo] duties-taxes-and-excise-35 (3 sections): Excise Regulations reg.99D, Excise Regulations reg.99E, Excise Regulations reg.99F
+- [done] duties-taxes-and-excise-01 (5 sections): Customs Act s.9B, Customs Act s.14, Customs Act s.14A, Customs Act s.14B, Customs Act s.14C
+- [done] duties-taxes-and-excise-02 (5 sections): Customs Act s.14D, Customs Act s.15, Customs Act s.23, Customs Act s.24, Customs Act s.24A
+- [done] duties-taxes-and-excise-03 (5 sections): Customs Act s.148, Customs Act s.149, Excise Act s.3, Excise Act s.3A, Excise Act s.3AA
+- [done] duties-taxes-and-excise-04 (5 sections): Excise Act s.3B, Excise Act s.3C, Excise Act s.3CA, Excise Act s.3D, Excise Act s.3E
+- [done] duties-taxes-and-excise-05 (5 sections): Excise Act s.3F, Excise Act s.4, Excise Act s.4A, Excise Act s.5, Excise Act s.6
+- [done] duties-taxes-and-excise-06 (5 sections): Excise Act s.7, Excise Act s.7A, Excise Act s.8, Excise Act s.9, Excise Act s.10
+- [done] duties-taxes-and-excise-07 (5 sections): Excise Act s.11, Excise Act s.12, Excise Act s.13, Excise Act s.14, Excise Act s.15
+- [done] duties-taxes-and-excise-08 (5 sections): Excise Act s.16, Excise Act s.17, Excise Act s.18, Excise Act s.19, Excise Act s.20
+- [done] duties-taxes-and-excise-09 (5 sections): Excise Act s.21, Excise Act s.21A, Excise Act s.22, Excise Act s.23, Excise Act s.24
+- [done] duties-taxes-and-excise-10 (5 sections): Excise Act s.25, Excise Act s.26, Excise Act s.27, Excise Act s.28, Excise Act s.29
+- [done] duties-taxes-and-excise-11 (5 sections): Excise Act s.30, Excise Act s.31, Excise Act s.32, Excise Act s.33, Excise Act s.34
+- [done] duties-taxes-and-excise-12 (5 sections): Excise Act s.34A, Excise Act s.35, Excise Act s.36, Excise Act s.37, Excise Act s.37A
+- [done] duties-taxes-and-excise-13 (5 sections): Excise Act s.38, Excise Act s.38A, Excise Act s.38B, Excise Act s.39, Excise Act s.52
+- [done] duties-taxes-and-excise-14 (5 sections): Excise Act s.52A, Excise Act s.52B, Excise Act s.52C, Excise Regulations reg.3, Excise Regulations reg.4
+- [done] duties-taxes-and-excise-15 (5 sections): Excise Regulations reg.5, Excise Regulations reg.6, Excise Regulations reg.7, Excise Regulations reg.8, Excise Regulations reg.9
+- [done] duties-taxes-and-excise-16 (5 sections): Excise Regulations reg.10, Excise Regulations reg.11, Excise Regulations reg.12, Excise Regulations reg.13, Excise Regulations reg.14
+- [done] duties-taxes-and-excise-17 (5 sections): Excise Regulations reg.15, Excise Regulations reg.16, Excise Regulations reg.17, Excise Regulations reg.18, Excise Regulations reg.19
+- [done] duties-taxes-and-excise-18 (5 sections): Excise Regulations reg.20, Excise Regulations reg.21, Excise Regulations reg.22, Excise Regulations reg.23, Excise Regulations reg.24
+- [done] duties-taxes-and-excise-19 (5 sections): Excise Regulations reg.25, Excise Regulations reg.26, Excise Regulations reg.27, Excise Regulations reg.28, Excise Regulations reg.29
+- [done] duties-taxes-and-excise-20 (5 sections): Excise Regulations reg.30, Excise Regulations reg.30A, Excise Regulations reg.31, Excise Regulations reg.32, Excise Regulations reg.33
+- [done] duties-taxes-and-excise-21 (5 sections): Excise Regulations reg.34, Excise Regulations reg.35, Excise Regulations reg.36, Excise Regulations reg.37, Excise Regulations reg.38
+- [done] duties-taxes-and-excise-22 (5 sections): Excise Regulations reg.39, Excise Regulations reg.40, Excise Regulations reg.41, Excise Regulations reg.42, Excise Regulations reg.43
+- [done] duties-taxes-and-excise-23 (5 sections): Excise Regulations reg.44, Excise Regulations reg.45, Excise Regulations reg.46, Excise Regulations reg.47, Excise Regulations reg.48
+- [done] duties-taxes-and-excise-24 (5 sections): Excise Regulations reg.49, Excise Regulations reg.50, Excise Regulations reg.51, Excise Regulations reg.52, Excise Regulations reg.53
+- [done] duties-taxes-and-excise-25 (5 sections): Excise Regulations reg.54, Excise Regulations reg.55, Excise Regulations reg.56, Excise Regulations reg.57, Excise Regulations reg.58
+- [done] duties-taxes-and-excise-26 (5 sections): Excise Regulations reg.59, Excise Regulations reg.60, Excise Regulations reg.61, Excise Regulations reg.62, Excise Regulations reg.63
+- [done] duties-taxes-and-excise-27 (5 sections): Excise Regulations reg.64, Excise Regulations reg.65, Excise Regulations reg.66, Excise Regulations reg.67, Excise Regulations reg.68
+- [done] duties-taxes-and-excise-28 (5 sections): Excise Regulations reg.69, Excise Regulations reg.70, Excise Regulations reg.71, Excise Regulations reg.72, Excise Regulations reg.73
+- [done] duties-taxes-and-excise-29 (5 sections): Excise Regulations reg.74, Excise Regulations reg.75, Excise Regulations reg.76, Excise Regulations reg.77, Excise Regulations reg.78
+- [done] duties-taxes-and-excise-30 (5 sections): Excise Regulations reg.79, Excise Regulations reg.80, Excise Regulations reg.80A, Excise Regulations reg.81, Excise Regulations reg.82
+- [done] duties-taxes-and-excise-31 (5 sections): Excise Regulations reg.83, Excise Regulations reg.84, Excise Regulations reg.85, Excise Regulations reg.86, Excise Regulations reg.87
+- [done] duties-taxes-and-excise-32 (5 sections): Excise Regulations reg.88, Excise Regulations reg.89, Excise Regulations reg.90, Excise Regulations reg.91, Excise Regulations reg.92
+- [done] duties-taxes-and-excise-33 (5 sections): Excise Regulations reg.93, Excise Regulations reg.94, Excise Regulations reg.95, Excise Regulations reg.96, Excise Regulations reg.97
+- [done] duties-taxes-and-excise-34 (5 sections): Excise Regulations reg.98, Excise Regulations reg.99, Excise Regulations reg.99A, Excise Regulations reg.99B, Excise Regulations reg.99C
+- [done] duties-taxes-and-excise-35 (3 sections): Excise Regulations reg.99D, Excise Regulations reg.99E, Excise Regulations reg.99F
 
 ## G. Warehousing
 
