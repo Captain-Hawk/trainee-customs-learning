@@ -50,10 +50,10 @@
 
 ## E. Valuation, classification and origin
 
-- [todo] valuation-classification-and-origin-01 (5 sections): Customs Act s.18, Customs Act s.18A, Customs Act s.18B, Customs Act s.18C, Customs Act s.18D
-- [todo] valuation-classification-and-origin-02 (5 sections): Customs Act s.18E, Customs Act s.18F, Customs Act s.19, Customs Act s.19A, Customs Act s.19B
-- [todo] valuation-classification-and-origin-03 (5 sections): Customs Act s.20, Customs Regulations reg.10, Customs Regulations reg.10A, Customs Regulations reg.10B, Customs Regulations reg.10C
-- [todo] valuation-classification-and-origin-04 (6 sections): Customs Regulations reg.10D, Customs Regulations reg.10E, Customs Regulations reg.10F, Customs Regulations reg.10G, Customs Regulations reg.11, Customs Regulations reg.12
+- [done] valuation-classification-and-origin-01 (5 sections): Customs Act s.18, Customs Act s.18A, Customs Act s.18B, Customs Act s.18C, Customs Act s.18D
+- [done] valuation-classification-and-origin-02 (5 sections): Customs Act s.18E, Customs Act s.18F, Customs Act s.19, Customs Act s.19A, Customs Act s.19B
+- [done] valuation-classification-and-origin-03 (5 sections): Customs Act s.20, Customs Regulations reg.10, Customs Regulations reg.10A, Customs Regulations reg.10B, Customs Regulations reg.10C
+- [done] valuation-classification-and-origin-04 (6 sections): Customs Regulations reg.10D, Customs Regulations reg.10E, Customs Regulations reg.10F, Customs Regulations reg.10G, Customs Regulations reg.11, Customs Regulations reg.12
 
 ## F. Duties, taxes and excise
 
