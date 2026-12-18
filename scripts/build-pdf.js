@@ -99,6 +99,10 @@ const PRINT_STYLES = `
   .inset { border-left: 6px solid #b1b4b6; padding: 8px 12px; margin: 8px 0; }
   .law-text { white-space: pre-wrap; }
   .flowchart-box { border: 1px solid #b1b4b6; padding: 10px; background: #f8f8f8; font-family: monospace; font-size: 9pt; white-space: pre-wrap; }
+  .go-deeper-box { border: 2px solid #0b0c0c; padding: 10px 14px; margin: 14px 0; }
+  .go-deeper-box h2 { margin-top: 0; border-bottom: 1px solid #0b0c0c; }
+  .reading-item { margin-top: 10px; padding-top: 8px; border-top: 1px solid #b1b4b6; }
+  .reading-item:first-of-type { margin-top: 6px; padding-top: 0; border-top: none; }
   .page-break { page-break-before: always; break-before: page; }
   .recall-q { margin-bottom: 8px; }
 `;
@@ -185,6 +189,31 @@ async function main() {
       const lawMeta = parseLawArgs(lawBlock.args);
       const flowchartText = extractBlock(unit.body, "flowchart").content;
       const limitsText = extractBlock(unit.body, "limits").content;
+      const goDeeperBlock = extractBlock(unit.body, "goDeeper");
+      const goDeeperQuestion = (goDeeperBlock.args.match(/"([^"]*)"/) || [])[1] || "";
+      let goDeeperHtml = "";
+      if (goDeeperBlock.content) {
+        const readings = [];
+        const rRe = /\{%\s*reading(?:\s+([^%]*))?%\}([\s\S]*?)\{%\s*endreading\s*%\}/gi;
+        let rm;
+        while ((rm = rRe.exec(goDeeperBlock.content)) !== null) {
+          const rArgs = [...String(rm[1] || "").matchAll(/"([^"]*)"/g)].map((m) => m[1]);
+          const rLabel = rArgs[0] || "";
+          const rTitle = rArgs[1] || "";
+          const rUrl = rArgs[2] || "";
+          const fullSrc = [rTitle, rUrl].filter(Boolean).join(" — ");
+          readings.push(`<div class="reading-item">
+            ${rLabel ? `<h3>${escapeHtml(rLabel)}</h3>` : ""}
+            ${paragraphs(rm[2])}
+            ${fullSrc ? `<p class="meta"><strong>Source:</strong> ${escapeHtml(fullSrc)}</p>` : ""}
+          </div>`);
+        }
+        goDeeperHtml = `<div class="go-deeper-box">
+          <h2>Go deeper: not settled</h2>
+          ${goDeeperQuestion ? `<p><strong>${escapeHtml(goDeeperQuestion)}</strong></p>` : ""}
+          ${readings.join("")}
+        </div>`;
+      }
       const recallItems = parseRecall(extractBlock(unit.body, "recall").content);
 
       groupAnswerKey.push({
@@ -246,6 +275,8 @@ async function main() {
 
         <h2>7. Officer powers and limits</h2>
         ${paragraphs(limitsText)}
+
+        ${goDeeperHtml}
 
         <h2>8. Quick recall</h2>
         <p class="meta">Answers appear in the Answer Key at the end of this section.</p>

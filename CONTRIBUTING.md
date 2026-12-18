@@ -53,7 +53,8 @@ sources:
 5. `{% law "Act Name", "Section", "source-file.txt" %} ... {% endlaw %}`
 6. `{% flowchart %} ... {% endflowchart %}` (Mermaid diagram; every step carries a source reference)
 7. `{% limits %} ... {% endlimits %}`
-8. `{% recall %} ... {% endrecall %}` (3 questions separated by `---`, each with `Q:` and `A:`)
+8. Optional `{% goDeeper "Open question" %}` containing one or more `{% reading "Label", "Source title", "https://source-url" %} ... {% endreading %}` blocks (placed after `limits`). Every `reading` must include a source.
+9. `{% recall %} ... {% endrecall %}` (3 questions separated by `---`, each with `Q:` and `A:`)
 
 ## Before committing
 

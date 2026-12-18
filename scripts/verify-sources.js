@@ -20,11 +20,36 @@ function main() {
   const files = walkMarkdown(UNITS_DIR);
   let failures = 0;
   let verifiedCount = 0;
+  let readingCount = 0;
 
   for (const file of files) {
     const parsed = matter(fs.readFileSync(file, "utf8"));
     const data = parsed.data || {};
     const unitId = data.id || path.basename(file, ".md");
+
+    // Check goDeeper -> reading sources on every unit
+    const goDeeperRegex = /\{%\s*goDeeper(?:\s+[^%]*)?%\}([\s\S]*?)\{%\s*endgoDeeper\s*%\}/gi;
+    let gdMatch;
+    while ((gdMatch = goDeeperRegex.exec(parsed.content)) !== null) {
+      const inner = gdMatch[1];
+      const readingRegex = /\{%\s*reading(?:\s+([^%]*))?%\}([\s\S]*?)\{%\s*endreading\s*%\}/gi;
+      let rMatch;
+      let idx = 0;
+      while ((rMatch = readingRegex.exec(inner)) !== null) {
+        idx++;
+        readingCount++;
+        const args = [...String(rMatch[1] || "").matchAll(/"([^"]*)"/g)].map((m) => m[1].trim());
+        const label = args[0] || `#${idx}`;
+        const sourceTitle = args[1] || "";
+        const sourceUrl = args[2] || "";
+        if (!sourceTitle && !sourceUrl) {
+          console.error(
+            `FAIL [verify-sources] Unit "${unitId}": goDeeper reading "${label}" has no source.`
+          );
+          failures++;
+        }
+      }
+    }
 
     if (data.status !== "verified") {
       continue;
@@ -52,7 +77,9 @@ function main() {
     process.exit(1);
   }
 
-  console.log(`verify-sources passed (${verifiedCount} verified unit(s) checked).`);
+  console.log(
+    `verify-sources passed (${verifiedCount} verified unit(s), ${readingCount} goDeeper reading(s) checked).`
+  );
 }
 
 main();

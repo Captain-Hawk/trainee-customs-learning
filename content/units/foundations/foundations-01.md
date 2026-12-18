@@ -45,6 +45,15 @@ What an officer can do: [PLACEHOLDER: Authorised actions under this section.]
 What an officer cannot do: [PLACEHOLDER: Statutory limits, conditions, or required authorisations.]
 {% endlimits %}
 
+{% goDeeper "[PLACEHOLDER: Open interpretive question where practice or commentary is not settled.]" %}
+{% reading "[PLACEHOLDER: Reading 1 — Narrow view]", "[PLACEHOLDER: Commentary or tribunal decision title 1]", "https://example.org/placeholder-source-1" %}
+[PLACEHOLDER: Summary of the first reading on this unsettled point.]
+{% endreading %}
+{% reading "[PLACEHOLDER: Reading 2 — Broad view]", "[PLACEHOLDER: Commentary or tribunal decision title 2]", "https://example.org/placeholder-source-2" %}
+[PLACEHOLDER: Summary of the second reading on this unsettled point.]
+{% endreading %}
+{% endgoDeeper %}
+
 {% recall %}
 Q: [PLACEHOLDER: First recall question based on ]
 A: [PLACEHOLDER: First recall answer.]

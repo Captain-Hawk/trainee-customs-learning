@@ -146,6 +146,47 @@ module.exports = function (eleventyConfig) {
 </section>`;
   });
 
+  // 7b. goDeeper + reading
+  eleventyConfig.addPairedShortcode("goDeeper", function (content, question) {
+    const qHtml = question
+      ? `<p class="govuk-body govuk-!-font-weight-bold">${escapeHtml(question)}</p>`
+      : "";
+    return `
+<section class="alc-block alc-block--go-deeper" aria-label="Go deeper">
+  <details class="govuk-details alc-no-print">
+    <summary class="govuk-details__summary">
+      <span class="govuk-details__summary-text">Go deeper: this point is not settled</span>
+    </summary>
+    <div class="govuk-details__text">
+      ${qHtml}
+      ${content}
+    </div>
+  </details>
+  <div class="alc-print-only alc-go-deeper-print">
+    <h2 class="govuk-heading-s">Go deeper: not settled</h2>
+    ${qHtml}
+    ${content}
+  </div>
+</section>`;
+  });
+
+  eleventyConfig.addPairedShortcode("reading", function (content, label, sourceTitle, sourceUrl) {
+    const title = String(sourceTitle || "").trim();
+    const url = String(sourceUrl || "").trim();
+    const sourceHtml = url
+      ? `<p class="govuk-body-s alc-reading__source"><strong>Source:</strong> <a class="govuk-link" href="${escapeHtml(url)}" rel="noopener noreferrer">${escapeHtml(title || url)}</a><span class="alc-print-only"> (${escapeHtml(url)})</span></p>`
+      : title
+      ? `<p class="govuk-body-s alc-reading__source"><strong>Source:</strong> ${escapeHtml(title)}</p>`
+      : "";
+
+    return `
+<div class="alc-reading">
+  ${label ? `<h3 class="govuk-heading-s govuk-!-margin-bottom-1">${escapeHtml(label)}</h3>` : ""}
+  ${paragraphs(content)}
+  ${sourceHtml}
+</div>`;
+  });
+
   // 8. recall
   eleventyConfig.addPairedShortcode("recall", function (content) {
     const unitId = (this.ctx && this.ctx.id) || "unit";

@@ -6,6 +6,8 @@
   "scripts": {
     "start": "npm run build:css && eleventy --serve",
     "build:css": "sass src/styles/main.scss dist/assets/main.css --load-path=node_modules --style=compressed --no-source-map --quiet-deps",
+    "extract": "node scripts/extract-text.js",
+    "index": "node scripts/build-section-index.js",
     "verify:quotes": "node scripts/verify-quotes.js",
     "verify:coverage": "node scripts/verify-coverage.js",
     "verify:sources": "node scripts/verify-sources.js",
@@ -21,6 +23,7 @@
     "@11ty/eleventy": "^3.0.0",
     "gray-matter": "^4.0.3",
     "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
     "playwright": "^1.50.0",
     "qrcode": "^1.5.4",
     "sass": "^1.83.0"

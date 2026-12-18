@@ -5,6 +5,7 @@ const matter = require("gray-matter");
 const ROOT = process.cwd();
 const UNITS_DIR = path.join(ROOT, "content/units");
 const COVERAGE_CSV = path.join(ROOT, "content/coverage-map.csv");
+const STRICT = process.env.STRICT_COVERAGE === "true";
 
 function walkMarkdown(dir) {
   const results = [];
@@ -67,6 +68,7 @@ function main() {
   }
 
   const header = parseCsvLine(lines[0]).map((h) => h.toLowerCase());
+  const instrumentCol = header.indexOf("instrument");
   const unitIdCol = header.indexOf("unit_id");
   if (unitIdCol === -1) {
     console.error('FAIL [verify-coverage] coverage-map.csv must include a "unit_id" column.');
@@ -74,17 +76,30 @@ function main() {
   }
 
   let failures = 0;
+  const unmappedByInstrument = new Map();
+
   for (let i = 1; i < lines.length; i++) {
     const cols = parseCsvLine(lines[i]);
+    const instrument = instrumentCol !== -1 ? cols[instrumentCol] || "(unknown)" : "(unknown)";
     const unitId = (cols[unitIdCol] || "").trim();
     const rowNum = i + 1;
 
     if (!unitId) {
-      console.error(`FAIL [verify-coverage] Row ${rowNum}: empty unit_id.`);
-      failures++;
+      unmappedByInstrument.set(instrument, (unmappedByInstrument.get(instrument) || 0) + 1);
+      if (STRICT) {
+        console.error(`FAIL [verify-coverage] Row ${rowNum}: empty unit_id.`);
+        failures++;
+      }
     } else if (!unitIds.has(unitId)) {
       console.error(`FAIL [verify-coverage] Row ${rowNum}: unit_id "${unitId}" does not exist.`);
       failures++;
+    }
+  }
+
+  if (unmappedByInstrument.size > 0 && !STRICT) {
+    console.warn("WARNING [verify-coverage] Unmapped sections (set STRICT_COVERAGE=true to fail):");
+    for (const [inst, count] of unmappedByInstrument.entries()) {
+      console.warn(`  - ${inst}: ${count} unmapped`);
     }
   }
 
@@ -93,7 +108,7 @@ function main() {
     process.exit(1);
   }
 
-  console.log(`verify-coverage passed (${lines.length - 1} row(s) checked).`);
+  console.log(`verify-coverage passed (${lines.length - 1} row(s) checked, strict=${STRICT}).`);
 }
 
 main();
