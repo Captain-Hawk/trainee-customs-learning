@@ -70,8 +70,8 @@ Officer can:
 - Use the earliest sale in Mauritius in the condition as imported before 90 days after importation if no sales occur at or about importation, or use post-processing sales with allowance for value added at the importer's request (reg.10D(3)–(4)).
 
 Officer cannot:
-- Use a sale that is not at arm's length, or a sale occurring 90 days or more after importation under reg.10D(3) (reg.10D(1), reg.10D(3)).
-- This section does not give a power to determine value under section 18D if there is insufficient information to determine any required adjustment (reg.10D(5)). The law is silent here on whether another provision does.
+- Cannot use a sale that is not at arm's length, or a sale occurring 90 days or more after importation under reg.10D(3) (reg.10D(1), reg.10D(3)).
+- This section gives no power to determine value under section 18D if there is insufficient information to determine any required adjustment (reg.10D(5)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.10E", "customs-regulations.txt" %}
 10E. Computed method of valuation.
@@ -99,7 +99,7 @@ Officer can:
 - Compute customs value by summing materials and processing costs, packing, transport/loading/handling to the place of importation, insurance, and usual export-country producer profit and general expenses (reg.10E(1)(a)–(e)).
 
 Officer cannot:
-- This section does not give a power to determine value under section 18E where there is insufficient information to determine any of the amounts required to be added under reg.10E(1) (reg.10E(2)). The law is silent here on whether another provision does.
+- This section gives no power to determine value under section 18E where there is insufficient information to determine any of the amounts required to be added under reg.10E(1) (reg.10E(2)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.10F", "customs-regulations.txt" %}
 10F. Determination of value of used machinery, equipment and 31second-hand
@@ -131,7 +131,7 @@ Officer can:
 - Value used aircraft or ships (9% first month + 1% per subsequent month, capped at 56%) and second-hand motor vehicles (9% first month + 1% per subsequent month, capped at 50%) from FOB value when new under s.18F (reg.10F(b)–(c)).
 
 Officer cannot:
-- This section does not give a power to allow depreciation exceeding 15% per year or 60% total for used machinery and equipment, 56% for used aircraft or ships, or 50% for second-hand motor vehicles (reg.10F(a)–(c)). The law is silent here on whether another provision does.
+- This section gives no power to allow depreciation above 15% per year or 60% total for used machinery and equipment, 56% for used aircraft or ships, or 50% for second-hand motor vehicles (reg.10F(a)–(c)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.10G", "customs-regulations.txt" %}
 10G. Charges for interest
@@ -157,7 +157,7 @@ Officer can:
 - Exclude financing interest charges from customs value when all four conditions in reg.10G(a)–(d) are satisfied (reg.10G).
 
 Officer cannot:
-- This section does not give a power to exclude interest charges if they are not distinguished from the price, if the financing arrangement is not in writing, if the importer cannot demonstrate the declared sale price, or if the interest rate exceeds the prevailing rate where and when finance was provided (reg.10G(a)–(d)). The law is silent here on whether another provision does.
+- Cannot exclude interest charges if they are not distinguished from the price, if the financing arrangement is not in writing, if the importer cannot demonstrate the declared sale price, or if the interest rate exceeds the prevailing rate where and when finance was provided (reg.10G(a)–(d)).
 
 **Customs Regulations reg.11** — Repealed (Government Notice No. 176 of 1999).
 

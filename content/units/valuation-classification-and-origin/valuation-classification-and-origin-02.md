@@ -48,7 +48,7 @@ Officer can:
 - Determine customs value by summing the cost of production and materials with the usual profit and general expenses for export sales to Mauritius, as prescribed, when s.18D cannot be used (s.18E(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to apply the computed method when value can be determined under s.18D, unless the importer has reversed the order in writing under s.18(3) (s.18E(1)). The law is silent here on whether another provision does.
+- This section gives no power to apply the computed method when value can be determined under s.18D, where the importer has not reversed the order in writing under s.18(3) (s.18E(1)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.18F", "customs-act.txt" %}
 18F. Fall back method of valuation
@@ -83,7 +83,7 @@ Officer can:
 - Determine value by applying the methods in s.18A to s.18E in a reasonable manner and adjusting them as necessary, where value cannot be determined under s.18E (s.18F(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to base fall back valuation on Mauritian selling prices of locally produced goods, the higher of 2 alternative values, the domestic market price in the country of export, production costs outside s.18E, export prices to a country other than Mauritius, or minimum, arbitrary, or fictitious values (s.18F(3)(a)–(f)). The law is silent here on whether another provision does.
+- This section gives no power to base fall back valuation on Mauritian selling prices of locally produced goods, the higher of 2 alternative values, the domestic market price in the country of export, production costs outside s.18E, export prices to a country other than Mauritius, or minimum, arbitrary, or fictitious values (s.18F(3)(a)–(f)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.19", "customs-act.txt" %}
 19. Under or over valuation of goods
@@ -161,8 +161,8 @@ Officer can:
 - Require documents such as sales contracts, bank transfers, orders, letters of credit, and pro forma invoices in writing within 28 days of authorisation, and treat the computed value as final and forfeit or realise the deposit or guarantee if the importer fails to submit them on time (s.19(2B), s.19(2F)).
 
 Officer cannot:
-- Authorise delivery under s.19(2A) without payment of the declared duty, excise duty, and taxes, a deposit or bank guarantee for the computed difference, and production of required samples (s.19(2A)(a)–(c)).
-- Delay the final determination beyond 14 days after receiving the required documents under s.19(2B), or delay refunding the deposit or releasing the bank guarantee beyond 14 days after payment of the additional amount due (s.19(2C), s.19(2E)).
+- Cannot authorise delivery under s.19(2A) without payment of the declared duty, excise duty, and taxes, a deposit or bank guarantee for the computed difference, and production of required samples (s.19(2A)(a)–(c)).
+- Cannot delay the final determination beyond 14 days after receiving the required documents under s.19(2B), or delay refunding the deposit or releasing the bank guarantee beyond 14 days after payment of the additional amount due (s.19(2C), s.19(2E)).
 
 {% law "Customs Act", "s.19A", "customs-act.txt" %}
 19A. Confidentiality
@@ -186,7 +186,7 @@ Officer can:
 - Communicate valuation matters only for administering customs laws and other Revenue Laws, for judicial proceedings, or when authorised by the Minister to enable a Ministry or Government department to discharge its functions (s.19A(1)(a)–(c)).
 
 Officer cannot:
-- Communicate any matter relating to the valuation of any goods to any person outside the three statutory exceptions in s.19A(1) (s.19A(1)–(2)).
+- Cannot communicate any matter relating to the valuation of any goods to any person except for the three statutory purposes in s.19A(1) (s.19A(1)–(2)).
 
 {% law "Customs Act", "s.19B", "customs-act.txt" %}
 19B. Rulings
@@ -263,9 +263,9 @@ Officer can:
 - Post a notice on the Authority's website stating that a previously published ruling ceases to be binding from a date not earlier than the notice date (s.19B(8)).
 
 Officer cannot:
-- This section does not give a power to give a ruling on an issue that is the subject of an objection, Assessment Review Committee representations, or an appeal before the Tribunal, Supreme Court, or Judicial Committee of the Privy Council (s.19B(3A)). The law is silent here on whether another provision does.
-- This section does not give a power to indicate the identity of the person to whom the ruling relates when publishing it (s.19B(6)). The law is silent here on whether another provision does.
-- This section does not give a power to make a website revocation notice take effect earlier than the date of the notice (s.19B(8)). The law is silent here on whether another provision does.
+- This section gives no power to give a ruling on an issue that is the subject of an objection, Assessment Review Committee representations, or an appeal before the Tribunal, Supreme Court, or Judicial Committee of the Privy Council (s.19B(3A)). The law is silent on whether another provision does.
+- This section gives no power to indicate the identity of the person to whom the ruling relates when publishing it (s.19B(6)). The law is silent on whether another provision does.
+- This section gives no power to make a website revocation notice take effect earlier than the date of the notice (s.19B(8)). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.18F(3), fall back valuation must never use Mauritian domestic prices of locally produced goods, the higher of two alternative values, domestic market prices in the export country, non-s.18E production costs, export prices to third countries, or minimum, arbitrary, or fictitious values.
