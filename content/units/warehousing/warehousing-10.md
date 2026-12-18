@@ -45,7 +45,7 @@ Officer can:
 - Grant a natural loss allowance on wines or spirits in casks or drums entered for home consumption up to the lesser of actual diminution or 1%, calculated on liquid quantity (wines) or proof quantity (spirits) from first warehousing (reg.55(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to grant a natural loss allowance exceeding 1% or exceeding actual diminution under reg.55(1) (reg.55(1)). The law is silent here on whether another provision does.
+- Cannot grant a natural loss allowance exceeding the actual diminution of the original quantity warehoused or 1%, whichever is less (reg.55(1)).
 
 {% law "Customs Regulations", "reg.55A", "customs-regulations.txt" %}
 55A.Deficit during the process of bottling of imported spirits, alcoholic
@@ -67,7 +67,7 @@ Officer can:
 - Disregard a bottling deficit on imported spirits, alcoholic products, wine, ale, or beer up to the lesser of actual deficit or 1%, or another percentage determined by the Director-General, and determine how bottling is carried out (reg.55A(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to disregard a bottling deficit beyond actual deficit under reg.55A(1) (reg.55A(1)). The law is silent here on whether another provision does.
+- This section gives no power to disregard a bottling deficit beyond the actual deficit (reg.55A(1)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.61A", "customs-regulations.txt" %}
 61A.Customs-Approved Storeroom
@@ -113,7 +113,7 @@ Officer can:
 - Require export entries accompanied by relevant import and export entries for goods warehoused in a Customs-Approved Storeroom, inspect transaction records, and receive monthly returns within 20 days after each month-end (reg.61A(3), (4)(c)–(d)).
 
 Officer cannot:
-- This section does not give a power to register a person to operate a Customs-Approved Storeroom who is not an aircraft company, its representative, or a person such as a concessionaire or caterer having an agreement with the aircraft company (reg.61A(2)). The law is silent here on whether another provision does.
+- Cannot register a person to operate a Customs-Approved Storeroom unless the person is an aircraft company, its representative, or a concessionaire or caterer having an agreement with the aircraft company (reg.61A(2)).
 
 {% limits %}
 - Under reg.55(1)–(2), natural loss allowance applies only to wines or spirits in casks or drums entered for home consumption, capped at actual diminution or 1% (whichever is less), calculated on liquid quantity (wines) or proof quantity (spirits).

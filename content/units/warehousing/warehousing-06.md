@@ -57,7 +57,7 @@ Officer can:
 - Charge such sums for securing, watching, and guarding the goods as the Director-General thinks reasonable until they are sold, cleared, or warehoused (s.88(3)).
 
 Officer cannot:
-- This section does not give a power to deposit combustible or inflammable goods in the customs warehouse without the authorisation of the Director-General (s.88(1)). The law is silent here on whether another provision does.
+- Cannot deposit combustible or inflammable goods in the customs warehouse except with the authorisation of the Director-General (s.88(1)).
 
 {% law "Customs Act", "s.89", "customs-act.txt" %}
 89. Control of customs warehouse
@@ -75,7 +75,7 @@ Officer can:
 - Exercise full Customs control over the customs warehouse and apply the Act's bonded warehouse provisions to it so far as practicable (s.89).
 
 Officer cannot:
-- This section does not give a power to apply a bonded warehouse provision to the customs warehouse where doing so is not practicable (s.89). The law is silent here on whether another provision does.
+- This section gives no power to apply a bonded warehouse provision to the customs warehouse where doing so is not practicable (s.89). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.90", "customs-act.txt" %}
 90. Compensation
@@ -93,7 +93,7 @@ Officer can:
 - Decline compensation claims against the Authority for damage to goods in the customs warehouse caused by fire or other inevitable accident (s.90).
 
 Officer cannot:
-- This section does not give a power to authorise compensation by the Authority under s.90 for fire or inevitable accident damage in the customs warehouse (s.90). The law is silent here on whether another provision does.
+- This section gives no power to pay compensation to any importer or owner for damage caused to goods in the customs warehouse by fire or other inevitable accident (s.90). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.38", "customs-regulations.txt" %}
 38. Customs Warehouse Rent.
@@ -118,7 +118,7 @@ Officer can:
 - Charge Customs Warehouse rent at 10 rupees per day or part thereof during the first week and 50 rupees per subsequent day or part thereof per quarter-ton or quarter-cubic-metre (whichever is greater) (reg.38(1), (3)).
 
 Officer cannot:
-- This section does not give a power to charge Customs Warehouse rent on passengers' baggage removed within three clear days from the date of its receipt into the Customs Warehouse (reg.38(2)). The law is silent here on whether another provision does.
+- This section gives no power to charge Customs Warehouse rent on passengers' baggage removed within the three-clear-day exemption period from receipt into the Customs Warehouse (reg.38(2)). The law is silent on whether another provision does.
 
 {% law "Customs Regulations", "reg.39", "customs-regulations.txt" %}
 39. Application for bonded warehouse.
@@ -141,7 +141,7 @@ Officer can:
 - Require a written application containing all five listed particulars plus any other required information before approving a bonded warehouse (reg.39(1)–(6)).
 
 Officer cannot:
-- This section does not give a power to accept an oral application for approval of a bonded warehouse under reg.39 (reg.39). The law is silent here on whether another provision does.
+- This section gives no power to accept an oral application for approval of a bonded warehouse (reg.39). The law is silent on whether another provision does.
 
 {% limits %}
 - Under s.88(1), combustible or inflammable goods cannot be deposited in the customs warehouse without the Director-General's authorisation.

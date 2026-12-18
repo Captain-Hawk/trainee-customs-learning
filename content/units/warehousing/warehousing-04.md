@@ -51,7 +51,7 @@ Officer can:
 - Access every part of any warehouse at all hours of the day and night, examine the goods therein, and break open the warehouse for that purpose without incurring liability (s.79(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to break open a warehouse under s.79(1) for a purpose other than accessing and examining the goods therein (s.79(1)). The law is silent here on whether another provision does.
+- This section gives no power to break open a warehouse for a purpose other than accessing and examining the goods therein (s.79(1)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.80", "customs-act.txt" %}
 80. Re-examination of goods
@@ -75,7 +75,7 @@ Officer can:
 - Charge duty, excise duty, and taxes on the original entry (with any reduction the Director-General thinks fit) where the Director-General considers the loss shown is excessive (s.80(1)).
 
 Officer cannot:
-- This section does not give a power to make any allowance for a deficiency on wines or spirits in bottles (s.80(2)). The law is silent here on whether another provision does.
+- This section gives no power to make any allowance for a deficiency on wines or spirits in bottles (s.80(2)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.81", "customs-act.txt" %}
 81. Revaluation
@@ -94,7 +94,7 @@ Officer can:
 - Revalue warehoused ad valorem goods on the application and at the expense of the owner and assess duty, excise duty, and taxes on the result where satisfied the deterioration is due to accidental causes (s.81).
 
 Officer cannot:
-- Assess duty on a reduced revaluation under s.81 where the goods are not subject to ad valorem duty or where the Director-General is not satisfied the deterioration was due to accidental causes (s.81).
+- This section gives no power to assess duty on a reduced revaluation for goods not subject to ad valorem duty or where the Director-General is not satisfied the deterioration was due to accidental causes (s.81). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.82", "customs-act.txt" %}
 82. Goods may be sorted and repacked
@@ -123,7 +123,7 @@ Officer can:
 - At the owner's request after repacking, cause or permit resulting refuse, damaged or surplus goods, or goods not worth the duty, excise duty, and taxes to be destroyed and remit the duty, excise duty, and taxes on them (s.82(2)).
 
 Officer cannot:
-- This section does not give a power to destroy refuse, damaged, or surplus goods under s.82(2)(a) without a request from the owner of the goods (s.82(2)(a)). The law is silent here on whether another provision does.
+- This section gives no power to destroy refuse, damaged, or surplus goods on the Director-General's own initiative where the owner has not requested it (s.82(2)(a)). The law is silent on whether another provision does.
 
 {% limits %}
 - Section 78 is repealed by Finance Act 2013.

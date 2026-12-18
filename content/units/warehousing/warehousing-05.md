@@ -57,7 +57,7 @@ Officer can:
 - Recover any rent or other charges due on the goods even after destruction under subsection (1) (s.83(2)).
 
 Officer cannot:
-- Destroy warehoused goods under s.83(1) without first giving the owner one month's written notice (s.83(1)).
+- Cannot destroy warehoused goods without first giving the owner one month's written notice (s.83(1)).
 
 {% law "Customs Act", "s.84", "customs-act.txt" %}
 84. Constructive warehousing
@@ -77,7 +77,7 @@ Officer can:
 - Treat goods entered for warehousing on import and subsequently entered for home consumption, export, or removal before physical warehousing as deemed warehoused and deliver them accordingly (s.84).
 
 Officer cannot:
-- This section does not give a power to refuse delivery under s.84 solely because the goods were not physically placed in the warehouse before the subsequent entry for home consumption, export, or removal (s.84). The law is silent here on whether another provision does.
+- This section gives no power to refuse delivery solely because the goods were not physically placed in the warehouse before the subsequent entry for home consumption, export, or removal (s.84). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.85", "customs-act.txt" %}
 85. Appointment of customs warehouse
@@ -94,7 +94,7 @@ Officer can:
 - Appoint the customs warehouse (by the Director-General) and publish the appointment in the Gazette (s.85).
 
 Officer cannot:
-- This section does not give a power to complete an appointment of a customs warehouse under s.85 without publishing it in the Gazette (s.85). The law is silent here on whether another provision does.
+- This section gives no power to appoint a customs warehouse without publishing the appointment in the Gazette (s.85). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.86", "customs-act.txt" %}
 86. Goods lodged in customs warehouse
@@ -123,7 +123,7 @@ Officer can:
 - Deposit in the customs warehouse abandoned goods (outside Mauritius Ports Authority control), seized goods, forfeited goods pending disposal, passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General (s.86(a)–(e)).
 
 Officer cannot:
-- This section does not give a power to deposit abandoned goods that are under the control of the Mauritius Ports Authority in the customs warehouse under s.86(a) (s.86(a)). The law is silent here on whether another provision does.
+- This section gives no power to deposit abandoned goods that are under the control of the Mauritius Ports Authority in the customs warehouse (s.86(a)). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.87", "customs-act.txt" %}
 87. Rent to be charged
@@ -143,7 +143,7 @@ Officer can:
 - Charge, demand, and receive prescribed warehouse rent for the period goods remain in the customs warehouse or another approved place of deposit (s.87).
 
 Officer cannot:
-- Charge warehouse rent under s.87 except at the prescribed rates and subject to the prescribed conditions (s.87).
+- Cannot charge warehouse rent except at the prescribed rates and subject to the prescribed conditions (s.87).
 
 {% limits %}
 - Under s.83(1), one month's written notice to the owner is required before destroying warehoused goods not worth the duty, excise duty, and taxes.

@@ -129,7 +129,7 @@ Officer can:
 - Revoke or alter the s.67(1) appointment in writing if the record-keeping penalty is paid more than 3 times in a calendar year or the stocktaking penalty is paid for 2 consecutive years (reg.45(1)(f), reg.45(2)(e)).
 
 Officer cannot:
-- Claim a daily penalty exceeding 50,000 rupees in total under reg.45(1)(e)(i) or reg.45(2)(d)(i) (reg.45(1)(e)(i), reg.45(2)(d)(i)).
+- Cannot claim a daily penalty exceeding 50,000 rupees in total (reg.45(1)(e)(i), reg.45(2)(d)(i)).
 
 {% law "Customs Regulations", "reg.45A", "customs-regulations.txt" %}
 45A.Obligations of proprietor or occupier of bonded warehouse
@@ -176,7 +176,7 @@ Officer can:
 - Issue a written penalty notice of 5,000 rupees per day (capped at 50,000 rupees) for non-compliance, and revoke or alter the s.67(1) appointment in writing if the penalty is paid more than 3 times in a calendar year (reg.45A(2)–(3), (5)).
 
 Officer cannot:
-- Claim a penalty exceeding 50,000 rupees in total under reg.45A(2) (reg.45A(2)).
+- Cannot claim a penalty exceeding 50,000 rupees in total (reg.45A(2)).
 
 {% law "Customs Regulations", "reg.46", "customs-regulations.txt" %}
 46. Duty Paid Goods not to Remain in Bonded Warehouse.
@@ -194,7 +194,7 @@ Officer can:
 - Prohibit duty-paid goods from remaining in a bonded warehouse and prohibit duty-free goods from being stored there unless packed with dutiable goods (reg.46(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to allow duty-free goods to be stored separately from dutiable goods in a bonded warehouse (reg.46(2)). The law is silent here on whether another provision does.
+- Cannot allow duty-paid goods to remain in a bonded warehouse or allow duty-free goods to be stored there unless packed with goods liable to duty (reg.46(1)–(2)).
 
 {% law "Customs Regulations", "reg.47", "customs-regulations.txt" %}
 47. No Examination in Absence of an Officer.
@@ -213,7 +213,7 @@ Officer can:
 - Attend and supervise the authorised opening of packages or examination of goods in a bonded warehouse (reg.47(1)).
 
 Officer cannot:
-- This section does not give a power to permit packages to be opened or goods examined in a bonded warehouse without both authorisation and the presence of an officer (reg.47(1)). The law is silent here on whether another provision does.
+- Cannot permit any package to be opened or any goods to be examined in a bonded warehouse except with the authorisation of the Comptroller and in the presence of an officer (reg.47(1)).
 
 {% law "Customs Regulations", "reg.48", "customs-regulations.txt" %}
 48. Only Approved Goods in Bonded Warehouse.
@@ -233,7 +233,7 @@ Officer can:
 - Prevent the storage of dangerous goods in a general-merchandise bonded warehouse without authorisation, and prevent any unapproved goods from being stored in a warehouse approved for particular goods (reg.48(1)–(2)).
 
 Officer cannot:
-- This section does not give a power to allow other goods to be stored in a bonded warehouse approved specifically for particular goods (reg.48(2)). The law is silent here on whether another provision does.
+- Cannot allow other goods to be stored in a bonded warehouse approved for particular goods, or allow dangerous goods in a general-merchandise warehouse except with authorisation (reg.48(1)–(2)).
 
 {% limits %}
 - Under reg.45(1)(e)(i), reg.45(2)(d)(i), and reg.45A(2), each daily penalty of 5,000 rupees is capped at 50,000 rupees in total, and each is subject to objection under s.24A(3) and representations to the Assessment Review Committee.

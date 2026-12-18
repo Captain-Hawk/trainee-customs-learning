@@ -50,7 +50,7 @@ Officer can:
 - Require the proprietor or occupier of an approved warehouse (other than the Mauritius Ports Authority and the State Trading Corporation) to give general security by bond with one sufficient surety in a directed sum before any goods are warehoused (s.70).
 
 Officer cannot:
-- This section does not give a power to require a bond under s.70 from the Mauritius Ports Authority or the State Trading Corporation (s.70). The law is silent here on whether another provision does.
+- This section gives no power to require a bond from the Mauritius Ports Authority or the State Trading Corporation (s.70). The law is silent on whether another provision does.
 
 {% law "Customs Act", "s.71", "customs-act.txt" %}
 71. Account of goods to be warehoused
@@ -79,7 +79,7 @@ Officer can:
 - Approve the computer system or other manner in which the proprietor or occupier takes the particular account (s.71(1)(b)).
 
 Officer cannot:
-- Disregard the s.71 account as the basis for ascertaining and paying duty, excise duty, and taxes except where otherwise provided (s.71(2)).
+- Cannot disregard the warehouse account as the basis for ascertaining and paying duty, excise duty, and taxes except where otherwise provided (s.71(2)).
 
 {% law "Customs Act", "s.71A", "customs-act.txt" %}
 71A.Accounting of goods removed from bonded warehouse
@@ -104,7 +104,7 @@ Officer can:
 - Determine the manner in which releases are recorded if not in the proprietor's computer system (s.71A(1)).
 
 Officer cannot:
-- This section does not give a power to be denied online access to the warehouse's computerised stock records by the proprietor or occupier (s.71A(3)). The law is silent here on whether another provision does.
+- This section states no express limit.
 
 {% law "Customs Act", "s.72", "customs-act.txt" %}
 72. Duty of proprietor or occupier
@@ -135,7 +135,7 @@ Officer can:
 - Require the proprietor or occupier to pay duty, excise duty, and taxes on unauthorised removals or unproduced goods not satisfactorily accounted for (s.72(d)).
 
 Officer cannot:
-- This section does not give a power to charge the proprietor or occupier under s.72(d) for goods removed by authority of the Director-General or goods otherwise accounted for to the Director-General's satisfaction (s.72(d)). The law is silent here on whether another provision does.
+- Cannot charge the proprietor or occupier except for goods removed without authority of the Director-General or unproduced goods not otherwise accounted for to the Director-General's satisfaction (s.72(d)).
 
 ### s.73
 
