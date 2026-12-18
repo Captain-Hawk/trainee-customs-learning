@@ -122,15 +122,15 @@
 
 ## I. Export
 
-- [todo] export-01 (5 sections): Customs Act s.31, Customs Act s.91, Customs Act s.91A, Customs Act s.92, Customs Act s.93
-- [todo] export-02 (5 sections): Customs Act s.94, Customs Act s.95, Customs Act s.96, Customs Act s.97, Customs Act s.97A
-- [todo] export-03 (5 sections): Customs Act s.98, Customs Act s.99, Customs Act s.100, Customs Act s.101, Customs Act s.102
-- [todo] export-04 (5 sections): Customs Act s.103, Customs Act s.104, Customs Act s.105, Customs Act s.105A, Customs Act s.106
-- [todo] export-05 (5 sections): Customs Act s.107, Customs Act s.108, Customs Act s.109, Customs Regulations reg.20A, Customs Regulations reg.51
-- [todo] export-06 (5 sections): Customs Regulations reg.56, Customs Regulations reg.57, Customs Regulations reg.58, Customs Regulations reg.58A, Customs Regulations reg.59
-- [todo] export-07 (5 sections): Customs Regulations reg.60, Customs Regulations reg.61, Customs Regulations reg.62, Customs Regulations reg.63, Customs Regulations reg.64
-- [todo] export-08 (5 sections): Customs Regulations reg.65, Customs Regulations reg.66, Customs Regulations reg.67, Customs Regulations reg.68, Customs Regulations reg.69
-- [todo] export-09 (3 sections): Customs Regulations reg.70, Customs Regulations reg.71, Customs Regulations reg.72
+- [done] export-01 (5 sections): Customs Act s.31, Customs Act s.91, Customs Act s.91A, Customs Act s.92, Customs Act s.93
+- [done] export-02 (5 sections): Customs Act s.94, Customs Act s.95, Customs Act s.96, Customs Act s.97, Customs Act s.97A
+- [done] export-03 (5 sections): Customs Act s.98, Customs Act s.99, Customs Act s.100, Customs Act s.101, Customs Act s.102
+- [done] export-04 (5 sections): Customs Act s.103, Customs Act s.104, Customs Act s.105, Customs Act s.105A, Customs Act s.106
+- [done] export-05 (5 sections): Customs Act s.107, Customs Act s.108, Customs Act s.109, Customs Regulations reg.20A, Customs Regulations reg.51
+- [done] export-06 (5 sections): Customs Regulations reg.56, Customs Regulations reg.57, Customs Regulations reg.58, Customs Regulations reg.58A, Customs Regulations reg.59
+- [done] export-07 (5 sections): Customs Regulations reg.60, Customs Regulations reg.61, Customs Regulations reg.62, Customs Regulations reg.63, Customs Regulations reg.64
+- [done] export-08 (5 sections): Customs Regulations reg.65, Customs Regulations reg.66, Customs Regulations reg.67, Customs Regulations reg.68, Customs Regulations reg.69
+- [done] export-09 (3 sections): Customs Regulations reg.70, Customs Regulations reg.71, Customs Regulations reg.72
 
 ## J. Prohibited and restricted goods
 
