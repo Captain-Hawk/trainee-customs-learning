@@ -18,7 +18,13 @@ function walkMarkdown(dir) {
 }
 
 function normaliseWhitespace(str) {
-  return String(str || "").replace(/\s+/g, " ").trim();
+  return String(str || "")
+    .split(/\r?\n/)
+    .filter((line) => !/^\s*\d+(?:\s+\d+)*\s*$/.test(line))
+    .join("\n")
+    .replace(/ ,/g, ",")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 function findFirstDifferingWord(quoteNorm, sourceNorm) {

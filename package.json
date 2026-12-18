@@ -8,10 +8,12 @@
     "build:css": "sass src/styles/main.scss dist/assets/main.css --load-path=node_modules --style=compressed --no-source-map --quiet-deps",
     "extract": "node scripts/extract-text.js",
     "index": "node scripts/build-section-index.js && node scripts/check-gaps.js",
+    "verify:groups": "node scripts/check-group-map.js",
     "verify:quotes": "node scripts/verify-quotes.js",
     "verify:coverage": "node scripts/verify-coverage.js",
     "verify:sources": "node scripts/verify-sources.js",
-    "verify": "npm run verify:quotes && npm run verify:coverage && npm run verify:sources",
+    "verify:units": "node scripts/verify-units.js",
+    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units",
     "build:site": "npm run verify && npm run build:css && eleventy",
     "build:pdf": "node scripts/build-pdf.js",
     "build": "npm run build:site"

@@ -112,7 +112,12 @@ module.exports = function (eleventyConfig) {
 
   // 5. law
   eleventyConfig.addPairedShortcode("law", function (content, act, section, sourceFile) {
-    const lawChecked = formatDate(this.ctx && this.ctx.law_checked);
+    const cleaned = String(content || "")
+      .split(/\r?\n/)
+      .filter((line) => !/^\s*\d+(?:\s+\d+)*\s*$/.test(line))
+      .join("\n")
+      .replace(/ ,/g, ",")
+      .trim();
     return `
 <section class="alc-block alc-block--law" aria-labelledby="heading-law">
   <h2 id="heading-law" class="govuk-heading-m alc-block__heading">5. Exact legal text</h2>
@@ -120,7 +125,7 @@ module.exports = function (eleventyConfig) {
     <p class="alc-law-meta">
       ${escapeHtml(act)} &mdash; ${escapeHtml(section)} &middot; Law checked against MRA copy dated 1 October 2026
     </p>
-    <div class="govuk-body alc-law-text">${escapeHtml(String(content || "").trim())}</div>
+    <div class="govuk-body alc-law-text">${escapeHtml(cleaned)}</div>
   </div>
 </section>`;
   });

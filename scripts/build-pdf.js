@@ -266,8 +266,15 @@ async function main() {
 
         <h2>5. Exact legal text</h2>
         <div class="inset">
-          <p class="meta"><strong>${escapeHtml(lawMeta.act)} &mdash; ${escapeHtml(lawMeta.section)}</strong> &middot; Law checked: ${escapeHtml(lawChecked)}</p>
-          <div class="law-text">${escapeHtml(lawBlock.content)}</div>
+          <p class="meta"><strong>${escapeHtml(lawMeta.act)} &mdash; ${escapeHtml(lawMeta.section)}</strong> &middot; Law checked against MRA copy dated 1 October 2026</p>
+          <div class="law-text">${escapeHtml(
+            String(lawBlock.content || "")
+              .split(/\r?\n/)
+              .filter((line) => !/^\s*\d+(?:\s+\d+)*\s*$/.test(line))
+              .join("\n")
+              .replace(/ ,/g, ",")
+              .trim()
+          )}</div>
         </div>
 
         <h2>6. Procedure flowchart</h2>

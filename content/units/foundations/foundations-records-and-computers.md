@@ -41,6 +41,17 @@ other imaging equipment, or other mechanical, electrical or electronic device.
 place of examination shall be borne by the owner.
 {% endlaw %}
 
+### What s.127 means
+
+Any customs officer can open packages and examine, weigh, mark, and seal goods that are under Customs control. The examination can include physical or chemical testing, drilling, or dismantling, and can use tools such as detector dogs, x-ray scanners, or chemical substances. Both the risk and the expenses of the examination—including moving the goods to and from the examination place—fall on the owner.
+
+Officer can:
+- Open packages and examine, weigh, mark, and seal any goods subject to the control of Customs (s.127(1)).
+- Carry out physical or chemical testing, drilling into, or dismantling of the goods, using chemical substances, detector dogs, x-ray scanning, imaging equipment, or mechanical, electrical, or electronic devices (s.127(1A)).
+
+Officer cannot:
+- Examine goods that are not subject to the control of Customs under this section (s.127(1)).
+
 {% law "Customs Act", "s.127A", "customs-act.txt" %}
 127A. Production of books and records
 743 744
@@ -95,6 +106,20 @@ commit an offence and shall, on conviction, be liable to a fine not exceeding
 200,000 rupees and to imprisonment for a term not exceeding 2 years.
 {% endlaw %}
 
+### What s.127A means
+
+To enforce customs laws, including through audit-based control, the Director-General or a proper officer can require an importer, exporter, agent, or broker to produce books, records, invoices, bank statements, and financial documents relating to an entry of goods. The Director-General can retain those documents for up to 2 months or take copies, and can require reasonable assistance and answers to proper questions. If the Director-General is not satisfied with submitted documents or the person fails to comply with s.127A(1) or s.127B, the Director-General may claim underpaid or unpaid duty, excise duty, and taxes by notice (payable within 28 days) with up to 50% penalty and 0.5% monthly interest; failure to comply with subsection (1) is also an offence carrying a fine up to 200,000 rupees and up to 2 years' imprisonment.
+
+Officer can:
+- Require an importer, exporter, agent, or broker to produce books, records, invoices, bank statements, and financial or other documents relating to the entry of goods, whether on computer or otherwise, at a time and place specified by the Director-General (s.127A(1)(a)(i)).
+- Retain specified records or documents for up to 2 months or take copies or extracts (s.127A(1)(a)(ii)).
+- Require reasonable assistance and answers to proper questions orally or in writing (s.127A(1)(b)).
+- Claim underpayment or non-payment of duty, excise duty, and taxes by notice with a penalty up to 50% and interest at 0.5% per month where documents are unsatisfactory or not produced, or where s.127B is not complied with (s.127A(1A)(a)).
+
+Officer cannot:
+- Retain produced records or documents for more than 2 months (s.127A(1)(a)(ii)).
+- Require documents that do not relate to the entry of goods or are not in the possession, custody, or control of the importer or exporter (s.127A(1)(a)(i)).
+
 {% law "Customs Act", "s.127B", "customs-act.txt" %}
 127B. Power to access computers and other electronic devices
 For the purposes of section 127A, the Director-General may, at any reasonable time –
@@ -118,6 +143,18 @@ this section; and
 access to such decryption information necessary to decrypt data required for
 the purposes of this section.
 {% endlaw %}
+
+### What s.127B means
+
+For the purposes of s.127A, the Director-General can at any reasonable time access any computer, software, electronic till, or other device used in connection with documents that must be produced. The Director-General can inspect how the device operates, take extracts of software or output, require operators to give necessary assistance, and require anyone holding decryption information to grant access to decrypt the required data.
+
+Officer can:
+- Access at any reasonable time any computer, software, electronic till, or other device used in connection with required documents, as well as any code or technology capable of unscrambling encrypted data (s.127B(a)).
+- Inspect and check the operation of the device and make extracts of computer software, output, or related documents (s.127B(b)).
+- Require the operator or any person concerned with operating the equipment to give necessary assistance, and require any person holding decryption information to grant access to it (s.127B(c)–(d)).
+
+Officer cannot:
+- Exercise computer access powers under s.127B outside a reasonable time or for purposes other than s.127A (s.127B).
 
 {% limits %}
 - Under s.127(1) and (2), examination is limited to goods subject to the control of Customs, and is at the risk and expense of the owner.
