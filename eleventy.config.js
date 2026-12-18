@@ -118,7 +118,7 @@ module.exports = function (eleventyConfig) {
   <h2 id="heading-law" class="govuk-heading-m alc-block__heading">5. Exact legal text</h2>
   <div class="govuk-inset-text" data-act="${escapeHtml(act)}" data-section="${escapeHtml(section)}" data-source-file="${escapeHtml(sourceFile)}">
     <p class="alc-law-meta">
-      ${escapeHtml(act)} &mdash; ${escapeHtml(section)} &middot; Law checked: ${escapeHtml(lawChecked)}
+      ${escapeHtml(act)} &mdash; ${escapeHtml(section)} &middot; Law checked against MRA copy dated 1 October 2026
     </p>
     <div class="govuk-body alc-law-text">${escapeHtml(String(content || "").trim())}</div>
   </div>

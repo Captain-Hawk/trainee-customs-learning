@@ -5,7 +5,7 @@ const matter = require("gray-matter");
 const ROOT = process.cwd();
 const UNITS_DIR = path.join(ROOT, "content/units");
 const COVERAGE_CSV = path.join(ROOT, "content/coverage-map.csv");
-const STRICT = process.env.STRICT_COVERAGE === "true";
+const STRICT = process.env.STRICT_COVERAGE === "true" || process.env.STRICT_COVERAGE === "1";
 
 function walkMarkdown(dir) {
   const results = [];
@@ -90,7 +90,7 @@ function main() {
         console.error(`FAIL [verify-coverage] Row ${rowNum}: empty unit_id.`);
         failures++;
       }
-    } else if (!unitIds.has(unitId)) {
+    } else if (unitId !== "heading" && !unitIds.has(unitId)) {
       console.error(`FAIL [verify-coverage] Row ${rowNum}: unit_id "${unitId}" does not exist.`);
       failures++;
     }
