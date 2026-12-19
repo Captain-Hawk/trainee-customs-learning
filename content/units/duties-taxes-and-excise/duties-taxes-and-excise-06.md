@@ -16,17 +16,20 @@ sources:
 ---
 
 {% floorCase %}
-A licensed beverage manufacturer pays its monthly excise duty three weeks late and also exports a batch of excisable drinks under Customs control as ship's stores. Meanwhile, a company applies for a composite licence covering two activities in Part I and Part II of the Second Schedule without submitting a certificate of character for its principal officer.
+- **Situation:** A licensed beverage manufacturer pays its monthly excise duty three weeks late and also exports a batch of excisable drinks under Customs control as ship's stores.
+- **Detail:** Meanwhile, a company applies for a composite licence covering two activities in Part I and Part II of the Second Schedule without submitting a certificate of character for its principal officer.
 ---answer---
-For the late excise duty payment, Excise Act s.7(1)–(2) imposes a 5% late payment penalty on the unpaid excise duty, and s.7A(1)–(2) charges interest at 0.5% of the unpaid excise duty for each month or part of a month it remains unpaid. For the exported drinks, s.8 provides that no excise duty is paid on excisable goods exported under Customs control or exported as ship's stores. For the composite licence, s.9(2)(a)–(b) allows applying for a composite licence at the sum total of the individual fees, but under s.10(1)(c)(ii) a body corporate applying for a Part I or Part II Second Schedule licence must submit a certificate of character issued by the Director of Public Prosecutions in the name of its Director or principal officer.
+- **Answer:** For the late excise duty payment, Excise Act s.7(1)–(2) imposes a 5% late payment penalty on the unpaid excise duty, and s.7A(1)–(2) charges interest at 0.5% of the unpaid excise duty for each month or part of a month it remains unpaid.
+- **Basis:** For the exported drinks, s.8 provides that no excise duty is paid on excisable goods exported under Customs control or exported as ship's stores.
+- **Basis:** For the composite licence, s.9(2)(a)–(b) allows applying for a composite licence at the sum total of the individual fees, but under s.10(1)(c)(ii) a body corporate applying for a Part I or Part II Second Schedule licence must submit a certificate of character issued by the Director of Public Prosecutions in the name of its Director or principal officer.
 {% endfloorCase %}
 
 {% streetRule %}
-Late excise duty triggers a 5% penalty (s.7) plus 0.5% monthly interest (s.7A), while excisable goods exported under Customs control or as ship's stores pay no excise duty (s.8); carrying on any Second Schedule column 3 business requires a licence (or composite licence) (s.9) issued upon prescribed conditions, fee payment, and DPP certificate of character for Parts I–II or Police clearance for Part III (s.10).
+- **Rule:** Late excise duty triggers a 5% penalty (s.7) plus 0.5% monthly interest (s.7A), while excisable goods exported under Customs control or as ship's stores pay no excise duty (s.8); carrying on any Second Schedule column 3 business requires a licence (or composite licence) (s.9) issued upon prescribed conditions, fee payment, and DPP certificate of character for Parts I–II or Police clearance for Part III (s.10).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for these sections; their direct effect is to penalise late excise duty payments, exempt qualifying exports and ship's stores from excise duty, and require licences—with character or police clearance and optional Ministerial caps on retail alcohol licences—before operating specified excise businesses.
+- The Act does not state its purpose for these sections; their direct effect is to penalise late excise duty payments, exempt qualifying exports and ship's stores from excise duty, and require licences—with character or police clearance and optional Ministerial caps on retail alcohol licences—before operating specified excise businesses.
 {% endwhy %}
 
 {% law "Excise Act", "s.7", "excise-act.txt" %}
@@ -39,7 +42,8 @@ excise duty.
 
 ### What s.7 means
 
-A manufacturer who fails to pay excise duty at the time required by s.3(2)(b) must pay a late payment penalty to the Director-General on top of the unpaid duty. The penalty is fixed at 5% of the unpaid excise duty.
+- A manufacturer who fails to pay excise duty at the time required by s.3(2)(b) must pay a late payment penalty to the Director-General on top of the unpaid duty.
+- The penalty is fixed at 5% of the unpaid excise duty.
 
 Officer can:
 - Collect a 5% late payment penalty on unpaid excise duty when a manufacturer fails to pay in accordance with s.3(2)(b) (s.7(1)–(2)).
@@ -57,7 +61,8 @@ excise duty due for each month or part of each month for which that duty remains
 
 ### What s.7A means
 
-Whenever a manufacturer fails to pay excise duty due, interest accrues for the entire period the duty remains unpaid. The interest rate is 0.5% of the unpaid excise duty for each month or part of a month.
+- Whenever a manufacturer fails to pay excise duty due, interest accrues for the entire period the duty remains unpaid.
+- The interest rate is 0.5% of the unpaid excise duty for each month or part of a month.
 
 Officer can:
 - Charge interest at 0.5% of unpaid excise duty for each month or part of a month that it remains unpaid by a manufacturer (s.7A(1)–(2)).
@@ -73,7 +78,8 @@ ship’s stores.
 
 ### What s.8 means
 
-No excise duty is payable on excisable goods that are exported under Customs control. The same exemption applies to excisable goods exported as ship's stores.
+- No excise duty is payable on excisable goods that are exported under Customs control.
+- The same exemption applies to excisable goods exported as ship's stores.
 
 Officer can:
 - Exempt excisable goods from excise duty where they are exported under Customs control or exported as ship's stores (s.8).
@@ -94,7 +100,8 @@ relation to each licence for which the composite licence is issued.
 
 ### What s.9 means
 
-Nobody may carry on any business listed in column 3 of the Second Schedule without holding the corresponding licence. A person may apply for a composite licence covering multiple activities, paying the sum total of the individual licence fees.
+- Nobody may carry on any business listed in column 3 of the Second Schedule without holding the corresponding licence.
+- A person may apply for a composite licence covering multiple activities, paying the sum total of the individual licence fees.
 
 Officer can:
 - Prevent any person from carrying on a Second Schedule column 3 business without the required licence (s.9(1)).
@@ -135,7 +142,8 @@ for such period as may be specified in the order.
 
 ### What s.10 means
 
-The licensing authority may issue an excise licence on determined terms once prescribed conditions are met, the licence fee is paid to the Director-General, and the applicant submits either a DPP certificate of character (for Part I or Part II Second Schedule licences, in the name of the applicant or corporate Director/principal officer) or Commissioner of Police clearance (for Part III licences). The licensing authority may refuse on any prescribed ground, and the Minister may by public-interest order direct the Director-General to cap retail alcoholic-product licences in a specified area and period.
+- The licensing authority may issue an excise licence on determined terms once prescribed conditions are met, the licence fee is paid to the Director-General, and the applicant submits either a DPP certificate of character (for Part I or Part II Second Schedule licences, in the name of the applicant or corporate Director/principal officer) or Commissioner of Police clearance (for Part III licences).
+- The licensing authority may refuse on any prescribed ground, and the Minister may by public-interest order direct the Director-General to cap retail alcoholic-product licences in a specified area and period.
 
 Officer can:
 - Require payment of the licence fee to the Director-General and submission of a DPP certificate of character (Parts I–II) or Commissioner of Police clearance (Part III) before issuing a licence (s.10(1), (3)).

@@ -15,17 +15,25 @@ sources:
 ---
 
 {% floorCase %}
-An importer clears medical equipment on behalf of a charitable organisation claiming duty exemption, submitting the approved request form electronically with the bill of entry. Twenty days after clearance, the importer still has not submitted the scanned copy of the request form showing receipt by the organisation, and offers no just or reasonable cause. Separately, the importer amends an error on another bill of entry, resulting in a 180-rupee duty underpayment. What can Customs claim for the late exemption receipt, and must Customs collect the 180-rupee underpayment?
+- **Situation:** An importer clears medical equipment on behalf of a charitable organisation claiming duty exemption, submitting the approved request form electronically with the bill of entry.
+- **Detail:** Twenty days after clearance, the importer still has not submitted the scanned copy of the request form showing receipt by the organisation, and offers no just or reasonable cause.
+- **Detail:** Separately, the importer amends an error on another bill of entry, resulting in a 180-rupee duty underpayment.
+- **Question:** What can Customs claim for the late exemption receipt, and must Customs collect the 180-rupee underpayment?
 ---answer---
-Under Customs Regulations reg.29(1)(b), the importer had 15 days after clearance to submit the scanned copy of the request form showing receipt by the beneficiary. Because it was not submitted in time (and no just or reasonable cause applies under reg.29(4A)), under reg.29(2)–(4) the importer is liable to pay forthwith the duty, excise duty, and taxes on the goods plus a penalty of 2,000 rupees per day of non-compliance up to a maximum of 20,000 rupees, claimed by written notice from the Director-General. Under reg.30(2), where a bill of entry amendment results in duty being overpaid or underpaid by less than 250 rupees, no refund or claim is made by the Director-General—so the 180-rupee underpayment is not claimed.
+- **Answer:** Under Customs Regulations reg.29(1)(b), the importer had 15 days after clearance to submit the scanned copy of the request form showing receipt by the beneficiary.
+- **Basis:** Because it was not submitted in time (and no just or reasonable cause applies under reg.29(4A)), under reg.29(2)–(4) the importer is liable to pay forthwith the duty, excise duty, and taxes on the goods plus a penalty of 2,000 rupees per day of non-compliance up to a maximum of 20,000 rupees, claimed by written notice from the Director-General.
+- **Basis:** Under reg.30(2), where a bill of entry amendment results in duty being overpaid or underpaid by less than 250 rupees, no refund or claim is made by the Director-General—so the 180-rupee underpayment is not claimed.
 {% endfloorCase %}
 
 {% streetRule %}
-Importers clearing exempt goods for another person must file the beneficiary's receipt within 15 days of clearance or face full duty plus 2,000 rupees/day penalty up to 20,000 rupees unless just cause is shown (reg.29), bill-of-entry amendments use Form No. 36 with no refund or claim below 250 rupees (reg.30), passing is incomplete until validated at Customs (reg.31), and ship/aircraft parts landed for repair require Form No. 37 and officer endorsement on reshipment (reg.33).
+- **Rule:** Importers clearing exempt goods for another person must file the beneficiary's receipt within 15 days of clearance or face full duty plus 2,000 rupees/day penalty up to 20,000 rupees unless just cause is shown (reg.29), bill-of-entry amendments use Form No. 36 with no refund or claim below 250 rupees (reg.30), passing is incomplete until validated at Customs (reg.31), and ship/aircraft parts landed for repair require Form No. 37 and officer endorsement on reshipment (reg.33).
 {% endstreetRule %}
 
 {% why %}
-Their direct effect is to verify delivery of exempt or concessionary goods imported on behalf of others, prescribe the form and 250-rupee de minimis threshold for entry amendments, define when passing of a bill of entry is complete, and control aircraft or ship parts landed for repair and reshipment. Regulation 29(1)(b) states that the importer shall "be liable to pay forthwith the amount of duty, excise duty and taxes payable on the goods together with any penalty or fine which may be imposed". Regulation 30(1) states that the importer shall "make the necessary amendment on the Single Goods Declaration Form No". For reg.31 and reg.33, the Regulations do not state their purpose.
+- **Purpose:** Their direct effect is to verify delivery of exempt or concessionary goods imported on behalf of others, prescribe the form and 250-rupee de minimis threshold for entry amendments, define when passing of a bill of entry is complete, and control aircraft or ship parts landed for repair and reshipment.
+- **Regulation 29(1)(b):** Regulation 29(1)(b) states that the importer shall "be liable to pay forthwith the amount of duty, excise duty and taxes payable on the goods together with any penalty or fine which may be imposed".
+- **Regulation 30(1):** Regulation 30(1) states that the importer shall "make the necessary amendment on the Single Goods Declaration Form No".
+- For reg.31 and reg.33, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.29", "customs-regulations.txt" %}
@@ -75,7 +83,9 @@ Revenue Authority Act.
 
 ### What reg.29 means
 
-When an importer clears goods on behalf of someone claiming an exemption or concession, the importer must submit the bill of entry, s.16 documents, and the approved exemption request form electronically, and then within 15 days after clearance submit a scanned copy of that form showing the beneficiary received the goods. Missing the 15-day deadline makes the importer liable to pay the full duty, excise duty, and taxes plus a penalty of 2,000 rupees per day (capped at 20,000 rupees) claimed by written notice—unless the Director-General is satisfied there was just or reasonable cause for the late submission. The importer may object under s.24A(3) of the Act and, if still aggrieved, lodge written representations with the Assessment Review Committee.
+- When an importer clears goods on behalf of someone claiming an exemption or concession, the importer must submit the bill of entry, s.16 documents, and the approved exemption request form electronically, and then within 15 days after clearance submit a scanned copy of that form showing the beneficiary received the goods.
+- Missing the 15-day deadline makes the importer liable to pay the full duty, excise duty, and taxes plus a penalty of 2,000 rupees per day (capped at 20,000 rupees) claimed by written notice—unless the Director-General is satisfied there was just or reasonable cause for the late submission.
+- The importer may object under s.24A(3) of the Act and, if still aggrieved, lodge written representations with the Assessment Review Committee.
 
 Officer can:
 - Issue a written notice claiming full duty, excise duty, and taxes plus a penalty of 2,000 rupees per day (up to 20,000 rupees) where the signed receipt form is not submitted within 15 days after clearance (reg.29(2)–(4)).
@@ -98,7 +108,8 @@ as the case may be shall be made by the Director-General.
 
 ### What reg.30 means
 
-If there is an error in the particulars of a bill of entry, the importer must amend it using Single Goods Declaration Form No. 36 in the First Schedule. When an amendment results in a duty overpayment or underpayment of less than 250 rupees, the Director-General makes neither a refund nor a claim.
+- If there is an error in the particulars of a bill of entry, the importer must amend it using Single Goods Declaration Form No. 36 in the First Schedule.
+- When an amendment results in a duty overpayment or underpayment of less than 250 rupees, the Director-General makes neither a refund nor a claim.
 
 Officer can:
 - Require bill-of-entry error amendments to be made on Single Goods Declaration Form No. 36 (reg.30(1)).
@@ -114,7 +125,8 @@ validated at Customs.
 
 ### What reg.31 means
 
-Passing of a bill of entry is legally incomplete until the entry has been validated at Customs. Officers cannot treat a bill of entry as fully passed before validation occurs.
+- Passing of a bill of entry is legally incomplete until the entry has been validated at Customs.
+- Officers cannot treat a bill of entry as fully passed before validation occurs.
 
 Officer can:
 - Treat a bill of entry as not completely passed until it has been validated at Customs (reg.31).
@@ -137,7 +149,8 @@ shall examine the goods and endorse Form No.37 accordingly.
 
 ### What reg.33 means
 
-Any part or equipment of an aircraft or ship may be landed for repair and eventual reshipment upon application to the Director-General on Form No. 37 of the First Schedule. When reshipped, the repaired article must be produced to the officer at the place of shipment, who must examine it and endorse Form No. 37 accordingly.
+- Any part or equipment of an aircraft or ship may be landed for repair and eventual reshipment upon application to the Director-General on Form No. 37 of the First Schedule.
+- When reshipped, the repaired article must be produced to the officer at the place of shipment, who must examine it and endorse Form No. 37 accordingly.
 
 Officer can:
 - Allow parts or equipment of an aircraft or ship to be landed for repair and reshipment on Form No. 37 application to the Director-General (reg.33(1)).

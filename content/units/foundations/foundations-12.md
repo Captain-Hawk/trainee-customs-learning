@@ -16,17 +16,19 @@ sources:
 ---
 
 {% floorCase %}
-A licensed rum manufacturer ceases to hold a licence on 1 March and still has bottled rum in its factory 14 days later without having paid excise duty or obtained approval to transfer the stock. Separately, an audit discovers that a recycler received an erroneous waste-plastic claim under s.52A two years ago, and the officer asks how long the Director-General has to demand repayment and how long the recipient has to pay once ordered.
+- **Situation:** A licensed rum manufacturer ceases to hold a licence on 1 March and still has bottled rum in its factory 14 days later without having paid excise duty or obtained approval to transfer the stock.
+- **Detail:** Separately, an audit discovers that a recycler received an erroneous waste-plastic claim under s.52A two years ago, and the officer asks how long the Director-General has to demand repayment and how long the recipient has to pay once ordered.
 ---answer---
-Under Excise Act s.51(2)(a) and (b), a manufacturer who ceases to hold a licence must, not later than 10 days after ceasing to hold the licence, submit all entries and pay the excise duty due on all excisable goods remaining in the factory, or transfer them to another factory with the Director-General's approval; after 6 months, no excisable goods labelled by that manufacturer may be sold, stored, exposed, or offered for sale without written authorisation under s.51(4). Under s.54(1) and (2), the Director-General may demand repayment of an erroneous claim under s.52A within 3 years from the date it was erroneously paid, and by written notice order payment within 28 days of the notice.
+- **Answer:** Under Excise Act s.51(2)(a) and (b), a manufacturer who ceases to hold a licence must, not later than 10 days after ceasing to hold the licence, submit all entries and pay the excise duty due on all excisable goods remaining in the factory, or transfer them to another factory with the Director-General's approval; after 6 months, no excisable goods labelled by that manufacturer may be sold, stored, exposed, or offered for sale without written authorisation under s.51(4).
+- **Basis:** Under s.54(1) and (2), the Director-General may demand repayment of an erroneous claim under s.52A within 3 years from the date it was erroneously paid, and by written notice order payment within 28 days of the notice.
 {% endfloorCase %}
 
 {% streetRule %}
-Apply the Excise Act s.2 definitions to every excisable product, require outgoing manufacturers to clear or transfer remaining factory stock within 10 days (s.51(2)), and recover erroneous excise refunds, remissions, exemptions, reductions, or s.52A–52C claims by written notice within 3 years, payable in 28 days (s.53–s.54).
+- **Rule:** Apply the Excise Act s.2 definitions to every excisable product, require outgoing manufacturers to clear or transfer remaining factory stock within 10 days (s.51(2)), and recover erroneous excise refunds, remissions, exemptions, reductions, or s.52A–52C claims by written notice within 3 years, payable in 28 days (s.53–s.54).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.1", "excise-act.txt" %}
@@ -37,7 +39,8 @@ This Act may be cited as the Excise Act
 
 ### What s.1 means
 
-Section 1 provides the official short title of the statute, the Excise Act. Officers and licensees use this title in licences, notices, entries, and court proceedings.
+- Section 1 provides the official short title of the statute, the Excise Act.
+- Officers and licensees use this title in licences, notices, entries, and court proceedings.
 
 Officer can:
 - Refer to the legislation as the Excise Act in official notices and records (s.1).
@@ -531,7 +534,8 @@ grapes, sound grapes or grape must.
 
 ### What s.2 means
 
-Section 2 defines the technical and legal terms used across the Excise Act, including exact alcoholic-strength thresholds, maturation rules, motor vehicle categories, plastic bottles, sugar-sweetened products, factories, and licences. For example, "matured" means aged in a wooden cask for at least 2 years (or another period determined by the Director-General), "liquor" excludes "alcoholic products", and "manufacture" covers every stage from distilling to bottling, labelling, and packing.
+- Section 2 defines the technical and legal terms used across the Excise Act, including exact alcoholic-strength thresholds, maturation rules, motor vehicle categories, plastic bottles, sugar-sweetened products, factories, and licences.
+- For example, "matured" means aged in a wooden cask for at least 2 years (or another period determined by the Director-General), "liquor" excludes "alcoholic products", and "manufacture" covers every stage from distilling to bottling, labelling, and packing.
 
 Officer can:
 - Apply the exact product, strength, and premises definitions in s.2 when classifying excisable goods and inspecting factories or licensed premises (s.2).
@@ -561,7 +565,8 @@ licence.
 
 ### What s.51 means
 
-A Part I or Part II licensee intending to cease business must give written notice to the Licensing Authority and publish notice in the Gazette and two daily newspapers. Once a manufacturer ceases to hold a licence, they have 10 days to submit all entries and pay excise duty on remaining factory goods (or transfer them to another factory with Director-General approval), and after 6 months no excisable goods bearing their label may be sold, stored, exposed, or offered for sale without the Director-General's written authorisation.
+- A Part I or Part II licensee intending to cease business must give written notice to the Licensing Authority and publish notice in the Gazette and two daily newspapers.
+- Once a manufacturer ceases to hold a licence, they have 10 days to submit all entries and pay excise duty on remaining factory goods (or transfer them to another factory with Director-General approval), and after 6 months no excisable goods bearing their label may be sold, stored, exposed, or offered for sale without the Director-General's written authorisation.
 
 Officer can:
 - Verify that a manufacturer who ceased holding a licence submits entries and pays excise duty within 10 days or holds Director-General approval to transfer remaining stock to another factory (s.51(2)).
@@ -586,7 +591,8 @@ exempted, refunded or reduced.
 
 ### What s.53 means
 
-If someone benefits through error from a remission, exemption, refund, or reduction of excise duty, they must repay that amount when demanded by the Director-General within 3 years of the error. The Director-General enforces repayment by serving a written notice ordering payment within 28 days.
+- If someone benefits through error from a remission, exemption, refund, or reduction of excise duty, they must repay that amount when demanded by the Director-General within 3 years of the error.
+- The Director-General enforces repayment by serving a written notice ordering payment within 28 days.
 
 Officer can:
 - Prepare a recovery demand for the Director-General within 3 years of an erroneous excise remission, exemption, refund, or reduction, giving 28 days to pay by written notice (s.53(1)–(2)).
@@ -611,7 +617,8 @@ Act.
 
 ### What s.54 means
 
-If a person receives an erroneous payment on a claim under s.52A (waste plastic), s.52B (waste tyres), or s.52C (electric vehicles), they must repay it on demand made by the Director-General within 3 years of the erroneous payment. The Director-General orders payment within 28 days by written notice, and unpaid amounts are recovered under section 14(2A) of the Customs Act.
+- If a person receives an erroneous payment on a claim under s.52A (waste plastic), s.52B (waste tyres), or s.52C (electric vehicles), they must repay it on demand made by the Director-General within 3 years of the erroneous payment.
+- The Director-General orders payment within 28 days by written notice, and unpaid amounts are recovered under section 14(2A) of the Customs Act.
 
 Officer can:
 - Initiate recovery of an erroneous s.52A, s.52B, or s.52C claim within 3 years by written notice requiring payment within 28 days, escalating unpaid notices to recovery under Customs Act s.14(2A) (s.54(1)–(3)).

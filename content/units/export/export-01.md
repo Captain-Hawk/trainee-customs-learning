@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-An exporter lodges an electronic export bill of entry for 200 cartons of textiles to be loaded onto a departing vessel. Because of a space shortage on board, only 150 cartons are actually shipped and 50 cartons remain on the quay. Meanwhile, the master asks whether 10 cartons already loaded on board for export can be unshipped and relanded in Mauritius without prior approval.
+- **Situation:** An exporter lodges an electronic export bill of entry for 200 cartons of textiles to be loaded onto a departing vessel.
+- **Detail:** Because of a space shortage on board, only 150 cartons are actually shipped and 50 cartons remain on the quay.
+- **Detail:** Meanwhile, the master asks whether 10 cartons already loaded on board for export can be unshipped and relanded in Mauritius without prior approval.
 ---answer---
-Under Customs Act s.91, no goods in any ship or aircraft for export may be unshipped or relanded in Mauritius without the prior authorisation of the Director-General (s.91), so the 10 cartons already on board cannot be relanded without that authorisation. Under s.92(1), the goods had to be covered by an electronic bill of entry before loading (s.92(1)), and under s.93, because the 50 cartons entered for export were not shipped according to the entry, the exporter must immediately report the short shipment to the Director-General and amend the entry not later than 7 working days after the clearance of the ship (s.93).
+- **Answer:** Under Customs Act s.91, no goods in any ship or aircraft for export may be unshipped or relanded in Mauritius without the prior authorisation of the Director-General (s.91), so the 10 cartons already on board cannot be relanded without that authorisation.
+- **Basis:** Under s.92(1), the goods had to be covered by an electronic bill of entry before loading (s.92(1)), and under s.93, because the 50 cartons entered for export were not shipped according to the entry, the exporter must immediately report the short shipment to the Director-General and amend the entry not later than 7 working days after the clearance of the ship (s.93).
 {% endfloorCase %}
 
 {% streetRule %}
-Exported goods must be entered electronically on the prescribed export form with all duties and taxes paid before loading (s.31, s.92), may not be relanded without the Director-General's prior authorisation (s.91), and any short-shipped goods must be reported immediately and the entry amended within 7 working days of vessel or aircraft clearance (s.93).
+- **Rule:** Exported goods must be entered electronically on the prescribed export form with all duties and taxes paid before loading (s.31, s.92), may not be relanded without the Director-General's prior authorisation (s.91), and any short-shipped goods must be reported immediately and the entry amended within 7 working days of vessel or aircraft clearance (s.93).
 {% endstreetRule %}
 
 {% why %}
-Section 93 states that the exporter shall "immediately report the fact to the Director-General and shall amend the entry for the goods not later than 7 working days after the clearance of such". For s.31, s.91, s.91A and s.92, the Act does not state their purpose.
+- **Section 93:** Section 93 states that the exporter shall "immediately report the fact to the Director-General and shall amend the entry for the goods not later than 7 working days after the clearance of such".
+- **Purpose:** For s.31, s.91, s.91A and s.92, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.31", "customs-act.txt" %}
@@ -37,7 +41,8 @@ goods exported.
 
 ### What s.31 means
 
-Every customs entry for exported goods must be made using the specific form prescribed for exports. Exporters cannot substitute an import form or an informal document when declaring goods for export.
+- Every customs entry for exported goods must be made using the specific form prescribed for exports.
+- Exporters cannot substitute an import form or an informal document when declaring goods for export.
 
 Officer can:
 - Require that all entries for exported goods be made on the prescribed export form (s.31).
@@ -54,7 +59,8 @@ without the prior authorisation of the Director-General.
 
 ### What s.91 means
 
-Once goods are on board a ship or aircraft for export, they cannot be unloaded or brought back ashore in Mauritius without first getting the Director-General's authorisation. This keeps export cargo under Customs control after loading.
+- Once goods are on board a ship or aircraft for export, they cannot be unloaded or brought back ashore in Mauritius without first getting the Director-General's authorisation.
+- This keeps export cargo under Customs control after loading.
 
 Officer can:
 - Prevent goods on board a ship or aircraft for export from being unshipped or relanded in Mauritius unless the Director-General has given prior authorisation (s.91).
@@ -70,7 +76,8 @@ he may determine.
 
 ### What s.91A means
 
-The Director-General has discretion to allow goods to be exported for outward processing. Where outward processing is allowed, the Director-General sets the conditions that apply.
+- The Director-General has discretion to allow goods to be exported for outward processing.
+- Where outward processing is allowed, the Director-General sets the conditions that apply.
 
 Officer can:
 - Enforce the conditions determined by the Director-General when outward processing of goods is allowed (s.91A).
@@ -106,7 +113,8 @@ necessary.
 
 ### What s.92 means
 
-No goods except passengers' baggage may be loaded onto an aircraft or ship for export until the exporter or agent has lodged an electronic bill of entry on the prescribed form and paid any duty, excise duty, and taxes due. There are three specific exceptions: the Director-General may authorise Mauritian-produced goods liable to export duty to be shipped before a perfect entry is delivered; the Minister may authorise Mauritian-produced sugar liable to export duty to be shipped before a perfect entry is delivered; and the Director-General may authorise a compliant exporter to submit a monthly consolidated bill of entry for goods exported by air.
+- No goods except passengers' baggage may be loaded onto an aircraft or ship for export until the exporter or agent has lodged an electronic bill of entry on the prescribed form and paid any duty, excise duty, and taxes due.
+- There are three specific exceptions: the Director-General may authorise Mauritian-produced goods liable to export duty to be shipped before a perfect entry is delivered; the Minister may authorise Mauritian-produced sugar liable to export duty to be shipped before a perfect entry is delivered; and the Director-General may authorise a compliant exporter to submit a monthly consolidated bill of entry for goods exported by air.
 
 Officer can:
 - Stop goods other than passengers' baggage from being taken on board for export if no electronic bill of entry has been made or if duty, excise duty, and taxes have not been paid (s.92(1)).
@@ -127,7 +135,8 @@ entry for the goods not later than 7 working days after the clearance of such ai
 
 ### What s.93 means
 
-If goods that were entered for export are not actually shipped as declared, the exporter must immediately notify the Director-General. The exporter must also amend the export entry within 7 working days after the aircraft or ship receives clearance.
+- If goods that were entered for export are not actually shipped as declared, the exporter must immediately notify the Director-General.
+- The exporter must also amend the export entry within 7 working days after the aircraft or ship receives clearance.
 
 Officer can:
 - Require an exporter whose goods were short shipped to report the fact immediately to the Director-General and amend the entry within 7 working days after clearance of the aircraft or ship (s.93).

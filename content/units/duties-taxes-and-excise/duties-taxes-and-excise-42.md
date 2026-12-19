@@ -15,17 +15,20 @@ sources:
 ---
 
 {% floorCase %}
-A recycler claims a quarterly refund under s.52A(1) after recycling 1,000 kg of waste plastic bottles into reusable goods in Q2, having already recycled 500 kg in Q1 and received Rs 15,000 in Q1 refunds. Separately, a tyre retreader claims a refund under s.52B(1) for 40 locally retreaded tyres. What rates and formula apply to each claim?
+- **Situation:** A recycler claims a quarterly refund under s.52A(1) after recycling 1,000 kg of waste plastic bottles into reusable goods in Q2, having already recycled 500 kg in Q1 and received Rs 15,000 in Q1 refunds.
+- **Detail:** Separately, a tyre retreader claims a refund under s.52B(1) for 40 locally retreaded tyres.
+- **Question:** What rates and formula apply to each claim?
 ---answer---
-Under the Fourth Schedule [Section 52A(1)], the formula is `A = (R x Q) - P` with `R = Rs 30 per kg` for waste plastic bottles recycled into reusable goods, `Q = 1,500 kg` (cumulative Q1 + Q2), and `P = Rs 15,000` already refunded, giving `A = (30 x 1,500) - 15,000 = Rs 30,000`. Under the Sixth Schedule [Section 52B(1)], the rate `R` for any tyre retreaded locally is `Rs 25` per tyre under item (B).
+- **Answer:** Under the Fourth Schedule [Section 52A(1)], the formula is `A = (R x Q) - P` with `R = Rs 30 per kg` for waste plastic bottles recycled into reusable goods, `Q = 1,500 kg` (cumulative Q1 + Q2), and `P = Rs 15,000` already refunded, giving `A = (30 x 1,500) - 15,000 = Rs 30,000`.
+- **Basis:** Under the Sixth Schedule [Section 52B(1)], the rate `R` for any tyre retreaded locally is `Rs 25` per tyre under item (B).
 {% endfloorCase %}
 
 {% streetRule %}
-The Fourth and Sixth Schedules set the cumulative quarterly refund formula `A = (R x Q) - P` for waste plastic bottles/flakes (Rs 15/kg exported, Rs 30/kg recycled) and waste tyres (Rs 2,000/tonne exported or recycled, Rs 25/tyre retreaded locally); the Fifth Schedule sets the Rs 250 excise duty refund amount; and the Seventh Schedule lists eligible electric motor car and goods vehicle HS codes.
+- **Rule:** The Fourth and Sixth Schedules set the cumulative quarterly refund formula `A = (R x Q) - P` for waste plastic bottles/flakes (Rs 15/kg exported, Rs 30/kg recycled) and waste tyres (Rs 2,000/tonne exported or recycled, Rs 25/tyre retreaded locally); the Fifth Schedule sets the Rs 250 excise duty refund amount; and the Seventh Schedule lists eligible electric motor car and goods vehicle HS codes.
 {% endstreetRule %}
 
 {% why %}
-These four Schedules supply the exact mathematical formulas, statutory refund rates, monetary threshold, and HS code classifications required to administer refunds and electric vehicle schemes under sections 52(3), 52A(1), 52B(1), and 52C(1) of the Excise Act.
+- **Purpose:** These four Schedules supply the exact mathematical formulas, statutory refund rates, monetary threshold, and HS code classifications required to administer refunds and electric vehicle schemes under sections 52(3), 52A(1), 52B(1), and 52C(1) of the Excise Act.
 {% endwhy %}
 
 {% law "Excise Act", "FOURTH SCHEDULE", "excise-act.txt" %}
@@ -61,7 +64,8 @@ P is the amount already refunded by the Director-General in that calendar year.
 
 ### What FOURTH SCHEDULE means
 
-The Fourth Schedule prescribes the quarterly refund calculation `A = (R x Q) - P` for waste plastic bottles and plastic flakes under s.52A(1). Because `Q` aggregates the current quarter's quantity with all previous quarters in the same calendar year and `P` subtracts amounts already refunded by the Director-General in that year, the formula reconciles cumulative annual quantities automatically.
+- The Fourth Schedule prescribes the quarterly refund calculation `A = (R x Q) - P` for waste plastic bottles and plastic flakes under s.52A(1).
+- Because `Q` aggregates the current quarter's quantity with all previous quarters in the same calendar year and `P` subtracts amounts already refunded by the Director-General in that year, the formula reconciles cumulative annual quantities automatically.
 
 Officer can:
 - Compute the quarterly refund under s.52A(1) using `R = 15 rupees per kg` for exported waste plastic bottles or plastic flakes and `R = 30 rupees per kg` for waste plastic bottles recycled into reusable goods (FOURTH SCHEDULE).
@@ -79,7 +83,8 @@ Amount 250
 
 ### What FIFTH SCHEDULE means
 
-The Fifth Schedule specifies the statutory amount of Rs 250 for the purposes of refund of excise duty under section 52(3) of the Excise Act. It provides the fixed rupee figure referenced by that subsection.
+- The Fifth Schedule specifies the statutory amount of Rs 250 for the purposes of refund of excise duty under section 52(3) of the Excise Act.
+- It provides the fixed rupee figure referenced by that subsection.
 
 Officer can:
 - Apply the Rs 250 amount specified in the Fifth Schedule when administering refunds of excise duty under s.52(3) (FIFTH SCHEDULE).
@@ -117,7 +122,8 @@ ____________
 
 ### What SIXTH SCHEDULE means
 
-The Sixth Schedule sets out the quarterly refund formula `A = (R x Q) - P` for waste tyres under s.52B(1). It distinguishes between waste tyres exported (shredded or not) or recycled into reusable goods at 2,000 rupees per tonne, and tyres retreaded locally at 25 rupees per tyre, while deducting prior refunds paid in the same calendar year.
+- The Sixth Schedule sets out the quarterly refund formula `A = (R x Q) - P` for waste tyres under s.52B(1).
+- It distinguishes between waste tyres exported (shredded or not) or recycled into reusable goods at 2,000 rupees per tonne, and tyres retreaded locally at 25 rupees per tyre, while deducting prior refunds paid in the same calendar year.
 
 Officer can:
 - Compute quarterly tyre refunds under s.52B(1) at 2,000 rupees per tonne for exported or recycled waste tyres and 25 rupees for any tyre retreaded locally, less amounts already refunded in that calendar year (SIXTH SCHEDULE).
@@ -162,7 +168,9 @@ _________________
 
 ### What SEVENTH SCHEDULE means
 
-The Seventh Schedule lists the exact Harmonized System (H.S.) codes of electric motor cars and electric goods vehicles covered by section 52C(1). Part I covers a broader set of electric motor cars and goods vehicles, whereas Part II narrows eligibility to specified H.S. codes with a power rating not exceeding 180 kW.
+- The Seventh Schedule lists the exact Harmonized System (H.S.) codes of electric motor cars and electric goods vehicles covered by section 52C(1).
+- Part I covers a broader set of electric motor cars and goods vehicles, whereas Part II narrows eligibility to specified H.S.
+- codes with a power rating not exceeding 180 kW.
 
 Officer can:
 - Verify whether an electric motor car or electric goods vehicle falls within the exact H.S. codes listed in Part I or Part II, and check the 180 kW power-rating cap where Part II applies (SEVENTH SCHEDULE, Parts I–II).

@@ -16,17 +16,25 @@ sources:
 ---
 
 {% floorCase %}
-Officers receive reasonable suspicion that a van leaving the port premises carries restricted goods, and they also suspect an unlicensed private warehouse in town holds undeclared imports. Inside the customs examination hall, a displayed sign prohibits electronic communication devices, yet a visitor refuses an officer's direction to stop using his mobile phone. What powers apply to the van, the visitor, and the warehouse?
+- **Situation:** Officers receive reasonable suspicion that a van leaving the port premises carries restricted goods, and they also suspect an unlicensed private warehouse in town holds undeclared imports.
+- **Detail:** Inside the customs examination hall, a displayed sign prohibits electronic communication devices, yet a visitor refuses an officer's direction to stop using his mobile phone.
+- **Question:** What powers apply to the van, the visitor, and the warehouse?
 ---answer---
-An officer may, upon reasonable suspicion, stop and search the van within the port premises (s.133(1)) or outside the customs area (s.134(1)); failure to stop or permit the search is an offence (s.133(2), s.134(2)). Because a prohibition sign is displayed under s.134A(2), a proper officer may direct the visitor to stop using the phone, and refusal is an offence carrying a fine up to 100,000 rupees (s.134A(3)–(4)). For the unlicensed private warehouse, the Director-General must issue a search warrant in the Second Schedule form on reasonable suspicion of an offence (s.135(1)); only licensed premises may be searched without a warrant (s.135(2)).
+- **Answer:** An officer may, upon reasonable suspicion, stop and search the van within the port premises (s.133(1)) or outside the customs area (s.134(1)); failure to stop or permit the search is an offence (s.133(2), s.134(2)).
+- **Basis:** Because a prohibition sign is displayed under s.134A(2), a proper officer may direct the visitor to stop using the phone, and refusal is an offence carrying a fine up to 100,000 rupees (s.134A(3)–(4)).
+- **Basis:** For the unlicensed private warehouse, the Director-General must issue a search warrant in the Second Schedule form on reasonable suspicion of an offence (s.135(1)); only licensed premises may be searched without a warrant (s.135(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-Officers may stop and search vehicles on reasonable suspicion inside or outside a customs area (s.133–s.134), direct persons to stop using electronic communication devices where a prohibition sign is displayed (s.134A), and search premises under a Director-General's warrant—or without a warrant for licensed premises—with police or other assistance (s.135–s.136).
+- **Rule:** Officers may stop and search vehicles on reasonable suspicion inside or outside a customs area (s.133–s.134), direct persons to stop using electronic communication devices where a prohibition sign is displayed (s.134A), and search premises under a Director-General's warrant—or without a warrant for licensed premises—with police or other assistance (s.135–s.136).
 {% endstreetRule %}
 
 {% why %}
-Sections 133(1) and 134(1) state their purpose: for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained in the vehicle. Section 133(1) states that it applies "for the purpose of ascertaining whether any dutiable goods, or any prohibits or restricted imports or exports, are contained therein". Section 134(1) states that it applies "for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained therein". Section 134A(1) states that the Director-General shall "display a sign indicating that the use of any electronic communication device is prohibited". For s.135 and s.136, the Act does not state their purpose.
+- **Purpose:** Sections 133(1) and 134(1) state their purpose: for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained in the vehicle.
+- **Section 133(1):** Section 133(1) states that it applies "for the purpose of ascertaining whether any dutiable goods, or any prohibits or restricted imports or exports, are contained therein".
+- **Section 134(1):** Section 134(1) states that it applies "for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained therein".
+- **Section 134A(1):** Section 134A(1) states that the Director-General shall "display a sign indicating that the use of any electronic communication device is prohibited".
+- **Purpose:** For s.135 and s.136, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.133", "customs-act.txt" %}
@@ -42,7 +50,8 @@ whenever required by any such officer shall commit an offence.
 
 ### What s.133 means
 
-Within a customs area, port premises, airport, or freeport zone, any officer who has reasonable suspicion can stop and search a vehicle to check whether it contains dutiable goods or prohibited or restricted imports or exports. A driver who refuses to stop or refuses to allow the search commits an offence.
+- Within a customs area, port premises, airport, or freeport zone, any officer who has reasonable suspicion can stop and search a vehicle to check whether it contains dutiable goods or prohibited or restricted imports or exports.
+- A driver who refuses to stop or refuses to allow the search commits an offence.
 
 Officer can:
 - Stop and search any vehicle within a customs area, port premises, airport, or freeport zone upon reasonable suspicion to check for dutiable, prohibited, or restricted imports or exports (s.133(1)).
@@ -61,7 +70,8 @@ whenever required by any such officer shall commit an offence.
 
 ### What s.134 means
 
-Outside a customs area, any customs officer or police officer with reasonable suspicion can stop and search a vehicle to check for dutiable goods or prohibited or restricted imports or exports. A driver who fails to stop or fails to permit the search commits an offence.
+- Outside a customs area, any customs officer or police officer with reasonable suspicion can stop and search a vehicle to check for dutiable goods or prohibited or restricted imports or exports.
+- A driver who fails to stop or fails to permit the search commits an offence.
 
 Officer can:
 - Stop and search any vehicle outside a customs area upon reasonable suspicion to check for dutiable, prohibited, or restricted imports or exports (s.134(1)).
@@ -99,7 +109,8 @@ telecommunication, radiocommunication and broadcasting technology.
 
 ### What s.134A means
 
-The Director-General can prohibit the use of telephones, computers, and other electronic communication devices (excluding disability devices) in a customs area or any place in Mauritius where goods are imported or exported under customs control and a person is under customs control. A prohibition sign must be displayed; once displayed, a proper officer can direct anyone there not to use or to stop using such a device, and failing to comply is an offence carrying a fine up to 100,000 rupees.
+- The Director-General can prohibit the use of telephones, computers, and other electronic communication devices (excluding disability devices) in a customs area or any place in Mauritius where goods are imported or exported under customs control and a person is under customs control.
+- A prohibition sign must be displayed; once displayed, a proper officer can direct anyone there not to use or to stop using such a device, and failing to comply is an offence carrying a fine up to 100,000 rupees.
 
 Officer can:
 - Direct any person in a customs area or qualifying customs-control place not to use, or to stop using, an electronic communication device once the Director-General's prohibition sign is displayed (s.134A(2)–(3)).
@@ -135,7 +146,9 @@ conviction by a competent Court;
 
 ### What s.135 means
 
-When the Director-General reasonably suspects that an offence under the Customs Act has been, is being, or is likely to be committed, the Director-General can issue a search warrant in the Second Schedule form for any premises; licensed premises can be searched without a warrant. During the search, an officer can question anyone found on the premises, inspect and copy material paper or electronic documents, and detain, remove, or lock and seal suspected goods pending removal to a customs warehouse. The Director-General may release detained goods—other than prohibited goods—if the owner or custodian submits a bank guarantee covering underpaid duty, excise duty, and taxes and appropriate samples are retained as exhibits.
+- When the Director-General reasonably suspects that an offence under the Customs Act has been, is being, or is likely to be committed, the Director-General can issue a search warrant in the Second Schedule form for any premises; licensed premises can be searched without a warrant.
+- During the search, an officer can question anyone found on the premises, inspect and copy material paper or electronic documents, and detain, remove, or lock and seal suspected goods pending removal to a customs warehouse.
+- The Director-General may release detained goods—other than prohibited goods—if the owner or custodian submits a bank guarantee covering underpaid duty, excise duty, and taxes and appropriate samples are retained as exhibits.
 
 Officer can:
 - Search premises under a Director-General's Second Schedule warrant, or search licensed premises without a warrant (s.135(1)–(2)).
@@ -154,7 +167,8 @@ any police officer and such other persons as he thinks necessary.
 
 ### What s.136 means
 
-An officer executing a search warrant issued under s.135 can be assisted by any police officer. The officer may also bring along any other persons the officer thinks necessary to carry out the warrant.
+- An officer executing a search warrant issued under s.135 can be assisted by any police officer.
+- The officer may also bring along any other persons the officer thinks necessary to carry out the warrant.
 
 Officer can:
 - Be assisted by any police officer and any other persons considered necessary when acting under a s.135 search warrant (s.136).

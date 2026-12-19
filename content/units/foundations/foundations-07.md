@@ -18,17 +18,19 @@ sources:
 ---
 
 {% floorCase %}
-In May 2026, an importer submits a bill of entry 7 working days after the vessel berthed at the wharf, and a trainee officer proposes charging a late-submission penalty. Separately, a freight forwarder asks what "house manifest" means in the Customs Regulations 1989.
+- **Situation:** In May 2026, an importer submits a bill of entry 7 working days after the vessel berthed at the wharf, and a trainee officer proposes charging a late-submission penalty.
+- **Detail:** Separately, a freight forwarder asks what "house manifest" means in the Customs Regulations 1989.
 ---answer---
-Under Customs Act s.168(3A), an importer who does not submit a bill of entry between submission of the inward manifest under s.49 and 5 working days after the vessel is berthed or the aircraft has landed is not liable to pay any penalty to the Director-General for the period starting on 10 March 2021 and ending on 30 June 2028, so no penalty applies in May 2026. Under Customs Regulations reg.2, "house manifest" means a list of information treated as a cargo manifest for the house waybills associated with the freight forwarder's consolidation.
+- **Answer:** Under Customs Act s.168(3A), an importer who does not submit a bill of entry between submission of the inward manifest under s.49 and 5 working days after the vessel is berthed or the aircraft has landed is not liable to pay any penalty to the Director-General for the period starting on 10 March 2021 and ending on 30 June 2028, so no penalty applies in May 2026.
+- **Basis:** Under Customs Regulations reg.2, "house manifest" means a list of information treated as a cargo manifest for the house waybills associated with the freight forwarder's consolidation.
 {% endfloorCase %}
 
 {% streetRule %}
-Check the active transitional relief in s.168(3A)—no late bill-of-entry penalty applies from 10 March 2021 to 30 June 2028—and apply the Customs Regulations 1989 definitions in reg.2 whenever reading the regulations.
+- **Rule:** Check the active transitional relief in s.168(3A)—no late bill-of-entry penalty applies from 10 March 2021 to 30 June 2028—and apply the Customs Regulations 1989 definitions in reg.2 whenever reading the regulations.
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.168", "customs-act.txt" %}
@@ -78,7 +80,8 @@ port or airport; and
 
 ### What s.168 means
 
-Section 168 sets out historical transitional rules from 2006 for investment-certificate holders and off-port duty-free shops, together with a live transitional penalty waiver in subsection (3A). Under s.168(3A), between 10 March 2021 and 30 June 2028, an importer who does not submit a bill of entry within 5 working days after vessel berthing or aircraft landing is not liable to pay any penalty to the Director-General.
+- Section 168 sets out historical transitional rules from 2006 for investment-certificate holders and off-port duty-free shops, together with a live transitional penalty waiver in subsection (3A).
+- Under s.168(3A), between 10 March 2021 and 30 June 2028, an importer who does not submit a bill of entry within 5 working days after vessel berthing or aircraft landing is not liable to pay any penalty to the Director-General.
 
 Officer can:
 - Apply the s.168(3A) penalty exemption for late bill-of-entry submissions during the period from 10 March 2021 to 30 June 2028 (s.168(3A)).
@@ -92,7 +95,8 @@ Officer cannot:
 
 ### What s.169 means
 
-In the consolidated MRA copy of the Customs Act, section 169 appears only as the heading "Consequential amendments" with no printed body text. Officers cannot extract any substantive duty or power from s.169 in this text.
+- In the consolidated MRA copy of the Customs Act, section 169 appears only as the heading "Consequential amendments" with no printed body text.
+- Officers cannot extract any substantive duty or power from s.169 in this text.
 
 Officer can:
 - Note that s.169 has no printed operative text in the consolidated MRA copy (s.169).
@@ -112,7 +116,8 @@ Clerk of the Legislative Assembly
 
 ### What s.170 means
 
-Section 170 fixes the commencement date of the Customs Act as 1 January 1989. It also records the Act's passage by the Legislative Assembly on 20 December 1988.
+- Section 170 fixes the commencement date of the Customs Act as 1 January 1989.
+- It also records the Act's passage by the Legislative Assembly on 20 December 1988.
 
 Officer can:
 - Reference 1 January 1989 as the date the Customs Act came into force (s.170).
@@ -127,7 +132,8 @@ These Regulations may be cited as the Customs Regulations 1989.
 
 ### What reg.1 means
 
-Regulation 1 establishes the official short title of the subsidiary legislation as the Customs Regulations 1989. Officers cite this title when referencing regulations made under the Customs Act.
+- Regulation 1 establishes the official short title of the subsidiary legislation as the Customs Regulations 1989.
+- Officers cite this title when referencing regulations made under the Customs Act.
 
 Officer can:
 - Cite the regulations as the Customs Regulations 1989 in official correspondence and reports (reg.1).
@@ -162,7 +168,8 @@ waybills associated with the freight forwa rder’s consolidation;
 
 ### What reg.2 means
 
-Regulation 2 defines eight core terms used throughout the Customs Regulations 1989, including "Act", "Agreement" (WTO Agreement including GATT 1994), "airport", "goods of the same class or kind", "house manifest", "port", "taxable goods", and "TradeNet". Whenever those terms appear in later regulations, these definitions govern their meaning.
+- Regulation 2 defines eight core terms used throughout the Customs Regulations 1989, including "Act", "Agreement" (WTO Agreement including GATT 1994), "airport", "goods of the same class or kind", "house manifest", "port", "taxable goods", and "TradeNet".
+- Whenever those terms appear in later regulations, these definitions govern their meaning.
 
 Officer can:
 - Apply the definitions in reg.2 when interpreting terms such as "house manifest", "Agreement", and "goods of the same class or kind" across the Customs Regulations 1989 (reg.2).

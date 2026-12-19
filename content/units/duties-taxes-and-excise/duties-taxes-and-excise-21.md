@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A local winery receives alcohol on Monday to manufacture fortified fruit wine, but the production manager wants to hold the alcohol and mix it with the fruit wine on Wednesday instead, while also adding an unapproved colouring matter and a preservative other than sulphur dioxide. An officer inspects the plan and is asked when excise duty becomes due and whether these steps are permitted.
+- **Situation:** A local winery receives alcohol on Monday to manufacture fortified fruit wine, but the production manager wants to hold the alcohol and mix it with the fruit wine on Wednesday instead, while also adding an unapproved colouring matter and a preservative other than sulphur dioxide.
+- **Detail:** An officer inspects the plan and is asked when excise duty becomes due and whether these steps are permitted.
 ---answer---
-Under Excise Regulations reg.36, alcohol or liquor received for manufacturing fortified fruit wine cannot be used on a day other than the day it is received at the factory unless the Director-General gives written authorisation. Under reg.37, no preservative other than sulphur dioxide (up to 450 parts per million) may be used. Under reg.38, fortified fruit wine cannot contain any colouring matter not approved by the Permanent Secretary. Under reg.35(b), excise duty on fortified fruit wine is due at the time of mixing the fruit wine with alcohol.
+- **Answer:** Under Excise Regulations reg.36, alcohol or liquor received for manufacturing fortified fruit wine cannot be used on a day other than the day it is received at the factory unless the Director-General gives written authorisation.
+- **Basis:** Under reg.37, no preservative other than sulphur dioxide (up to 450 parts per million) may be used.
+- **Basis:** Under reg.38, fortified fruit wine cannot contain any colouring matter not approved by the Permanent Secretary.
+- **Basis:** Under reg.35(b), excise duty on fortified fruit wine is due at the time of mixing the fruit wine with alcohol.
 {% endfloorCase %}
 
 {% streetRule %}
-Wines and fortified wines must stay within strict contaminant and sulphur dioxide ceilings (reg.34, reg.37), use only Permanent Secretary-approved colouring for fortified wines (reg.38), use received fortification alcohol on the same day unless authorised in writing (reg.36), and pay excise duty at fermentation completion or mixing with alcohol (reg.35).
+- **Rule:** Wines and fortified wines must stay within strict contaminant and sulphur dioxide ceilings (reg.34, reg.37), use only Permanent Secretary-approved colouring for fortified wines (reg.38), use received fortification alcohol on the same day unless authorised in writing (reg.36), and pay excise duty at fermentation completion or mixing with alcohol (reg.35).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 34 to 38. Their direct effect is to set chemical safety limits, additive restrictions, same-day alcohol use controls, and excise duty due points for wine and fortified wine manufacture.
+- The Regulations do not state their purpose for regulations 34 to 38.
+- **Purpose:** Their direct effect is to set chemical safety limits, additive restrictions, same-day alcohol use controls, and excise duty due points for wine and fortified wine manufacture.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.34", "excise-regulations.txt" %}
@@ -41,7 +46,8 @@ copper, arsenic or sulphur dioxide the upper limits of which exceed —
 
 ### What reg.34 means
 
-All categories of wine and fortified wine—including fruit, island, admixed, made, and standard wines—are subject to strict maximum limits on four substances. They must not exceed 1 ppm of lead, 7 ppm of copper, 0.2 ppm of arsenic, or 450 mg/L of sulphur dioxide at 20 degrees.
+- All categories of wine and fortified wine—including fruit, island, admixed, made, and standard wines—are subject to strict maximum limits on four substances.
+- They must not exceed 1 ppm of lead, 7 ppm of copper, 0.2 ppm of arsenic, or 450 mg/L of sulphur dioxide at 20 degrees.
 
 Officer can:
 - Enforce the maximum permitted levels of lead (1 ppm), copper (7 ppm), arsenic (0.2 ppm), and sulphur dioxide (450 mg/L at 20 degrees) in all listed wines and fortified wines (reg.34(a)–(d)).
@@ -60,7 +66,8 @@ wine, admixed wine, made wine or fruit wine with alcohol.
 
 ### What reg.35 means
 
-Excise duty becomes due at different production milestones depending on whether the wine is fortified. For unfortified wines (fruit, island, made, admixed, and standard wine), duty is due when fermentation is complete; for fortified wines, duty is due when the wine is mixed with alcohol.
+- Excise duty becomes due at different production milestones depending on whether the wine is fortified.
+- For unfortified wines (fruit, island, made, admixed, and standard wine), duty is due when fermentation is complete; for fortified wines, duty is due when the wine is mixed with alcohol.
 
 Officer can:
 - Treat excise duty as due upon completion of fermentation for unfortified wines and upon mixing with alcohol for fortified wines (reg.35(a)–(b)).
@@ -77,7 +84,8 @@ at the factory.
 
 ### What reg.36 means
 
-Alcohol or liquor delivered to a factory for making fortified wines must be used on the exact same day it is received. Using it on any later day is prohibited unless the Director-General has given written authorisation.
+- Alcohol or liquor delivered to a factory for making fortified wines must be used on the exact same day it is received.
+- Using it on any later day is prohibited unless the Director-General has given written authorisation.
 
 Officer can:
 - Require fortification alcohol or liquor to be used on the day of receipt at the factory unless the Director-General's written authorisation is produced (reg.36).
@@ -94,7 +102,8 @@ wine, wine and fortified wine.
 
 ### What reg.37 means
 
-Only one preservative is permitted in the manufacture of any listed wine or fortified wine: sulphur dioxide. Even sulphur dioxide is capped at a maximum of 450 parts per million, and all other preservatives are prohibited.
+- Only one preservative is permitted in the manufacture of any listed wine or fortified wine: sulphur dioxide.
+- Even sulphur dioxide is capped at a maximum of 450 parts per million, and all other preservatives are prohibited.
 
 Officer can:
 - Enforce the prohibition against any preservative other than sulphur dioxide up to 450 parts per million in wine and fortified wine manufacture (reg.37).
@@ -110,7 +119,8 @@ Secretary.
 
 ### What reg.38 means
 
-Fortified wines of all listed types may only contain colouring matter that has been approved by the Permanent Secretary. Any unapproved colouring matter is prohibited.
+- Fortified wines of all listed types may only contain colouring matter that has been approved by the Permanent Secretary.
+- Any unapproved colouring matter is prohibited.
 
 Officer can:
 - Enforce the ban on unapproved colouring matter in fortified wines (reg.38).

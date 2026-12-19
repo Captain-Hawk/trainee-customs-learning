@@ -15,17 +15,22 @@ sources:
 ---
 
 {% floorCase %}
-A shop imports a stuffed toy owl, 33 cm high, packed for retail sale together with a 100% polyester blanket of 130 x 180 cm. The importer declares both under the toy heading 95.03 as one set. Another officer says the blanket should decide, because it costs more. How do you classify the two items?
+- **Situation:** A shop imports a stuffed toy owl, 33 cm high, packed for retail sale together with a 100% polyester blanket of 130 x 180 cm.
+- **Detail:** The importer declares both under the toy heading 95.03 as one set.
+- **Detail:** Another officer says the blanket should decide, because it costs more.
+- **Question:** How do you classify the two items?
 ---answer---
-First check whether they form a set put up for retail sale under GIR 3(b). MRA's published case tested three conditions: the items are different articles in different headings (met), they are put together to meet a particular need or carry out a specific activity (not met), and they are packed for sale to users without repacking (met). Because the second condition fails, there is no set, so each item is classified on its own: the blanket under 6301.40.00 and the toy under 9503.00.30, using GIR 1, GIR 3(b) and GIR 6 (MRA case, stuffed toy animal with blanket).
+- **Answer:** First check whether they form a set put up for retail sale under GIR 3(b).
+- **Basis:** MRA's published case tested three conditions: the items are different articles in different headings (met), they are put together to meet a particular need or carry out a specific activity (not met), and they are packed for sale to users without repacking (met).
+- **Basis:** Because the second condition fails, there is no set, so each item is classified on its own: the blanket under 6301.40.00 and the toy under 9503.00.30, using GIR 1, GIR 3(b) and GIR 6 (MRA case, stuffed toy animal with blanket).
 {% endfloorCase %}
 
 {% streetRule %}
-If goods seem to fit two headings, try in this order: the most specific heading (3(a)), then what gives the goods their essential character (3(b)), then the heading that comes last in number (3(c)).
+- **Rule:** If goods seem to fit two headings, try in this order: the most specific heading (3(a)), then what gives the goods their essential character (3(b)), then the heading that comes last in number (3(c)).
 {% endstreetRule %}
 
 {% why %}
-GIR 3 applies when goods are, at first sight, classifiable under two or more headings, and gives a fixed order of tests so that one heading is chosen.
+- **Purpose:** GIR 3 applies when goods are, at first sight, classifiable under two or more headings, and gives a fixed order of tests so that one heading is chosen.
 {% endwhy %}
 
 {% official "MRA Integrated Tariff (HS 2022), General Rules for the Interpretation of the Harmonized System", "Rule 2", "mra-tariff" %}

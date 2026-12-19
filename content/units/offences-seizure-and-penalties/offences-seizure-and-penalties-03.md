@@ -16,17 +16,20 @@ sources:
 ---
 
 {% floorCase %}
-An officer catches a person attempting to smuggle prohibited goods through the port and arrests him without a warrant using reasonable force. Separately, an importer presents commercial invoices written in French for a consignment under Customs control and refuses to provide further proof of valuation. What are the officer's and Director-General's powers and obligations?
+- **Situation:** An officer catches a person attempting to smuggle prohibited goods through the port and arrests him without a warrant using reasonable force.
+- **Detail:** Separately, an importer presents commercial invoices written in French for a consignment under Customs control and refuses to provide further proof of valuation.
+- **Question:** What are the officer's and Director-General's powers and obligations?
 ---answer---
-An officer may arrest without warrant a person reasonably believed to be involved in smuggling or importing prohibited goods, using reasonable force (s.137(1)(a)–(b), (4)), and must refer the arrested person to the police as soon as practicable and within 24 hours, where the police record the referral in the occurrence book (s.137(2)–(3)). For the French invoices, the Director-General may require an English translation at the owner's expense by an approved translator (s.140), impound the documents while giving a certified copy on application (s.138(1)), and detain the goods or require further proof of ownership, description, value, or duty rate, refusing delivery if proof is not given (s.139).
+- **Answer:** An officer may arrest without warrant a person reasonably believed to be involved in smuggling or importing prohibited goods, using reasonable force (s.137(1)(a)–(b), (4)), and must refer the arrested person to the police as soon as practicable and within 24 hours, where the police record the referral in the occurrence book (s.137(2)–(3)).
+- **Basis:** For the French invoices, the Director-General may require an English translation at the owner's expense by an approved translator (s.140), impound the documents while giving a certified copy on application (s.138(1)), and detain the goods or require further proof of ownership, description, value, or duty rate, refusing delivery if proof is not given (s.139).
 {% endfloorCase %}
 
 {% streetRule %}
-Officers may arrest without warrant for listed serious customs offences using reasonable force and must refer the person to the police within 24 hours (s.137); the Director-General may impound documents (s.138), require further proof of proper entry (s.139), require English translations at the owner's expense (s.140), and take samples of goods under Customs control (s.141).
+- **Rule:** Officers may arrest without warrant for listed serious customs offences using reasonable force and must refer the person to the police within 24 hours (s.137); the Director-General may impound documents (s.138), require further proof of proper entry (s.139), require English translations at the owner's expense (s.140), and take samples of goods under Customs control (s.141).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.137", "customs-act.txt" %}
@@ -53,7 +56,8 @@ the police station where an arrested person is brought by an officer.
 
 ### What s.137 means
 
-Any officer can arrest a person without a warrant if the officer has reasonable ground to believe the person is involved in committing or attempting smuggling, importing or exporting prohibited goods, unlawfully conveying or possessing smuggled or prohibited goods, money laundering or terrorist financing under s.131A(4), or assaulting or obstructing an officer on duty. The officer may use reasonable force to make the arrest, and must refer the arrested person to the police as soon as practicable and within 24 hours, with the police recording the referral in the station's occurrence book.
+- Any officer can arrest a person without a warrant if the officer has reasonable ground to believe the person is involved in committing or attempting smuggling, importing or exporting prohibited goods, unlawfully conveying or possessing smuggled or prohibited goods, money laundering or terrorist financing under s.131A(4), or assaulting or obstructing an officer on duty.
+- The officer may use reasonable force to make the arrest, and must refer the arrested person to the police as soon as practicable and within 24 hours, with the police recording the referral in the station's occurrence book.
 
 Officer can:
 - Arrest without warrant any person reasonably believed to be involved in committing or attempting the offences listed in s.137(1)(a)–(e), using reasonable force (s.137(1), (4)).
@@ -76,7 +80,8 @@ in the same manner as the original.
 
 ### What s.138 means
 
-The Director-General can impound or keep any document presented with an entry or required to be produced under the Customs Act. If the person who would otherwise be entitled to the document applies for it, they must be given a copy certified by the Director-General, and that certified copy is admissible in court just like the original.
+- The Director-General can impound or keep any document presented with an entry or required to be produced under the Customs Act.
+- If the person who would otherwise be entitled to the document applies for it, they must be given a copy certified by the Director-General, and that certified copy is admissible in court just like the original.
 
 Officer can:
 - Impound or retain (by the Director-General) any document presented in connection with an entry or required to be produced under the Act (s.138(1)).
@@ -96,7 +101,8 @@ relating thereto.
 
 ### What s.139 means
 
-The Director-General can detain goods or require an importer or exporter to prove—by declaration or by producing documents—that the goods are owned as claimed and are properly described, valued, or rated for duty. If that proof is not provided, the Director-General can refuse to deliver the goods or refuse to let the exporter pass an entry for them.
+- The Director-General can detain goods or require an importer or exporter to prove—by declaration or by producing documents—that the goods are owned as claimed and are properly described, valued, or rated for duty.
+- If that proof is not provided, the Director-General can refuse to deliver the goods or refuse to let the exporter pass an entry for them.
 
 Officer can:
 - Detain goods or require proof by declaration or document production (by the Director-General) of ownership, description, value, or duty rating, and refuse delivery or export entry if proof is not given (s.139).
@@ -115,7 +121,8 @@ as the Director-General may approve.
 
 ### What s.140 means
 
-When a document in any language other than English is presented to an officer for Customs business, the Director-General can require an English translation. The translation must be made at the owner's expense by a person approved by the Director-General.
+- When a document in any language other than English is presented to an officer for Customs business, the Director-General can require an English translation.
+- The translation must be made at the owner's expense by a person approved by the Director-General.
 
 Officer can:
 - Require (by the Director-General) an English translation of any non-English document presented for Customs business, at the owner's expense and by an approved translator (s.140).
@@ -133,7 +140,8 @@ prescribed manner.
 
 ### What s.141 means
 
-The Director-General can take samples of any goods that are under the control of Customs for any purpose the Director-General deems necessary. Those samples may then be utilised and disposed of by the Director-General in the prescribed manner.
+- The Director-General can take samples of any goods that are under the control of Customs for any purpose the Director-General deems necessary.
+- Those samples may then be utilised and disposed of by the Director-General in the prescribed manner.
 
 Officer can:
 - Take, utilise, and dispose of samples (by the Director-General) of any goods under Customs control in the prescribed manner for any purpose deemed necessary (s.141).

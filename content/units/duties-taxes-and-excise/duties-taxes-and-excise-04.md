@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-An importer brings in a new motor car for home consumption and asks whether to submit a CO2 emission certificate to claim a CO2 rebate, while another importer clears electrical appliances listed in Part IV of the First Schedule for home consumption. Meanwhile, the State Trading Corporation imports liquid petroleum gas and asks when its MID levy must be paid.
+- **Situation:** An importer brings in a new motor car for home consumption and asks whether to submit a CO2 emission certificate to claim a CO2 rebate, while another importer clears electrical appliances listed in Part IV of the First Schedule for home consumption.
+- **Detail:** Meanwhile, the State Trading Corporation imports liquid petroleum gas and asks when its MID levy must be paid.
 ---answer---
-Under Excise Act s.3CA(1), section 3C relating to the CO2 levy or CO2 rebate on motor cars is suspended until lifted or replaced by an Act of Parliament (the transitional window in s.3CA(2) applied only to cars cleared on or before 31 October 2016). For the electrical appliances in Part IV of the First Schedule, an energy consumption levy is chargeable when removed for home consumption under s.3E. For the State Trading Corporation's imported LPG, s.3B requires payment of MID levy within 30 days of the date of importation (or such other prescribed period), notwithstanding s.3A.
+- **Answer:** Under Excise Act s.3CA(1), section 3C relating to the CO2 levy or CO2 rebate on motor cars is suspended until lifted or replaced by an Act of Parliament (the transitional window in s.3CA(2) applied only to cars cleared on or before 31 October 2016).
+- **Basis:** For the electrical appliances in Part IV of the First Schedule, an energy consumption levy is chargeable when removed for home consumption under s.3E.
+- **Basis:** For the State Trading Corporation's imported LPG, s.3B requires payment of MID levy within 30 days of the date of importation (or such other prescribed period), notwithstanding s.3A.
 {% endfloorCase %}
 
 {% streetRule %}
-The State Trading Corporation must pay MID levy on imported petroleum products and LPG within 30 days of importation (s.3B); the motor car CO2 levy/rebate scheme in s.3C is suspended by s.3CA until lifted by Parliament; and electrical appliances in Part IV of the First Schedule attract an energy consumption levy on removal for home consumption (s.3E).
+- **Rule:** The State Trading Corporation must pay MID levy on imported petroleum products and LPG within 30 days of importation (s.3B); the motor car CO2 levy/rebate scheme in s.3C is suspended by s.3CA until lifted by Parliament; and electrical appliances in Part IV of the First Schedule attract an energy consumption levy on removal for home consumption (s.3E).
 {% endstreetRule %}
 
 {% why %}
-Section 3C(8) states that the Director-General shall "give notice, in such form and manner as may be prescribed, of the CO2 emission of a motor car of that make and with that model code". For s.3B, s.3CA and s.3E, the Act does not state their purpose.
+- **Section 3C(8):** Section 3C(8) states that the Director-General shall "give notice, in such form and manner as may be prescribed, of the CO2 emission of a motor car of that make and with that model code".
+- **Purpose:** For s.3B, s.3CA and s.3E, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.3B", "excise-act.txt" %}
@@ -38,7 +42,8 @@ the date of importation of such products or within such other period as may be p
 
 ### What s.3B means
 
-Despite the general timing rule in s.3A, the State Trading Corporation has 30 days from the date of importation to pay MID levy on imported petroleum products and liquid petroleum gas (LPG). Another payment period may apply only if prescribed.
+- Despite the general timing rule in s.3A, the State Trading Corporation has 30 days from the date of importation to pay MID levy on imported petroleum products and liquid petroleum gas (LPG).
+- Another payment period may apply only if prescribed.
 
 Officer can:
 - Allow the State Trading Corporation 30 days from the date of importation (or another prescribed period) to pay MID levy on imported petroleum products and LPG (s.3B).
@@ -118,7 +123,8 @@ returning citizen; or
 
 ### What s.3C means
 
-When in operation, s.3C imposes a CO2 levy on motor cars in Sub-Part A of Part III of the First Schedule whose CO2 emissions exceed the threshold, or grants a CO2 rebate (capped at the excise duty payable) where emissions do not exceed the threshold, upon removal for home consumption. Importers submit CO2 emission certificates at importation to establish the emission figure for that make and model code, and s.3C does not apply to classic/vintage cars or pre-1 July 2005 second-hand cars belonging to returning citizens.
+- When in operation, s.3C imposes a CO2 levy on motor cars in Sub-Part A of Part III of the First Schedule whose CO2 emissions exceed the threshold, or grants a CO2 rebate (capped at the excise duty payable) where emissions do not exceed the threshold, upon removal for home consumption.
+- Importers submit CO2 emission certificates at importation to establish the emission figure for that make and model code, and s.3C does not apply to classic/vintage cars or pre-1 July 2005 second-hand cars belonging to returning citizens.
 
 Officer can:
 - Compute a CO2 levy (above threshold) or CO2 rebate (at or below threshold, capped at excise duty payable) using the First Schedule Part III rates when s.3C is in operation (s.3C(1)–(5)).
@@ -145,7 +151,8 @@ provided that the motor car is cleared from Customs on or before 31 October 2016
 
 ### What s.3CA means
 
-Section 3CA suspends the operation of s.3C (CO2 levy or CO2 rebate on motor cars) until Parliament lifts the suspension or enacts other provisions. A narrow transitional exception preserved s.3C only for qualifying pre-30 July 2016 cars cleared on or before 31 October 2016.
+- Section 3CA suspends the operation of s.3C (CO2 levy or CO2 rebate on motor cars) until Parliament lifts the suspension or enacts other provisions.
+- A narrow transitional exception preserved s.3C only for qualifying pre-30 July 2016 cars cleared on or before 31 October 2016.
 
 Officer can:
 - Treat s.3C as suspended unless and until an Act of Parliament lifts the suspension or makes other provisions (s.3CA(1)).
@@ -165,7 +172,8 @@ when removed for home consumption.
 
 ### What s.3E means
 
-Electrical appliances listed in Part IV of the First Schedule are subject to an energy consumption levy. The levy becomes chargeable when those appliances are removed for home consumption.
+- Electrical appliances listed in Part IV of the First Schedule are subject to an energy consumption levy.
+- The levy becomes chargeable when those appliances are removed for home consumption.
 
 Officer can:
 - Charge the energy consumption levy on electrical appliances specified in Part IV of the First Schedule when removed for home consumption (s.3E).

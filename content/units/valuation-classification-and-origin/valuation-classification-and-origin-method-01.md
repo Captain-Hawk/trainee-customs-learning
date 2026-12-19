@@ -21,17 +21,26 @@ sources:
 ---
 
 {% floorCase %}
-A trader imports 500 pairs of shoes from an unrelated supplier abroad. The invoice price is Rs 100,000. The trader also paid Rs 3,000 commission to the seller's sales agent, Rs 2,000 commission to the trader's own buying agent, Rs 1,000 for cartons not included in the price, Rs 8,000 freight to Port Louis, Rs 1,000 insurance, and Rs 5,000 royalty for the trademark on the shoes. The figures are made up for practice. What is the customs value?
+- **Situation:** A trader imports 500 pairs of shoes from an unrelated supplier abroad.
+- **Detail:** The invoice price is Rs 100,000.
+- **Detail:** The trader also paid Rs 3,000 commission to the seller's sales agent, Rs 2,000 commission to the trader's own buying agent, Rs 1,000 for cartons not included in the price, Rs 8,000 freight to Port Louis, Rs 1,000 insurance, and Rs 5,000 royalty for the trademark on the shoes.
+- **Detail:** The figures are made up for practice.
+- **Question:** What is the customs value?
 ---answer---
-Method 1 (transaction value) applies, because the sale is between unrelated persons and every addition can be worked out (s.18(1), reg.10A(2), reg.10A(4)). Start from the price paid, Rs 100,000, and add the selling commission Rs 3,000 (reg.10A(1)(a)(i)), the cartons Rs 1,000 (reg.10A(1)(a)(i)), the freight Rs 8,000 (reg.10A(1)(a)(iv)), the insurance Rs 1,000 (reg.10A(1)(a)(i)) and the royalty Rs 5,000 (reg.10A(1)(a)(iii)). Do not add the buying commission, because reg.10A(1)(a)(i) excludes buying commissions. Customs value: Rs 118,000.
+- **Answer:** Method 1 (transaction value) applies, because the sale is between unrelated persons and every addition can be worked out (s.18(1), reg.10A(2), reg.10A(4)).
+- **Basis:** Start from the price paid, Rs 100,000, and add the selling commission Rs 3,000 (reg.10A(1)(a)(i)), the cartons Rs 1,000 (reg.10A(1)(a)(i)), the freight Rs 8,000 (reg.10A(1)(a)(iv)), the insurance Rs 1,000 (reg.10A(1)(a)(i)) and the royalty Rs 5,000 (reg.10A(1)(a)(iii)).
+- **Basis:** Do not add the buying commission, because reg.10A(1)(a)(i) excludes buying commissions.
+- **Basis:** Customs value: Rs 118,000.
 {% endfloorCase %}
 
 {% streetRule %}
-Always try Method 1 first: the price paid, plus the costs the law lists, minus the costs the law lets you take out. Move down the ladder only when Method 1 cannot be used, one step at a time.
+- **Rule:** Always try Method 1 first: the price paid, plus the costs the law lists, minus the costs the law lets you take out.
+- **Key point:** Move down the ladder only when Method 1 cannot be used, one step at a time.
 {% endstreetRule %}
 
 {% why %}
-The Regulations say that a question on section 18 may be interpreted in accordance with the WTO Agreement and its publications (reg.10(1)). The Agreement's preamble states the need for a fair, uniform and neutral system for valuing goods that rules out arbitrary or fictitious customs values.
+- **Purpose:** The Regulations say that a question on section 18 may be interpreted in accordance with the WTO Agreement and its publications (reg.10(1)).
+- **Purpose:** The Agreement's preamble states the need for a fair, uniform and neutral system for valuing goods that rules out arbitrary or fictitious customs values.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.10", "customs-regulations.txt" %}

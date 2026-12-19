@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-In mid-April, ahead of the National Budget, a beverage manufacturer tries to enter double its usual monthly volume of excisable goods listed in Part I of the Eighth Schedule for home consumption. Separately, a bottler of water authorised to submit a consolidated monthly bill of entry asks when its June consolidated entry must be validated and paid, and what happens if it disputes the excise duty demanded at clearance.
+- **Situation:** In mid-April, ahead of the National Budget, a beverage manufacturer tries to enter double its usual monthly volume of excisable goods listed in Part I of the Eighth Schedule for home consumption.
+- **Detail:** Separately, a bottler of water authorised to submit a consolidated monthly bill of entry asks when its June consolidated entry must be validated and paid, and what happens if it disputes the excise duty demanded at clearance.
 ---answer---
-Under Excise Act s.3F(1), (5), and (6), 1 April until the day after the National Budget presentation is a "controlled period" during which the Director-General may limit quantities entered for home consumption to combat excise duty forestalling, and no manufacturer may enter more than its allocated allowable quantity. For the authorised water bottler, s.4(3)(c)(ii) and (d)(ii) require both validation of the June consolidated bill of entry and payment of excise duty not later than 2 days before the end of June (unlike other months, which validate at month-end and pay within 5 working days). If a dispute arises on a validated bill of entry, s.5(1)(a) and (aa) allow the owner to pay under protest, obtain clearance, and receive a notice of assessment by registered post within 5 working days, with 28 days to object under s.5(1)(b).
+- **Answer:** Under Excise Act s.3F(1), (5), and (6), 1 April until the day after the National Budget presentation is a "controlled period" during which the Director-General may limit quantities entered for home consumption to combat excise duty forestalling, and no manufacturer may enter more than its allocated allowable quantity.
+- **Basis:** For the authorised water bottler, s.4(3)(c)(ii) and (d)(ii) require both validation of the June consolidated bill of entry and payment of excise duty not later than 2 days before the end of June (unlike other months, which validate at month-end and pay within 5 working days).
+- **Basis:** If a dispute arises on a validated bill of entry, s.5(1)(a) and (aa) allow the owner to pay under protest, obtain clearance, and receive a notice of assessment by registered post within 5 working days, with 28 days to object under s.5(1)(b).
 {% endfloorCase %}
 
 {% streetRule %}
-During a controlled period (1 April to the day after the National Budget), entries of Eighth Schedule Part I excisable goods cannot exceed allocated anti-forestalling quotas (s.3F); manufacturers must submit validated entries and security before removing excisable goods, with special monthly/June consolidated rules for authorised bottlers (s.4), and follow Customs Act ss.71–71A for excise warehouse accounting (s.4A); excise duty and MID levy disputes follow the s.5 payment-under-protest and 28-day objection procedure.
+- **Rule:** During a controlled period (1 April to the day after the National Budget), entries of Eighth Schedule Part I excisable goods cannot exceed allocated anti-forestalling quotas (s.3F); manufacturers must submit validated entries and security before removing excisable goods, with special monthly/June consolidated rules for authorised bottlers (s.4), and follow Customs Act ss.71–71A for excise warehouse accounting (s.4A); excise duty and MID levy disputes follow the s.5 payment-under-protest and 28-day objection procedure.
 {% endstreetRule %}
 
 {% why %}
-Section 3F(1) states that it applies "For the purpose of combatting excise duty forestalling in respect of imported or manufactured excisable goods specified in Part I of the Eighth Schedule, the Director-General may". Section 5(1) states that the Director-General shall "– (i) on payment, clear the excisable goods". For s.4 and s.4A, the Act does not state their purpose.
+- **Section 3F(1):** Section 3F(1) states that it applies "For the purpose of combatting excise duty forestalling in respect of imported or manufactured excisable goods specified in Part I of the Eighth Schedule, the Director-General may".
+- **Section 5(1):** Section 5(1) states that the Director-General shall "– (i) on payment, clear the excisable goods".
+- **Purpose:** For s.4 and s.4A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.3F", "excise-act.txt" %}
@@ -82,7 +87,8 @@ before the controlled period or during the controlled period.
 
 ### What s.3F means
 
-To combat excise duty forestalling ahead of an anticipated budget rate increase, the Director-General may cap the quantities of Part I Eighth Schedule excisable goods entered for home consumption during the controlled period (from 1 April to the day after the National Budget presentation, or another prescribed period). Existing importers and manufacturers receive formula-based allocations under Part II of the Eighth Schedule, while new entrants apply for scaled allocations (100%, 75%, 50%, or 25% depending on when they start), and no one may enter quantities exceeding their allocation.
+- To combat excise duty forestalling ahead of an anticipated budget rate increase, the Director-General may cap the quantities of Part I Eighth Schedule excisable goods entered for home consumption during the controlled period (from 1 April to the day after the National Budget presentation, or another prescribed period).
+- Existing importers and manufacturers receive formula-based allocations under Part II of the Eighth Schedule, while new entrants apply for scaled allocations (100%, 75%, 50%, or 25% depending on when they start), and no one may enter quantities exceeding their allocation.
 
 Officer can:
 - Limit home-consumption entries of Part I Eighth Schedule excisable goods during a controlled period to the allowable quantities in s.3F(2) and notify traders of their allocations (s.3F(1)–(4)).
@@ -133,7 +139,8 @@ with respect to the particulars contained therein.
 
 ### What s.4 means
 
-Manufacturers must submit an entry (and pay the Ninth Schedule processing fee) for excisable goods other than molasses and sugar cane juice when depositing them in an excise warehouse and when removing them from a factory, and no deposit or removal is allowed without a validated entry and (for factory removal) security for excise duty. The Director-General may authorise manufacturers of sugar-sweetened products, goods in plastic bottles, or water bottlers to use a monthly consolidated bill of entry—validated at month-end and paid within 5 working days, except in June when both validation and payment must occur not later than 2 days before month-end—and every entry is deemed a self-assessment.
+- Manufacturers must submit an entry (and pay the Ninth Schedule processing fee) for excisable goods other than molasses and sugar cane juice when depositing them in an excise warehouse and when removing them from a factory, and no deposit or removal is allowed without a validated entry and (for factory removal) security for excise duty.
+- The Director-General may authorise manufacturers of sugar-sweetened products, goods in plastic bottles, or water bottlers to use a monthly consolidated bill of entry—validated at month-end and paid within 5 working days, except in June when both validation and payment must occur not later than 2 days before month-end—and every entry is deemed a self-assessment.
 
 Officer can:
 - Require a validated entry, Ninth Schedule processing fee, and (for removal from a factory) security for excise duty before excisable goods other than molasses and sugar cane juice are deposited or removed (s.4(1)–(2)).
@@ -152,7 +159,8 @@ valid licence under Part I of the Second Schedule.
 
 ### What s.4A means
 
-Goods warehoused in an excise warehouse are subject to the same accounting rules as under sections 71 and 71A of the Customs Act. Those provisions apply with any necessary modifications, adaptations, and exceptions as they apply to a manufacturer holding a valid Part I Second Schedule licence.
+- Goods warehoused in an excise warehouse are subject to the same accounting rules as under sections 71 and 71A of the Customs Act.
+- Those provisions apply with any necessary modifications, adaptations, and exceptions as they apply to a manufacturer holding a valid Part I Second Schedule licence.
 
 Officer can:
 - Apply sections 71 and 71A of the Customs Act (with necessary modifications, adaptations, and exceptions) to account for goods warehoused in an excise warehouse (s.4A).
@@ -255,7 +263,8 @@ Tribunal Act 2025.
 
 ### What s.5 means
 
-When an excise duty or MID levy dispute arises on excisable goods in a validated bill of entry, the owner clears the goods by paying the demanded sum under protest, and the Director-General must clear them and issue a notice of assessment by registered post within 5 working days (including up to 50% penalty on the difference). For already-cleared excisable goods, the Director-General has 2 years (or 3 years where valuation information was undisclosed) to issue a notice of assessment with up to 50% penalty and 0.5% monthly interest; objections must be lodged within 28 days for independent determination within 4 months (failing which they are considered allowed), with a 28-day right of appeal to the Tribunal.
+- When an excise duty or MID levy dispute arises on excisable goods in a validated bill of entry, the owner clears the goods by paying the demanded sum under protest, and the Director-General must clear them and issue a notice of assessment by registered post within 5 working days (including up to 50% penalty on the difference).
+- For already-cleared excisable goods, the Director-General has 2 years (or 3 years where valuation information was undisclosed) to issue a notice of assessment with up to 50% penalty and 0.5% monthly interest; objections must be lodged within 28 days for independent determination within 4 months (failing which they are considered allowed), with a 28-day right of appeal to the Tribunal.
 
 Officer can:
 - Collect payment under protest, clear the excisable goods, and issue a notice of assessment by registered post within 5 working days claiming the demanded sum plus up to 50% penalty on the difference (s.5(1)(a), (aa)).

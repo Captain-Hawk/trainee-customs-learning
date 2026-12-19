@@ -43,9 +43,10 @@ function getUnitFiles(dir) {
 }
 
 function countSentences(text) {
-  const clean = text
+  const beforeCan = text.split(/Officer can:/i)[0] || text;
+  const clean = beforeCan
     .replace(/\|[^\n]+\|/g, " ")
-    .replace(/^\s*[-*]\s+.*$/gm, " ")
+    .replace(/^\s*[-*]\s+/gm, "")
     .replace(/\s+/g, " ")
     .trim();
   if (!clean) return 0;

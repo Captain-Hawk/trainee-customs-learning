@@ -12,17 +12,18 @@ sources:
 ---
 
 {% floorCase %}
-[PLACEHOLDER: Short real-world scenario for International conventions. Describe a practical situation a trainee customs officer might encounter on duty.]
+- **Situation:** [PLACEHOLDER: Short real-world scenario for International conventions.
+- **Detail:** Describe a practical situation a trainee customs officer might encounter on duty.]
 ---answer---
-[PLACEHOLDER: Suggested response explaining the correct operational steps and legal basis.]
+- **Answer:** [PLACEHOLDER: Suggested response explaining the correct operational steps and legal basis.]
 {% endfloorCase %}
 
 {% streetRule %}
-[PLACEHOLDER: One plain-language sentence summarising the core rule for International conventions.]
+- **Rule:** [PLACEHOLDER: One plain-language sentence summarising the core rule for International conventions.]
 {% endstreetRule %}
 
 {% why %}
-[PLACEHOLDER: Brief explanation of why this legal provision exists and what risk or policy objective it addresses.]
+- **Purpose:** [PLACEHOLDER: Brief explanation of why this legal provision exists and what risk or policy objective it addresses.]
 {% endwhy %}
 
 {% standard "[PLACEHOLDER: WCO / WTO instrument and standard reference]" %}
@@ -40,9 +41,8 @@ flowchart TD
 {% endflowchart %}
 
 {% limits %}
-What an officer can do: [PLACEHOLDER: Authorised actions under this section.]
-
-What an officer cannot do: [PLACEHOLDER: Statutory limits, conditions, or required authorisations.]
+- **Limit:** What an officer can do: [PLACEHOLDER: Authorised actions under this section.]
+- **Limit:** What an officer cannot do: [PLACEHOLDER: Statutory limits, conditions, or required authorisations.]
 {% endlimits %}
 
 {% recall %}

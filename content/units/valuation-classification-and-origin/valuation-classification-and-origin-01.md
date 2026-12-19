@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-An importer brings in a consignment of industrial valves subject to ad valorem duty, but the transaction value under section 18A cannot be determined because the prescribed conditions are not met. No identical goods have been exported to Mauritius at or substantially at the same time, though similar valves from the same country of production were exported by a different producer. The importer also asks whether the computed method can be used before the deductive method if similar-goods valuation fails.
+- **Situation:** An importer brings in a consignment of industrial valves subject to ad valorem duty, but the transaction value under section 18A cannot be determined because the prescribed conditions are not met.
+- **Detail:** No identical goods have been exported to Mauritius at or substantially at the same time, though similar valves from the same country of production were exported by a different producer.
+- **Detail:** The importer also asks whether the computed method can be used before the deductive method if similar-goods valuation fails.
 ---answer---
-Under Customs Act s.18(2), valuation methods must be applied in sequential order: identical goods (s.18B), then similar goods (s.18C), then deductive (s.18D), then computed (s.18E). Because no identical goods are available, the officer moves to similar goods under s.18C(1); under s.18C(3), goods produced by a different person in the same country must be taken into consideration where no similar goods are produced by the same producer. If similar-goods valuation also fails, the importer may by notice in writing to the Director-General opt to reverse the sequence of the deductive method (s.18D) and the computed method (s.18E) under s.18(3).
+- **Answer:** Under Customs Act s.18(2), valuation methods must be applied in sequential order: identical goods (s.18B), then similar goods (s.18C), then deductive (s.18D), then computed (s.18E).
+- **Basis:** Because no identical goods are available, the officer moves to similar goods under s.18C(1); under s.18C(3), goods produced by a different person in the same country must be taken into consideration where no similar goods are produced by the same producer.
+- **Basis:** If similar-goods valuation also fails, the importer may by notice in writing to the Director-General opt to reverse the sequence of the deductive method (s.18D) and the computed method (s.18E) under s.18(3).
 {% endfloorCase %}
 
 {% streetRule %}
-Ad valorem customs value starts with the transaction value (s.18A) and moves strictly in sequence through identical goods (s.18B), similar goods (s.18C), deductive (s.18D), computed (s.18E), and fall back (s.18F), with only the deductive and computed order reversible by the importer's written notice (s.18(3)).
+- **Rule:** Ad valorem customs value starts with the transaction value (s.18A) and moves strictly in sequence through identical goods (s.18B), similar goods (s.18C), deductive (s.18D), computed (s.18E), and fall back (s.18F), with only the deductive and computed order reversible by the importer's written notice (s.18(3)).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.18", "customs-act.txt" %}
@@ -56,7 +60,9 @@ accordance with the fall back method of valuation under section 18F.
 
 ### What s.18 means
 
-Whenever customs duty is charged by reference to the value of goods (ad valorem), the default value is the transaction value under section 18A. If that method cannot be used, valuation must step through identical goods (s.18B), similar goods (s.18C), the deductive method (s.18D), and the computed method (s.18E) in that exact order, before reaching the fall back method (s.18F). The only permitted change to the sequence is that the importer may notify the Director-General in writing to apply the computed method before the deductive method.
+- Whenever customs duty is charged by reference to the value of goods (ad valorem), the default value is the transaction value under section 18A.
+- If that method cannot be used, valuation must step through identical goods (s.18B), similar goods (s.18C), the deductive method (s.18D), and the computed method (s.18E) in that exact order, before reaching the fall back method (s.18F).
+- The only permitted change to the sequence is that the importer may notify the Director-General in writing to apply the computed method before the deductive method.
 
 Officer can:
 - Determine the value of ad valorem goods using the transaction value under s.18A as the primary method (s.18(1)).
@@ -81,7 +87,9 @@ provided that the prescribed conditions are satisfied.
 
 ### What s.18A means
 
-The transaction value is the price actually paid or payable for goods sold for export to an importer in Mauritius, with any prescribed adjustments applied. It must also include all costs, charges, and expenses incidental to the sale contract and delivery, plus prescribed loading charges, freight, insurance, and other charges. This method applies only if the prescribed conditions are satisfied.
+- The transaction value is the price actually paid or payable for goods sold for export to an importer in Mauritius, with any prescribed adjustments applied.
+- It must also include all costs, charges, and expenses incidental to the sale contract and delivery, plus prescribed loading charges, freight, insurance, and other charges.
+- This method applies only if the prescribed conditions are satisfied.
 
 Officer can:
 - Base customs value on the price actually paid or payable when the goods are sold for export to an importer in Mauritius and the prescribed conditions are satisfied (s.18A).
@@ -115,7 +123,9 @@ goods.
 
 ### What s.18B means
 
-When the transaction value under section 18A cannot be determined, the value is the transaction value of identical goods sold for export to Mauritius and exported at the same time or substantially the same time, subject to prescribed conditions. Identical goods must be the same in all respects—including physical characteristics, quality, and reputation—apart from minor appearance differences that do not affect value, and must be produced in the same country by or on behalf of the same producer. Goods are excluded from being "identical goods" if engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius were supplied by the importer free of charge or at reduced cost for their production and export sale.
+- When the transaction value under section 18A cannot be determined, the value is the transaction value of identical goods sold for export to Mauritius and exported at the same time or substantially the same time, subject to prescribed conditions.
+- Identical goods must be the same in all respects—including physical characteristics, quality, and reputation—apart from minor appearance differences that do not affect value, and must be produced in the same country by or on behalf of the same producer.
+- Goods are excluded from being "identical goods" if engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius were supplied by the importer free of charge or at reduced cost for their production and export sale.
 
 Officer can:
 - Determine value using the transaction value of identical goods sold for export to an importer in Mauritius and exported at the same or substantially the same time, when s.18A cannot be used and prescribed conditions are satisfied (s.18B(1)).
@@ -156,7 +166,9 @@ for the purposes of subsection (2).
 
 ### What s.18C means
 
-If value cannot be determined under section 18B, the officer uses the transaction value of similar goods sold for export to Mauritius and exported at the same or substantially the same time, provided prescribed conditions are satisfied. Similar goods closely resemble the imported goods in component materials, parts, and characteristics and are functionally and commercially interchangeable with them, taking quality and reputation into account. Unlike identical goods, if no similar goods are produced by the same producer, goods produced by a different person in the same country must be considered, though the same exclusion for Mauritius-undertaken design or engineering work supplied free or at reduced cost applies.
+- If value cannot be determined under section 18B, the officer uses the transaction value of similar goods sold for export to Mauritius and exported at the same or substantially the same time, provided prescribed conditions are satisfied.
+- Similar goods closely resemble the imported goods in component materials, parts, and characteristics and are functionally and commercially interchangeable with them, taking quality and reputation into account.
+- Unlike identical goods, if no similar goods are produced by the same producer, goods produced by a different person in the same country must be considered, though the same exclusion for Mauritius-undertaken design or engineering work supplied free or at reduced cost applies.
 
 Officer can:
 - Determine value using the transaction value of similar goods sold for export to Mauritius and exported at the same or substantially the same time when s.18B cannot be used and prescribed conditions are satisfied (s.18C(1)).
@@ -178,7 +190,8 @@ of the importation and sale of those goods, as may be prescribed.
 
 ### What s.18D means
 
-When value cannot be determined under section 18C (and unless the importer has opted under s.18(3) to use the computed method first), the deductive method applies. It works backward from the sale value in Mauritius of the imported goods—or of identical or similar goods—by deducting prescribed expenses related to their importation and sale.
+- When value cannot be determined under section 18C (and unless the importer has opted under s.18(3) to use the computed method first), the deductive method applies.
+- It works backward from the sale value in Mauritius of the imported goods—or of identical or similar goods—by deducting prescribed expenses related to their importation and sale.
 
 Officer can:
 - Determine customs value using the sale value in Mauritius of the goods being valued, or of identical or similar goods, less prescribed importation and sale expenses, when s.18C cannot be used (s.18D(1)–(2)).

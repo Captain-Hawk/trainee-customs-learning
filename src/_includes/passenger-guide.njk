@@ -2,6 +2,15 @@
   <h2 id="guide-heading" class="govuk-heading-l">What can a passenger bring?</h2>
   <p class="govuk-body-l">Every allowance a passenger or crew member has, in one place. Each row ends with the law it comes from.</p>
 
+  <nav class="alc-topic-jump-list alc-no-print" aria-label="Guide topics">
+    <p class="govuk-body-s govuk-!-font-weight-bold govuk-!-margin-bottom-2">Jump to a topic</p>
+    <ul class="govuk-list alc-topic-jump-list__items">
+      {% for topic in allowances.topics %}
+      <li><a class="govuk-link" href="#topic-{{ topic.id }}">{{ topic.heading }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+
   <div class="alc-no-print govuk-!-margin-bottom-5">
     <button type="button" class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0" data-print-guide>Print this guide</button>
   </div>
@@ -25,45 +34,113 @@
   </div>
 
   <h3 class="govuk-heading-m govuk-!-margin-top-6">How to decide at the counter</h3>
-  <ol class="govuk-list govuk-list--number">
-    <li>Coming from Rodrigues? Goods bought there and carried as accompanied luggage: Rs 20,000 (12 or over) or Rs 10,000 (under 12), on showing a passport, ID card or travel document (s.116C(3) CA). Duty-free shop alcohol and tobacco: the same options as step 5, with VAT payable (item E96 CTA).</li>
-    <li>Goods for sale in the baggage? They are declared as cargo on a bill of entry and are not in any allowance (reg.82(2) CR; item E10 CTA).</li>
-    <li>Currency, bearer negotiable instruments, gold, diamonds, jewellery or high-value goods worth more than Rs 500,000? They are declared on the approved form (s.131A(1) CA; reg.80(2A) CR).</li>
-    <li>Prohibited or restricted goods? Red channel (reg.80(4)(b) CR).</li>
-    <li>Alcohol and tobacco: only for a passenger aged 18 or over, one option only: 250 g tobacco + 1 litre spirits + 2 litres wine, ale or beer; or 250 g tobacco + 2 litres spirits; or 250 g tobacco + 4 litres wine, ale or beer. Above it: duty and VAT (item E8 CTA).</li>
-    <li>Other goods: total value up to Rs 30,000 (Mauritian passport, 12 or over) or Rs 15,000 (under 12, or another passport). Own clothes, personal effects and work tools are a separate exemption (item E10 CTA; item E8 CTA).</li>
-    <li>Anything dutiable, prohibited, restricted or over Rs 500,000: red channel. None of these: green channel. Entering the green channel is a declaration that you have none of them; being found with any of them is an offence and the goods are liable to seizure (reg.80(2) to (4) CR).</li>
-  </ol>
+  <div class="alc-brief-card alc-counter-card">
+    <ol class="govuk-list govuk-list--number govuk-!-margin-bottom-0">
+      <li>
+        <strong>Coming from Rodrigues</strong>
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-top-1 govuk-!-margin-bottom-2">
+          <li><strong>Allowance:</strong> Rs 20,000 (12 or over); Rs 10,000 (under 12) (s.116C(3) CA)</li>
+          <li><strong>Applies to:</strong> goods bought in Rodrigues, carried as accompanied luggage</li>
+          <li><strong>Show:</strong> passport, ID card or travel document</li>
+          <li><strong>Duty-free alcohol and tobacco:</strong> same options as alcohol and tobacco step; VAT payable (item E96 CTA)</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Goods for sale in baggage</strong>
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-top-1 govuk-!-margin-bottom-2">
+          <li><strong>Rule:</strong> declared as cargo on a bill of entry; excluded from all allowances (reg.82(2) CR; item E10 CTA)</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Currency and high-value goods</strong>
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-top-1 govuk-!-margin-bottom-2">
+          <li><strong>Threshold:</strong> more than Rs 500,000 in currency, bearer negotiable instruments, gold, diamonds, jewellery or high-value goods</li>
+          <li><strong>Action:</strong> declare on the approved form (s.131A(1) CA; reg.80(2A) CR)</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Prohibited or restricted goods</strong>
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-top-1 govuk-!-margin-bottom-2">
+          <li><strong>Channel:</strong> red channel (reg.80(4)(b) CR)</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Alcohol and tobacco</strong>
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-top-1 govuk-!-margin-bottom-2">
+          <li><strong>Age:</strong> 18 or over only</li>
+          <li><strong>One option only:</strong> 250 g tobacco + 1 litre spirits + 2 litres wine, ale or beer; or 250 g tobacco + 2 litres spirits; or 250 g tobacco + 4 litres wine, ale or beer</li>
+          <li><strong>Above allowance:</strong> duty and VAT payable (item E8 CTA)</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Other goods</strong>
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-top-1 govuk-!-margin-bottom-2">
+          <li><strong>Value limit:</strong> Rs 30,000 (Mauritian passport, 12 or over); Rs 15,000 (under 12, or other passport) (item E10 CTA)</li>
+          <li><strong>Separate exemption:</strong> own clothes, personal effects and work tools (item E8 CTA)</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Choosing the channel</strong>
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-top-1 govuk-!-margin-bottom-0">
+          <li><strong>Red channel:</strong> anything dutiable, prohibited, restricted or over Rs 500,000</li>
+          <li><strong>Green channel:</strong> none of these; entering is a declaration of none; being found with any is an offence and goods are liable to seizure (reg.80(2) to (4) CR)</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+
+  <div class="alc-no-print govuk-!-margin-top-6 govuk-!-margin-bottom-2">
+    <button type="button" class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0" data-guide-toggle-all>Open all</button>
+  </div>
 
   {% for topic in allowances.topics %}
-  <h3 class="govuk-heading-m govuk-!-margin-top-6" id="topic-{{ topic.id }}">{{ topic.heading }}</h3>
-  <div class="alc-table-wrap">
-    <table class="govuk-table">
-      <thead class="govuk-table__head">
-        <tr class="govuk-table__row">
-          <th scope="col" class="govuk-table__header">Allowance</th>
-          <th scope="col" class="govuk-table__header">Rule</th>
-          <th scope="col" class="govuk-table__header">Law</th>
-          <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
-        </tr>
-      </thead>
-      <tbody class="govuk-table__body">
+  <div class="alc-guide-topic" id="topic-{{ topic.id }}" data-guide-topic="{{ topic.id }}">
+    <h3 class="govuk-heading-m govuk-!-margin-top-6">{{ topic.heading }}</h3>
+    <div class="alc-brief-card" data-guide-brief="{{ topic.id }}">
+      <ul class="govuk-list govuk-!-margin-bottom-0">
         {% for row in topic.rows %}
-        <tr class="govuk-table__row">
-          <td class="govuk-table__cell govuk-!-font-weight-bold">{{ row.figure }}</td>
-          <td class="govuk-table__cell">{{ row.rule }}</td>
-          <td class="govuk-table__cell">{{ row.ref }}</td>
-          <td class="govuk-table__cell alc-no-print">
-            {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
-          </td>
-        </tr>
+        <li class="alc-brief-item" data-guide-figure>
+          <strong>{{ row.figure }}</strong>
+          <span class="alc-brief-ref">({{ row.ref.split(',')[0] }})</span>
+        </li>
         {% endfor %}
-      </tbody>
-    </table>
+      </ul>
+    </div>
+    <details class="govuk-details alc-guide-details" data-guide-details="{{ topic.id }}">
+      <summary class="govuk-details__summary">
+        <span class="govuk-details__summary-text">Read the full rules and law</span>
+      </summary>
+      <div class="govuk-details__text">
+        <div class="alc-table-wrap">
+          <table class="govuk-table">
+            <thead class="govuk-table__head">
+              <tr class="govuk-table__row">
+                <th scope="col" class="govuk-table__header">Allowance</th>
+                <th scope="col" class="govuk-table__header">Rule</th>
+                <th scope="col" class="govuk-table__header">Law</th>
+                <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
+              </tr>
+            </thead>
+            <tbody class="govuk-table__body">
+              {% for row in topic.rows %}
+              <tr class="govuk-table__row">
+                <td class="govuk-table__cell govuk-!-font-weight-bold">{{ row.figure }}</td>
+                <td class="govuk-table__cell">{{ row.rule }}</td>
+                <td class="govuk-table__cell">{{ row.ref }}</td>
+                <td class="govuk-table__cell alc-no-print">
+                  {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
+                </td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% if topic.id == "crew" %}
+        <p class="govuk-body govuk-!-margin-bottom-0">Crew allowances are taught in full in the Export chapter. <a class="govuk-link" href="/units/export-07/">Read in Export</a>.</p>
+        {% endif %}
+      </div>
+    </details>
   </div>
-  {% if topic.id == "crew" %}
-  <p class="govuk-body">Crew allowances are taught in full in the Export chapter. <a class="govuk-link" href="/units/export-07/">Read in Export</a>.</p>
-  {% endif %}
   {% endfor %}
 
   <p class="govuk-body govuk-!-margin-top-4">Prohibited and restricted goods: see the <a class="govuk-link" href="/units/prohibited-and-restricted-goods-03/">Prohibited and restricted goods chapter</a>, including MRA's selected prohibited goods list.</p>

@@ -13,17 +13,21 @@ sources:
 ---
 
 {% floorCase %}
-A freeport operator holds a permit granted under the Freeport Act 2001 that was still in force the day before the current Freeport Act came into operation. During a compliance check, a trainee officer questions whether that permit became invalid when the Freeport Act 2001 and Freeport Regulations 2001 were repealed, and asks how the commencement date of the current Act is fixed. What do sections 27 and 28 say?
+- **Situation:** A freeport operator holds a permit granted under the Freeport Act 2001 that was still in force the day before the current Freeport Act came into operation.
+- **Detail:** During a compliance check, a trainee officer questions whether that permit became invalid when the Freeport Act 2001 and Freeport Regulations 2001 were repealed, and asks how the commencement date of the current Act is fixed.
+- **Question:** What do sections 27 and 28 say?
 ---answer---
-Although the Freeport Act 2001 and the Freeport Regulations 2001 are repealed (s.27(1)), any licence issued or permit or authorisation granted under those repealed enactments and in force immediately before the coming into operation of the current Act is deemed to have been issued or granted under the current Act and remains valid for the period specified in it (s.27(2)(a)). Similarly, any act or thing done under the repealed enactments is deemed to have been done under the current Act (s.27(2)(b)). As for commencement, the Act comes into operation on a date fixed by Proclamation, and different dates may be fixed for different provisions (s.28(1)–(2)).
+- **Answer:** Although the Freeport Act 2001 and the Freeport Regulations 2001 are repealed (s.27(1)), any licence issued or permit or authorisation granted under those repealed enactments and in force immediately before the coming into operation of the current Act is deemed to have been issued or granted under the current Act and remains valid for the period specified in it (s.27(2)(a)).
+- **Basis:** Similarly, any act or thing done under the repealed enactments is deemed to have been done under the current Act (s.27(2)(b)).
+- **Basis:** As for commencement, the Act comes into operation on a date fixed by Proclamation, and different dates may be fixed for different provisions (s.28(1)–(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-The Freeport Act repeals the Freeport Act 2001 and Freeport Regulations 2001 while preserving existing licences, permits, authorisations, and prior acts as if done under the current Act (s.27), and comes into operation on dates fixed by Proclamation (s.28).
+- **Rule:** The Freeport Act repeals the Freeport Act 2001 and Freeport Regulations 2001 while preserving existing licences, permits, authorisations, and prior acts as if done under the current Act (s.27), and comes into operation on dates fixed by Proclamation (s.28).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.27", "freeport-act.txt" %}
@@ -44,7 +48,8 @@ into operation of this Act, be deemed to have been done under this Act.
 
 ### What s.27 means
 
-Section 27 repeals both the Freeport Act 2001 and the Freeport Regulations 2001. However, to prevent disruption, any licence, permit, or authorisation that was in force immediately before the current Act commenced is deemed to have been issued or granted under the current Act and remains valid for its specified period, and any act done under the repealed enactments is deemed done under the current Act.
+- Section 27 repeals both the Freeport Act 2001 and the Freeport Regulations 2001.
+- However, to prevent disruption, any licence, permit, or authorisation that was in force immediately before the current Act commenced is deemed to have been issued or granted under the current Act and remains valid for its specified period, and any act done under the repealed enactments is deemed done under the current Act.
 
 Officer can:
 - Recognise a licence, permit, or authorisation granted under the repealed Freeport Act 2001 or Freeport Regulations 2001 as valid for its specified period if it was in force immediately before the current Act came into operation (s.27(2)(a)).
@@ -63,7 +68,8 @@ Proclaimed by [ Proclamation No. 46 of 2004 ]
 
 ### What s.28 means
 
-Section 28 provides that the Freeport Act comes into operation on a date fixed by Proclamation, and allows different commencement dates to be fixed for different provisions of the Act. The statutory text records that it was proclaimed by Proclamation No. 46 of 2004.
+- Section 28 provides that the Freeport Act comes into operation on a date fixed by Proclamation, and allows different commencement dates to be fixed for different provisions of the Act.
+- The statutory text records that it was proclaimed by Proclamation No. 46 of 2004.
 
 Officer can:
 - Verify whether a provision of the Freeport Act is in force by checking the date fixed by Proclamation (s.28(1)–(2)).

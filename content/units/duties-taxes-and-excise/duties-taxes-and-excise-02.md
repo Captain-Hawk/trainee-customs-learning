@@ -16,17 +16,24 @@ sources:
 ---
 
 {% floorCase %}
-An importer disputes the tariff rate on goods declared in a validated bill of entry but needs to clear the consignment urgently. After paying under protest, the importer receives a notice of assessment 4 working days later and wants to object. Meanwhile, on an earlier entry cleared 30 months ago, Customs discovers that the importer withheld a side invoice affecting customs value and intends to issue an underpayment notice.
+- **Situation:** An importer disputes the tariff rate on goods declared in a validated bill of entry but needs to clear the consignment urgently.
+- **Detail:** After paying under protest, the importer receives a notice of assessment 4 working days later and wants to object.
+- **Detail:** Meanwhile, on an earlier entry cleared 30 months ago, Customs discovers that the importer withheld a side invoice affecting customs value and intends to issue an underpayment notice.
 ---answer---
-Under Customs Act s.15(1) and (1A)(a), the importer pays the demanded sum under protest, Customs clears the goods, and the Director-General must issue a notice of assessment by registered post within 5 working days (which may include up to 50% penalty on the difference). Under s.15(2)(a), the importer has 28 days from the notice date to lodge an objection with detailed grounds, and under s.24A(3)(b)(ii) and (ba), must pay 5% of the duty, excise duty, and taxes specified in the notice or 5 million rupees, whichever is lower. For the earlier cleared entry, s.24A(2) normally bars notices after 2 years, but s.24A(2A) allows a written notice up to 3 years where the owner possessed undisclosed information relevant to the value of the goods.
+- **Answer:** Under Customs Act s.15(1) and (1A)(a), the importer pays the demanded sum under protest, Customs clears the goods, and the Director-General must issue a notice of assessment by registered post within 5 working days (which may include up to 50% penalty on the difference).
+- **Basis:** Under s.15(2)(a), the importer has 28 days from the notice date to lodge an objection with detailed grounds, and under s.24A(3)(b)(ii) and (ba), must pay 5% of the duty, excise duty, and taxes specified in the notice or 5 million rupees, whichever is lower.
+- **Basis:** For the earlier cleared entry, s.24A(2) normally bars notices after 2 years, but s.24A(2A) allows a written notice up to 3 years where the owner possessed undisclosed information relevant to the value of the goods.
 {% endfloorCase %}
 
 {% streetRule %}
-Administrators must notify Customs within 15 days of appointment (s.14D); disputed clearances proceed via payment under protest with a 5-working-day assessment notice (s.15); refunds are capped at 3 years and a 250-rupee minimum (s.23); erroneous refunds can be demanded within 3 years (s.24); and underpayment notices under s.24A have a 2-year limit (3 years for undisclosed valuation information) with a 28-day objection window and 5% (capped at 5 million rupees) objection deposit.
+- **Rule:** Administrators must notify Customs within 15 days of appointment (s.14D); disputed clearances proceed via payment under protest with a 5-working-day assessment notice (s.15); refunds are capped at 3 years and a 250-rupee minimum (s.23); erroneous refunds can be demanded within 3 years (s.24); and underpayment notices under s.24A have a 2-year limit (3 years for undisclosed valuation information) with a 28-day objection window and 5% (capped at 5 million rupees) objection deposit.
 {% endstreetRule %}
 
 {% why %}
-Section 15(1) states that the Director-General shall "– (i) on payment, clear the goods". Section 23(2A) states that the Director-General shall "refund any amount of duty or excise duty paid in excess of the amount determined to be payable, together with interest at the prevailing Key rate dete". Section 24(1) states that the importer shall "pay the amount of duty, excise duty and taxes within 28 days of the date of the demand". For s.14D and s.24A, the Act does not state their purpose.
+- **Section 15(1):** Section 15(1) states that the Director-General shall "– (i) on payment, clear the goods".
+- **Section 23(2A):** Section 23(2A) states that the Director-General shall "refund any amount of duty or excise duty paid in excess of the amount determined to be payable, together with interest at the prevailing Key rate dete".
+- **Section 24(1):** Section 24(1) states that the importer shall "pay the amount of duty, excise duty and taxes within 28 days of the date of the demand".
+- **Purpose:** For s.14D and s.24A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.14D", "customs-act.txt" %}
@@ -40,7 +47,8 @@ manner as the Director-General may approve.
 
 ### What s.14D means
 
-Whenever an administrator, executor, receiver, or liquidator is appointed to manage or wind up the business of someone who transacts with Customs, that appointee must notify the Director-General. The notice must be given within 15 days of the appointment in the form and manner approved by the Director-General.
+- Whenever an administrator, executor, receiver, or liquidator is appointed to manage or wind up the business of someone who transacts with Customs, that appointee must notify the Director-General.
+- The notice must be given within 15 days of the appointment in the form and manner approved by the Director-General.
 
 Officer can:
 - Require an appointed administrator, executor, receiver, or liquidator of a Customs trader to submit notice of appointment within 15 days in the Director-General's approved form and manner (s.14D).
@@ -173,7 +181,8 @@ prevailing Key rate determined by the Bank of Mauritius.
 
 ### What s.15 means
 
-When a dispute arises over the amount, rate, or liability of duty, excise duty, taxes, or charges on a validated bill of entry, the owner can clear the goods by paying the demanded sum under protest, after which Customs must clear the goods and send a notice of assessment by registered post within 5 working days. For goods already cleared, the Director-General has 2 years (or 3 years if valuation information was withheld) to issue a notice of assessment with up to 50% penalty and 0.5% monthly interest; the owner has 28 days to object to an independent objection directorate, which must determine the objection within 4 months or it is deemed allowed, and any refund carries tax-free interest at the Bank of Mauritius Key rate.
+- When a dispute arises over the amount, rate, or liability of duty, excise duty, taxes, or charges on a validated bill of entry, the owner can clear the goods by paying the demanded sum under protest, after which Customs must clear the goods and send a notice of assessment by registered post within 5 working days.
+- For goods already cleared, the Director-General has 2 years (or 3 years if valuation information was withheld) to issue a notice of assessment with up to 50% penalty and 0.5% monthly interest; the owner has 28 days to object to an independent objection directorate, which must determine the objection within 4 months or it is deemed allowed, and any refund carries tax-free interest at the Bank of Mauritius Key rate.
 
 Officer can:
 - Demand payment under protest before clearing disputed goods, and issue a notice of assessment by registered post within 5 working days claiming the demanded sum plus up to 50% penalty on the difference (s.15(1), (1A)(a)).
@@ -290,7 +299,8 @@ prevailing Key rate determined by the Bank of Mauritius.
 
 ### What s.23 means
 
-The Director-General may refund or adjust duty or excise duty on request for specified grounds such as voyage damage or loss, error of fact or law, reduced anti-dumping or subsidy margins, ordered destruction, export of selected prohibited goods, return of defective or obsolete cleared goods to the seller, or excess provisional entry payments. Claims must be made within 3 years of payment and must be at least 250 rupees; refusals require written notice within 28 days, are open to independent objection-directorate review within 4 months, and approved refunds carry tax-free interest at the Bank of Mauritius Key rate.
+- The Director-General may refund or adjust duty or excise duty on request for specified grounds such as voyage damage or loss, error of fact or law, reduced anti-dumping or subsidy margins, ordered destruction, export of selected prohibited goods, return of defective or obsolete cleared goods to the seller, or excess provisional entry payments.
+- Claims must be made within 3 years of payment and must be at least 250 rupees; refusals require written notice within 28 days, are open to independent objection-directorate review within 4 months, and approved refunds carry tax-free interest at the Bank of Mauritius Key rate.
 
 Officer can:
 - Refund or adjust duty or excise duty on request under the grounds in s.23(1), (1A), (2), or (2A) (s.23(1)–(2A)).
@@ -373,7 +383,8 @@ Act 2025.
 
 ### What s.24 means
 
-If an importer receives an erroneous refund or reduction of duty, excise duty, or taxes, the Director-General may demand repayment within 3 years from the date of that erroneous refund or reduction. The importer must pay within 28 days of the demand—failing which 0.5% monthly interest accrues—or lodge an objection within 28 days for independent review by the objection directorate within 4 months.
+- If an importer receives an erroneous refund or reduction of duty, excise duty, or taxes, the Director-General may demand repayment within 3 years from the date of that erroneous refund or reduction.
+- The importer must pay within 28 days of the demand—failing which 0.5% monthly interest accrues—or lodge an objection within 28 days for independent review by the objection directorate within 4 months.
 
 Officer can:
 - Demand repayment of erroneously refunded or reduced duty, excise duty, or taxes within 3 years of the erroneous refund or reduction (s.24(1)).
@@ -487,7 +498,8 @@ duty, excise duty and taxes within 28 days from the date of the notice.
 
 ### What s.24A means
 
-Where the Director-General has reason to believe duty, excise duty, or taxes were not paid or were underpaid, a written notice may require the person to make an entry and pay the amount plus up to 50% penalty and 0.5% monthly interest within 28 days. Notices are generally barred after 2 years from a validated bill of entry (extended to 3 years where valuation information was withheld); objections must be filed within 28 days with detailed grounds and a deposit of 5% of the duty, excise duty, and taxes or 5 million rupees, whichever is lower, and that 5% deposit rule also applies across the other listed customs and excise objection sections.
+- Where the Director-General has reason to believe duty, excise duty, or taxes were not paid or were underpaid, a written notice may require the person to make an entry and pay the amount plus up to 50% penalty and 0.5% monthly interest within 28 days.
+- Notices are generally barred after 2 years from a validated bill of entry (extended to 3 years where valuation information was withheld); objections must be filed within 28 days with detailed grounds and a deposit of 5% of the duty, excise duty, and taxes or 5 million rupees, whichever is lower, and that 5% deposit rule also applies across the other listed customs and excise objection sections.
 
 Officer can:
 - Issue a written notice requiring entry and payment of unpaid or underpaid duty, excise duty, and taxes within 28 days, together with up to 50% penalty and 0.5% monthly interest from original validation of the bill of entry (s.24A(1)).

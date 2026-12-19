@@ -12,17 +12,18 @@ sources:
 ---
 
 {% floorCase %}
-During an excise licence review, an officer checks two legacy licences held on 31 December 2010: a "Retailer of liquor and alcoholic products (Boarding House)" licence and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence. Under what licence categories are those two licences renewed on or after 1 January 2011?
+- **Situation:** During an excise licence review, an officer checks two legacy licences held on 31 December 2010: a "Retailer of liquor and alcoholic products (Boarding House)" licence and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence.
+- **Question:** Under what licence categories are those two licences renewed on or after 1 January 2011?
 ---answer---
-Under Excise Act THIRD SCHEDULE (serving section 57A(1)), a "Retailer of liquor and alcoholic products (Boarding House)" licence held on 31 December 2010 is renewed on or after 1 January 2011 as "Retailer of liquor and alcoholic products - Hotel/Guest House", and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence is renewed as "Retailer of liquor and alcoholic products - Restaurant".
+- **Answer:** Under Excise Act THIRD SCHEDULE (serving section 57A(1)), a "Retailer of liquor and alcoholic products (Boarding House)" licence held on 31 December 2010 is renewed on or after 1 January 2011 as "Retailer of liquor and alcoholic products - Hotel/Guest House", and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence is renewed as "Retailer of liquor and alcoholic products - Restaurant".
 {% endfloorCase %}
 
 {% streetRule %}
-The Third Schedule to the Excise Act (serving section 57A(1)) maps 12 legacy liquor and alcoholic-product retail licence categories held on 31 December 2010 to their corresponding renewed licence categories on or after 1 January 2011.
+- **Rule:** The Third Schedule to the Excise Act (serving section 57A(1)) maps 12 legacy liquor and alcoholic-product retail licence categories held on 31 December 2010 to their corresponding renewed licence categories on or after 1 January 2011.
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Act", "THIRD SCHEDULE", "excise-act.txt" %}
@@ -49,7 +50,8 @@ House)
 
 ### What THIRD SCHEDULE means
 
-The Third Schedule sets out the transitional conversion table for retail liquor licences under section 57A(1) of the Excise Act. Each legacy licence held on 31 December 2010 in the first column maps to the exact renewed licence category in the second column on or after 1 January 2011—for example, Co-operative Store and general Retailer of Liquor licences map to "Retailer of liquor and alcoholic products - on and off", while Hotel and Boarding House licences both map to "Hotel/Guest House".
+- The Third Schedule sets out the transitional conversion table for retail liquor licences under section 57A(1) of the Excise Act.
+- Each legacy licence held on 31 December 2010 in the first column maps to the exact renewed licence category in the second column on or after 1 January 2011—for example, Co-operative Store and general Retailer of Liquor licences map to "Retailer of liquor and alcoholic products - on and off", while Hotel and Boarding House licences both map to "Hotel/Guest House".
 
 | Licence held on 31 December 2010 | Licence on renewal on or after 1 January 2011 |
 | --- | --- |

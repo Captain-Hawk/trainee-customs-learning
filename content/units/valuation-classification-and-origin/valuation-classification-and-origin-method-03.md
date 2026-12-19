@@ -16,17 +16,24 @@ sources:
 ---
 
 {% floorCase %}
-A declarant shows you the code 9503.00.30 on a bill of entry for a stuffed toy owl. A colleague says the first four digits are enough because every country uses the same code. You need to explain what each part of the code means, and which part is Mauritius's own, before you check the line in the MRA Integrated Tariff.
+- **Situation:** A declarant shows you the code 9503.00.30 on a bill of entry for a stuffed toy owl.
+- **Detail:** A colleague says the first four digits are enough because every country uses the same code.
+- **Detail:** You need to explain what each part of the code means, and which part is Mauritius's own, before you check the line in the MRA Integrated Tariff.
 ---answer---
-The first two digits (95) are the chapter, the first four (95.03) are the heading and the first six (9503.00) are the subheading, which come from the Harmonized System, HS 2022 version (MRA Integrated Tariff, 1 October 2026). The last two digits (30) are the Mauritius national line. MRA classified a stuffed toy owl under 9503.00.30 in its published case (MRA case, stuffed toy animal with blanket). Four digits are not enough, because the duty rates sit on the full 8-digit line.
+- **Answer:** The first two digits (95) are the chapter, the first four (95.03) are the heading and the first six (9503.00) are the subheading, which come from the Harmonized System, HS 2022 version (MRA Integrated Tariff, 1 October 2026).
+- **Basis:** The last two digits (30) are the Mauritius national line.
+- **Basis:** MRA classified a stuffed toy owl under 9503.00.30 in its published case (MRA case, stuffed toy animal with blanket).
+- **Basis:** Four digits are not enough, because the duty rates sit on the full 8-digit line.
 {% endfloorCase %}
 
 {% streetRule %}
-Read an HS code from left to right: chapter, heading, subheading, then the Mauritius line. The first six digits are the international HS; the last two are Mauritius's own.
+- **Rule:** Read an HS code from left to right: chapter, heading, subheading, then the Mauritius line.
+- **Key point:** The first six digits are the international HS; the last two are Mauritius's own.
 {% endstreetRule %}
 
 {% why %}
-The Harmonized System gives every trading country the same first six digits for the same goods. Mauritius's Integrated Tariff uses the HS 2022 version and adds its own digits to set its rates.
+- **Purpose:** The Harmonized System gives every trading country the same first six digits for the same goods.
+- **Purpose:** Mauritius's Integrated Tariff uses the HS 2022 version and adds its own digits to set its rates.
 {% endwhy %}
 
 ### An HS code, piece by piece

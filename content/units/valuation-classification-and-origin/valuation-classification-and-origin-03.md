@@ -18,17 +18,20 @@ sources:
 ---
 
 {% floorCase %}
-An importer declares industrial machinery from a related foreign supplier and lists a separate charge on the invoice for post-importation installation and technical assistance in Mauritius, while also paying a buying commission to an agent and a trademark royalty to the supplier. The officer checks whether the transaction value under section 18A can be accepted and how each cost must be treated; if transaction value fails and two qualifying identical-goods transaction values exist at different prices, the officer must decide which one to use.
+- **Situation:** An importer declares industrial machinery from a related foreign supplier and lists a separate charge on the invoice for post-importation installation and technical assistance in Mauritius, while also paying a buying commission to an agent and a trademark royalty to the supplier.
+- **Detail:** The officer checks whether the transaction value under section 18A can be accepted and how each cost must be treated; if transaction value fails and two qualifying identical-goods transaction values exist at different prices, the officer must decide which one to use.
 ---answer---
-Under Customs Regulations reg.10A(2)(a) and (3), transaction value may be accepted only if the transaction is at arm's length as if between unrelated persons. If accepted, buying commissions are excluded from additions under reg.10A(1)(a)(i), trademark royalties must be added under reg.10A(1)(a)(iii), and post-importation installation and technical assistance costs are deducted if distinguished from the price paid or payable under reg.10A(1)(b). If transaction value cannot be used and more than one qualifying transaction value of identical goods exists, reg.10B(4) requires using the lowest of those transaction values.
+- **Answer:** Under Customs Regulations reg.10A(2)(a) and (3), transaction value may be accepted only if the transaction is at arm's length as if between unrelated persons.
+- **Basis:** If accepted, buying commissions are excluded from additions under reg.10A(1)(a)(i), trademark royalties must be added under reg.10A(1)(a)(iii), and post-importation installation and technical assistance costs are deducted if distinguished from the price paid or payable under reg.10A(1)(b).
+- **Basis:** If transaction value cannot be used and more than one qualifying transaction value of identical goods exists, reg.10B(4) requires using the lowest of those transaction values.
 {% endfloorCase %}
 
 {% streetRule %}
-The Director-General determines disputed classification or origin from available information (s.20), WTO valuation texts guide interpretation (reg.10), transaction value requires arm's-length pricing plus listed additions and post-import deductions (reg.10A), and identical or similar goods use the lowest qualifying adjusted transaction value (reg.10B, reg.10C).
+- **Rule:** The Director-General determines disputed classification or origin from available information (s.20), WTO valuation texts guide interpretation (reg.10), transaction value requires arm's-length pricing plus listed additions and post-import deductions (reg.10A), and identical or similar goods use the lowest qualifying adjusted transaction value (reg.10B, reg.10C).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.20", "customs-act.txt" %}
@@ -59,7 +62,8 @@ Assessment Review Committee under subsection (3).
 
 ### What s.20 means
 
-When the Director-General is not satisfied with the declared classification or origin of goods on an entry, the Director-General must determine the classification or origin and the resulting duty, excise duty, and taxes payable, based on available information and information provided by the importer or exporter. Section 15 (payment under protest) applies to that determination, subject to section 127A, with any necessary modifications.
+- When the Director-General is not satisfied with the declared classification or origin of goods on an entry, the Director-General must determine the classification or origin and the resulting duty, excise duty, and taxes payable, based on available information and information provided by the importer or exporter.
+- Section 15 (payment under protest) applies to that determination, subject to section 127A, with any necessary modifications.
 
 Officer can:
 - Determine the classification or origin of goods and the duty, excise duty, and taxes payable when not satisfied with the entry, using available information and information provided by the importer or exporter (s.20(1)).
@@ -79,7 +83,8 @@ the Comptroller for consultation.
 
 ### What reg.10 means
 
-If an interpretation question arises when applying section 18 of the Customs Act or valuation regulations, it is lawful to interpret the matter in accordance with the WTO Valuation Agreement and relevant World Trade Organisation publications. Those texts must be made available from the Comptroller for consultation.
+- If an interpretation question arises when applying section 18 of the Customs Act or valuation regulations, it is lawful to interpret the matter in accordance with the WTO Valuation Agreement and relevant World Trade Organisation publications.
+- Those texts must be made available from the Comptroller for consultation.
 
 Officer can:
 - Interpret questions arising under section 18 of the Act and related regulations in accordance with the Agreement and relevant WTO publications (reg.10(1)).
@@ -133,7 +138,9 @@ the Act.
 
 ### What reg.10A means
 
-Regulation 10A sets out the mandatory additions, permitted deductions, and arm's-length conditions for transaction value under section 18A. Additions (when not already in the price) include non-buying commissions, brokerage, packing, insurance, importer-supplied free or reduced-cost production assists, patent/trademark/copyright royalties, transport and handling to the place of importation, and fixed airfreight/air parcel post rates; post-importation construction, assembly, maintenance, or technical assistance costs are deducted if separately distinguished. Transaction value can only be accepted if the sale is at arm's length (with broad rules defining related persons, including family members and shared business interests) and free of value-affecting conditions, and if there is insufficient information to determine a required addition, section 18A cannot be used.
+- Regulation 10A sets out the mandatory additions, permitted deductions, and arm's-length conditions for transaction value under section 18A.
+- Additions (when not already in the price) include non-buying commissions, brokerage, packing, insurance, importer-supplied free or reduced-cost production assists, patent/trademark/copyright royalties, transport and handling to the place of importation, and fixed airfreight/air parcel post rates; post-importation construction, assembly, maintenance, or technical assistance costs are deducted if separately distinguished.
+- Transaction value can only be accepted if the sale is at arm's length (with broad rules defining related persons, including family members and shared business interests) and free of value-affecting conditions, and if there is insufficient information to determine a required addition, section 18A cannot be used.
 
 Officer can:
 - Add non-buying commissions, brokerage, packing, insurance, importer-supplied assists, patent/trademark/copyright royalties, transport/handling to the place of importation, and fixed airfreight/air parcel post charges when not already included in the price (reg.10A(1)(a)).
@@ -173,7 +180,9 @@ determined under section 18B of the Act.
 
 ### What reg.10B means
 
-Under section 18B, identical goods should first be matched at the same commercial level and in substantially the same quantities. If no such match exists, identical goods at a different quantity or commercial level may be used, provided the value is adjusted for differences in commercial level and/or quantity. Where more than one qualifying transaction value of identical goods exists, the lowest value must be used; if there is insufficient information to make the required adjustment, section 18B cannot be used.
+- Under section 18B, identical goods should first be matched at the same commercial level and in substantially the same quantities.
+- If no such match exists, identical goods at a different quantity or commercial level may be used, provided the value is adjusted for differences in commercial level and/or quantity.
+- Where more than one qualifying transaction value of identical goods exists, the lowest value must be used; if there is insufficient information to make the required adjustment, section 18B cannot be used.
 
 Officer can:
 - Use the transaction value of identical goods at the same commercial level and substantially the same quantities, or adjust identical goods at a different commercial level or quantity to account for those differences (reg.10B(1)–(3)).
@@ -190,7 +199,8 @@ respects to similar goods being valued as they apply to identical goods.
 
 ### What reg.10C means
 
-Regulation 10C applies every rule in regulation 10B to the valuation of similar goods under section 18C. Officers therefore follow the exact same commercial-level, quantity-adjustment, lowest-value, and insufficient-information rules as for identical goods.
+- Regulation 10C applies every rule in regulation 10B to the valuation of similar goods under section 18C.
+- Officers therefore follow the exact same commercial-level, quantity-adjustment, lowest-value, and insufficient-information rules as for identical goods.
 
 Officer can:
 - Apply all provisions of reg.10B—including commercial-level and quantity adjustments and lowest-value selection—when valuing similar goods under s.18C (reg.10C).

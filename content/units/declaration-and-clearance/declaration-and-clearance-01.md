@@ -16,17 +16,25 @@ sources:
 ---
 
 {% floorCase %}
-A vessel berths at Port Louis wharf on Monday with a consignment of dutiable goods. The importer submits the bill of entry 8 working days later and then fails to pay the duty, excise duty, and taxes within 14 working days after the bill of entry number is allotted and inscribed at Customs. Meanwhile, a new tariff rate takes effect 3 days after validation. The importer asks which duty rate applies, whether a penalty is due for the late submission, and what happens to the unpaid bill of entry.
+- **Situation:** A vessel berths at Port Louis wharf on Monday with a consignment of dutiable goods.
+- **Detail:** The importer submits the bill of entry 8 working days later and then fails to pay the duty, excise duty, and taxes within 14 working days after the bill of entry number is allotted and inscribed at Customs.
+- **Detail:** Meanwhile, a new tariff rate takes effect 3 days after validation.
+- **Detail:** The importer asks which duty rate applies, whether a penalty is due for the late submission, and what happens to the unpaid bill of entry.
 ---answer---
-Under Customs Act s.9(1) and (2), the applicable duty, excise duty, and tax rate is the rate in force when the bill of entry is validated—that is, when a bill of entry number is allotted at Customs and inscribed on it—so the later tariff change does not apply. Under s.9A(1) and (4), because the importer submitted the bill of entry more than 5 working days after the vessel berthed, the importer is liable to a penalty of 500 rupees per day of non-compliance up to a maximum of 5,000 rupees, claimed by written notice under s.9A(5). Under s.9A(2)(a) and (7), because the importer failed to pay within 14 working days of validation (and does not fall under the SME/VAT deferred payment rule in s.9A(3)), the Director-General must cancel the bill of entry.
+- **Answer:** Under Customs Act s.9(1) and (2), the applicable duty, excise duty, and tax rate is the rate in force when the bill of entry is validated—that is, when a bill of entry number is allotted at Customs and inscribed on it—so the later tariff change does not apply.
+- **Basis:** Under s.9A(1) and (4), because the importer submitted the bill of entry more than 5 working days after the vessel berthed, the importer is liable to a penalty of 500 rupees per day of non-compliance up to a maximum of 5,000 rupees, claimed by written notice under s.9A(5).
+- **Basis:** Under s.9A(2)(a) and (7), because the importer failed to pay within 14 working days of validation (and does not fall under the SME/VAT deferred payment rule in s.9A(3)), the Director-General must cancel the bill of entry.
 {% endfloorCase %}
 
 {% streetRule %}
-Duty is charged at the rate in force when the bill of entry is validated (s.9), importers must submit entries within 5 working days of vessel berthing or aircraft landing and pay within 14 working days of validation (s.9A), and exporters must submit entries and bring goods before the full outward manifest is submitted (s.9C).
+- **Rule:** Duty is charged at the rate in force when the bill of entry is validated (s.9), importers must submit entries within 5 working days of vessel berthing or aircraft landing and pay within 14 working days of validation (s.9A), and exporters must submit entries and bring goods before the full outward manifest is submitted (s.9C).
 {% endstreetRule %}
 
 {% why %}
-Their direct effect is to establish when duty, excise duty, and taxes must be paid, which rate applies at validation or delivery, the filing and payment deadlines for importers and exporters, and the standard weights and measures used for specific duties. Section 9A(1) states that importer shall "submit his bill of entry from the time the partial or the full and complete inward manifest is submitted under section 49 and not later than 5 working". Section 9C(1) states that exporter shall "submit his bill of entry before a full and complete outward manifest is submitted under regulation 20A(i) of the Customs Regulations 1989". For s.8, s.9 and s.10, the Act does not state their purpose.
+- **Purpose:** Their direct effect is to establish when duty, excise duty, and taxes must be paid, which rate applies at validation or delivery, the filing and payment deadlines for importers and exporters, and the standard weights and measures used for specific duties.
+- **Section 9A(1):** Section 9A(1) states that importer shall "submit his bill of entry from the time the partial or the full and complete inward manifest is submitted under section 49 and not later than 5 working".
+- **Section 9C(1):** Section 9C(1) states that exporter shall "submit his bill of entry before a full and complete outward manifest is submitted under regulation 20A(i) of the Customs Regulations 1989".
+- **Purpose:** For s.8, s.9 and s.10, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.8", "customs-act.txt" %}
@@ -48,7 +56,8 @@ from a bonded warehouse or freeport zone, as the case may be; or
 
 ### What s.8 means
 
-All duty, excise duty, and taxes must be paid at the specified rate on all entered goods, subject to the time limits and deferred payment rules in s.9A, unless the goods are entered for warehousing in a bonded warehouse or are duty-free. For Minister-approved petroleum products imported by the State Trading Corporation, payment is due within 30 days of importation, 30 days after removal for home consumption from a bonded warehouse or freeport zone, or another prescribed period.
+- All duty, excise duty, and taxes must be paid at the specified rate on all entered goods, subject to the time limits and deferred payment rules in s.9A, unless the goods are entered for warehousing in a bonded warehouse or are duty-free.
+- For Minister-approved petroleum products imported by the State Trading Corporation, payment is due within 30 days of importation, 30 days after removal for home consumption from a bonded warehouse or freeport zone, or another prescribed period.
 
 Officer can:
 - Require payment of all duty, excise duty, and taxes at the specified rate on entered goods that are not warehoused in a bonded warehouse or exempt (s.8(1)).
@@ -76,7 +85,9 @@ goods, as the case may be.
 
 ### What s.9 means
 
-The applicable rate of duty, excise duty, and taxes is the rate in force under the Customs Tariff Act, Excise Act, and Value Added Tax Act at the time the bill of entry is validated at Customs, subject to section 3 of the Revenue (Temporary Protection) Act. Validation happens when Customs allots a bill of entry number and inscribes it on the bill of entry. Where no bill of entry is required, the rate in force at the time of delivery, removal, or export applies instead.
+- The applicable rate of duty, excise duty, and taxes is the rate in force under the Customs Tariff Act, Excise Act, and Value Added Tax Act at the time the bill of entry is validated at Customs, subject to section 3 of the Revenue (Temporary Protection) Act.
+- Validation happens when Customs allots a bill of entry number and inscribes it on the bill of entry.
+- Where no bill of entry is required, the rate in force at the time of delivery, removal, or export applies instead.
 
 Officer can:
 - Apply the duty, excise duty, and tax rates in force at the moment a bill of entry number is allotted and inscribed at Customs (s.9(1)–(2)).
@@ -138,7 +149,9 @@ shall cancel the bill of entry.
 
 ### What s.9A means
 
-An importer must submit a bill of entry once the partial or full inward manifest is submitted under s.49 and no later than 5 working days after the vessel berths or the aircraft lands, or face a penalty of 500 rupees per day up to 5,000 rupees claimed by written notice. Once validated, duty, excise duty, and taxes must be paid within 14 working days, failing which the Director-General must cancel the bill of entry. Compliant SMEs and VAT-registered persons who furnish an adequate bond with at least one surety may defer payment until 2 working days before the end of June (for June clearances) or 16 working days after month-end (for other months), subject to s.24A penalty and interest if they miss those deadlines.
+- An importer must submit a bill of entry once the partial or full inward manifest is submitted under s.49 and no later than 5 working days after the vessel berths or the aircraft lands, or face a penalty of 500 rupees per day up to 5,000 rupees claimed by written notice.
+- Once validated, duty, excise duty, and taxes must be paid within 14 working days, failing which the Director-General must cancel the bill of entry.
+- Compliant SMEs and VAT-registered persons who furnish an adequate bond with at least one surety may defer payment until 2 working days before the end of June (for June clearances) or 16 working days after month-end (for other months), subject to s.24A penalty and interest if they miss those deadlines.
 
 Officer can:
 - Issue a written notice claiming a late-submission penalty of 500 rupees per day (capped at 5,000 rupees) where an importer misses the 5-working-day filing deadline (s.9A(4)–(5)).
@@ -164,7 +177,8 @@ of submission of the outward manifest.
 
 ### What s.9C means
 
-An exporter must submit the export bill of entry and bring the goods for export before the full and complete outward manifest is submitted under reg.20A(i) of the Customs Regulations 1989. If a bill of entry is submitted but the goods are not exported, the Director-General must cancel that bill of entry within 7 days from the date the outward manifest is submitted.
+- An exporter must submit the export bill of entry and bring the goods for export before the full and complete outward manifest is submitted under reg.20A(i) of the Customs Regulations 1989.
+- If a bill of entry is submitted but the goods are not exported, the Director-General must cancel that bill of entry within 7 days from the date the outward manifest is submitted.
 
 Officer can:
 - Cancel an export bill of entry within 7 days of the outward manifest submission date when the goods covered by it have not been exported (s.9C(3)).
@@ -181,7 +195,8 @@ the laws of Mauritius.
 
 ### What s.10 means
 
-Whenever duty is calculated by weight or measurement, officers must ascertain the weight or measurement of the goods using the standard weights and measures established by the laws of Mauritius. Non-standard units cannot be used to determine specific duty.
+- Whenever duty is calculated by weight or measurement, officers must ascertain the weight or measurement of the goods using the standard weights and measures established by the laws of Mauritius.
+- Non-standard units cannot be used to determine specific duty.
 
 Officer can:
 - Ascertain the weight or measurement of goods for specific-duty purposes using the standard weights and measures established by Mauritian law (s.10).

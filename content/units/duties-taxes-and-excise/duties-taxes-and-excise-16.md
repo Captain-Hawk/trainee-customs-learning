@@ -16,17 +16,19 @@ sources:
 ---
 
 {% floorCase %}
-A company wishes to register as a holder of a still under section 19 of the Excise Act and also plans to transfer a consignment of excisable goods from one facility to another where no customs declaration has been lodged. During a road check, an officer stops the delivery vehicle and asks what paperwork must accompany the transfer and whether security can be required for possessing and using the still.
+- **Situation:** A company wishes to register as a holder of a still under section 19 of the Excise Act and also plans to transfer a consignment of excisable goods from one facility to another where no customs declaration has been lodged.
+- **Detail:** During a road check, an officer stops the delivery vehicle and asks what paperwork must accompany the transfer and whether security can be required for possessing and using the still.
 ---answer---
-Under Excise Regulations reg.10, for the purpose of Excise Act s.19(1), registration of a holder of a still or transfer of excisable goods must follow the procedures and conditions determined by the Director-General, which expressly include furnishing a security for the possession and use of a still. Under reg.11 (implementing s.19(2)), every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration, or—where there is no customs declaration—by a form approved by the Director-General and duly filled in by both the transferor and the transferee.
+- **Answer:** Under Excise Regulations reg.10, for the purpose of Excise Act s.19(1), registration of a holder of a still or transfer of excisable goods must follow the procedures and conditions determined by the Director-General, which expressly include furnishing a security for the possession and use of a still.
+- **Basis:** Under reg.11 (implementing s.19(2)), every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration, or—where there is no customs declaration—by a form approved by the Director-General and duly filled in by both the transferor and the transferee.
 {% endfloorCase %}
 
 {% streetRule %}
-Registration as a holder of a still and transfers of excisable goods under s.19 follow Director-General-determined procedures and conditions, including security for possessing and using a still (reg.10), and every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration or a Director-General-approved form duly filled in by both transferor and transferee (reg.11).
+- **Rule:** Registration as a holder of a still and transfers of excisable goods under s.19 follow Director-General-determined procedures and conditions, including security for possessing and using a still (reg.10), and every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration or a Director-General-approved form duly filled in by both transferor and transferee (reg.11).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+- The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.10", "excise-regulations.txt" %}
@@ -38,7 +40,8 @@ Director-General may determine.
 
 ### What reg.10 means
 
-For the purposes of s.19 of the Excise Act, anyone registering as a holder of a still or transferring excisable goods must follow the procedures and conditions determined by the Director-General. Those conditions may include furnishing security for possessing and using the still.
+- For the purposes of s.19 of the Excise Act, anyone registering as a holder of a still or transferring excisable goods must follow the procedures and conditions determined by the Director-General.
+- Those conditions may include furnishing security for possessing and using the still.
 
 Officer can:
 - Enforce the Director-General's procedures and conditions—including requiring security for possessing and using a still—for registration of a still holder or transfer of excisable goods under s.19 (reg.10).
@@ -54,7 +57,8 @@ the Director-General and duly filled in by the transferor and the transferee.
 
 ### What reg.11 means
 
-Whenever excisable goods are transferred, the movement must be accompanied by a copy of the relevant customs declaration. If there is no customs declaration, it must be accompanied by a Director-General-approved form duly filled in by both the transferor and the transferee.
+- Whenever excisable goods are transferred, the movement must be accompanied by a copy of the relevant customs declaration.
+- If there is no customs declaration, it must be accompanied by a Director-General-approved form duly filled in by both the transferor and the transferee.
 
 Officer can:
 - Require any transfer of excisable goods to be accompanied by a copy of the relevant customs declaration or, where none exists, an approved form duly filled in by both transferor and transferee (reg.11).

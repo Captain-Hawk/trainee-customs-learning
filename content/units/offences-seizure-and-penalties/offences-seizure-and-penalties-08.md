@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-Officers arrive at licensed factory premises under section 29 and request entry, but the people inside delay opening the gate for an unreasonable period. Once inside, officers discover tampered flowmeters, spirits exceeding 50% alcohol by volume held without the Director-General's written authorisation, and excisable goods received for a specific industrial purpose being sold to the public. What Excise Act offences apply?
+- **Situation:** Officers arrive at licensed factory premises under section 29 and request entry, but the people inside delay opening the gate for an unreasonable period.
+- **Detail:** Once inside, officers discover tampered flowmeters, spirits exceeding 50% alcohol by volume held without the Director-General's written authorisation, and excisable goods received for a specific industrial purpose being sold to the public.
+- **Question:** What Excise Act offences apply?
 ---answer---
-Because access to s.29 premises was not granted within a reasonable time of the request, every person found on the premises is deemed to have obstructed the officers (Excise Act s.44(2), s.44(1)). Tampering with a flowmeter used or approved by the Director-General without lawful authority and possessing spirits of more than 50% alcohol by volume without written authorisation are both offences under s.40(1)(h) and (k), carrying a fine up to 100,000 rupees and imprisonment for not less than 18 months and not more than 3 years (s.40(1)). Selling excisable goods received for a specific purpose to persons for whom they were not destined is an offence under s.42.
+- **Answer:** Because access to s.29 premises was not granted within a reasonable time of the request, every person found on the premises is deemed to have obstructed the officers (Excise Act s.44(2), s.44(1)).
+- **Basis:** Tampering with a flowmeter used or approved by the Director-General without lawful authority and possessing spirits of more than 50% alcohol by volume without written authorisation are both offences under s.40(1)(h) and (k), carrying a fine up to 100,000 rupees and imprisonment for not less than 18 months and not more than 3 years (s.40(1)).
+- **Basis:** Selling excisable goods received for a specific purpose to persons for whom they were not destined is an offence under s.42.
 {% endfloorCase %}
 
 {% streetRule %}
-Unlawful excise dealings—including unlicensed manufacture, forged stamps, tampered flowmeters/CCTV, and unauthorised high-strength spirits—and unlawful possession of illicit excisable goods or apparatus carry up to 100,000 rupees fine and 18 months to 3 years' imprisonment (s.40–s.41); misuse of conditional excisable goods (s.42), officer or third-party collusion (s.43), and obstruction—including failing to grant timely access to s.29 premises—are separate offences (s.44).
+- **Rule:** Unlawful excise dealings—including unlicensed manufacture, forged stamps, tampered flowmeters/CCTV, and unauthorised high-strength spirits—and unlawful possession of illicit excisable goods or apparatus carry up to 100,000 rupees fine and 18 months to 3 years' imprisonment (s.40–s.41); misuse of conditional excisable goods (s.42), officer or third-party collusion (s.43), and obstruction—including failing to grant timely access to s.29 premises—are separate offences (s.44).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.40", "excise-act.txt" %}
@@ -83,7 +87,8 @@ rum or local rum of any substance containing furfuraldehyde.
 
 ### What s.40 means
 
-Section 40 lists 14 unlawful dealings in excisable goods—including unlicensed manufacture, unpaid duty, forging or interfering with locks, seals, excise stamps, flowmeters, or CCTV systems, adulterating goods, possessing health-injurious excisable goods, holding spirits above 50% ABV without written authorisation, exceeding furfuraldehyde limits, and displaying or storing alcohol on unlicensed premises. Every offence under s.40(1) carries a fine up to 100,000 rupees and mandatory imprisonment of 18 months to 3 years.
+- Section 40 lists 14 unlawful dealings in excisable goods—including unlicensed manufacture, unpaid duty, forging or interfering with locks, seals, excise stamps, flowmeters, or CCTV systems, adulterating goods, possessing health-injurious excisable goods, holding spirits above 50% ABV without written authorisation, exceeding furfuraldehyde limits, and displaying or storing alcohol on unlicensed premises.
+- Every offence under s.40(1) carries a fine up to 100,000 rupees and mandatory imprisonment of 18 months to 3 years.
 
 Officer can:
 - Investigate and refer for prosecution any person committing an unlawful dealing listed in s.40(1)(a)–(n) (s.40(1)).
@@ -113,7 +118,8 @@ transfer or obtaining raises a presumption which requires some explanation.
 
 ### What s.41 means
 
-Anyone who, without lawful authority, possesses, keeps, acquires, removes, sells, conceals, or deals with molasses, sugar cane juice, wash, residue of wash, apparatus, or excisable goods obtained or handled in breach of the Excise Act commits an offence carrying up to 100,000 rupees fine and 18 months to 3 years' imprisonment. Where the circumstances raise a presumption requiring explanation, the burden shifts to the accused to prove they did not possess or deal with the items unlawfully.
+- Anyone who, without lawful authority, possesses, keeps, acquires, removes, sells, conceals, or deals with molasses, sugar cane juice, wash, residue of wash, apparatus, or excisable goods obtained or handled in breach of the Excise Act commits an offence carrying up to 100,000 rupees fine and 18 months to 3 years' imprisonment.
+- Where the circumstances raise a presumption requiring explanation, the burden shifts to the accused to prove they did not possess or deal with the items unlawfully.
 
 Officer can:
 - Refer for prosecution any unauthorised custody, keeping, or dealing in illicit molasses, sugar cane juice, wash, apparatus, or excisable goods under s.41(1) (s.41(1)).
@@ -131,7 +137,8 @@ may be, shall commit an offence.
 
 ### What s.42 means
 
-Excisable goods are sometimes delivered or received under a condition, for a specific purpose, or for use by a particular person. Any person who fails to comply with that condition, uses the goods for another purpose, or sells them to someone to whom they were not destined commits an offence.
+- Excisable goods are sometimes delivered or received under a condition, for a specific purpose, or for use by a particular person.
+- Any person who fails to comply with that condition, uses the goods for another purpose, or sells them to someone to whom they were not destined commits an offence.
 
 Officer can:
 - Refer for prosecution any breach of condition, diversion of purpose, or unauthorised sale of conditional excisable goods (s.42).
@@ -155,7 +162,8 @@ to connive at an offence, shall commit an offence.
 
 ### What s.43 means
 
-An officer or police officer commits an offence by making a collusive seizure, agreeing not to seize seizable excisable goods, or accepting any direct or indirect payment or reward relating to their duties under the Excise Act. Equally, any person who makes a collusive agreement with an officer or police officer to induce them to neglect their duties or connive at an offence commits an offence.
+- An officer or police officer commits an offence by making a collusive seizure, agreeing not to seize seizable excisable goods, or accepting any direct or indirect payment or reward relating to their duties under the Excise Act.
+- Equally, any person who makes a collusive agreement with an officer or police officer to induce them to neglect their duties or connive at an offence commits an offence.
 
 Officer can:
 - Report and refer for prosecution any officer, police officer, or third party involved in collusive seizure, bribery, or inducement under s.43(1)–(2) (s.43(1)–(2)).
@@ -175,7 +183,8 @@ officer, as the case may be.
 
 ### What s.44 means
 
-Anyone who interferes with an arrest, search, or seizure under the Excise Act commits an offence. In addition, if access to factory or licensed premises under s.29 is not granted within a reasonable time after an officer or police officer requests it, every person found on those premises is automatically deemed to have obstructed the officer.
+- Anyone who interferes with an arrest, search, or seizure under the Excise Act commits an offence.
+- In addition, if access to factory or licensed premises under s.29 is not granted within a reasonable time after an officer or police officer requests it, every person found on those premises is automatically deemed to have obstructed the officer.
 
 Officer can:
 - Refer for prosecution anyone who interferes with an arrest, search, or seizure, or anyone found on s.29 premises where access was not granted within a reasonable time of request (s.44(1)–(2)).

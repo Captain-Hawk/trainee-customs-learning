@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-A cargo ship is ready to sail from Port Louis, and the master asks to depart before delivering the outward manifest. During boarding, a proper officer also discovers undeclared cartons of cigarettes worth 4,000 rupees in a crew member's cabin and seals the ship's unconsumed bonded stores. The master asks whether the crew can break the seal while still in port.
+- **Situation:** A cargo ship is ready to sail from Port Louis, and the master asks to depart before delivering the outward manifest.
+- **Detail:** During boarding, a proper officer also discovers undeclared cartons of cigarettes worth 4,000 rupees in a crew member's cabin and seals the ship's unconsumed bonded stores.
+- **Detail:** The master asks whether the crew can break the seal while still in port.
 ---answer---
-Under Customs Act s.94 and s.95(a), the ship cannot depart without a certificate of clearance granted by the Director of Shipping with the consent of the Director-General, and no clearance may be issued until the master has made due report outwards and delivered any required outward manifest. Under s.97(2), a seal placed by a proper officer cannot be broken, disturbed, or tampered with while the ship remains in port except with the permission of the Director-General. Under s.97(3)(b) and (4)(b), the crew member's failure to disclose the dutiable cigarettes worth more than 1,500 rupees is an offence carrying a fine of 3 times the duty, excise duty, and taxes or 200,000 rupees (whichever is higher), and the cigarettes are liable to forfeiture.
+- **Answer:** Under Customs Act s.94 and s.95(a), the ship cannot depart without a certificate of clearance granted by the Director of Shipping with the consent of the Director-General, and no clearance may be issued until the master has made due report outwards and delivered any required outward manifest.
+- **Basis:** Under s.97(2), a seal placed by a proper officer cannot be broken, disturbed, or tampered with while the ship remains in port except with the permission of the Director-General.
+- **Basis:** Under s.97(3)(b) and (4)(b), the crew member's failure to disclose the dutiable cigarettes worth more than 1,500 rupees is an offence carrying a fine of 3 times the duty, excise duty, and taxes or 200,000 rupees (whichever is higher), and the cigarettes are liable to forfeiture.
 {% endfloorCase %}
 
 {% streetRule %}
-Departing ships and aircraft need a clearance certificate issued only after due outward report and manifest delivery (s.94–s.95), masters must account for manifested goods missing after clearance (s.96), and officers may seal dutiable unconsumed stores and transit personal property on board (s.97), while the Director-General may approve Customs-Approved Storerooms for duty-free aircraft supplies (s.97A).
+- **Rule:** Departing ships and aircraft need a clearance certificate issued only after due outward report and manifest delivery (s.94–s.95), masters must account for manifested goods missing after clearance (s.96), and officers may seal dutiable unconsumed stores and transit personal property on board (s.97), while the Director-General may approve Customs-Approved Storerooms for duty-free aircraft supplies (s.97A).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.94", "customs-act.txt" %}
@@ -42,7 +46,8 @@ consent of the Director-General.
 
 ### What s.94 means
 
-Before leaving Mauritius, the master of an aircraft or ship must obtain a certificate of clearance immediately before departure. For ships, the Director of Shipping grants the clearance only with the consent of the Director-General; aircraft or ships calling solely for bunkers, provisions, and stores are excluded from this requirement.
+- Before leaving Mauritius, the master of an aircraft or ship must obtain a certificate of clearance immediately before departure.
+- For ships, the Director of Shipping grants the clearance only with the consent of the Director-General; aircraft or ships calling solely for bunkers, provisions, and stores are excluded from this requirement.
 
 Officer can:
 - Verify that a departing aircraft or ship (other than one calling for bunkers, provisions, and stores) holds a certificate of clearance, and that for ships the Director-General has consented to the Director of Shipping granting clearance (s.94).
@@ -66,7 +71,8 @@ the inward and outward cargo.
 
 ### What s.95 means
 
-A certificate of clearance cannot be issued until the master has made due outward report in the prescribed manner. The master must also have delivered any required outward manifest, supplied all required information and documents about the vessel, voyage, and cargo, and complied with all legal requirements for both inward and outward cargo.
+- A certificate of clearance cannot be issued until the master has made due outward report in the prescribed manner.
+- The master must also have delivered any required outward manifest, supplied all required information and documents about the vessel, voyage, and cargo, and complied with all legal requirements for both inward and outward cargo.
 
 Officer can:
 - Withhold a certificate of clearance until the master has made due outward report, delivered any required outward manifest, furnished required voyage and cargo documents, and complied with all legal requirements for inward and outward cargo (s.95(a)–(c)).
@@ -88,7 +94,8 @@ as the case may be.
 
 ### What s.96 means
 
-Even after clearance has been granted, the master must produce the certificate of clearance whenever a proper officer requires it. If any goods listed on the outward manifest are not on board, the master must account for them to the satisfaction of the Director-General.
+- Even after clearance has been granted, the master must produce the certificate of clearance whenever a proper officer requires it.
+- If any goods listed on the outward manifest are not on board, the master must account for them to the satisfaction of the Director-General.
 
 Officer can:
 - Require the master, after clearance, to produce the certificate of clearance (s.96(a)).
@@ -132,7 +139,9 @@ and the goods, the subject matter of the offence, shall be liable to forfeiture.
 
 ### What s.97 means
 
-When boarding an aircraft or ship, a proper officer can seal any dutiable unconsumed stores and any dutiable personal property held by the master, crew, or transit passengers bound for a foreign port. Once sealed, the seal must not be broken, disturbed, or tampered with while in port or at the airport without the Director-General's permission. The master and crew must make a full disclosure of dutiable unconsumed stores on boarding; failing to disclose dutiable goods when required by an officer is an offence carrying a fine (up to 100,000 rupees if value does not exceed 1,500 rupees, or the higher of 3 times duty, excise duty, and taxes or 200,000 rupees if value exceeds 1,500 rupees) and forfeiture of the goods.
+- When boarding an aircraft or ship, a proper officer can seal any dutiable unconsumed stores and any dutiable personal property held by the master, crew, or transit passengers bound for a foreign port.
+- Once sealed, the seal must not be broken, disturbed, or tampered with while in port or at the airport without the Director-General's permission.
+- The master and crew must make a full disclosure of dutiable unconsumed stores on boarding; failing to disclose dutiable goods when required by an officer is an offence carrying a fine (up to 100,000 rupees if value does not exceed 1,500 rupees, or the higher of 3 times duty, excise duty, and taxes or 200,000 rupees if value exceeds 1,500 rupees) and forfeiture of the goods.
 
 Officer can:
 - Seal up dutiable unconsumed stores and dutiable personal property of the master, crew, or transit passengers on boarding an aircraft or ship (s.97(1)).
@@ -161,7 +170,8 @@ or fraud.
 
 ### What s.97A means
 
-The Director-General may approve a building or place in writing as a Customs-Approved Storeroom where aircraft supplies can be warehoused and secured without paying duty, excise duty, and taxes, for use by passengers and crew or sale to passengers on aircraft departing for a foreign port. The conditions and procedures for moving supplies in and out are prescribed by regulations, and the Director-General may revoke or alter the approval in writing if of the opinion that the owner or occupier committed misconduct, dishonesty, malpractice, or fraud.
+- The Director-General may approve a building or place in writing as a Customs-Approved Storeroom where aircraft supplies can be warehoused and secured without paying duty, excise duty, and taxes, for use by passengers and crew or sale to passengers on aircraft departing for a foreign port.
+- The conditions and procedures for moving supplies in and out are prescribed by regulations, and the Director-General may revoke or alter the approval in writing if of the opinion that the owner or occupier committed misconduct, dishonesty, malpractice, or fraud.
 
 Officer can:
 - Enforce prescribed conditions and procedures for aircraft supplies entering and leaving a Customs-Approved Storeroom (s.97A(3)).

@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-An importer's duly authorised broker files an under-declared entry that causes an offence, and the importer claims that only the broker can be prosecuted and that the importer cannot be imprisoned. Meanwhile, a new employee of the broker tries to transact clearance business at Customs before being registered as a customs clerk.
+- **Situation:** An importer's duly authorised broker files an under-declared entry that causes an offence, and the importer claims that only the broker can be prosecuted and that the importer cannot be imprisoned.
+- **Detail:** Meanwhile, a new employee of the broker tries to transact clearance business at Customs before being registered as a customs clerk.
 ---answer---
-Under Customs Act s.120(3), no person may act as a customs clerk unless registered with the Director-General, so the unregistered employee cannot transact clearance business. Under s.124(1), unless established otherwise to the Director-General's satisfaction, the owner is liable for the acts and declarations of a duly authorised agent and may be prosecuted as if the owner committed the offence; however, under s.124(2), the owner cannot be sentenced to imprisonment unless the owner actually consented to the commission of the offence. Under s.124(3), the agent remains liable to prosecution too.
+- **Answer:** Under Customs Act s.120(3), no person may act as a customs clerk unless registered with the Director-General, so the unregistered employee cannot transact clearance business.
+- **Basis:** Under s.124(1), unless established otherwise to the Director-General's satisfaction, the owner is liable for the acts and declarations of a duly authorised agent and may be prosecuted as if the owner committed the offence; however, under s.124(2), the owner cannot be sentenced to imprisonment unless the owner actually consented to the commission of the offence.
+- **Basis:** Under s.124(3), the agent remains liable to prosecution too.
 {% endfloorCase %}
 
 {% streetRule %}
-Nobody may act as a customs clerk without registration (s.120) or enter goods without the owner's authority (s.121); the Director-General may demand written authority (s.122); agents and brokers are personally liable for duties and acts while acting (s.123); and owners remain liable for their agent's or clerk's offences, though not to imprisonment without actual consent (s.124).
+- **Rule:** Nobody may act as a customs clerk without registration (s.120) or enter goods without the owner's authority (s.121); the Director-General may demand written authority (s.122); agents and brokers are personally liable for duties and acts while acting (s.123); and owners remain liable for their agent's or clerk's offences, though not to imprisonment without actual consent (s.124).
 {% endstreetRule %}
 
 {% why %}
-Section 120(1) states that exporter shall "apply to the Director-General for such person as may be designated by him to assist him in transacting his business at Customs, to be registered as cu". For s.121, s.122, s.123 and s.124, the Act does not state their purpose.
+- **Section 120(1):** Section 120(1) states that exporter shall "apply to the Director-General for such person as may be designated by him to assist him in transacting his business at Customs, to be registered as cu".
+- **Purpose:** For s.121, s.122, s.123 and s.124, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.120", "customs-act.txt" %}
@@ -52,7 +56,8 @@ subsection (4) is given.
 
 ### What s.120 means
 
-An agent, broker, importer, or exporter must apply in the approved form to register any designated assistant as a customs clerk, and no one may act as a customs clerk without registration. If the Director-General considers that a clerk committed misconduct, dishonesty, or fraud in the discharge of duties, the Director-General must suspend or cancel the registration by written notice, but only after giving the clerk an opportunity to answer the charge in writing.
+- An agent, broker, importer, or exporter must apply in the approved form to register any designated assistant as a customs clerk, and no one may act as a customs clerk without registration.
+- If the Director-General considers that a clerk committed misconduct, dishonesty, or fraud in the discharge of duties, the Director-General must suspend or cancel the registration by written notice, but only after giving the clerk an opportunity to answer the charge in writing.
 
 Officer can:
 - Refuse to transact Customs business with a person acting as a customs clerk who is not registered with the Director-General (s.120(3)).
@@ -78,7 +83,8 @@ and shall, on conviction, be liable to a fine not exceeding 20,000 rupees.
 
 ### What s.121 means
 
-Making or causing to be made an entry of goods without being duly authorised by the importer, exporter, or consignee is a criminal offence. This applies to unauthorised agents or brokers, persons who are not designated clerks, and even authorised or designated persons who act without the owner's authorisation, carrying a fine up to 20,000 rupees on conviction.
+- Making or causing to be made an entry of goods without being duly authorised by the importer, exporter, or consignee is a criminal offence.
+- This applies to unauthorised agents or brokers, persons who are not designated clerks, and even authorised or designated persons who act without the owner's authorisation, carrying a fine up to 20,000 rupees on conviction.
 
 Officer can:
 - Report for prosecution any person who makes or causes an entry of goods without being duly authorised by the importer, exporter, or consignee (s.121).
@@ -100,7 +106,8 @@ other reasonable information as he may determine.
 
 ### What s.122 means
 
-Whenever someone applies to the Director-General to transact business on another person's behalf, the Director-General may require them to produce written authority from that other person. If they fail to produce it, the application may be rejected, and the Director-General may also require the authority to specify the business and other reasonable details.
+- Whenever someone applies to the Director-General to transact business on another person's behalf, the Director-General may require them to produce written authority from that other person.
+- If they fail to produce it, the application may be rejected, and the Director-General may also require the authority to specify the business and other reasonable details.
 
 Officer can:
 - Request written authority specifying the business and reasonable details when acting for the Director-General on an application to transact business for another person, and reject the application if it is not produced (s.122(1)–(2)).
@@ -129,7 +136,8 @@ such liability.
 
 ### What s.123 means
 
-An agent, broker, or other person acting on behalf of a goods owner is deemed to be the owner for the purposes of the Act and is personally liable for all duties, excise duty, taxes, and statutory acts required of the owner. That personal liability stops for duties or acts falling due after the person ceases to be the owner's agent unless they undertook personal liability, and the actual owner is never relieved of liability.
+- An agent, broker, or other person acting on behalf of a goods owner is deemed to be the owner for the purposes of the Act and is personally liable for all duties, excise duty, taxes, and statutory acts required of the owner.
+- That personal liability stops for duties or acts falling due after the person ceases to be the owner's agent unless they undertook personal liability, and the actual owner is never relieved of liability.
 
 Officer can:
 - Hold an agent, broker, or other representative personally liable for duties, excise duty, taxes, and required acts performed while acting for the owner, without relieving the owner (s.123(1), (3)).
@@ -154,7 +162,8 @@ from any liability to prosecution in respect of any such offence.
 
 ### What s.124 means
 
-An owner of goods is liable for the acts and declarations of a duly authorised agent or designated clerk and may be prosecuted as if the owner committed the offence, unless the owner establishes otherwise to the Director-General's satisfaction. However, an owner cannot be sentenced to imprisonment for an offence committed by their agent or clerk unless the owner actually consented to it, and the agent or clerk remains open to prosecution as well.
+- An owner of goods is liable for the acts and declarations of a duly authorised agent or designated clerk and may be prosecuted as if the owner committed the offence, unless the owner establishes otherwise to the Director-General's satisfaction.
+- However, an owner cannot be sentenced to imprisonment for an offence committed by their agent or clerk unless the owner actually consented to it, and the agent or clerk remains open to prosecution as well.
 
 Officer can:
 - Attribute an authorised agent's or designated clerk's acts and declarations to the owner for liability and prosecution unless the owner establishes otherwise to the Director-General's satisfaction (s.124(1)).

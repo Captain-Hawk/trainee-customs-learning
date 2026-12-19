@@ -16,17 +16,20 @@ sources:
 ---
 
 {% floorCase %}
-In August 2026, a ship's agent discovers an error in the inward manifest 8 working days after the ship berthed at Port Louis and files an amendment. A trainee officer proposes fining the agent under reg.94's general penalty provision because the amendment was made past the 5-working-day window.
+- **Situation:** In August 2026, a ship's agent discovers an error in the inward manifest 8 working days after the ship berthed at Port Louis and files an amendment.
+- **Detail:** A trainee officer proposes fining the agent under reg.94's general penalty provision because the amendment was made past the 5-working-day window.
 ---answer---
-Under Customs Regulations reg.94A, the master or agent of an aircraft or ship who does not make all necessary amendments to ensure manifest accuracy within 5 working days after landing or berthing is not liable to pay any penalty to the Director-General for the period starting on 2 February 2022 and ending on 30 June 2028. Therefore, no penalty applies in August 2026, and reg.94(2)'s general fine of up to 100,000 rupees does not override that transitional exemption.
+- **Answer:** Under Customs Regulations reg.94A, the master or agent of an aircraft or ship who does not make all necessary amendments to ensure manifest accuracy within 5 working days after landing or berthing is not liable to pay any penalty to the Director-General for the period starting on 2 February 2022 and ending on 30 June 2028.
+- **Basis:** Therefore, no penalty applies in August 2026, and reg.94(2)'s general fine of up to 100,000 rupees does not override that transitional exemption.
 {% endfloorCase %}
 
 {% streetRule %}
-Regulatory securities take the form approved by the Director-General (reg.93), contravening any Customs Regulation without a specific penalty carries a fine up to 100,000 rupees plus possible forfeiture (reg.94), and masters or agents face no penalty for late manifest amendments between 2 February 2022 and 30 June 2028 (reg.94A).
+- **Rule:** Regulatory securities take the form approved by the Director-General (reg.93), contravening any Customs Regulation without a specific penalty carries a fine up to 100,000 rupees plus possible forfeiture (reg.94), and masters or agents face no penalty for late manifest amendments between 2 February 2022 and 30 June 2028 (reg.94A).
 {% endstreetRule %}
 
 {% why %}
-Regulation 94A states that it applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be, shall". For reg.93, reg.93A and reg.94, the Regulations do not state their purpose.
+- **Regulation 94A:** Regulation 94A states that it applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be, shall".
+- For reg.93, reg.93A and reg.94, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.93", "customs-regulations.txt" %}
@@ -38,7 +41,8 @@ form and manner as the Director-General may approve.
 
 ### What reg.93 means
 
-Whenever the Customs Regulations 1989 require a person to give security to Customs, the Director-General determines the acceptable form and manner of that security. Traders cannot insist on an unapproved form of guarantee.
+- Whenever the Customs Regulations 1989 require a person to give security to Customs, the Director-General determines the acceptable form and manner of that security.
+- Traders cannot insist on an unapproved form of guarantee.
 
 Officer can:
 - Verify that any security submitted under the Customs Regulations matches the form and manner approved by the Director-General (reg.93).
@@ -76,7 +80,8 @@ conformity with this regulation.
 
 ### What reg.93A means
 
-Regulation 93A supplies the detailed transitional mechanics for section 168 of the Customs Act, covering 2006–2007 security and duty-payment deadlines for export and pioneer status enterprises as well as continuing duty-free exemption for off-port duty-free shops that did not elect into the Deferred Duty and Tax Scheme. Those non-electing off-port duty-free shops remain subject to specified sub-regulations of regulation 90 with necessary adaptations.
+- Regulation 93A supplies the detailed transitional mechanics for section 168 of the Customs Act, covering 2006–2007 security and duty-payment deadlines for export and pioneer status enterprises as well as continuing duty-free exemption for off-port duty-free shops that did not elect into the Deferred Duty and Tax Scheme.
+- Those non-electing off-port duty-free shops remain subject to specified sub-regulations of regulation 90 with necessary adaptations.
 
 Officer can:
 - Apply the specified provisions of reg.90 to a non-electing off-port duty-free shop operating under reg.93A(3)–(4) (reg.93A(4)).
@@ -96,7 +101,8 @@ subject matter of the offence.
 
 ### What reg.94 means
 
-Breaching any provision of the Customs Regulations 1989 is a criminal offence. Where no specific penalty is laid down elsewhere in the regulations, the offender faces a fine up to 100,000 rupees on conviction, and the convicting court may also order forfeiture of the goods involved.
+- Breaching any provision of the Customs Regulations 1989 is a criminal offence.
+- Where no specific penalty is laid down elsewhere in the regulations, the offender faces a fine up to 100,000 rupees on conviction, and the convicting court may also order forfeiture of the goods involved.
 
 Officer can:
 - Report any contravention of the Customs Regulations for prosecution under reg.94(1)–(2) where no specific penalty is provided (reg.94(1)–(2)).
@@ -116,7 +122,8 @@ Director-General.
 
 ### What reg.94A means
 
-Regulation 94A grants a temporary penalty exemption for late manifest amendments. Between 2 February 2022 and 30 June 2028, a master or agent who fails to make all necessary manifest amendments within 5 working days after aircraft landing or ship berthing is not liable to pay any penalty to the Director-General.
+- Regulation 94A grants a temporary penalty exemption for late manifest amendments.
+- Between 2 February 2022 and 30 June 2028, a master or agent who fails to make all necessary manifest amendments within 5 working days after aircraft landing or ship berthing is not liable to pay any penalty to the Director-General.
 
 Officer can:
 - Apply the reg.94A penalty exemption for late manifest amendments during the period 2 February 2022 to 30 June 2028 (reg.94A).

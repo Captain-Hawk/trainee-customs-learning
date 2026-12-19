@@ -16,17 +16,24 @@ sources:
 ---
 
 {% floorCase %}
-A distiller receives a transferred still and makes the required declaration under regulation 63(3)(b), but no seals have been affixed to the still yet. Two weeks after receiving a licence to possess another still, the distiller still has not stamped it as directed by the Director-General, and a farmer arrives to remove wash residue from the distillery's wash vats for manure without giving prior written notice. An officer inspects the distillery.
+- **Situation:** A distiller receives a transferred still and makes the required declaration under regulation 63(3)(b), but no seals have been affixed to the still yet.
+- **Detail:** Two weeks after receiving a licence to possess another still, the distiller still has not stamped it as directed by the Director-General, and a farmer arrives to remove wash residue from the distillery's wash vats for manure without giving prior written notice.
+- **Detail:** An officer inspects the distillery.
 ---answer---
-Under Excise Regulations reg.64(1) and reg.65(1), the Director-General cannot register a person in possession of a still unless seals have been affixed to the still. Under reg.66, a person licensed or authorised to possess a still must have the required stamp or impression marked, stamped, or affixed within 7 days of issue of the licence or authorisation, so two weeks is overdue. Under reg.67, anyone wishing to remove residue of wash from a distillery's wash vats for manure or another lawful purpose must first give prior written notice to the Director-General stating the quantity required.
+- **Answer:** Under Excise Regulations reg.64(1) and reg.65(1), the Director-General cannot register a person in possession of a still unless seals have been affixed to the still.
+- **Basis:** Under reg.66, a person licensed or authorised to possess a still must have the required stamp or impression marked, stamped, or affixed within 7 days of issue of the licence or authorisation, so two weeks is overdue.
+- **Basis:** Under reg.67, anyone wishing to remove residue of wash from a distillery's wash vats for manure or another lawful purpose must first give prior written notice to the Director-General stating the quantity required.
 {% endfloorCase %}
 
 {% streetRule %}
-A person in possession of a still cannot be registered until seals are affixed (reg.64–65), must stamp the still within 7 days of authorisation (reg.66), must give prior written notice before removing molasses or wash residue (reg.67), and must equip distilleries, storerooms, and transparent discharge boxes with fastenings for both Customs and manufacturer locks (reg.68).
+- **Rule:** A person in possession of a still cannot be registered until seals are affixed (reg.64–65), must stamp the still within 7 days of authorisation (reg.66), must give prior written notice before removing molasses or wash residue (reg.67), and must equip distilleries, storerooms, and transparent discharge boxes with fastenings for both Customs and manufacturer locks (reg.68).
 {% endstreetRule %}
 
 {% why %}
-Their direct effect is to control still registration, sealing, and identification, require prior notice for molasses and wash residue removals, and enforce physical dual-lock security in distilleries. Regulation 65(2) states that the Director-General shall "affix seals to the still". Regulation 67 states that it applies "for the purpose of using them as manure or in the manufacture of manure or for any other lawful purpose shall give a prior notice, in writing, to the Director-General stating the". For reg.64, reg.66 and reg.68, the Regulations do not state their purpose.
+- **Purpose:** Their direct effect is to control still registration, sealing, and identification, require prior notice for molasses and wash residue removals, and enforce physical dual-lock security in distilleries.
+- **Regulation 65(2):** Regulation 65(2) states that the Director-General shall "affix seals to the still".
+- **Regulation 67:** Regulation 67 states that it applies "for the purpose of using them as manure or in the manufacture of manure or for any other lawful purpose shall give a prior notice, in writing, to the Director-General stating the".
+- For reg.64, reg.66 and reg.68, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.64", "excise-regulations.txt" %}
@@ -40,7 +47,8 @@ possession of the still.
 
 ### What reg.64 means
 
-When a transferee makes a declaration under regulation 63(3)(b), the Director-General must register that person to authorise possession of the still, subject to the sealing requirement in regulation 65. Paragraph (2) was revoked by GN 1 of 2010.
+- When a transferee makes a declaration under regulation 63(3)(b), the Director-General must register that person to authorise possession of the still, subject to the sealing requirement in regulation 65.
+- Paragraph (2) was revoked by GN 1 of 2010.
 
 Officer can:
 - Register a transferee who has made a declaration under reg.63(3)(b) to authorise possession of the still once reg.65 is satisfied (reg.64(1)).
@@ -60,7 +68,8 @@ General.
 
 ### What reg.65 means
 
-Registration of a person possessing a still is prohibited until seals have been affixed to the still. If a person's registration is cancelled, the Director-General must affix seals to the still, and if any seals on a still are broken or damaged, the person in possession must notify the Director-General immediately upon becoming aware of it.
+- Registration of a person possessing a still is prohibited until seals have been affixed to the still.
+- If a person's registration is cancelled, the Director-General must affix seals to the still, and if any seals on a still are broken or damaged, the person in possession must notify the Director-General immediately upon becoming aware of it.
 
 Officer can:
 - Refuse registration of a person possessing a still until seals are affixed (reg.65(1)).
@@ -78,7 +87,8 @@ manner as the Director-General may direct.
 
 ### What reg.66 means
 
-Within 7 days of receiving a licence or authorisation to possess a still, the holder must have a stamp or impression marked, stamped, or affixed on the still—or on the specific parts required by the Director-General—in the form and manner directed by the Director-General. This ensures every authorised still carries an official identifying mark promptly after authorisation.
+- Within 7 days of receiving a licence or authorisation to possess a still, the holder must have a stamp or impression marked, stamped, or affixed on the still—or on the specific parts required by the Director-General—in the form and manner directed by the Director-General.
+- This ensures every authorised still carries an official identifying mark promptly after authorisation.
 
 Officer can:
 - Require a still holder to mark, stamp, or affix the Director-General's directed stamp or impression within 7 days of licence or authorisation issue (reg.66).
@@ -95,7 +105,8 @@ General stating the quantity of molasses or residue of wash required.
 
 ### What reg.67 means
 
-Anyone who wants to remove molasses from a sugar factory or wash residue from a distillery's wash vats—whether for use as manure, to manufacture manure, or for another lawful purpose—must first give written notice to the Director-General stating the quantity required. Removal cannot proceed without that prior written notice.
+- Anyone who wants to remove molasses from a sugar factory or wash residue from a distillery's wash vats—whether for use as manure, to manufacture manure, or for another lawful purpose—must first give written notice to the Director-General stating the quantity required.
+- Removal cannot proceed without that prior written notice.
 
 Officer can:
 - Require prior written notice stating the quantity required before molasses or wash residue is removed from a sugar factory or distillery wash vats (reg.67).
@@ -116,7 +127,8 @@ have proper fastenings for locks or seals for both Customs and the manufacturer.
 
 ### What reg.68 means
 
-Unless the Director-General gives written authorisation otherwise, both a distillery and its storeroom must have proper fastenings for Customs locks and the manufacturer's locks. Every still's discharge pipe from the worm or refrigerators must be enclosed in a transparent-sided box connected to fixed pipes for alcohol and feints or low wines, built to the Director-General's satisfaction with lock or seal fastenings for both Customs and the manufacturer.
+- Unless the Director-General gives written authorisation otherwise, both a distillery and its storeroom must have proper fastenings for Customs locks and the manufacturer's locks.
+- Every still's discharge pipe from the worm or refrigerators must be enclosed in a transparent-sided box connected to fixed pipes for alcohol and feints or low wines, built to the Director-General's satisfaction with lock or seal fastenings for both Customs and the manufacturer.
 
 Officer can:
 - Require dual-lock fastenings (Customs and manufacturer) on the distillery, its storeroom, and every still's transparent discharge box (reg.68(1)–(3)).

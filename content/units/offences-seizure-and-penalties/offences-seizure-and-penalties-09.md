@@ -17,17 +17,22 @@ sources:
 ---
 
 {% floorCase %}
-During an inspection, officers find a still together with wash on unlicensed premises, and a licensed operator who had his licence revoked with immediate effect refuses to surrender the licence within 7 days and tears down the revocation notice posted on the premises. What evidentiary rules, offences, and penalties apply?
+- **Situation:** During an inspection, officers find a still together with wash on unlicensed premises, and a licensed operator who had his licence revoked with immediate effect refuses to surrender the licence within 7 days and tears down the revocation notice posted on the premises.
+- **Question:** What evidentiary rules, offences, and penalties apply?
 ---answer---
-Under Excise Act s.47(c), the presence of a still together with wash on any premises is evidence of unlawful distillation of excisable goods unless the contrary is proved. Tearing down a revocation notice affixed under s.49(2)(c) is an offence under s.45(2)(g), and failing to surrender a revoked licence within 7 days of notification is an offence under s.49(7)–(8). Where no specific penalty is provided, s.48(1) imposes a fine up to 50,000 rupees and up to 2 years' imprisonment, plus payment of any excise duty, customs duty, VAT, and licence fee due (s.48(2)). If the licensee wishes to contest an immediate revocation, he has 14 days to submit written reasons for reinstatement (s.49(4)).
+- **Answer:** Under Excise Act s.47(c), the presence of a still together with wash on any premises is evidence of unlawful distillation of excisable goods unless the contrary is proved.
+- **Basis:** Tearing down a revocation notice affixed under s.49(2)(c) is an offence under s.45(2)(g), and failing to surrender a revoked licence within 7 days of notification is an offence under s.49(7)–(8).
+- **Basis:** Where no specific penalty is provided, s.48(1) imposes a fine up to 50,000 rupees and up to 2 years' imprisonment, plus payment of any excise duty, customs duty, VAT, and licence fee due (s.48(2)).
+- **Basis:** If the licensee wishes to contest an immediate revocation, he has 14 days to submit written reasons for reinstatement (s.49(4)).
 {% endfloorCase %}
 
 {% streetRule %}
-Excise Act s.45 covers unauthorized entry to locked factories, false declarations, non-payment, and notice removal; claimants must prove a seizure was illegal (s.46); s.47 sets evidentiary rules for alcoholometers, factory goods, stills with wash, and Director-General certificates; default penalties are up to 50,000 rupees and 2 years plus unpaid duties/fees (s.48); the licensing authority may suspend, revoke, or cancel licences with 14-day representation rights (s.49); and Customs Act s.162 compounding applies to excise duty and MID levy (s.50).
+- **Rule:** Excise Act s.45 covers unauthorized entry to locked factories, false declarations, non-payment, and notice removal; claimants must prove a seizure was illegal (s.46); s.47 sets evidentiary rules for alcoholometers, factory goods, stills with wash, and Director-General certificates; default penalties are up to 50,000 rupees and 2 years plus unpaid duties/fees (s.48); the licensing authority may suspend, revoke, or cancel licences with 14-day representation rights (s.49); and Customs Act s.162 compounding applies to excise duty and MID levy (s.50).
 {% endstreetRule %}
 
 {% why %}
-Section 49(2) states that authority shall "affix a notice of the revocation or cancellation in a conspicuous place of the licensed premises during a period of 14 days as from the date of the re". For s.45, s.46, s.47, s.48 and s.50, the Act does not state their purpose.
+- **Section 49(2):** Section 49(2) states that authority shall "affix a notice of the revocation or cancellation in a conspicuous place of the licensed premises during a period of 14 days as from the date of the re".
+- **Purpose:** For s.45, s.46, s.47, s.48 and s.50, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.45", "excise-act.txt" %}
@@ -60,7 +65,8 @@ shall commit an offence.
 
 ### What s.45 means
 
-Anyone other than an officer or police officer on duty who opens or enters a locked or sealed factory without lawful authority commits an offence. Subsection (2) also makes it an offence to submit a materially false declaration or certificate, refuse to produce permits or s.24 records, fail to pay excise duty, unlawfully obtain a refund, mislead an officer, disobey a Director-General direction, remove or damage a s.49 suspension/revocation notice, or contravene any other provision of the Act.
+- Anyone other than an officer or police officer on duty who opens or enters a locked or sealed factory without lawful authority commits an offence.
+- Subsection (2) also makes it an offence to submit a materially false declaration or certificate, refuse to produce permits or s.24 records, fail to pay excise duty, unlawfully obtain a refund, mislead an officer, disobey a Director-General direction, remove or damage a s.49 suspension/revocation notice, or contravene any other provision of the Act.
 
 Officer can:
 - Refer for prosecution any person committing an offence under s.45(1) or s.45(2)(a)–(h) (s.45(1)–(2)).
@@ -76,7 +82,8 @@ proving that the seizure was illegal shall lie on the person making the allegati
 
 ### What s.46 means
 
-In any court action or proceeding arising from a seizure of goods under the Excise Act, the seizure is not presumed unlawful. The burden of proving that the seizure was illegal lies on the person making that allegation.
+- In any court action or proceeding arising from a seizure of goods under the Excise Act, the seizure is not presumed unlawful.
+- The burden of proving that the seizure was illegal lies on the person making that allegation.
 
 Officer can:
 - Rely on s.46 so that any claimant challenging an Excise Act seizure bears the burden of proving illegality (s.46).
@@ -102,7 +109,8 @@ evidence of all the facts stated therein without proof of his handwriting.
 
 ### What s.47 means
 
-Section 47 sets four evidentiary rules for Excise Act prosecutions: an alcoholometer reading is inadmissible unless it matches the standard alcoholometer at the Director-General's Office, and excisable goods found in a factory are presumed manufactured there. In addition, a still found with wash or residue of wash is evidence of unlawful distillation, and a Director-General's certificate is evidence of its stated facts without proving handwriting, with these last three presumptions standing unless the contrary is proved.
+- Section 47 sets four evidentiary rules for Excise Act prosecutions: an alcoholometer reading is inadmissible unless it matches the standard alcoholometer at the Director-General's Office, and excisable goods found in a factory are presumed manufactured there.
+- In addition, a still found with wash or residue of wash is evidence of unlawful distillation, and a Director-General's certificate is evidence of its stated facts without proving handwriting, with these last three presumptions standing unless the contrary is proved.
 
 Officer can:
 - Rely on the rebuttable presumptions in s.47(b)–(d) and on alcoholometer readings verified against the standard alcoholometer at the Director-General's Office (s.47(a)–(d)).
@@ -126,7 +134,8 @@ subject-matter of the offence; and
 
 ### What s.48 means
 
-For any Excise Act offence that does not have its own specific penalty, the default penalty on conviction is a fine up to 50,000 rupees and up to 2 years' imprisonment. In addition to any fine or imprisonment for any Excise Act offence, the convicted person must pay all excise duty, customs duty, and VAT due on the goods involved, plus any payable licence fee.
+- For any Excise Act offence that does not have its own specific penalty, the default penalty on conviction is a fine up to 50,000 rupees and up to 2 years' imprisonment.
+- In addition to any fine or imprisonment for any Excise Act offence, the convicted person must pay all excise duty, customs duty, and VAT due on the goods involved, plus any payable licence fee.
 
 Officer can:
 - Seek both the residual penalty under s.48(1) (where no specific penalty applies) and recovery of due excise duty, customs duty, VAT, and licence fees under s.48(2) on conviction (s.48(1)–(2)).
@@ -212,7 +221,8 @@ authority.
 
 ### What s.49 means
 
-The licensing authority can refuse to renew, suspend, revoke, or cancel an excise licence on any of 17 listed grounds—ranging from false application information and unpaid duties or licence fees to public-safety risks or unfit directors. Normally, the authority must give written notice of reasons and allow 14 days for written representations, though it may act with immediate effect and give 14 days to seek reinstatement; it must affix a conspicuous notice on the premises (for 14 days on revocation/cancellation), no fee refund or compensation is payable, a suspended licence can only be reinstated once the reason ceases to exist, and a revoked or cancelled licence must be surrendered within 7 days (failure to surrender is an offence).
+- The licensing authority can refuse to renew, suspend, revoke, or cancel an excise licence on any of 17 listed grounds—ranging from false application information and unpaid duties or licence fees to public-safety risks or unfit directors.
+- Normally, the authority must give written notice of reasons and allow 14 days for written representations, though it may act with immediate effect and give 14 days to seek reinstatement; it must affix a conspicuous notice on the premises (for 14 days on revocation/cancellation), no fee refund or compensation is payable, a suspended licence can only be reinstated once the reason ceases to exist, and a revoked or cancelled licence must be surrendered within 7 days (failure to surrender is an offence).
 
 Officer can:
 - Affix (for the licensing authority) a conspicuous notice of suspension or a 14-day notice of revocation/cancellation on the licensed premises, and refer non-surrender after 7 days as an offence (s.49(2)(b)–(c), (7)–(8)).
@@ -229,7 +239,8 @@ Section 162 of the Customs Act shall apply to excise duty and MID levy.
 
 ### What s.50 means
 
-Section 50 extends the Customs Act compounding framework to the Excise Act. Specifically, section 162 of the Customs Act applies to excise duty and MID levy.
+- Section 50 extends the Customs Act compounding framework to the Excise Act.
+- Specifically, section 162 of the Customs Act applies to excise duty and MID levy.
 
 Officer can:
 - Apply the Customs Act s.162 compounding framework to offences involving excise duty and MID levy (s.50).

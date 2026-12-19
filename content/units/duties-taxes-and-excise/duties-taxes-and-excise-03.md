@@ -18,17 +18,23 @@ sources:
 ---
 
 {% floorCase %}
-A statutory corporation imports beverages packed in plastic bottles for home consumption and refuses to pay excise duty, MID levy, and the excise duty on plastic bottles, citing a general duty-exemption clause in its own enabling Act. It also argues that an older customs debt from six years ago is time-barred by limitation law. Separately, a claimant who won a court order for the return of seized goods demands immediate release while Customs appeals.
+- **Situation:** A statutory corporation imports beverages packed in plastic bottles for home consumption and refuses to pay excise duty, MID levy, and the excise duty on plastic bottles, citing a general duty-exemption clause in its own enabling Act.
+- **Detail:** It also argues that an older customs debt from six years ago is time-barred by limitation law.
+- **Detail:** Separately, a claimant who won a court order for the return of seized goods demands immediate release while Customs appeals.
 ---answer---
-Under Excise Act s.3(4), a general exemption from duty or levy in another enactment for a statutory corporation or any other person shall not be construed as an exemption from excise duty or MID levy under the Excise Act. Excise duty is chargeable under s.3(1), MID levy on Part II First Schedule goods for home consumption under s.3A(1), and excise duty on plastic bottles containing goods for home consumption under s.3AA(1) (H.S. Code 3923.30.10). Under Customs Act s.148(2), no law relating to the limitation of action bars or affects any action or remedy for recovering duty, excise duty, and taxes under customs laws. For the seized goods, under Customs Act s.149(1), execution of the judgment returning the goods is not stayed pending appeal if the claimant furnishes security to the court's satisfaction for restitution of the goods or payment of their full value if reversed on appeal.
+- **Answer:** Under Excise Act s.3(4), a general exemption from duty or levy in another enactment for a statutory corporation or any other person shall not be construed as an exemption from excise duty or MID levy under the Excise Act.
+- **Basis:** Excise duty is chargeable under s.3(1), MID levy on Part II First Schedule goods for home consumption under s.3A(1), and excise duty on plastic bottles containing goods for home consumption under s.3AA(1) (H.S.
+- **Basis:** Code 3923.30.10).
+- **Basis:** Under Customs Act s.148(2), no law relating to the limitation of action bars or affects any action or remedy for recovering duty, excise duty, and taxes under customs laws.
+- **Basis:** For the seized goods, under Customs Act s.149(1), execution of the judgment returning the goods is not stayed pending appeal if the claimant furnishes security to the court's satisfaction for restitution of the goods or payment of their full value if reversed on appeal.
 {% endfloorCase %}
 
 {% streetRule %}
-Recovery and forfeiture proceedings run in the Director-General's name with no limitation-of-action bar (Customs Act s.148), while return-of-goods judgments are not stayed on appeal if the claimant gives court-approved security for full value (s.149); under the Excise Act, excise duty (s.3), MID levy (s.3A), and plastic-bottle excise duty (s.3AA) apply according to the First Schedule and are not overridden by general exemptions in other enactments (s.3(4)).
+- **Rule:** Recovery and forfeiture proceedings run in the Director-General's name with no limitation-of-action bar (Customs Act s.148), while return-of-goods judgments are not stayed on appeal if the claimant gives court-approved security for full value (s.149); under the Excise Act, excise duty (s.3), MID levy (s.3A), and plastic-bottle excise duty (s.3AA) apply according to the First Schedule and are not overridden by general exemptions in other enactments (s.3(4)).
 {% endstreetRule %}
 
 {% why %}
-The Acts do not state their purpose for these sections; their direct effect is to ensure customs recovery actions are never time-barred by general limitation statutes, protect the revenue when seized goods are released pending appeal, and establish the core charging provisions for excise duty, MID levy, and plastic bottles containing goods.
+- The Acts do not state their purpose for these sections; their direct effect is to ensure customs recovery actions are never time-barred by general limitation statutes, protect the revenue when seized goods are released pending appeal, and establish the core charging provisions for excise duty, MID levy, and plastic bottles containing goods.
 {% endwhy %}
 
 {% law "Customs Act", "s.148", "customs-act.txt" %}
@@ -43,7 +49,8 @@ for the recovery of duty, excise duty and taxes under the customs laws.
 
 ### What s.148 means
 
-All legal proceedings to recover duty, excise duty, and taxes or to forfeit goods under customs laws must be brought in the name of the Director-General, subject to s.24A. No general limitation-of-action statute can bar or affect any action or remedy for recovering duty, excise duty, and taxes under customs laws.
+- All legal proceedings to recover duty, excise duty, and taxes or to forfeit goods under customs laws must be brought in the name of the Director-General, subject to s.24A.
+- No general limitation-of-action statute can bar or affect any action or remedy for recovering duty, excise duty, and taxes under customs laws.
 
 Officer can:
 - Institute proceedings in the name of the Director-General for the recovery of duty, excise duty, and taxes or for the forfeiture of goods, subject to s.24A (s.148(1)).
@@ -67,7 +74,8 @@ appraisement under the authority of the court.
 
 ### What s.149 means
 
-If a court orders the return of goods to an owner or claimant and an appeal is filed, execution of that judgment is not stayed if the party furnishes security satisfactory to the court for returning the goods or paying their full value should the appeal succeed. The full value is determined by agreement between the parties, or by court-authorised appraisement if they cannot agree.
+- If a court orders the return of goods to an owner or claimant and an appeal is filed, execution of that judgment is not stayed if the party furnishes security satisfactory to the court for returning the goods or paying their full value should the appeal succeed.
+- The full value is determined by agreement between the parties, or by court-authorised appraisement if they cannot agree.
 
 Officer can:
 - Agree with the owner or claimant on the full value of the goods, or rely on court-authorised appraisement where there is no agreement, for the security required to release goods pending appeal (s.149(1)–(2)).
@@ -111,7 +119,8 @@ construed as an exemption from the payment of excise duty or MID levy under this
 
 ### What s.3 means
 
-Excise duty is chargeable on excisable goods, computed from the taxable base at the First Schedule rate, and payable to the Director-General at the time specified in the First Schedule (or under s.9A(3) of the Customs Act for compliant manufacturers holding valid Part I Second Schedule licences). Exemptions in Part IA of the First Schedule apply only when their conditions are fulfilled, and a general duty or levy exemption in another enactment for a statutory corporation or any other person does not exempt them from excise duty or MID levy under the Excise Act.
+- Excise duty is chargeable on excisable goods, computed from the taxable base at the First Schedule rate, and payable to the Director-General at the time specified in the First Schedule (or under s.9A(3) of the Customs Act for compliant manufacturers holding valid Part I Second Schedule licences).
+- Exemptions in Part IA of the First Schedule apply only when their conditions are fulfilled, and a general duty or levy exemption in another enactment for a statutory corporation or any other person does not exempt them from excise duty or MID levy under the Excise Act.
 
 Officer can:
 - Compute and collect excise duty on excisable goods using the taxable base and rate in the First Schedule, at the time specified in the First Schedule or Customs Act s.9A(3) (s.3(1)–(2)).
@@ -134,7 +143,8 @@ goods as specified in Part II of the First Schedule; and
 
 ### What s.3A means
 
-A MID levy is chargeable on excisable goods listed in Part II of the First Schedule when they are for home consumption. It is calculated on the taxable base at the Part II First Schedule rate and is payable to the Director-General at the time set in the First Schedule.
+- A MID levy is chargeable on excisable goods listed in Part II of the First Schedule when they are for home consumption.
+- It is calculated on the taxable base at the Part II First Schedule rate and is payable to the Director-General at the time set in the First Schedule.
 
 Officer can:
 - Charge and collect MID levy on Part II First Schedule excisable goods entered for home consumption at the rate and time specified in the First Schedule (s.3A(1)–(2)).
@@ -154,7 +164,9 @@ Code 3923.30.10 as set out in Part I of the First Schedule; and
 
 ### What s.3AA means
 
-Plastic bottles containing goods meant for home consumption are subject to excise duty. The duty is calculated using the taxable base and rate under H.S. Code 3923.30.10 in Part I of the First Schedule and is payable to the Director-General at the time specified in the First Schedule.
+- Plastic bottles containing goods meant for home consumption are subject to excise duty.
+- The duty is calculated using the taxable base and rate under H.S.
+- Code 3923.30.10 in Part I of the First Schedule and is payable to the Director-General at the time specified in the First Schedule.
 
 Officer can:
 - Charge and collect excise duty on plastic bottles containing goods meant for home consumption using the taxable base and rate under H.S. Code 3923.30.10 in Part I of the First Schedule (s.3AA(1)–(2)).

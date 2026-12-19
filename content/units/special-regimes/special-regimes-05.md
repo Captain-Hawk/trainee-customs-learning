@@ -18,17 +18,24 @@ sources:
 ---
 
 {% floorCase %}
-An importer returns 10 days after passing a perfect entry to reclaim samples taken earlier by an officer for official testing. Elsewhere, a departing visitor presents goods bought at a Deferred Duty and Tax Scheme shop where the visitor paid taxes upfront, seeking a refund of 250 rupees in total taxes before administrative charges. Meanwhile, the shop operator has not submitted its monthly return 22 days after month-end. What do the regulations require?
+- **Situation:** An importer returns 10 days after passing a perfect entry to reclaim samples taken earlier by an officer for official testing.
+- **Detail:** Elsewhere, a departing visitor presents goods bought at a Deferred Duty and Tax Scheme shop where the visitor paid taxes upfront, seeking a refund of 250 rupees in total taxes before administrative charges.
+- **Detail:** Meanwhile, the shop operator has not submitted its monthly return 22 days after month-end.
+- **Question:** What do the regulations require?
 ---answer---
-Because the importer did not claim the official samples within one week after the date of passing the perfect entry, the samples may be disposed of in such manner as the Comptroller deems fit (reg.77(1)–(2)). For the visitor's refund claim, no refund of duty, excise duty, and taxes may be made where the amount otherwise refundable before deducting administrative charges is less than 300 rupees in the aggregate (reg.90(8)). For the shop operator, every operator must submit the monthly return and pay the duty, excise duty, and taxes payable not later than 20 days after the end of every month (reg.90(10)), so the operator is overdue.
+- **Answer:** Because the importer did not claim the official samples within one week after the date of passing the perfect entry, the samples may be disposed of in such manner as the Comptroller deems fit (reg.77(1)–(2)).
+- **Basis:** For the visitor's refund claim, no refund of duty, excise duty, and taxes may be made where the amount otherwise refundable before deducting administrative charges is less than 300 rupees in the aggregate (reg.90(8)).
+- **Basis:** For the shop operator, every operator must submit the monthly return and pay the duty, excise duty, and taxes payable not later than 20 days after the end of every month (reg.90(10)), so the operator is overdue.
 {% endfloorCase %}
 
 {% streetRule %}
-Official samples must be returned if claimed within one week of passing the perfect entry or may be disposed of (reg.77); Deferred Duty and Tax Scheme shops and duty-free shops operate under strict approval, bond, monthly return, annual audited stocktaking, and eligible-buyer rules (reg.90, reg.90A). Sections 1 and 2 of the Freeport Act establish its short title and core statutory definitions (Freeport Act s.1, s.2).
+- **Rule:** Official samples must be returned if claimed within one week of passing the perfect entry or may be disposed of (reg.77); Deferred Duty and Tax Scheme shops and duty-free shops operate under strict approval, bond, monthly return, annual audited stocktaking, and eligible-buyer rules (reg.90, reg.90A).
+- **Key point:** Sections 1 and 2 of the Freeport Act establish its short title and core statutory definitions (Freeport Act s.1, s.2).
 {% endstreetRule %}
 
 {% why %}
-Customs Regulations reg.77, reg.90, and reg.90A do not state an overarching purpose, though reg.90(16) requires the approved person to promote tax-free shopping in Mauritius, including the Voucher Scheme. For Freeport Act s.1 and s.2, the Act does not state its purpose.
+- **Purpose:** Customs Regulations reg.77, reg.90, and reg.90A do not state an overarching purpose, though reg.90(16) requires the approved person to promote tax-free shopping in Mauritius, including the Voucher Scheme.
+- For Freeport Act s.1 and s.2, the Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.77", "customs-regulations.txt" %}
@@ -42,7 +49,8 @@ manner as the Comptroller may deem fit.
 
 ### What reg.77 means
 
-When an officer takes samples for any purpose under the Customs Act or Customs Regulations, those samples must be returned to the importer as far as possible if the importer claims them within one week after the perfect entry is passed. If the importer does not claim them within that one-week window, the Comptroller may dispose of them as deemed fit.
+- When an officer takes samples for any purpose under the Customs Act or Customs Regulations, those samples must be returned to the importer as far as possible if the importer claims them within one week after the perfect entry is passed.
+- If the importer does not claim them within that one-week window, the Comptroller may dispose of them as deemed fit.
 
 Officer can:
 - Dispose of unclaimed official samples in such manner as the Comptroller deems fit once one week has elapsed after the passing of the perfect entry (reg.77(2)).
@@ -231,7 +239,9 @@ the Voucher Scheme;
 
 ### What reg.90 means
 
-Regulation 90 sets out the complete framework for operating a Deferred Duty and Tax Scheme shop, including premises approval, VAT registration, logogram display, security by bond, record-keeping, and sales rules for visitors, departing citizens, foreign-bound masters and crew, diplomatic agents, and other approved shops. Tax-free sales require delivery under Customs control at the port or airport (or diplomatic exemption certificates), while visitors who take immediate delivery pay taxes upfront and may claim a departure refund if the aggregate refundable amount before administrative charges is at least 300 rupees. Operators must submit monthly returns and payments within 20 days of month-end, conduct annual physical stocktakings certified by a qualified auditor, and pay immediately on any stock deficiency; the regulation also establishes the 200-rupee visitor Voucher Scheme (redeemable on locally-manufactured products of at least 1,000 rupees) with monthly returns due within 25 days.
+- Regulation 90 sets out the complete framework for operating a Deferred Duty and Tax Scheme shop, including premises approval, VAT registration, logogram display, security by bond, record-keeping, and sales rules for visitors, departing citizens, foreign-bound masters and crew, diplomatic agents, and other approved shops.
+- Tax-free sales require delivery under Customs control at the port or airport (or diplomatic exemption certificates), while visitors who take immediate delivery pay taxes upfront and may claim a departure refund if the aggregate refundable amount before administrative charges is at least 300 rupees.
+- Operators must submit monthly returns and payments within 20 days of month-end, conduct annual physical stocktakings certified by a qualified auditor, and pay immediately on any stock deficiency; the regulation also establishes the 200-rupee visitor Voucher Scheme (redeemable on locally-manufactured products of at least 1,000 rupees) with monthly returns due within 25 days.
 
 Officer can:
 - Approve premises, logograms, receipt forms, and return forms for Deferred Duty and Tax Scheme shops and require an adequate bond with at least one surety (reg.90(2), (4)(a), (5), (10)).
@@ -264,7 +274,8 @@ necessary to bring them in conformity with this regulation.
 
 ### What reg.90A means
 
-Goods intended for sale at a duty-free shop must be entered for export with the relevant warehousing import and export entries. Duty-free shop operators may sell goods free of duty, excise duty, and taxes only to passengers leaving for or arriving from a foreign port or airport, masters or crew leaving for a foreign port or airport, another duty-free shop, or a Deferred Duty and Tax Scheme shop (with a temporary 5 June 2020 to 31 December 2023 window for tax-paid sales to other persons), and are subject to the bond, record-keeping, monthly return, annual audited stocktaking, and on-demand stocktaking rules of regulation 90.
+- Goods intended for sale at a duty-free shop must be entered for export with the relevant warehousing import and export entries.
+- Duty-free shop operators may sell goods free of duty, excise duty, and taxes only to passengers leaving for or arriving from a foreign port or airport, masters or crew leaving for a foreign port or airport, another duty-free shop, or a Deferred Duty and Tax Scheme shop (with a temporary 5 June 2020 to 31 December 2023 window for tax-paid sales to other persons), and are subject to the bond, record-keeping, monthly return, annual audited stocktaking, and on-demand stocktaking rules of regulation 90.
 
 Officer can:
 - Require duty-free shop goods to be entered for export with relevant warehousing import and export entries (reg.90A(1)).
@@ -280,7 +291,8 @@ This Act may be cited as the Freeport Act .
 
 ### What s.1 means
 
-Section 1 gives the statute its official short title: the Freeport Act. This title is used when citing the Act in legal notices, entries, and proceedings.
+- Section 1 gives the statute its official short title: the Freeport Act.
+- This title is used when citing the Act in legal notices, entries, and proceedings.
 
 Officer can:
 - Cite the statute as the Freeport Act in official notices and proceedings (s.1).
@@ -363,7 +375,8 @@ Act.
 
 ### What s.2 means
 
-Section 2 defines the key terms used throughout the Freeport Act, linking terms such as "bonded warehouse", "Customs", "customs laws", "duty", "export", and "import" directly to the Customs Act, and "excise duty" to the Excise Act. It also distinguishes between a private freeport developer (carrying out item 1 activities of the Second Schedule under a certificate), a third party freeport developer (carrying out item 2 activities under a certificate and licence), and a freeport operator (carrying out item 3 activities under a certificate), and identifies the Director-General of the Authority and the Chief Executive Officer of the Economic Development Board.
+- Section 2 defines the key terms used throughout the Freeport Act, linking terms such as "bonded warehouse", "Customs", "customs laws", "duty", "export", and "import" directly to the Customs Act, and "excise duty" to the Excise Act.
+- It also distinguishes between a private freeport developer (carrying out item 1 activities of the Second Schedule under a certificate), a third party freeport developer (carrying out item 2 activities under a certificate and licence), and a freeport operator (carrying out item 3 activities under a certificate), and identifies the Director-General of the Authority and the Chief Executive Officer of the Economic Development Board.
 
 Officer can:
 - Apply the statutory definitions in s.2 when interpreting terms such as "freeport developer", "freeport operator", "freeport zone", and "customs laws" under the Freeport Act (s.2).

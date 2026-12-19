@@ -15,17 +15,26 @@ sources:
 ---
 
 {% floorCase %}
-A 45-year-old passenger lands from Dubai with 2 litres of whisky, 2 litres of wine and 200 grammes of cigarettes. Her 17-year-old son carries 1 litre of gin. Both walk towards the green channel. What does the law allow them?
+- **Situation:** A 45-year-old passenger lands from Dubai with 2 litres of whisky, 2 litres of wine and 200 grammes of cigarettes.
+- **Detail:** Her 17-year-old son carries 1 litre of gin.
+- **Detail:** Both walk towards the green channel.
+- **Question:** What does the law allow them?
 ---answer---
-A passenger aged 18 or over gets one of two options: option (a) is 250 grammes of tobacco, 1 litre of spirits and 2 litres of wine, ale or beer; option (b) is 250 grammes of tobacco plus either 2 litres of spirits or 4 litres of wine, ale or beer (item E8(2)). Her cigarettes are within the 250 grammes. Her alcohol fits neither option in full: under option (a) 1 litre of whisky is above the allowance, and under option (b) the 2 litres of wine are above it. Duty and VAT are payable on the quantity above the allowance (item E8(2)), so she has dutiable goods and the green channel is not for her (reg.80(2) CR). Her son is under 18, so the alcohol and tobacco allowance does not apply to him at all (item E8(2)).
+- **Answer:** A passenger aged 18 or over gets one of two options: option (a) is 250 grammes of tobacco, 1 litre of spirits and 2 litres of wine, ale or beer; option (b) is 250 grammes of tobacco plus either 2 litres of spirits or 4 litres of wine, ale or beer (item E8(2)).
+- **Basis:** Her cigarettes are within the 250 grammes.
+- **Basis:** Her alcohol fits neither option in full: under option (a) 1 litre of whisky is above the allowance, and under option (b) the 2 litres of wine are above it.
+- **Basis:** Duty and VAT are payable on the quantity above the allowance (item E8(2)), so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
+- **Basis:** Her son is under 18, so the alcohol and tobacco allowance does not apply to him at all (item E8(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-Only passengers aged 18 or over get the alcohol and tobacco allowance, and only one option: 250 g tobacco + 1 litre spirits + 2 litres wine, ale or beer, or 250 g tobacco + 2 litres spirits, or 250 g tobacco + 4 litres wine, ale or beer. Anything above it pays duty and VAT (item E8(2)). Travellers between Mauritius and Rodrigues get the same quantities on duty-free shop purchases, with VAT payable (item E96).
+- **Rule:** Only passengers aged 18 or over get the alcohol and tobacco allowance, and only one option: 250 g tobacco + 1 litre spirits + 2 litres wine, ale or beer, or 250 g tobacco + 2 litres spirits, or 250 g tobacco + 4 litres wine, ale or beer.
+- **Key point:** Anything above it pays duty and VAT (item E8(2)).
+- **Key point:** Travellers between Mauritius and Rodrigues get the same quantities on duty-free shop purchases, with VAT payable (item E96).
 {% endstreetRule %}
 
 {% why %}
-The Customs Tariff Act does not state the purpose of items E8 and E96.
+- **Purpose:** The Customs Tariff Act does not state the purpose of items E8 and E96.
 {% endwhy %}
 
 {% law "Customs Tariff Act", "item E8", "customs-tariff-act-part-ii.txt" %}
@@ -68,7 +77,11 @@ the Director-General.
 
 ### What item E8 means
 
-A passenger aged 18 or over may bring tobacco and alcohol for personal use duty-free, within one of two options. Option (a): up to 250 grammes of tobacco (cigars and cigarettes included), 1 litre of spirits and 2 litres of wine, ale or beer. Option (b): up to 250 grammes of tobacco plus either 2 litres of spirits or 4 litres of wine, ale or beer. Duty and VAT are payable on any quantity above the allowance, including quantities bought at a duty-free shop. These figures apply from 1 September 2025 (Finance Act 2025, s.12(b)(ii)(A)).
+- A passenger aged 18 or over may bring tobacco and alcohol for personal use duty-free, within one of two options.
+- Option (a): up to 250 grammes of tobacco (cigars and cigarettes included), 1 litre of spirits and 2 litres of wine, ale or beer.
+- Option (b): up to 250 grammes of tobacco plus either 2 litres of spirits or 4 litres of wine, ale or beer.
+- Duty and VAT are payable on any quantity above the allowance, including quantities bought at a duty-free shop.
+- These figures apply from 1 September 2025 (Finance Act 2025, s.12(b)(ii)(A)).
 
 Officer can:
 - Allow a passenger aged 18 or over the tobacco and alcohol in one option of item E8(2) duty-free (item E8(2)).
@@ -105,7 +118,8 @@ above.
 
 ### What item E96 means
 
-A passenger travelling between Mauritius and Rodrigues who buys tobacco and alcohol at a duty-free shop in an airport or port gets the same two options as item E8(2). VAT is payable on these goods, and duty and VAT are payable on any quantity above them.
+- A passenger travelling between Mauritius and Rodrigues who buys tobacco and alcohol at a duty-free shop in an airport or port gets the same two options as item E8(2).
+- VAT is payable on these goods, and duty and VAT are payable on any quantity above them.
 
 Officer can:
 - Allow the item E96 quantities free of duty on duty-free shop purchases between Mauritius and Rodrigues, with VAT payable (item E96).

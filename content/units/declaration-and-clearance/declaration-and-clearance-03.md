@@ -16,17 +16,23 @@ sources:
 ---
 
 {% floorCase %}
-A bank holding a draft with a bill of lading as guarantee of payment gives written notice to the Director-General before the importer passes an entry for a consignment of machinery imported in two split air shipments. The importer tries to pass the entry without the bank's consent and refuses to answer an officer's questions about the machinery's specifications, arguing that the bill of entry speaks for itself. Can Customs pass the entry without the bank's consent, and must the importer answer the officer's questions?
+- **Situation:** A bank holding a draft with a bill of lading as guarantee of payment gives written notice to the Director-General before the importer passes an entry for a consignment of machinery imported in two split air shipments.
+- **Detail:** The importer tries to pass the entry without the bank's consent and refuses to answer an officer's questions about the machinery's specifications, arguing that the bill of entry speaks for itself.
+- **Question:** Can Customs pass the entry without the bank's consent, and must the importer answer the officer's questions?
 ---answer---
-Under Customs Act s.33(1), once the holder of a draft with a bill of lading in guarantee of payment gives written notice to the Director-General, the Director-General must not allow the passing of entry of those goods without the holder's written consent. Under s.35(1) and (2), any person making an entry must, if required by the Director-General, answer questions relating to the goods referred to in the entry, and the entry is deemed to be a self-assessment with respect to the particulars contained in it. Under s.30A, importing the machinery in multiple or split shipments under the same classification is permitted only if allowed by the Director-General on such conditions as the Director-General determines.
+- **Answer:** Under Customs Act s.33(1), once the holder of a draft with a bill of lading in guarantee of payment gives written notice to the Director-General, the Director-General must not allow the passing of entry of those goods without the holder's written consent.
+- **Basis:** Under s.35(1) and (2), any person making an entry must, if required by the Director-General, answer questions relating to the goods referred to in the entry, and the entry is deemed to be a self-assessment with respect to the particulars contained in it.
+- **Basis:** Under s.30A, importing the machinery in multiple or split shipments under the same classification is permitted only if allowed by the Director-General on such conditions as the Director-General determines.
 {% endfloorCase %}
 
 {% streetRule %}
-Import entries are made on prescribed forms for home consumption, warehousing, transhipment, or transit—with exceptions for airfreight newspapers, disaster relief, emergencies, and authorised monthly consolidated air entries (s.30)—while every entry counts as a self-assessment requiring answers to questions and a processing fee (s.35), and a draft-holder's written notice blocks passing of entry without written consent (s.33).
+- **Rule:** Import entries are made on prescribed forms for home consumption, warehousing, transhipment, or transit—with exceptions for airfreight newspapers, disaster relief, emergencies, and authorised monthly consolidated air entries (s.30)—while every entry counts as a self-assessment requiring answers to questions and a processing fee (s.35), and a draft-holder's written notice blocks passing of entry without written consent (s.33).
 {% endstreetRule %}
 
 {% why %}
-Their direct effect is to prescribe the forms and exceptions for import entries, allow split shipments under one classification, protect holders of drafts and bills of lading, specify how bill-of-entry particulars are arranged, and treat entries as self-assessments subject to questioning and processing fees. Section 33(2) states that the importer shall "have no claim against the Director-General for any expenses or other costs incurred by him in connection with the entering of the goods". For s.30, s.30A, s.34 and s.35, the Act does not state their purpose.
+- **Purpose:** Their direct effect is to prescribe the forms and exceptions for import entries, allow split shipments under one classification, protect holders of drafts and bills of lading, specify how bill-of-entry particulars are arranged, and treat entries as self-assessments subject to questioning and processing fees.
+- **Section 33(2):** Section 33(2) states that the importer shall "have no claim against the Director-General for any expenses or other costs incurred by him in connection with the entering of the goods".
+- **Purpose:** For s.30, s.30A, s.34 and s.35, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.30", "customs-act.txt" %}
@@ -75,7 +81,8 @@ month.
 
 ### What s.30 means
 
-Imported goods must be entered on the prescribed form for home consumption, warehousing, transhipment, or transit. Exceptions allow immediate delivery of airfreight or airmail newspapers and magazines under prescribed conditions, duty-free release of disaster relief consignments, emergency or national-security releases on Director-General conditions, and monthly consolidated bills of entry for compliant air importers (validated at month-end or 2 days before the end of June, and paid within 5 working days after month-end or 2 days before the end of June).
+- Imported goods must be entered on the prescribed form for home consumption, warehousing, transhipment, or transit.
+- Exceptions allow immediate delivery of airfreight or airmail newspapers and magazines under prescribed conditions, duty-free release of disaster relief consignments, emergency or national-security releases on Director-General conditions, and monthly consolidated bills of entry for compliant air importers (validated at month-end or 2 days before the end of June, and paid within 5 working days after month-end or 2 days before the end of June).
 
 Officer can:
 - Release relief consignments or disaster-aid goods free of duty, excise duty, and taxes at any time on conditions the Director-General considers appropriate (s.30(3)).
@@ -96,7 +103,8 @@ in such manner and on such conditions as the Director-General may determine.
 
 ### What s.30A means
 
-When an importer brings goods in multiple or split shipments, the Director-General may allow them to be entered under the same tariff classification that would have applied if they had arrived in a single shipment. The manner and conditions for doing so are determined by the Director-General.
+- When an importer brings goods in multiple or split shipments, the Director-General may allow them to be entered under the same tariff classification that would have applied if they had arrived in a single shipment.
+- The manner and conditions for doing so are determined by the Director-General.
 
 Officer can:
 - Allow an importer to import goods in multiple or split shipments and enter them under their single-shipment classification on determined conditions (s.30A).
@@ -125,7 +133,8 @@ entering of the goods.
 
 ### What s.33 means
 
-If a person holding a draft with a bill of lading as security for payment notifies the Director-General in writing, Customs must not allow an entry for those goods to be passed without that holder's written consent. If the importer already entered the goods but has not taken delivery, the Director-General may—before the goods are disposed of as unclaimed—deliver them to the holder of the draft and bill of lading or other documents of title, and the importer has no claim against the Director-General for entry costs.
+- If a person holding a draft with a bill of lading as security for payment notifies the Director-General in writing, Customs must not allow an entry for those goods to be passed without that holder's written consent.
+- If the importer already entered the goods but has not taken delivery, the Director-General may—before the goods are disposed of as unclaimed—deliver them to the holder of the draft and bill of lading or other documents of title, and the importer has no claim against the Director-General for entry costs.
 
 Officer can:
 - Refuse to pass an entry for goods after receiving written notice from the holder of a draft with a bill of lading until that holder gives written consent (s.33(1)).
@@ -147,7 +156,8 @@ arranged in such form and manner as the Director-General shall require.
 
 ### What s.34 means
 
-Anyone entering goods—whether for themselves or on behalf of an importer or exporter—must deliver the bill of entry in the prescribed form to the Director-General. All required particulars on the bill of entry must be written and arranged in the form and manner required by the Director-General.
+- Anyone entering goods—whether for themselves or on behalf of an importer or exporter—must deliver the bill of entry in the prescribed form to the Director-General.
+- All required particulars on the bill of entry must be written and arranged in the form and manner required by the Director-General.
 
 Officer can:
 - Require the bill of entry to be delivered in the prescribed form with particulars written and arranged as required by the Director-General (s.34(1)–(2)).
@@ -169,7 +179,8 @@ Fifth Schedule.
 
 ### What s.35 means
 
-A person making a customs entry must answer questions about the goods if required by the Director-General. The entry is legally treated as a self-assessment of the particulars declared in it, and the declarant must pay the processing fee specified in the Fifth Schedule.
+- A person making a customs entry must answer questions about the goods if required by the Director-General.
+- The entry is legally treated as a self-assessment of the particulars declared in it, and the declarant must pay the processing fee specified in the Fifth Schedule.
 
 Officer can:
 - Require any person making an entry to answer questions relating to the goods referred to in the entry (s.35(1)).

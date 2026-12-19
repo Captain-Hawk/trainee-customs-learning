@@ -16,17 +16,19 @@ sources:
 ---
 
 {% floorCase %}
-A port operator books an officer for 2 hours of overtime on a Sunday morning and also books after-hours attendance for a weekday night, which the operator cancels by email at 01.00 hours. The operator disputes paying more than 2 hours for the Sunday work and argues that no charge should apply after 01.00 hours on the cancelled weekday booking.
+- **Situation:** A port operator books an officer for 2 hours of overtime on a Sunday morning and also books after-hours attendance for a weekday night, which the operator cancels by email at 01.00 hours.
+- **Detail:** The operator disputes paying more than 2 hours for the Sunday work and argues that no charge should apply after 01.00 hours on the cancelled weekday booking.
 ---answer---
-Under Customs Regulations reg.7(2), overtime fees for work performed on any Sunday or public holiday are payable at a minimum rate equivalent to the charge for four hours, so the 2-hour Sunday shift must be charged at the 4-hour minimum. Under reg.6, where an after-hours application is cancelled, the charge is made up to the time of receipt of the cancellation notice only if received before midnight; because the notice arrived after midnight (01.00 hours), the charge runs up to 07.00 hours.
+- **Answer:** Under Customs Regulations reg.7(2), overtime fees for work performed on any Sunday or public holiday are payable at a minimum rate equivalent to the charge for four hours, so the 2-hour Sunday shift must be charged at the 4-hour minimum.
+- **Basis:** Under reg.6, where an after-hours application is cancelled, the charge is made up to the time of receipt of the cancellation notice only if received before midnight; because the notice arrived after midnight (01.00 hours), the charge runs up to 07.00 hours.
 {% endfloorCase %}
 
 {% streetRule %}
-Cancelled overtime notices received before midnight stop charges at receipt, otherwise charges run to 07.00 hours (reg.6); Sunday and public holiday overtime carries a 4-hour minimum (reg.7(2)); and overtime, special attendance, access pass, and ruling fees follow the Seventh, Eighth, and Ninth Schedules (reg.7–reg.8B).
+- **Rule:** Cancelled overtime notices received before midnight stop charges at receipt, otherwise charges run to 07.00 hours (reg.6); Sunday and public holiday overtime carries a 4-hour minimum (reg.7(2)); and overtime, special attendance, access pass, and ruling fees follow the Seventh, Eighth, and Ninth Schedules (reg.7–reg.8B).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.6", "customs-regulations.txt" %}
@@ -38,7 +40,8 @@ before midnight; otherwise the charge will be made up to 07.00 hours.
 
 ### What reg.6 means
 
-If a trader cancels an approved after-hours overtime request, the timing of the cancellation notice controls how much is charged. A notice received before midnight stops the charge at the time of receipt, whereas a notice received at or after midnight means the charge runs until 07.00 hours.
+- If a trader cancels an approved after-hours overtime request, the timing of the cancellation notice controls how much is charged.
+- A notice received before midnight stops the charge at the time of receipt, whereas a notice received at or after midnight means the charge runs until 07.00 hours.
 
 Officer can:
 - Record the exact time a cancellation notice is received so overtime charges are billed up to receipt if before midnight, or up to 07.00 hours otherwise (reg.6).
@@ -59,7 +62,8 @@ minimum rate equivalent to, the charge for four hours.
 
 ### What reg.7 means
 
-Overtime fees for each officer's services under reg.5 are fixed by the Seventh Schedule. For any work performed on a Sunday or public holiday (between midnight at the start of the day and midnight at the end of the day), the trader must pay at least the equivalent of a four-hour charge.
+- Overtime fees for each officer's services under reg.5 are fixed by the Seventh Schedule.
+- For any work performed on a Sunday or public holiday (between midnight at the start of the day and midnight at the end of the day), the trader must pay at least the equivalent of a four-hour charge.
 
 Officer can:
 - Bill each officer's overtime at the Seventh Schedule rate and apply the 4-hour minimum for any Sunday or public holiday work (reg.7(1)–(2)).
@@ -76,7 +80,8 @@ by regulation 4 shall be paid for each officer at the rate specified in the Seve
 
 ### What reg.8 means
 
-When the public requests special attendance during the standard working hours prescribed in reg.4, a fee is payable for each officer assigned. That fee is set at the rate specified in the Seventh Schedule.
+- When the public requests special attendance during the standard working hours prescribed in reg.4, a fee is payable for each officer assigned.
+- That fee is set at the rate specified in the Seventh Schedule.
 
 Officer can:
 - Charge the Seventh Schedule rate for each officer providing requested special attendance during reg.4 working hours (reg.8).
@@ -93,7 +98,8 @@ relating to the entry of goods shall be paid at rate specified in the Eighth Sch
 
 ### What reg.8A means
 
-Agents, brokers, importers, exporters, customs clerks, and any other person transacting business relating to the entry of goods must pay prescribed fees for an access pass. The Eighth Schedule sets the rates for initial issue, annual renewal, and replacement of the pass.
+- Agents, brokers, importers, exporters, customs clerks, and any other person transacting business relating to the entry of goods must pay prescribed fees for an access pass.
+- The Eighth Schedule sets the rates for initial issue, annual renewal, and replacement of the pass.
 
 Officer can:
 - Require payment of the Eighth Schedule fee before issuing, renewing, or replacing an access pass for any person transacting entry-of-goods business (reg.8A).
@@ -109,7 +115,8 @@ in the Ninth Schedule.
 
 ### What reg.8B means
 
-Traders requesting a Customs ruling on the tariff classification or origin of goods must pay a fee. The rate for these rulings is specified in the Ninth Schedule.
+- Traders requesting a Customs ruling on the tariff classification or origin of goods must pay a fee.
+- The rate for these rulings is specified in the Ninth Schedule.
 
 Officer can:
 - Collect the Ninth Schedule fee for a ruling on the classification or origin of goods (reg.8B).

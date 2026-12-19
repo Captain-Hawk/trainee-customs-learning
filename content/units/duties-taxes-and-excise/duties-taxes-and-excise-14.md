@@ -18,17 +18,22 @@ sources:
 ---
 
 {% floorCase %}
-A recycler exports 1,500 kg of shredded waste tyres in a quarter and files a claim 10 days after quarter-end, while a separate applicant applies via the National Electronic Licensing System for a Part I excise licence that requires a site visit. Meanwhile, an existing Part II licensee wants to transfer its licence to premises in a different village without publishing a Gazette notice.
+- **Situation:** A recycler exports 1,500 kg of shredded waste tyres in a quarter and files a claim 10 days after quarter-end, while a separate applicant applies via the National Electronic Licensing System for a Part I excise licence that requires a site visit.
+- **Detail:** Meanwhile, an existing Part II licensee wants to transfer its licence to premises in a different village without publishing a Gazette notice.
 ---answer---
-For the shredded waste tyres, Excise Act s.52B(1)–(5) allows a quarterly claim (filed not later than 15 days after quarter-end) once exported or recycled weight exceeds 1,000 kg in the calendar year, and the Director-General must pay within 15 days of receipt if satisfied. For the Part I licence requiring a site visit, Excise Regulations reg.3(1)(d)–(e) requires the officer to grant or refuse the licence within 2 working days after completion of the site visit and notify the decision through the National Electronic Licensing System. For the Part II transfer, reg.4(1)(b) prohibits transferring a Part II licence to premises in a different district, town, or village, and reg.4(1)(d) requires publishing notice in the Gazette and 2 daily newspapers and posting it conspicuously at the premises within 7 days of application.
+- **Answer:** For the shredded waste tyres, Excise Act s.52B(1)–(5) allows a quarterly claim (filed not later than 15 days after quarter-end) once exported or recycled weight exceeds 1,000 kg in the calendar year, and the Director-General must pay within 15 days of receipt if satisfied.
+- **Basis:** For the Part I licence requiring a site visit, Excise Regulations reg.3(1)(d)–(e) requires the officer to grant or refuse the licence within 2 working days after completion of the site visit and notify the decision through the National Electronic Licensing System.
+- **Basis:** For the Part II transfer, reg.4(1)(b) prohibits transferring a Part II licence to premises in a different district, town, or village, and reg.4(1)(d) requires publishing notice in the Gazette and 2 daily newspapers and posting it conspicuously at the premises within 7 days of application.
 {% endfloorCase %}
 
 {% streetRule %}
-Quarterly claims for exported/recycled waste plastic bottles or flakes (s.52A) and waste tyres (s.52B) require exceeding 1,000 kg in the calendar year, filing within 15 days of quarter-end, and payment within 15 days; qualifying electric vehicle purchases attract a 200,000-rupee claim within 30 days of purchase (s.52C); Part I licence applications run through NELS with a 2-working-day decision window (reg.3); and Part II applications carry a 1,500-rupee fee, 7-day Gazette/newspaper publication, 21-day objection window, and no cross-district/town/village transfer (reg.4).
+- **Rule:** Quarterly claims for exported/recycled waste plastic bottles or flakes (s.52A) and waste tyres (s.52B) require exceeding 1,000 kg in the calendar year, filing within 15 days of quarter-end, and payment within 15 days; qualifying electric vehicle purchases attract a 200,000-rupee claim within 30 days of purchase (s.52C); Part I licence applications run through NELS with a 2-working-day decision window (reg.3); and Part II applications carry a 1,500-rupee fee, 7-day Gazette/newspaper publication, 21-day objection window, and no cross-district/town/village transfer (reg.4).
 {% endstreetRule %}
 
 {% why %}
-Regulation 3(1) states that it applies "For the purpose of paragraphs (c) and (d), the officer shall notify his decision to grant or refuse to grant a Part I licence, as the case may be, to the applicant, through the Na". Regulation 4(2) states that authority shall "renew a Part II licence". For s.52A, s.52B and s.52C, the Act does not state their purpose.
+- **Regulation 3(1):** Regulation 3(1) states that it applies "For the purpose of paragraphs (c) and (d), the officer shall notify his decision to grant or refuse to grant a Part I licence, as the case may be, to the applicant, through the Na".
+- **Regulation 4(2):** Regulation 4(2) states that authority shall "renew a Part II licence".
+- **Purpose:** For s.52A, s.52B and s.52C, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.52A", "excise-act.txt" %}
@@ -72,7 +77,8 @@ whole by cutting and crushing operations.
 
 ### What s.52A means
 
-Any person who exports waste plastic bottles or plastic flakes, or recycles waste plastic bottles into reusable goods, may claim a payment under the Fourth Schedule formula once the weight exceeds 1,000 kilogrammes in a calendar year. Claims must be submitted with the relevant bill of lading or required particulars within 15 days after the end of the quarter, and the Director-General must pay within 15 days of receipt once satisfied.
+- Any person who exports waste plastic bottles or plastic flakes, or recycles waste plastic bottles into reusable goods, may claim a payment under the Fourth Schedule formula once the weight exceeds 1,000 kilogrammes in a calendar year.
+- Claims must be submitted with the relevant bill of lading or required particulars within 15 days after the end of the quarter, and the Director-General must pay within 15 days of receipt once satisfied.
 
 Officer can:
 - Verify quarterly waste plastic bottle/flake export or recycling claims against the 1,000 kg threshold, bill of lading/particulars, and Fourth Schedule formula, and effect payment within 15 days of receipt (s.52A(1)–(5)).
@@ -110,7 +116,8 @@ of this section, effect payment of the amount due.
 
 ### What s.52B means
 
-Any person who exports waste tyres (shredded or not) or recycles waste tyres into reusable goods may claim payment under the Sixth Schedule formula once the weight exceeds 1,000 kilogrammes in a calendar year. Claims must be filed within 15 days after the end of the quarter with the bill of lading or required particulars, and the Director-General must pay within 15 days of receipt once satisfied.
+- Any person who exports waste tyres (shredded or not) or recycles waste tyres into reusable goods may claim payment under the Sixth Schedule formula once the weight exceeds 1,000 kilogrammes in a calendar year.
+- Claims must be filed within 15 days after the end of the quarter with the bill of lading or required particulars, and the Director-General must pay within 15 days of receipt once satisfied.
 
 Officer can:
 - Process quarterly waste tyre export or recycling claims exceeding 1,000 kg under the Sixth Schedule formula and effect payment within 15 days of receipt (s.52B(1)–(5)).
@@ -173,7 +180,8 @@ non-individual, as the case may be .
 
 ### What s.52C means
 
-Individuals and non-individuals (including lessees under a lease agreement) who purchased qualifying imported electric motor cars or goods vehicles listed in Part I or Part II of the Seventh Schedule during 1 November 2023 to 30 June 2025 may claim 200,000 rupees (following the earlier 1 July 2022–30 November 2023 scheme of 10% or 200,000 rupees, whichever was lesser). Claims must be filed within 30 days of the date of purchase (registration of the deed of sale with the Registrar-General's Department), though the Director-General may allow late claims for just or reasonable cause, and payment must be made within 15 days of receipt once satisfied.
+- Individuals and non-individuals (including lessees under a lease agreement) who purchased qualifying imported electric motor cars or goods vehicles listed in Part I or Part II of the Seventh Schedule during 1 November 2023 to 30 June 2025 may claim 200,000 rupees (following the earlier 1 July 2022–30 November 2023 scheme of 10% or 200,000 rupees, whichever was lesser).
+- Claims must be filed within 30 days of the date of purchase (registration of the deed of sale with the Registrar-General's Department), though the Director-General may allow late claims for just or reasonable cause, and payment must be made within 15 days of receipt once satisfied.
 
 Officer can:
 - Verify electric vehicle claims against the Seventh Schedule H.S. Codes, qualifying purchase window, and 30-day deadline (or just/reasonable cause for late filing), and effect payment within 15 days of receipt (s.52C(1)–(3)).
@@ -236,7 +244,8 @@ Director-General and subscribe a fresh bond.
 
 ### What reg.3 means
 
-Applications for Part I excise licences are submitted through the National Electronic Licensing System (NELS) and must be granted or refused within 2 working days of effective receipt—or within 2 working days after completion of a required site visit—with notification via NELS. Regulation 3(2) lists seven refusal grounds (including minor status, prior licence cancellation, fraud/dishonesty conviction, proximity to a school or place of worship, or unsuitable premises), and reg.3(3) requires an adequate security bond with at least one surety for Fourth Schedule licences and immediate notification and a fresh bond if a surety dies or becomes unable to meet obligations.
+- Applications for Part I excise licences are submitted through the National Electronic Licensing System (NELS) and must be granted or refused within 2 working days of effective receipt—or within 2 working days after completion of a required site visit—with notification via NELS.
+- Regulation 3(2) lists seven refusal grounds (including minor status, prior licence cancellation, fraud/dishonesty conviction, proximity to a school or place of worship, or unsuitable premises), and reg.3(3) requires an adequate security bond with at least one surety for Fourth Schedule licences and immediate notification and a fresh bond if a surety dies or becomes unable to meet obligations.
 
 Officer can:
 - Grant or refuse a Part I licence within 2 working days of effective receipt (or 2 working days after a required site visit) and notify the applicant through NELS (reg.3(1)(c)–(e)).
@@ -307,7 +316,8 @@ may determine.
 
 ### What reg.4 means
 
-Applications to issue or transfer a Part II excise licence use the Sixth Schedule form, require a 1,500-rupee processing fee, cannot transfer the licence to a different district, town, or village, and must be advertised within 7 days in the Gazette, in 2 daily newspapers, and conspicuously at the premises. Authorised persons—including property owners/occupiers within a 400-metre radius, school principals, and persons in charge of places of worship—may file written objections within 21 days of Gazette publication (for issue/transfer) or at least 21 days before expiry (for renewal), and the licensing authority may refuse on any reg.3(2) ground.
+- Applications to issue or transfer a Part II excise licence use the Sixth Schedule form, require a 1,500-rupee processing fee, cannot transfer the licence to a different district, town, or village, and must be advertised within 7 days in the Gazette, in 2 daily newspapers, and conspicuously at the premises.
+- Authorised persons—including property owners/occupiers within a 400-metre radius, school principals, and persons in charge of places of worship—may file written objections within 21 days of Gazette publication (for issue/transfer) or at least 21 days before expiry (for renewal), and the licensing authority may refuse on any reg.3(2) ground.
 
 Officer can:
 - Collect the 1,500-rupee processing fee for each Part II licence issue or transfer application, verify 7-day Gazette/newspaper/premises notice, and entertain timely written objections from authorised persons (reg.4(1), (3)).

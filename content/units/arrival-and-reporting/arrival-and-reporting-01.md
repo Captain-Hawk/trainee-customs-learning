@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A licensed courier operator brings in parcels from abroad, and at the same time a 35-ton net tonnage vessel arrives carrying commercial cargo without written permission from the Director-General. When an officer directs that the courier parcels be opened and weighed for examination, a parcel is accidentally damaged during unpacking by the importer's handler, and the importer claims Customs must pay for both the unpacking labour and the damage.
+- **Situation:** A licensed courier operator brings in parcels from abroad, and at the same time a 35-ton net tonnage vessel arrives carrying commercial cargo without written permission from the Director-General.
+- **Detail:** When an officer directs that the courier parcels be opened and weighed for examination, a parcel is accidentally damaged during unpacking by the importer's handler, and the importer claims Customs must pay for both the unpacking labour and the damage.
 ---answer---
-Under Customs Act s.29, goods imported through a person holding a courier service licence under the Postal Services Act are subject to Customs control, which includes the right to examine them under s.27(1). Under s.27(2), bringing goods to the place of examination, weighing, unpacking, repacking, and opening and closing packages must be performed by and at the expense and risk of the importer or exporter. Under s.28, Customs is not liable for loss of or damage to goods under its control unless caused by the wilful act or negligence of an officer. Separately, under s.26, no goods may be imported in a ship of less than 50 tons net tonnage without the Director-General's written permission.
+- **Answer:** Under Customs Act s.29, goods imported through a person holding a courier service licence under the Postal Services Act are subject to Customs control, which includes the right to examine them under s.27(1).
+- **Basis:** Under s.27(2), bringing goods to the place of examination, weighing, unpacking, repacking, and opening and closing packages must be performed by and at the expense and risk of the importer or exporter.
+- **Basis:** Under s.28, Customs is not liable for loss of or damage to goods under its control unless caused by the wilful act or negligence of an officer.
+- **Basis:** Separately, under s.26, no goods may be imported in a ship of less than 50 tons net tonnage without the Director-General's written permission.
 {% endfloorCase %}
 
 {% streetRule %}
-Derelict and wrecked goods brought ashore carry normal import duty (s.12), ships under 50 tons net tonnage need written permission to carry imports or exports (s.26), and postal or courier goods are under Customs control (s.29). Customs can examine all controlled goods at the importer's or exporter's risk and expense (s.27), and is only liable for loss or damage caused by an officer's wilful act or negligence (s.28).
+- **Rule:** Derelict and wrecked goods brought ashore carry normal import duty (s.12), ships under 50 tons net tonnage need written permission to carry imports or exports (s.26), and postal or courier goods are under Customs control (s.29).
+- **Key point:** Customs can examine all controlled goods at the importer's or exporter's risk and expense (s.27), and is only liable for loss or damage caused by an officer's wilful act or negligence (s.28).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for sections 12, 26, 27, 28, or 29.
+- The Act does not state its purpose for sections 12, 26, 27, 28, or 29.
 {% endwhy %}
 
 {% law "Customs Act", "s.12", "customs-act.txt" %}
@@ -39,7 +44,8 @@ into Mauritius.
 
 ### What s.12 means
 
-Any derelict goods, flotsam, jetsam, or lagan that are landed, saved, or wash ashore from a wreck are treated as dutiable. They are subject to the same duty as similar goods imported into Mauritius in the ordinary way.
+- Any derelict goods, flotsam, jetsam, or lagan that are landed, saved, or wash ashore from a wreck are treated as dutiable.
+- They are subject to the same duty as similar goods imported into Mauritius in the ordinary way.
 
 Officer can:
 - Charge the same duty on derelict, flotsam, jetsam, or lagan landed, saved, or coming ashore from a wreck as applies to like goods imported into Mauritius (s.12).
@@ -56,7 +62,8 @@ imported into or exported from Mauritius in any ship of less than 50 tons net to
 
 ### What s.26 means
 
-Goods cannot be imported into or exported from Mauritius on a ship of less than 50 tons net tonnage. The only exception is where the Director-General has given permission in writing.
+- Goods cannot be imported into or exported from Mauritius on a ship of less than 50 tons net tonnage.
+- The only exception is where the Director-General has given permission in writing.
 
 Officer can:
 - Enforce the prohibition on importing or exporting goods in any ship of less than 50 tons net tonnage unless written permission from the Director-General is held (s.26).
@@ -77,7 +84,8 @@ importer or exporter.
 
 ### What s.27 means
 
-Whenever goods are under Customs control, Customs has the right to examine them. All physical handling needed for that examination—loading, unloading, carrying, landing, bringing goods to the examination place, measuring, weighing, counting, unpacking, repacking, and opening and closing packages, including passengers' baggage—must be done by and at the expense and risk of the importer or exporter.
+- Whenever goods are under Customs control, Customs has the right to examine them.
+- All physical handling needed for that examination—loading, unloading, carrying, landing, bringing goods to the examination place, measuring, weighing, counting, unpacking, repacking, and opening and closing packages, including passengers' baggage—must be done by and at the expense and risk of the importer or exporter.
 
 Officer can:
 - Examine all goods that are subject to the control of Customs (s.27(1)).
@@ -94,7 +102,8 @@ unless such loss or damage has been caused by the wilful act or negligence of an
 
 ### What s.28 means
 
-Customs is protected from liability if goods under Customs control are lost or damaged. Liability only arises if the loss or damage was caused by the wilful act or negligence of an officer.
+- Customs is protected from liability if goods under Customs control are lost or damaged.
+- Liability only arises if the loss or damage was caused by the wilful act or negligence of an officer.
 
 Officer can:
 - Rely on the statutory protection against Customs liability for loss of or damage to goods under Customs control where no officer acted wilfully or negligently (s.28).
@@ -111,7 +120,8 @@ service licence under the Postal Services Act shall be subject to Customs contro
 
 ### What s.29 means
 
-Goods brought into or sent out of Mauritius through a licensed postal service or licensed courier service under the Postal Services Act are under Customs control. Because they are under Customs control, standard Customs examination and control rules apply to them.
+- Goods brought into or sent out of Mauritius through a licensed postal service or licensed courier service under the Postal Services Act are under Customs control.
+- Because they are under Customs control, standard Customs examination and control rules apply to them.
 
 Officer can:
 - Exercise Customs control over goods imported or exported through persons holding a postal service licence or courier service licence under the Postal Services Act (s.29).

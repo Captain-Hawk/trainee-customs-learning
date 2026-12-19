@@ -2,7 +2,7 @@
   "foundations": {
     "chapterNumber": 1,
     "file": "chapter-1-foundations.pdf",
-    "pages": 128
+    "pages": 129
   },
   "before-arrival": {
     "chapterNumber": 2,
@@ -22,22 +22,22 @@
   "declaration-and-clearance": {
     "chapterNumber": 5,
     "file": "chapter-5-declaration-and-clearance.pdf",
-    "pages": 59
+    "pages": 60
   },
   "valuation-classification-and-origin": {
     "chapterNumber": 6,
     "file": "chapter-6-valuation-classification-and-origin.pdf",
-    "pages": 59
+    "pages": 61
   },
   "duties-taxes-and-excise": {
     "chapterNumber": 7,
     "file": "chapter-7-duties-taxes-and-excise.pdf",
-    "pages": 245
+    "pages": 246
   },
   "warehousing": {
     "chapterNumber": 8,
     "file": "chapter-8-warehousing.pdf",
-    "pages": 55
+    "pages": 56
   },
   "special-regimes": {
     "chapterNumber": 9,
@@ -47,7 +47,7 @@
   "export": {
     "chapterNumber": 10,
     "file": "chapter-10-export.pdf",
-    "pages": 50
+    "pages": 51
   },
   "prohibited-and-restricted-goods": {
     "chapterNumber": 11,

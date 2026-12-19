@@ -14,17 +14,21 @@ sources:
 ---
 
 {% floorCase %}
-During an audit-based control in respect of an entry of goods, a proper officer requires an importer to produce books, records, invoices, and bank statements relating to those goods at a specified time and place, and to give access to a computer used in connection with those documents. The importer asks whether the officer can retain the documents and whether the importer must assist with operating the computer.
+- **Situation:** During an audit-based control in respect of an entry of goods, a proper officer requires an importer to produce books, records, invoices, and bank statements relating to those goods at a specified time and place, and to give access to a computer used in connection with those documents.
+- **Detail:** The importer asks whether the officer can retain the documents and whether the importer must assist with operating the computer.
 ---answer---
-Under Customs Act s.127A(1)(a)(ii), the Director-General may retain any specified record or document for a period not exceeding 2 months, or take copies or extracts. Under s.127A(1)(b), the importer must give all reasonable assistance and answer all proper questions orally or in writing. Under s.127B(c) and (d), the Director-General may at any reasonable time require any person operating or concerned with operating the computer to give necessary assistance, and require any person in possession of decryption information to grant access to it.
+- **Answer:** Under Customs Act s.127A(1)(a)(ii), the Director-General may retain any specified record or document for a period not exceeding 2 months, or take copies or extracts.
+- **Basis:** Under s.127A(1)(b), the importer must give all reasonable assistance and answer all proper questions orally or in writing.
+- **Basis:** Under s.127B(c) and (d), the Director-General may at any reasonable time require any person operating or concerned with operating the computer to give necessary assistance, and require any person in possession of decryption information to grant access to it.
 {% endfloorCase %}
 
 {% streetRule %}
-Officers may examine goods at the owner's risk and expense (s.127), require production and up to 2 months' retention of records relating to an entry of goods (s.127A), and access computers and decryption information at any reasonable time for the purposes of s.127A (s.127B).
+- **Rule:** Officers may examine goods at the owner's risk and expense (s.127), require production and up to 2 months' retention of records relating to an entry of goods (s.127A), and access computers and decryption information at any reasonable time for the purposes of s.127A (s.127B).
 {% endstreetRule %}
 
 {% why %}
-Section 127A(1) states that it applies "For the purpose of enforcing customs laws, including through audit-based control, the Director-General or a proper officer may, in respect of the entry of any goods, require the i". For s.127 and s.127B, the Act does not state their purpose.
+- **Section 127A(1):** Section 127A(1) states that it applies "For the purpose of enforcing customs laws, including through audit-based control, the Director-General or a proper officer may, in respect of the entry of any goods, require the i".
+- **Purpose:** For s.127 and s.127B, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.127", "customs-act.txt" %}
@@ -43,7 +47,9 @@ place of examination shall be borne by the owner.
 
 ### What s.127 means
 
-Any customs officer can open packages and examine, weigh, mark, and seal goods that are under Customs control. The examination can include physical or chemical testing, drilling, or dismantling, and can use tools such as detector dogs, x-ray scanners, or chemical substances. Both the risk and the expenses of the examination—including moving the goods to and from the examination place—fall on the owner.
+- Any customs officer can open packages and examine, weigh, mark, and seal goods that are under Customs control.
+- The examination can include physical or chemical testing, drilling, or dismantling, and can use tools such as detector dogs, x-ray scanners, or chemical substances.
+- Both the risk and the expenses of the examination—including moving the goods to and from the examination place—fall on the owner.
 
 Officer can:
 - Open packages and examine, weigh, mark, and seal any goods subject to the control of Customs (s.127(1)).
@@ -108,7 +114,9 @@ commit an offence and shall, on conviction, be liable to a fine not exceeding
 
 ### What s.127A means
 
-To enforce customs laws, including through audit-based control, the Director-General or a proper officer can require an importer, exporter, agent, or broker to produce books, records, invoices, bank statements, and financial documents relating to an entry of goods. The Director-General can retain those documents for up to 2 months or take copies, and can require reasonable assistance and answers to proper questions. If the Director-General is not satisfied with submitted documents or the person fails to comply with s.127A(1) or s.127B, the Director-General may claim underpaid or unpaid duty, excise duty, and taxes by notice (payable within 28 days) with up to 50% penalty and 0.5% monthly interest; failure to comply with subsection (1) is also an offence carrying a fine up to 200,000 rupees and up to 2 years' imprisonment.
+- To enforce customs laws, including through audit-based control, the Director-General or a proper officer can require an importer, exporter, agent, or broker to produce books, records, invoices, bank statements, and financial documents relating to an entry of goods.
+- The Director-General can retain those documents for up to 2 months or take copies, and can require reasonable assistance and answers to proper questions.
+- If the Director-General is not satisfied with submitted documents or the person fails to comply with s.127A(1) or s.127B, the Director-General may claim underpaid or unpaid duty, excise duty, and taxes by notice (payable within 28 days) with up to 50% penalty and 0.5% monthly interest; failure to comply with subsection (1) is also an offence carrying a fine up to 200,000 rupees and up to 2 years' imprisonment.
 
 Officer can:
 - Require an importer, exporter, agent, or broker to produce books, records, invoices, bank statements, and financial or other documents relating to the entry of goods, whether on computer or otherwise, at a time and place specified by the Director-General (s.127A(1)(a)(i)).
@@ -146,7 +154,8 @@ the purposes of this section.
 
 ### What s.127B means
 
-For the purposes of s.127A, the Director-General can at any reasonable time access any computer, software, electronic till, or other device used in connection with documents that must be produced. The Director-General can inspect how the device operates, take extracts of software or output, require operators to give necessary assistance, and require anyone holding decryption information to grant access to decrypt the required data.
+- For the purposes of s.127A, the Director-General can at any reasonable time access any computer, software, electronic till, or other device used in connection with documents that must be produced.
+- The Director-General can inspect how the device operates, take extracts of software or output, require operators to give necessary assistance, and require anyone holding decryption information to grant access to decrypt the required data.
 
 Officer can:
 - Access at any reasonable time any computer, software, electronic till, or other device used in connection with required documents, as well as any code or technology capable of unscrambling encrypted data (s.127B(a)).

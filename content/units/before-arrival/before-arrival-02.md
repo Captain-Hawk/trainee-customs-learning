@@ -12,17 +12,18 @@ sources:
 ---
 
 {% floorCase %}
-Before a mixed container arrives carrying veterinary medicines, live plant cuttings, and radio communication equipment, a junior officer asks which border agencies belong to the Coordinated Border Management Unit under s.16D(1)(a) so that pre-arrival coordination can be routed correctly. Using the Fourth Schedule, which listed bodies cover veterinary services, plant protection, pharmacy, and information and communication technologies?
+- **Situation:** Before a mixed container arrives carrying veterinary medicines, live plant cuttings, and radio communication equipment, a junior officer asks which border agencies belong to the Coordinated Border Management Unit under s.16D(1)(a) so that pre-arrival coordination can be routed correctly.
+- **Question:** Using the Fourth Schedule, which listed bodies cover veterinary services, plant protection, pharmacy, and information and communication technologies?
 ---answer---
-Under the Customs Act FOURTH SCHEDULE (serving s.16D(1)(a)), the relevant listed agencies of the Coordinated Border Management Unit are: the Division of Veterinary Services (the Ministry of Agro-Industry and Food Security) [FOURTH SCHEDULE, item 6], the National Plant Protection Office (Ministry of Agro-Industry and Food Security) [FOURTH SCHEDULE, item 11], the Pharmacy Board (Ministry of Health and Quality of Life) [FOURTH SCHEDULE, item 12], and the Information and Communication Technologies Authority [FOURTH SCHEDULE, item 8], alongside Customs [FOURTH SCHEDULE, item 1].
+- **Answer:** Under the Customs Act FOURTH SCHEDULE (serving s.16D(1)(a)), the relevant listed agencies of the Coordinated Border Management Unit are: the Division of Veterinary Services (the Ministry of Agro-Industry and Food Security) [FOURTH SCHEDULE, item 6], the National Plant Protection Office (Ministry of Agro-Industry and Food Security) [FOURTH SCHEDULE, item 11], the Pharmacy Board (Ministry of Health and Quality of Life) [FOURTH SCHEDULE, item 12], and the Information and Communication Technologies Authority [FOURTH SCHEDULE, item 8], alongside Customs [FOURTH SCHEDULE, item 1].
 {% endfloorCase %}
 
 {% streetRule %}
-The Fourth Schedule lists the 13 agencies that make up the Coordinated Border Management Unit under Customs Act s.16D(1)(a), starting with Customs and covering environmental, commerce, ocean economy, chemical, veterinary, food import, ICT, standards, agricultural, plant protection, pharmacy, and radiation safety bodies.
+- **Rule:** The Fourth Schedule lists the 13 agencies that make up the Coordinated Border Management Unit under Customs Act s.16D(1)(a), starting with Customs and covering environmental, commerce, ocean economy, chemical, veterinary, food import, ICT, standards, agricultural, plant protection, pharmacy, and radiation safety bodies.
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "FOURTH SCHEDULE", "customs-act.txt" %}
@@ -48,7 +49,8 @@ ________________
 
 ### What FOURTH SCHEDULE means
 
-The Fourth Schedule serves Customs Act s.16D(1)(a) by naming the 13 agencies that constitute the Coordinated Border Management Unit. Officers use this list to identify which ministries, boards, offices, and authorities are statutory members of the Unit alongside Customs.
+- The Fourth Schedule serves Customs Act s.16D(1)(a) by naming the 13 agencies that constitute the Coordinated Border Management Unit.
+- Officers use this list to identify which ministries, boards, offices, and authorities are statutory members of the Unit alongside Customs.
 
 | Item | Agency |
 | --- | --- |

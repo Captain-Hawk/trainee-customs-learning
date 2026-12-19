@@ -16,17 +16,24 @@ sources:
 ---
 
 {% floorCase %}
-An importer brings specialized filming equipment into Mauritius under temporary admission for 6 months after furnishing security, and later asks to keep the equipment permanently in Mauritius instead of re-exporting it. At the same port, a freight forwarder attempts to move transhipment cargo out of the customs area without prior authorisation from the Director-General, and a coasting ship arrives after deviating to a foreign port without declaring the deviation in writing. What rules apply to each situation?
+- **Situation:** An importer brings specialized filming equipment into Mauritius under temporary admission for 6 months after furnishing security, and later asks to keep the equipment permanently in Mauritius instead of re-exporting it.
+- **Detail:** At the same port, a freight forwarder attempts to move transhipment cargo out of the customs area without prior authorisation from the Director-General, and a coasting ship arrives after deviating to a foreign port without declaring the deviation in writing.
+- **Question:** What rules apply to each situation?
 ---answer---
-For the filming equipment, the Director-General may allow temporarily admitted goods to remain in Mauritius on payment of duty, excise duty, taxes, and interest at 0.5 per cent per month or part of the month for the deferred period (s.21(4)); without that approval, failing to re-export or selling the goods is an offence carrying a fine of at least 3 times the underpaid duty, excise duty, and taxes plus seizure and forfeiture (s.21(8)). For the transhipment cargo, attempting to take goods entered for transit or transhipment out of Customs control without prior authorisation is an offence and the goods are liable to forfeiture (s.110(4)(b)). For the coasting ship, the master or agent commits an offence by failing to declare the foreign port call or deviation in writing on arrival and is liable on conviction to a fine not exceeding 2 million rupees (s.111(2)).
+- **Answer:** For the filming equipment, the Director-General may allow temporarily admitted goods to remain in Mauritius on payment of duty, excise duty, taxes, and interest at 0.5 per cent per month or part of the month for the deferred period (s.21(4)); without that approval, failing to re-export or selling the goods is an offence carrying a fine of at least 3 times the underpaid duty, excise duty, and taxes plus seizure and forfeiture (s.21(8)).
+- **Basis:** For the transhipment cargo, attempting to take goods entered for transit or transhipment out of Customs control without prior authorisation is an offence and the goods are liable to forfeiture (s.110(4)(b)).
+- **Basis:** For the coasting ship, the master or agent commits an offence by failing to declare the foreign port call or deviation in writing on arrival and is liable on conviction to a fine not exceeding 2 million rupees (s.111(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-Temporary admission, inward processing, duty-free/deferred-tax sales, and transit or transhipment suspend or exempt duty only under strict Director-General conditions, security, and Customs control (s.21, s.21A, s.22, s.110). Coasting vessels and aircraft must not touch at foreign ports or deviate unless forced by unavoidable circumstances, and must declare any such event in writing on arrival (s.111).
+- **Rule:** Temporary admission, inward processing, duty-free/deferred-tax sales, and transit or transhipment suspend or exempt duty only under strict Director-General conditions, security, and Customs control (s.21, s.21A, s.22, s.110).
+- **Key point:** Coasting vessels and aircraft must not touch at foreign ports or deviate unless forced by unavoidable circumstances, and must declare any such event in writing on arrival (s.111).
 {% endstreetRule %}
 
 {% why %}
-Section 21(3) states the purpose of affixing marks, seals, stamps, perforations, or taking samples: for the purpose of identifying the goods for temporary admission. Section 21(9) states the purpose of special temporary admission: for the purpose of processing and re-exporting such goods. For sections 21A, 22, 110, and 111, the Act does not state its purpose.
+- **Section 21(3):** Section 21(3) states the purpose of affixing marks, seals, stamps, perforations, or taking samples: for the purpose of identifying the goods for temporary admission.
+- **Section 21(9):** Section 21(9) states the purpose of special temporary admission: for the purpose of processing and re-exporting such goods.
+- For sections 21A, 22, 110, and 111, the Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.21", "customs-act.txt" %}
@@ -90,7 +97,9 @@ goods .
 
 ### What s.21 means
 
-The Director-General may authorise temporary admission of goods for 6 months, extendable by another 6 months (or up to 3 years in total for a project), provided the importer furnishes adequate security for the duties and taxes that would otherwise be payable. Goods may be exempted from security if covered by international convention documents approved by the Minister, and the Director-General may affix identification marks or seals or take samples. Temporarily admitted goods may be allowed to remain in Mauritius on payment of duty, excise duty, taxes, and 0.5 per cent monthly interest, or temporary admission may be terminated if the goods are abandoned, destroyed, or rendered commercially valueless under supervision, while unauthorised sale, modification, or failure to re-export is a serious offence carrying seizure and forfeiture.
+- The Director-General may authorise temporary admission of goods for 6 months, extendable by another 6 months (or up to 3 years in total for a project), provided the importer furnishes adequate security for the duties and taxes that would otherwise be payable.
+- Goods may be exempted from security if covered by international convention documents approved by the Minister, and the Director-General may affix identification marks or seals or take samples.
+- Temporarily admitted goods may be allowed to remain in Mauritius on payment of duty, excise duty, taxes, and 0.5 per cent monthly interest, or temporary admission may be terminated if the goods are abandoned, destroyed, or rendered commercially valueless under supervision, while unauthorised sale, modification, or failure to re-export is a serious offence carrying seizure and forfeiture.
 
 Officer can:
 - Authorise temporary admission for 6 months, extend it by another 6 months, or extend the 12-month limit up to 3 years for project implementation upon adequate security (s.21(1)).
@@ -112,7 +121,8 @@ conditions as he may determine.
 
 ### What s.21A means
 
-This section empowers the Director-General to allow goods to be entered under the inward processing regime. The Director-General has discretion to set the conditions under which those goods are entered.
+- This section empowers the Director-General to allow goods to be entered under the inward processing regime.
+- The Director-General has discretion to set the conditions under which those goods are entered.
 
 Officer can:
 - Allow goods to be entered through inward processing under conditions determined by the Director-General (s.21A).
@@ -138,7 +148,8 @@ exported or otherwise dealt with shall be as prescribed.
 
 ### What s.22 means
 
-Goods intended for sale to visitors or departing citizens of Mauritius in a duty-free shop are exempt from duty, excise duty, and taxes. Goods intended for sale in an approved shop or place outside the port or airport under the Deferred Duty and Tax Scheme are entered with payment of duty, excise duty, and taxes deferred, and all conditions for importing, exporting, or dealing with such goods are as prescribed.
+- Goods intended for sale to visitors or departing citizens of Mauritius in a duty-free shop are exempt from duty, excise duty, and taxes.
+- Goods intended for sale in an approved shop or place outside the port or airport under the Deferred Duty and Tax Scheme are entered with payment of duty, excise duty, and taxes deferred, and all conditions for importing, exporting, or dealing with such goods are as prescribed.
 
 Officer can:
 - Exempt goods intended for sale in a duty-free shop from duty, excise duty, and taxes (s.22(1)(a)).
@@ -176,7 +187,9 @@ forfeiture.
 
 ### What s.110 means
 
-When an aircraft or ship enters inwards, the Director-General may permit imported goods specifically manifested for transit or transhipment to move without paying duty, excise duty, or taxes, once the appropriate entry is passed. If those goods must leave the customs area before transit or transhipment, the Director-General may require security and Customs seals. Transhipping goods or attempting to remove transit or transhipment goods from Customs control without prior authorisation is an offence, and the goods are liable to forfeiture.
+- When an aircraft or ship enters inwards, the Director-General may permit imported goods specifically manifested for transit or transhipment to move without paying duty, excise duty, or taxes, once the appropriate entry is passed.
+- If those goods must leave the customs area before transit or transhipment, the Director-General may require security and Customs seals.
+- Transhipping goods or attempting to remove transit or transhipment goods from Customs control without prior authorisation is an offence, and the goods are liable to forfeiture.
 
 Officer can:
 - Permit transit or transhipment without payment of duty, excise duty, and taxes on application by the owner of goods specifically manifested for transit or transhipment, after the appropriate entry is passed (s.110(1)–(2)).
@@ -203,7 +216,8 @@ liable to a fine not exceeding 2 million rupees.
 
 ### What s.111 means
 
-Goods carried coastwise cannot be loaded into or unloaded from a coasting aircraft or ship at sea or outside Mauritius, and a coasting vessel or aircraft must not call at a foreign port or deviate from its route unless forced by unavoidable circumstances. If a coasting vessel or aircraft does touch at a foreign port or deviate, the master or agent must declare that fact in writing to the Director-General upon arrival in Mauritius, or face a fine of up to 2 million rupees on conviction.
+- Goods carried coastwise cannot be loaded into or unloaded from a coasting aircraft or ship at sea or outside Mauritius, and a coasting vessel or aircraft must not call at a foreign port or deviate from its route unless forced by unavoidable circumstances.
+- If a coasting vessel or aircraft does touch at a foreign port or deviate, the master or agent must declare that fact in writing to the Director-General upon arrival in Mauritius, or face a fine of up to 2 million rupees on conviction.
 
 Officer can:
 - Require a written declaration from the master or agent of any coasting aircraft or ship that touched at a port beyond the seas or deviated from its flight or voyage upon arrival in Mauritius (s.111(2)).

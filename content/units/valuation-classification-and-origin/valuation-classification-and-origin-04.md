@@ -17,17 +17,19 @@ sources:
 ---
 
 {% floorCase %}
-An importer brings in a second-hand motor vehicle that has been used for 48 months and asks how its value is calculated under the fall back method in section 18F. On a separate shipment of new equipment, the importer financed the purchase under a written loan agreement at the prevailing market interest rate, with the interest charge shown separately on the invoice, and asks whether that interest is included in customs value.
+- **Situation:** An importer brings in a second-hand motor vehicle that has been used for 48 months and asks how its value is calculated under the fall back method in section 18F.
+- **Detail:** On a separate shipment of new equipment, the importer financed the purchase under a written loan agreement at the prevailing market interest rate, with the interest charge shown separately on the invoice, and asks whether that interest is included in customs value.
 ---answer---
-Under Customs Regulations reg.10F(c), a second-hand motor vehicle valued under section 18F is based on its FOB value when new, reduced by 9 per cent for the first month of use and 1 per cent for each subsequent month, up to a maximum reduction of 50 per cent; after 48 months (9% + 47% = 56%), the reduction is capped at 50 per cent (reg.10F(c)(i)–(ii)). Under reg.10G, the interest charges are not regarded as part of customs value provided they are distinguished from the price paid or payable, the financing arrangement is in writing, the importer can demonstrate the goods are actually sold at the declared price, and the interest rate does not exceed the prevailing rate in the country and at the time the finance was provided (reg.10G(a)–(d)).
+- **Answer:** Under Customs Regulations reg.10F(c), a second-hand motor vehicle valued under section 18F is based on its FOB value when new, reduced by 9 per cent for the first month of use and 1 per cent for each subsequent month, up to a maximum reduction of 50 per cent; after 48 months (9% + 47% = 56%), the reduction is capped at 50 per cent (reg.10F(c)(i)–(ii)).
+- **Basis:** Under reg.10G, the interest charges are not regarded as part of customs value provided they are distinguished from the price paid or payable, the financing arrangement is in writing, the importer can demonstrate the goods are actually sold at the declared price, and the interest rate does not exceed the prevailing rate in the country and at the time the finance was provided (reg.10G(a)–(d)).
 {% endfloorCase %}
 
 {% streetRule %}
-Deductive value uses the greatest-aggregate-quantity arm's-length unit price less Mauritian sales expenses within 90 days (reg.10D), computed value sums production, packing, transport, insurance, and usual profit (reg.10E), used machinery/aircraft/ships/vehicles follow capped FOB depreciation tables under s.18F (reg.10F), and qualifying written financing interest is excluded from value (reg.10G).
+- **Rule:** Deductive value uses the greatest-aggregate-quantity arm's-length unit price less Mauritian sales expenses within 90 days (reg.10D), computed value sums production, packing, transport, insurance, and usual profit (reg.10E), used machinery/aircraft/ships/vehicles follow capped FOB depreciation tables under s.18F (reg.10F), and qualifying written financing interest is excluded from value (reg.10G).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.10D", "customs-regulations.txt" %}
@@ -63,7 +65,9 @@ under section 18D of the Act.
 
 ### What reg.10D means
 
-Under the deductive method, valuation starts with the arm's-length unit price at the first trade level after importation at which the imported, identical, or similar goods are sold in the greatest aggregate quantity at or about the time of importation. From that unit price, the officer deducts usual Mauritian commissions or profit and general expenses, inland transport and insurance, and Mauritian duty, excise duty, and taxes. If no sales occur at or about importation, the earliest sale in the condition as imported within 90 days after importation is used; at the importer's request, post-processing sales may be used with allowance for value added, and if insufficient information exists for any required adjustment, section 18D cannot be used.
+- Under the deductive method, valuation starts with the arm's-length unit price at the first trade level after importation at which the imported, identical, or similar goods are sold in the greatest aggregate quantity at or about the time of importation.
+- From that unit price, the officer deducts usual Mauritian commissions or profit and general expenses, inland transport and insurance, and Mauritian duty, excise duty, and taxes.
+- If no sales occur at or about importation, the earliest sale in the condition as imported within 90 days after importation is used; at the importer's request, post-processing sales may be used with allowance for value added, and if insufficient information exists for any required adjustment, section 18D cannot be used.
 
 Officer can:
 - Base deductive value on the greatest-aggregate-quantity arm's-length unit price at the first trade level after importation, deducting usual commissions or profit/general expenses, inland transport/insurance, and Mauritian duties and taxes (reg.10D(1)–(2)).
@@ -93,7 +97,8 @@ section 18E of the Act.
 
 ### What reg.10E means
 
-Regulation 10E specifies the five elements that must be summed under the computed method: materials and fabrication/processing costs, packing costs, transport and handling to the place of importation, insurance, and the usual profit and general expenses of producers in the export country selling goods of the same class or kind for export to Mauritius. If there is insufficient information to determine any of these required amounts, the value cannot be determined under section 18E.
+- Regulation 10E specifies the five elements that must be summed under the computed method: materials and fabrication/processing costs, packing costs, transport and handling to the place of importation, insurance, and the usual profit and general expenses of producers in the export country selling goods of the same class or kind for export to Mauritius.
+- If there is insufficient information to determine any of these required amounts, the value cannot be determined under section 18E.
 
 Officer can:
 - Compute customs value by summing materials and processing costs, packing, transport/loading/handling to the place of importation, insurance, and usual export-country producer profit and general expenses (reg.10E(1)(a)–(e)).
@@ -124,7 +129,8 @@ up to a maximum of 50 per cent.
 
 ### What reg.10F means
 
-When applying the fall back method (section 18F) to used capital goods and vehicles, regulation 10F prescribes capped depreciation off the FOB value when new. Used machinery and equipment may be reduced by up to 15% per year of use to a maximum of 60%; used aircraft or ships are reduced by 9% for the first month and 1% for each subsequent month up to 56%; and second-hand motor vehicles are reduced by 9% for the first month and 1% for each subsequent month up to 50%.
+- When applying the fall back method (section 18F) to used capital goods and vehicles, regulation 10F prescribes capped depreciation off the FOB value when new.
+- Used machinery and equipment may be reduced by up to 15% per year of use to a maximum of 60%; used aircraft or ships are reduced by 9% for the first month and 1% for each subsequent month up to 56%; and second-hand motor vehicles are reduced by 9% for the first month and 1% for each subsequent month up to 50%.
 
 Officer can:
 - Value used machinery and equipment under s.18F using FOB value when new reduced by up to 15% per year of use, capped at 60% (reg.10F(a)).
@@ -151,7 +157,8 @@ provided.
 
 ### What reg.10G means
 
-Interest charges under an importer's financing arrangement for purchasing imported goods are excluded from customs value under section 18, provided four cumulative conditions are met. The interest must be distinguished from the price paid or payable, the financing arrangement must be in writing, the importer must be able to show the goods are actually sold at the declared price, and the claimed interest rate must not exceed the prevailing rate in the country and at the time the finance was provided.
+- Interest charges under an importer's financing arrangement for purchasing imported goods are excluded from customs value under section 18, provided four cumulative conditions are met.
+- The interest must be distinguished from the price paid or payable, the financing arrangement must be in writing, the importer must be able to show the goods are actually sold at the declared price, and the claimed interest rate must not exceed the prevailing rate in the country and at the time the finance was provided.
 
 Officer can:
 - Exclude financing interest charges from customs value when all four conditions in reg.10G(a)–(d) are satisfied (reg.10G).

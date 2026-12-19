@@ -16,17 +16,23 @@ sources:
 ---
 
 {% floorCase %}
-A female passenger arrives at the airport and is questioned by a male officer about whether she is carrying dutiable or prohibited goods. The officer scans her passport into the Customs Management System, then forms reasonable cause to believe she is concealing prohibited goods about her person. He wants to detain her for 36 hours and conduct a personal search himself. Can he do this?
+- **Situation:** A female passenger arrives at the airport and is questioned by a male officer about whether she is carrying dutiable or prohibited goods.
+- **Detail:** The officer scans her passport into the Customs Management System, then forms reasonable cause to believe she is concealing prohibited goods about her person.
+- **Detail:** He wants to detain her for 36 hours and conduct a personal search himself.
+- **Question:** Can he do this?
 ---answer---
-The officer may question her about dutiable, other, or prohibited goods and inspect and scan her passport into the Customs Management System (s.131(1)–(2)). On reasonable cause to believe she is unlawfully carrying prohibited goods, an officer may detain and search her (s.132(1)), including by x-ray scanning or imaging equipment (s.132(3)). However, a female cannot be searched except by a female officer (s.132(2)), and every detained person must be referred to the Police or released as soon as practicable and in any event not later than 24 hours from the commencement of detention (s.132(1B)).
+- **Answer:** The officer may question her about dutiable, other, or prohibited goods and inspect and scan her passport into the Customs Management System (s.131(1)–(2)).
+- **Basis:** On reasonable cause to believe she is unlawfully carrying prohibited goods, an officer may detain and search her (s.132(1)), including by x-ray scanning or imaging equipment (s.132(3)).
+- **Basis:** However, a female cannot be searched except by a female officer (s.132(2)), and every detained person must be referred to the Police or released as soon as practicable and in any event not later than 24 hours from the commencement of detention (s.132(1B)).
 {% endfloorCase %}
 
 {% streetRule %}
-Officers may board, search, and seal aircraft or ships within Mauritius (s.128), patrol and moor along coasts (s.129–s.130), question arriving or departing travellers and scan travel documents (s.131), and detain and search suspected persons for up to 24 hours, with female searches by female officers only and Magistrate orders required for internal medical examinations (s.132).
+- **Rule:** Officers may board, search, and seal aircraft or ships within Mauritius (s.128), patrol and moor along coasts (s.129–s.130), question arriving or departing travellers and scan travel documents (s.131), and detain and search suspected persons for up to 24 hours, with female searches by female officers only and Magistrate orders required for internal medical examinations (s.132).
 {% endstreetRule %}
 
 {% why %}
-Section 128(2) states that the master shall "provide suitable accommodation and suitable and sufficient food for that officer". For s.129, s.130, s.131 and s.132, the Act does not state their purpose.
+- **Section 128(2):** Section 128(2) states that the master shall "provide suitable accommodation and suitable and sufficient food for that officer".
+- **Purpose:** For s.129, s.130, s.131 and s.132, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.128", "customs-act.txt" %}
@@ -56,7 +62,9 @@ secured, remain subject to the control of Customs.
 
 ### What s.128 means
 
-Within the borders of Mauritius, including its territorial waters and air space, a proper officer can board, search, and secure goods on any aircraft or ship. Boarding includes staying on board to perform duties, and if the Director-General stations an officer on a ship, the master must provide suitable accommodation and food. Searching covers every part of the vessel or aircraft, including opening packages, lockers, or places, and securing includes fastening hatchways, locking or sealing goods, and removing them to a customs warehouse; no one may tamper with those seals or fastenings without the Director-General's authority while the goods remain under Customs control.
+- Within the borders of Mauritius, including its territorial waters and air space, a proper officer can board, search, and secure goods on any aircraft or ship.
+- Boarding includes staying on board to perform duties, and if the Director-General stations an officer on a ship, the master must provide suitable accommodation and food.
+- Searching covers every part of the vessel or aircraft, including opening packages, lockers, or places, and securing includes fastening hatchways, locking or sealing goods, and removing them to a customs warehouse; no one may tamper with those seals or fastenings without the Director-General's authority while the goods remain under Customs control.
 
 Officer can:
 - Board, search every part of, and secure goods on any aircraft or ship within Mauritius, its territorial waters, and its air space (s.128(1), (3)).
@@ -76,7 +84,8 @@ of any port, bay or harbour.
 
 ### What s.129 means
 
-An officer acting in the course of duty can patrol and move freely along any part of the coast, or along the shores, banks, or beaches of any port, bay, or harbour. This right of free passage also extends to any person or persons assisting the officer.
+- An officer acting in the course of duty can patrol and move freely along any part of the coast, or along the shores, banks, or beaches of any port, bay, or harbour.
+- This right of free passage also extends to any person or persons assisting the officer.
 
 Officer can:
 - Patrol upon and pass freely along and over any part of the coast, shores, banks, or beaches of any port, bay, or harbour while acting in the course of duty, together with assisting persons (s.129).
@@ -94,7 +103,8 @@ so moored for such time as he thinks necessary.
 
 ### What s.130 means
 
-The officer currently in charge of a vessel or boat used in the service of Customs can haul it onto any part of the coast, or onto the shores, banks, or beaches of any port, bay, or harbour. The officer may moor that vessel or boat there and keep it moored for as long as the officer thinks necessary.
+- The officer currently in charge of a vessel or boat used in the service of Customs can haul it onto any part of the coast, or onto the shores, banks, or beaches of any port, bay, or harbour.
+- The officer may moor that vessel or boat there and keep it moored for as long as the officer thinks necessary.
 
 Officer can:
 - Haul a Customs service vessel or boat onto any part of the coast or the shores, banks, or beaches of any port, bay, or harbour, and keep it moored there for as long as considered necessary (s.130).
@@ -117,7 +127,8 @@ Management System operated by the Customs Department of the Authority.
 
 ### What s.131 means
 
-Any officer can question a person who has just landed from or left, or is about to board, an aircraft or ship about whether they are carrying dutiable, other, or prohibited goods. During that questioning, the officer can inspect the person's travel documents—such as a passport, laissez-passer, and tickets—and save a scanned copy in the Customs Management System.
+- Any officer can question a person who has just landed from or left, or is about to board, an aircraft or ship about whether they are carrying dutiable, other, or prohibited goods.
+- During that questioning, the officer can inspect the person's travel documents—such as a passport, laissez-passer, and tickets—and save a scanned copy in the Customs Management System.
 
 Officer can:
 - Question any person who has landed from, got out of, or is about to embark on an aircraft or ship about whether they have dutiable, other, or prohibited goods in their possession (s.131(1)).
@@ -168,7 +179,9 @@ imprisonment for a term not exceeding 10 years.
 
 ### What s.132 means
 
-An officer who has reasonable cause to believe a person is unlawfully carrying goods under Customs control or prohibited goods—whether hidden on their body or not—can detain and search them, including using x-ray scanning or other imaging devices approved by the Director-General. Every detained person must be referred to the Police or released as soon as practicable and within 24 hours, and a female may only be searched by a female officer. If a person refuses an imaging search or a s.131A(3) declaration, or is reasonably suspected of concealing dangerous drugs, currency, precious stones, precious metals, or jewellery inside their body, a proper officer can apply on oath to a Magistrate for an order for medical examination and treatment by a Government medical officer; refusing that examination carries a fine up to 1,000,000 rupees and up to 10 years' imprisonment.
+- An officer who has reasonable cause to believe a person is unlawfully carrying goods under Customs control or prohibited goods—whether hidden on their body or not—can detain and search them, including using x-ray scanning or other imaging devices approved by the Director-General.
+- Every detained person must be referred to the Police or released as soon as practicable and within 24 hours, and a female may only be searched by a female officer.
+- If a person refuses an imaging search or a s.131A(3) declaration, or is reasonably suspected of concealing dangerous drugs, currency, precious stones, precious metals, or jewellery inside their body, a proper officer can apply on oath to a Magistrate for an order for medical examination and treatment by a Government medical officer; refusing that examination carries a fine up to 1,000,000 rupees and up to 10 years' imprisonment.
 
 Officer can:
 - Detain and search a person where there is reasonable cause to believe they are unlawfully carrying goods subject to Customs control or prohibited goods, or where s.131A(4) applies (s.132(1), (1A)).

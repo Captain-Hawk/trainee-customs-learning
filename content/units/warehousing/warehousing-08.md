@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A bonded warehouse proprietor fails to submit an auditor-certified annual stocktaking statement on time, leaves duty-paid goods inside the bonded warehouse, and allows an importer to open packages to inspect goods without an officer present. What rules have been breached, and what penalty applies to the late stocktaking statement?
+- **Situation:** A bonded warehouse proprietor fails to submit an auditor-certified annual stocktaking statement on time, leaves duty-paid goods inside the bonded warehouse, and allows an importer to open packages to inspect goods without an officer present.
+- **Question:** What rules have been breached, and what penalty applies to the late stocktaking statement?
 ---answer---
-Under Customs Regulations reg.45(2)(a)–(b), the proprietor must carry out a physical stocktaking within 3 months after every 12-month period and submit an auditor-certified statement within 1 month after the end of the month in which stocktaking occurred; failing to submit the statement carries a penalty of 5,000 rupees per day up to 50,000 rupees under reg.45(2)(d)(i) (and paying that penalty for 2 consecutive years allows revocation under reg.45(2)(e)). Under reg.46(1), no duty-paid goods may remain in a bonded warehouse. Under reg.47(1), it is unlawful to open any package or examine any goods in a bonded warehouse except with the Comptroller's authorisation and in the presence of an officer.
+- **Answer:** Under Customs Regulations reg.45(2)(a)–(b), the proprietor must carry out a physical stocktaking within 3 months after every 12-month period and submit an auditor-certified statement within 1 month after the end of the month in which stocktaking occurred; failing to submit the statement carries a penalty of 5,000 rupees per day up to 50,000 rupees under reg.45(2)(d)(i) (and paying that penalty for 2 consecutive years allows revocation under reg.45(2)(e)).
+- **Basis:** Under reg.46(1), no duty-paid goods may remain in a bonded warehouse.
+- **Basis:** Under reg.47(1), it is unlawful to open any package or examine any goods in a bonded warehouse except with the Comptroller's authorisation and in the presence of an officer.
 {% endfloorCase %}
 
 {% streetRule %}
-Bonded warehouse proprietors must provide officer facilities, keep directed records, conduct annual auditor-certified stocktaking, and pay duty on shortages (reg.45), record entries instantly in an approved computer system synced with Customs with online access (reg.45A), keep duty-paid and unapproved goods out (reg.46, reg.48), and never allow packages to be opened or examined without authorisation and an officer present (reg.47).
+- **Rule:** Bonded warehouse proprietors must provide officer facilities, keep directed records, conduct annual auditor-certified stocktaking, and pay duty on shortages (reg.45), record entries instantly in an approved computer system synced with Customs with online access (reg.45A), keep duty-paid and unapproved goods out (reg.46, reg.48), and never allow packages to be opened or examined without authorisation and an officer present (reg.47).
 {% endstreetRule %}
 
 {% why %}
-Regulation 45(1) states that The Director-General shall "issue to the proprietor or occupier of the bonded warehouse a written notice claiming the amount of penalty payable under sub subparagraph (i)". Regulation 45A(3) states that The Director-General shall "issue to the proprietor or occupier of the bonded warehouse a written notice claiming the amount of penalty payable under paragraph". For reg.46, reg.47 and reg.48, the Regulations do not state their purpose.
+- **Regulation 45(1):** Regulation 45(1) states that The Director-General shall "issue to the proprietor or occupier of the bonded warehouse a written notice claiming the amount of penalty payable under sub subparagraph (i)".
+- **Regulation 45A(3):** Regulation 45A(3) states that The Director-General shall "issue to the proprietor or occupier of the bonded warehouse a written notice claiming the amount of penalty payable under paragraph".
+- For reg.46, reg.47 and reg.48, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.45", "customs-regulations.txt" %}
@@ -121,7 +126,9 @@ consecutive years
 
 ### What reg.45 means
 
-The proprietor or occupier of a bonded warehouse must provide free accommodation, reasonable facilities, and transport (per the Thirteenth Schedule) for attending officers, remain responsible for duty, excise duty, and taxes from delivery for warehousing until payment, and keep directed records of receipts and deliveries. They must also conduct a physical stocktaking within 3 months after every 12-month period, submit a qualified auditor's certified stock statement within 1 month after the stocktaking month, and pay duty, excise duty, and taxes on any deficiency compared to the approved computer system and Customs records. Non-compliance with record-keeping or stocktaking submission triggers a 5,000 rupees per day penalty (capped at 50,000 rupees, with objection under s.24A(3) and representations to the Assessment Review Committee), and repeated penalties (more than 3 times in a calendar year for records, or 2 consecutive years for stocktaking) allow written revocation or alteration of the warehouse appointment.
+- The proprietor or occupier of a bonded warehouse must provide free accommodation, reasonable facilities, and transport (per the Thirteenth Schedule) for attending officers, remain responsible for duty, excise duty, and taxes from delivery for warehousing until payment, and keep directed records of receipts and deliveries.
+- They must also conduct a physical stocktaking within 3 months after every 12-month period, submit a qualified auditor's certified stock statement within 1 month after the stocktaking month, and pay duty, excise duty, and taxes on any deficiency compared to the approved computer system and Customs records.
+- Non-compliance with record-keeping or stocktaking submission triggers a 5,000 rupees per day penalty (capped at 50,000 rupees, with objection under s.24A(3) and representations to the Assessment Review Committee), and repeated penalties (more than 3 times in a calendar year for records, or 2 consecutive years for stocktaking) allow written revocation or alteration of the warehouse appointment.
 
 Officer can:
 - Require free accommodation, reasonable facilities, and Thirteenth Schedule transport for an officer in attendance, and require directed records of goods received and delivered (reg.45(1)(a), (c)).
@@ -169,7 +176,8 @@ has paid the penalty under paragraph (2) more than 3 times in a calendar year.
 
 ### What reg.45A means
 
-For section 67A of the Act, the proprietor or occupier must instantly record all receipts, removals, and remaining balances in the approved computer system when entries are passed, ensure those entries and balances tally with Customs' computerised records at all times, and give Customs online access to the warehouse's computerised records. Non-compliance carries a 5,000 rupees per day penalty (capped at 50,000 rupees, subject to objection under s.24A(3) and Assessment Review Committee representations), and paying that penalty more than 3 times in a calendar year allows the Director-General to revoke or alter the warehouse appointment in writing.
+- For section 67A of the Act, the proprietor or occupier must instantly record all receipts, removals, and remaining balances in the approved computer system when entries are passed, ensure those entries and balances tally with Customs' computerised records at all times, and give Customs online access to the warehouse's computerised records.
+- Non-compliance carries a 5,000 rupees per day penalty (capped at 50,000 rupees, subject to objection under s.24A(3) and Assessment Review Committee representations), and paying that penalty more than 3 times in a calendar year allows the Director-General to revoke or alter the warehouse appointment in writing.
 
 Officer can:
 - Access the bonded warehouse's computerised records online and verify that entries and balances tally with Customs' computerised records at any time (reg.45A(1)(b)–(c)).
@@ -188,7 +196,8 @@ liable to duty.
 
 ### What reg.46 means
 
-Duty-paid goods must not remain in a bonded warehouse. Duty-free goods are also barred from being stored in a bonded warehouse unless they are packed together with goods liable to duty.
+- Duty-paid goods must not remain in a bonded warehouse.
+- Duty-free goods are also barred from being stored in a bonded warehouse unless they are packed together with goods liable to duty.
 
 Officer can:
 - Prohibit duty-paid goods from remaining in a bonded warehouse and prohibit duty-free goods from being stored there unless packed with dutiable goods (reg.46(1)–(2)).
@@ -207,7 +216,8 @@ except with the authorisation of the Comptroller and in the presence of an offic
 
 ### What reg.47 means
 
-Opening any package or examining any goods inside a bonded warehouse is unlawful unless two conditions are met. Both the authorisation of the Comptroller and the presence of an officer are required.
+- Opening any package or examining any goods inside a bonded warehouse is unlawful unless two conditions are met.
+- Both the authorisation of the Comptroller and the presence of an officer are required.
 
 Officer can:
 - Attend and supervise the authorised opening of packages or examination of goods in a bonded warehouse (reg.47(1)).
@@ -227,7 +237,8 @@ therein.
 
 ### What reg.48 means
 
-A bonded warehouse approved for general merchandise cannot store dangerous goods without authorisation. Where a bonded warehouse is approved only for particular goods, no other goods may be stored in it at all.
+- A bonded warehouse approved for general merchandise cannot store dangerous goods without authorisation.
+- Where a bonded warehouse is approved only for particular goods, no other goods may be stored in it at all.
 
 Officer can:
 - Prevent the storage of dangerous goods in a general-merchandise bonded warehouse without authorisation, and prevent any unapproved goods from being stored in a warehouse approved for particular goods (reg.48(1)–(2)).

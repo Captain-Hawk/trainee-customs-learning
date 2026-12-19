@@ -16,17 +16,20 @@ sources:
 ---
 
 {% floorCase %}
-A licensed customs house broker whose authorisation was suspended in writing by the Director-General for failing to renew their 250,000-rupee bond arrives at the port clearance counter to lodge a bill of entry for a client. The broker argues that they are only finishing an existing shipment and that no written exception is needed.
+- **Situation:** A licensed customs house broker whose authorisation was suspended in writing by the Director-General for failing to renew their 250,000-rupee bond arrives at the port clearance counter to lodge a bill of entry for a client.
+- **Detail:** The broker argues that they are only finishing an existing shipment and that no written exception is needed.
 ---answer---
-Under Customs Act s.118(2) and s.119(4)(d), a broker must maintain a bond of 250,000 rupees, and failure to execute or renew the bond is a ground for the Director-General to suspend or revoke their authority in writing. Under s.119(5A), while an authorisation is suspended, the agent or broker must not carry out their duties during the suspension period. Only the Director-General may authorise them to continue carrying out any duty on determined terms and conditions under s.119(5B).
+- **Answer:** Under Customs Act s.118(2) and s.119(4)(d), a broker must maintain a bond of 250,000 rupees, and failure to execute or renew the bond is a ground for the Director-General to suspend or revoke their authority in writing.
+- **Basis:** Under s.119(5A), while an authorisation is suspended, the agent or broker must not carry out their duties during the suspension period.
+- **Basis:** Only the Director-General may authorise them to continue carrying out any duty on determined terms and conditions under s.119(5B).
 {% endfloorCase %}
 
 {% streetRule %}
-Agents and brokers need written Director-General authorisation (s.117), adequate bonds—250,000 rupees for brokers and at least 1 million rupees for freight forwarding agents (s.118)—and must not operate during suspension or after revocation unless the Director-General specifically authorises them to continue (s.119).
+- **Rule:** Agents and brokers need written Director-General authorisation (s.117), adequate bonds—250,000 rupees for brokers and at least 1 million rupees for freight forwarding agents (s.118)—and must not operate during suspension or after revocation unless the Director-General specifically authorises them to continue (s.119).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.117", "customs-act.txt" %}
@@ -40,7 +43,8 @@ accompanied non-manifested personal baggage of persons travelling by air or sea.
 
 ### What s.117 means
 
-The Director-General may authorise persons in writing, on terms and conditions the Director-General sets, to act as agents or brokers for entering or clearing aircraft, ships, goods, or baggage. That authorisation does not cover accompanied non-manifested personal baggage of air or sea travellers.
+- The Director-General may authorise persons in writing, on terms and conditions the Director-General sets, to act as agents or brokers for entering or clearing aircraft, ships, goods, or baggage.
+- That authorisation does not cover accompanied non-manifested personal baggage of air or sea travellers.
 
 Officer can:
 - Verify that an agent or broker holds written authorisation from the Director-General before accepting business for entering or clearing aircraft, ships, goods, or manifested baggage (s.117).
@@ -69,7 +73,8 @@ sureties.
 
 ### What s.118 means
 
-Every broker and agent must execute a security bond with at least one surety considered adequate by the Director-General to ensure compliance with customs laws by the broker, agent, and their customs clerks. The bond is 250,000 rupees for a broker and not less than 1,000,000 rupees for a freight forwarding agent, and the Director-General may call for renewal at any time for any valid reason such as replacing an unacceptable surety.
+- Every broker and agent must execute a security bond with at least one surety considered adequate by the Director-General to ensure compliance with customs laws by the broker, agent, and their customs clerks.
+- The bond is 250,000 rupees for a broker and not less than 1,000,000 rupees for a freight forwarding agent, and the Director-General may call for renewal at any time for any valid reason such as replacing an unacceptable surety.
 
 Officer can:
 - Check that a broker has a 250,000-rupee bond or a freight forwarding agent has a bond of at least 1,000,000 rupees with at least one surety (s.118(1)–(3)).
@@ -135,7 +140,8 @@ discharge of their duties as agents or proxies.
 
 ### What s.119 means
 
-Before authorising an agent or broker, the Director-General must be satisfied they have the necessary ability or the equipment and storage facilities for safe cargo custody, and those storage facilities count as part of a quay, wharf, or airport for section 55 purposes. The Director-General can suspend or revoke authority in writing for fraud, dishonesty, misconduct, incapacity, failing to maintain the required bond or licence, or not practising continuously for one year; revocation takes effect once written notice with reasons is served, and suspended persons cannot act unless the Director-General grants conditional permission to continue.
+- Before authorising an agent or broker, the Director-General must be satisfied they have the necessary ability or the equipment and storage facilities for safe cargo custody, and those storage facilities count as part of a quay, wharf, or airport for section 55 purposes.
+- The Director-General can suspend or revoke authority in writing for fraud, dishonesty, misconduct, incapacity, failing to maintain the required bond or licence, or not practising continuously for one year; revocation takes effect once written notice with reasons is served, and suspended persons cannot act unless the Director-General grants conditional permission to continue.
 
 Officer can:
 - Refuse to let a suspended or revoked agent or broker transact customs business unless they hold a specific authorisation from the Director-General under s.119(5B) (s.119(5)–(5B)).
@@ -154,7 +160,8 @@ may be prescribed.
 
 ### What s.119A means
 
-Freight forwarding agents and brokers must follow not only the rules in the Customs Act itself but also any further duties and obligations relating to the entry of goods set out in regulations. This links the primary Act to detailed operational rules in the Customs Regulations.
+- Freight forwarding agents and brokers must follow not only the rules in the Customs Act itself but also any further duties and obligations relating to the entry of goods set out in regulations.
+- This links the primary Act to detailed operational rules in the Customs Regulations.
 
 Officer can:
 - Enforce prescribed regulatory duties and obligations relating to the entry of goods against freight forwarding agents and brokers alongside Act requirements (s.119A).
@@ -172,7 +179,8 @@ levied at such rate as may be prescribed.
 
 ### What s.119B means
 
-When an agent charges economic operators for making bills of entry, handling, unstuffing, storage, documentation, haulage, or related tasks for consolidated import or export cargo, those fees must be charged at the prescribed rates. Agents cannot levy rates other than those prescribed for these consolidated-cargo services.
+- When an agent charges economic operators for making bills of entry, handling, unstuffing, storage, documentation, haulage, or related tasks for consolidated import or export cargo, those fees must be charged at the prescribed rates.
+- Agents cannot levy rates other than those prescribed for these consolidated-cargo services.
 
 Officer can:
 - Check that fees and charges levied by an agent for consolidated cargo services match the prescribed rates (s.119B).

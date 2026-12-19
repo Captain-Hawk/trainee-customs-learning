@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-While enforcing Customs laws, a proper officer takes a photograph of seized import goods valued at 50,000 rupees using a camera directly connected to an accurate, verified date-time-position instrument. The importer asks to compound the offence instead of going to court. What makes the photograph prima facie evidence, and what steps are required to compound the offence?
+- **Situation:** While enforcing Customs laws, a proper officer takes a photograph of seized import goods valued at 50,000 rupees using a camera directly connected to an accurate, verified date-time-position instrument.
+- **Detail:** The importer asks to compound the offence instead of going to court.
+- **Question:** What makes the photograph prima facie evidence, and what steps are required to compound the offence?
 ---answer---
-Under s.158B(2)–(3), the photograph is prima facie evidence of the date, time, and position if those details are simultaneously superimposed, the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer, the photo was taken by a proper officer, and any digitally transmitted image is verified and confirmed; the officer may also give an appended certificate under s.158B(4). To compound the offence under s.162, the Director-General must set up a committee of himself as Chairperson and 3 management officers (s.162(1)); if the committee recommends compounding, the Director-General needs the consent of the Director of Public Prosecutions and the offender's written agreement—witnessed by an officer—to pay unpaid duties/taxes, up to 50% penalty, 0.5% monthly interest from the offence date, and an amount up to the maximum pecuniary penalty (s.162(2)–(3)).
+- **Answer:** Under s.158B(2)–(3), the photograph is prima facie evidence of the date, time, and position if those details are simultaneously superimposed, the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer, the photo was taken by a proper officer, and any digitally transmitted image is verified and confirmed; the officer may also give an appended certificate under s.158B(4).
+- **Basis:** To compound the offence under s.162, the Director-General must set up a committee of himself as Chairperson and 3 management officers (s.162(1)); if the committee recommends compounding, the Director-General needs the consent of the Director of Public Prosecutions and the offender's written agreement—witnessed by an officer—to pay unpaid duties/taxes, up to 50% penalty, 0.5% monthly interest from the offence date, and an amount up to the maximum pecuniary penalty (s.162(2)–(3)).
 {% endfloorCase %}
 
 {% streetRule %}
-Verified date-time-position photographs and videos taken by proper officers are prima facie evidence (s.158B); joint pecuniary penalties are recoverable in full from each person (s.159); residual import and export penalties apply where no specific penalty is set (s.160); Magistrates can try all Customs Act offences except s.157 (s.161); and compounding requires a 4-member committee recommendation, DPP consent, and a witnessed written agreement (s.162).
+- **Rule:** Verified date-time-position photographs and videos taken by proper officers are prima facie evidence (s.158B); joint pecuniary penalties are recoverable in full from each person (s.159); residual import and export penalties apply where no specific penalty is set (s.160); Magistrates can try all Customs Act offences except s.157 (s.161); and compounding requires a 4-member committee recommendation, DPP consent, and a witnessed written agreement (s.162).
 {% endstreetRule %}
 
 {% why %}
-Section 158B(2) states that it applies "for the purpose of enforcing Customs laws and simultaneously the date and time and position from which the photograph, the video or other image is taken are superimposed on the ph". Section 162(1) states that the Director-General shall "set up a committee consisting of himself as Chairperson and 3 other officers of the management team of the Authority to examine the question". For s.159, s.160 and s.161, the Act does not state their purpose.
+- **Section 158B(2):** Section 158B(2) states that it applies "for the purpose of enforcing Customs laws and simultaneously the date and time and position from which the photograph, the video or other image is taken are superimposed on the ph".
+- **Section 162(1):** Section 162(1) states that the Director-General shall "set up a committee consisting of himself as Chairperson and 3 other officers of the management team of the Authority to examine the question".
+- **Purpose:** For s.159, s.160 and s.161, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.158B", "customs-act.txt" %}
@@ -60,7 +65,8 @@ devices and instruments.
 
 ### What s.158B means
 
-An officer enforcing Customs laws can photograph, video, or capture other images of goods as evidence. When date, time, and position are simultaneously superimposed by a directly connected, accurate instrument verified by a proper officer as soon as possible, and the image is taken by a proper officer (with digital transmissions verified and confirmed), it serves as prima facie evidence of when and where it was taken, and the officer may attach an explanatory certificate.
+- An officer enforcing Customs laws can photograph, video, or capture other images of goods as evidence.
+- When date, time, and position are simultaneously superimposed by a directly connected, accurate instrument verified by a proper officer as soon as possible, and the image is taken by a proper officer (with digital transmissions verified and confirmed), it serves as prima facie evidence of when and where it was taken, and the officer may attach an explanatory certificate.
 
 Officer can:
 - Take a photograph, video, or other image of goods as evidence while enforcing Customs laws, and give a certificate appending the image with the details in s.158B(4) (s.158B(1), (4)).
@@ -76,7 +82,8 @@ and every one of them shall be liable to pay such penalty in full.
 
 ### What s.159 means
 
-When two or more people incur a pecuniary penalty jointly and severally under the Customs Act, the liability is not divided into separate shares. Each and every one of them is legally liable to pay the full amount of that penalty.
+- When two or more people incur a pecuniary penalty jointly and severally under the Customs Act, the liability is not divided into separate shares.
+- Each and every one of them is legally liable to pay the full amount of that penalty.
 
 Officer can:
 - Pursue full recovery of a jointly and severally incurred pecuniary penalty against each and every liable person (s.159).
@@ -110,7 +117,8 @@ exceeding 200,000 rupees and to imprisonment for a term not exceeding 5 years.
 
 ### What s.160 means
 
-Where the Customs Act does not set a specific penalty for an offence or contravention, s.160 provides the default penalties. For imports, the fine is up to 100,000 rupees if the goods' value does not exceed 1,500 rupees, or the higher of 3 times the underpaid duty, excise duty, and taxes or 200,000 rupees if the value exceeds 1,500 rupees, plus forfeiture of the goods; for exports, the penalty is a fine up to 200,000 rupees and up to 5 years' imprisonment.
+- Where the Customs Act does not set a specific penalty for an offence or contravention, s.160 provides the default penalties.
+- For imports, the fine is up to 100,000 rupees if the goods' value does not exceed 1,500 rupees, or the higher of 3 times the underpaid duty, excise duty, and taxes or 200,000 rupees if the value exceeds 1,500 rupees, plus forfeiture of the goods; for exports, the penalty is a fine up to 200,000 rupees and up to 5 years' imprisonment.
 
 Officer can:
 - Refer import or export contraventions without a specific penalty for prosecution under the residual penalties in s.160(1)–(2), with import goods liable to forfeiture (s.160(1)–(2)).
@@ -138,7 +146,8 @@ Intermediate Court or a District Court.
 
 ### What s.161 means
 
-Despite general sentencing limits in the Courts Act and the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try every Customs Act offence except shooting offences under s.157 and can impose any penalty the Act provides. For sections listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether prosecution takes place before a Judge without a jury, the Intermediate Court, or a District Court.
+- Despite general sentencing limits in the Courts Act and the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try every Customs Act offence except shooting offences under s.157 and can impose any penalty the Act provides.
+- For sections listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether prosecution takes place before a Judge without a jury, the Intermediate Court, or a District Court.
 
 Officer can:
 - Refer Customs Act offences (other than s.157) for trial before a Magistrate, or follow the DPP's forum election for Fourth Schedule offences under the MRA Act 2004 (s.161(1), (4)).
@@ -185,7 +194,9 @@ General may, with the consent of the Director of Public Prosecutions –
 
 ### What s.162 means
 
-To compound a customs offence, the Director-General must convene a committee of himself as Chairperson and 3 management team officers. If the committee recommends compounding and the Director of Public Prosecutions consents, the Director-General may compound the offence under a written, officer-witnessed agreement in which the person pays unpaid duties/taxes, up to 50% penalty, 0.5% monthly interest from the offence date, and up to the maximum pecuniary penalty. Once compounded, the agreement is final and conclusive, the sum is recoverable as duty/taxes, and no further proceedings may be brought for that offence; if DPP consent or the person's agreement is withheld, the Director-General may, with DPP consent, proceed under s.24A or refer the case to the Police.
+- To compound a customs offence, the Director-General must convene a committee of himself as Chairperson and 3 management team officers.
+- If the committee recommends compounding and the Director of Public Prosecutions consents, the Director-General may compound the offence under a written, officer-witnessed agreement in which the person pays unpaid duties/taxes, up to 50% penalty, 0.5% monthly interest from the offence date, and up to the maximum pecuniary penalty.
+- Once compounded, the agreement is final and conclusive, the sum is recoverable as duty/taxes, and no further proceedings may be brought for that offence; if DPP consent or the person's agreement is withheld, the Director-General may, with DPP consent, proceed under s.24A or refer the case to the Police.
 
 Officer can:
 - Witness a written compounding agreement between the Director-General and the offender, and deliver a copy of the final and conclusive agreement to the person (s.162(3)–(4)).

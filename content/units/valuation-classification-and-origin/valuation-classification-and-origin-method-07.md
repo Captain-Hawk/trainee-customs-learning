@@ -19,17 +19,25 @@ sources:
 ---
 
 {% floorCase %}
-An importer brings in furniture from a SADC country and declares the SADC rate shown in the MRA Integrated Tariff, which is lower than the General rate. The wood came from outside SADC. The importer has no proof of origin with the bill of entry and asks you to accept the SADC rate anyway. What do you check, and what are the importer's options?
+- **Situation:** An importer brings in furniture from a SADC country and declares the SADC rate shown in the MRA Integrated Tariff, which is lower than the General rate.
+- **Detail:** The wood came from outside SADC.
+- **Detail:** The importer has no proof of origin with the bill of entry and asks you to accept the SADC rate anyway.
+- **Question:** What do you check, and what are the importer's options?
 ---answer---
-The SADC rate applies only if the furniture is originating under the SADC Protocol on Trade: either wholly obtained there, or substantially transformed there under the agreement's rule for that product, and the claim must be made at import with the proof of origin the agreement asks for (MRA Rules of Origin Handbook, 12 October 2026). Without that proof, the General rate applies. If you are not satisfied with the origin, the Director-General determines it on the information available (s.20(1)). The importer may apply in writing for an origin ruling, given within 150 days (s.19B(1), s.19B(3)(b)).
+- **Answer:** The SADC rate applies only if the furniture is originating under the SADC Protocol on Trade: either wholly obtained there, or substantially transformed there under the agreement's rule for that product, and the claim must be made at import with the proof of origin the agreement asks for (MRA Rules of Origin Handbook, 12 October 2026).
+- **Basis:** Without that proof, the General rate applies.
+- **Basis:** If you are not satisfied with the origin, the Director-General determines it on the information available (s.20(1)).
+- **Basis:** The importer may apply in writing for an origin ruling, given within 150 days (s.19B(1), s.19B(3)(b)).
 {% endfloorCase %}
 
 {% streetRule %}
-A lower agreement rate needs three things: the goods are originating under that agreement, they meet its transport rule, and you have its proof of origin at import. No proof, no preference.
+- **Rule:** A lower agreement rate needs three things: the goods are originating under that agreement, they meet its transport rule, and you have its proof of origin at import.
+- **Key point:** No proof, no preference.
 {% endstreetRule %}
 
 {% why %}
-The MRA Rules of Origin Handbook says preferential rules of origin decide the economic nationality of a product, by setting the conditions under which it counts as originating. That decides whether an agreement rate in the tariff can be given.
+- **Purpose:** The MRA Rules of Origin Handbook says preferential rules of origin decide the economic nationality of a product, by setting the conditions under which it counts as originating.
+- **Purpose:** That decides whether an agreement rate in the tariff can be given.
 {% endwhy %}
 
 {% official "MRA Rules of Origin Handbook (12 October 2026)", "Wholly obtained goods", "mra-roo" %}

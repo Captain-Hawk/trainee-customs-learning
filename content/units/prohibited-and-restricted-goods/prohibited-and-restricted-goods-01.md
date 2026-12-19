@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-A proper officer at the port inspects a consignment of imported goods valued at 750,000 rupees and suspects that the items are prohibited imports under another enactment. The importer protests that Customs has no authority to hold up clearance while waiting for another ministry to respond, and asks how long the goods can be kept and whether Customs can also demand proof of how the purchase was funded.
+- **Situation:** A proper officer at the port inspects a consignment of imported goods valued at 750,000 rupees and suspects that the items are prohibited imports under another enactment.
+- **Detail:** The importer protests that Customs has no authority to hold up clearance while waiting for another ministry to respond, and asks how long the goods can be kept and whether Customs can also demand proof of how the purchase was funded.
 ---answer---
-Under Customs Act s.25C(1), where a proper officer suspects that prohibited goods have been imported, the officer must detain the goods and consult the Forensic Science Laboratory, the Mauritius Police Force, the Ministry responsible for the subject of commerce, or another relevant Government agency to confirm whether they are prohibited. The consulted agency must respond within 30 days from the date of the request (s.25C(2)), and if it does not respond within that period, the Director-General may clear the goods (s.25C(3)). In addition, because the goods are valued at at least 500,000 rupees, the Director-General must, on a risk management basis, require the importer to substantiate details of the source of funds used to purchase them (s.16AA).
+- **Answer:** Under Customs Act s.25C(1), where a proper officer suspects that prohibited goods have been imported, the officer must detain the goods and consult the Forensic Science Laboratory, the Mauritius Police Force, the Ministry responsible for the subject of commerce, or another relevant Government agency to confirm whether they are prohibited.
+- **Basis:** The consulted agency must respond within 30 days from the date of the request (s.25C(2)), and if it does not respond within that period, the Director-General may clear the goods (s.25C(3)).
+- **Basis:** In addition, because the goods are valued at at least 500,000 rupees, the Director-General must, on a risk management basis, require the importer to substantiate details of the source of funds used to purchase them (s.16AA).
 {% endfloorCase %}
 
 {% streetRule %}
-Officers must detain suspected prohibited imports and consult the relevant Government agency for a 30-day confirmation (s.25C), while the Director-General requires source-of-funds substantiation on a risk management basis for imports of at least 500,000 rupees (s.16AA). Goods prohibited by regulations, statutory categories, or breaches of export conditions are prohibited imports or exports under the Act (s.62–s.64).
+- **Rule:** Officers must detain suspected prohibited imports and consult the relevant Government agency for a 30-day confirmation (s.25C), while the Director-General requires source-of-funds substantiation on a risk management basis for imports of at least 500,000 rupees (s.16AA).
+- **Key point:** Goods prohibited by regulations, statutory categories, or breaches of export conditions are prohibited imports or exports under the Act (s.62–s.64).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.16AA", "customs-act.txt" %}
@@ -40,7 +44,8 @@ been used for the purchase of the goods.
 
 ### What s.16AA means
 
-Under section 16(1), the Director-General must apply risk management to require importers bringing in goods worth at least 500,000 rupees to substantiate the source of the funds used to buy those goods. The Director-General determines both the form and the manner in which those details must be substantiated.
+- Under section 16(1), the Director-General must apply risk management to require importers bringing in goods worth at least 500,000 rupees to substantiate the source of the funds used to buy those goods.
+- The Director-General determines both the form and the manner in which those details must be substantiated.
 
 Officer can:
 - Require an importer of goods valued at at least 500,000 rupees, on a risk management basis, to substantiate details of the source of funds used for purchasing the goods in the form and manner determined by the Director-General (s.16AA).
@@ -69,7 +74,9 @@ the goods.
 
 ### What s.25C means
 
-When a proper officer suspects that imported goods are prohibited, the officer must detain them and consult the Forensic Science Laboratory, the Mauritius Police Force, the Ministry responsible for commerce, or another relevant Government agency to confirm whether the goods are prohibited. The consulted agency has 30 days from the date of the request to respond to Customs. If the agency fails to respond within those 30 days, the Director-General may clear the goods.
+- When a proper officer suspects that imported goods are prohibited, the officer must detain them and consult the Forensic Science Laboratory, the Mauritius Police Force, the Ministry responsible for commerce, or another relevant Government agency to confirm whether the goods are prohibited.
+- The consulted agency has 30 days from the date of the request to respond to Customs.
+- If the agency fails to respond within those 30 days, the Director-General may clear the goods.
 
 Officer can:
 - Detain imported goods where the proper officer suspects they are prohibited (s.25C(1)(a)).
@@ -87,7 +94,8 @@ export of any goods.
 
 ### What s.62 means
 
-This section empowers the Minister to prohibit the import or export of any goods by making regulations. That power is exercised for the purposes of the Customs Act.
+- This section empowers the Minister to prohibit the import or export of any goods by making regulations.
+- That power is exercised for the purposes of the Customs Act.
 
 Officer can:
 - Enforce import or export prohibitions established by the Minister through regulations under this section (s.62).
@@ -109,7 +117,8 @@ is prohibited.
 
 ### What s.63 means
 
-Section 63 directly prohibits the importation of base or counterfeit coin, as well as manufactured articles marked with a manufacturer's, dealer's, or place's name, address, or trade mark calculated to impart a special character of manufacture they do not actually possess. It also prohibits the import of any other goods whose importation is for the time being prohibited by any other enactment.
+- Section 63 directly prohibits the importation of base or counterfeit coin, as well as manufactured articles marked with a manufacturer's, dealer's, or place's name, address, or trade mark calculated to impart a special character of manufacture they do not actually possess.
+- It also prohibits the import of any other goods whose importation is for the time being prohibited by any other enactment.
 
 Officer can:
 - Treat base or counterfeit coin, falsely marked manufactured articles within s.63(b), and goods prohibited from import by any other enactment as prohibited imports (s.63(a)–(c)).
@@ -128,7 +137,8 @@ this Act, be deemed to be prohibited exports.
 
 ### What s.64 means
 
-The power to prohibit exports includes the power to prohibit export subject to specified conditions or restrictions under any enactment relating to export. Any goods exported in breach of such a condition or restriction are legally treated as prohibited exports for the purposes of the Customs Act.
+- The power to prohibit exports includes the power to prohibit export subject to specified conditions or restrictions under any enactment relating to export.
+- Any goods exported in breach of such a condition or restriction are legally treated as prohibited exports for the purposes of the Customs Act.
 
 Officer can:
 - Treat goods exported contrary to any specified condition or restriction under any enactment relating to export as prohibited exports for the purposes of the Customs Act (s.64).

@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A distiller-bottler wants to export a consignment of matured local rum in unsealed cardboard boxes without wiring, and also applies for a certificate of age for imported matured rum that has been further matured in Mauritius for only 8 months. Separately, the same distiller-bottler asks to denature 80 litres of alcohol at a time. An officer reviews all three requests.
+- **Situation:** A distiller-bottler wants to export a consignment of matured local rum in unsealed cardboard boxes without wiring, and also applies for a certificate of age for imported matured rum that has been further matured in Mauritius for only 8 months.
+- **Detail:** Separately, the same distiller-bottler asks to denature 80 litres of alcohol at a time.
+- **Detail:** An officer reviews all three requests.
 ---answer---
-Under Excise Regulations reg.80(a)–(b), every export package of matured local rum must be wired and sealed and legibly marked on the outside with the number of bottles, total contents in litres, and the owner's name. Under reg.80A(1)(b), a certificate of age for imported matured rum requires further maturation in Mauritius for at least one year, so 8 months does not qualify. Under reg.82, the Director-General may only authorise a distiller-bottler in writing to denature alcohol in quantities of not less than 100 litres at a time, so 80 litres is below the minimum.
+- **Answer:** Under Excise Regulations reg.80(a)–(b), every export package of matured local rum must be wired and sealed and legibly marked on the outside with the number of bottles, total contents in litres, and the owner's name.
+- **Basis:** Under reg.80A(1)(b), a certificate of age for imported matured rum requires further maturation in Mauritius for at least one year, so 8 months does not qualify.
+- **Basis:** Under reg.82, the Director-General may only authorise a distiller-bottler in writing to denature alcohol in quantities of not less than 100 litres at a time, so 80 litres is below the minimum.
 {% endfloorCase %}
 
 {% streetRule %}
-Matured rum must contain no preservatives, meet strict heavy-metal caps, carry tamper-evident seals and required warning labels (reg.79), and be wired, sealed, and marked for export (reg.80), while age certificates require local maturation or at least 1 year of further maturation for imported matured rum (reg.80A), and denaturing must follow Eleventh Schedule formulas in batches of at least 100 litres with written authorisation (reg.81–82).
+- **Rule:** Matured rum must contain no preservatives, meet strict heavy-metal caps, carry tamper-evident seals and required warning labels (reg.79), and be wired, sealed, and marked for export (reg.80), while age certificates require local maturation or at least 1 year of further maturation for imported matured rum (reg.80A), and denaturing must follow Eleventh Schedule formulas in batches of at least 100 litres with written authorisation (reg.81–82).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 79 to 82. Their direct effect is to enforce matured rum purity, tamper-evident packaging, export security, age certification, and denatured alcohol standards and minimum batch sizes.
+- The Regulations do not state their purpose for regulations 79 to 82.
+- **Purpose:** Their direct effect is to enforce matured rum purity, tamper-evident packaging, export security, age certification, and denatured alcohol standards and minimum batch sizes.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.79", "excise-regulations.txt" %}
@@ -55,7 +60,8 @@ purchase”.
 
 ### What reg.79 means
 
-Preservatives are completely banned in manufacturing matured rum, matured local rum, or matured agricultural rum, and heavy metals cannot exceed 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic. Every bottle must have a tamper-evident seal that cannot be opened without breaking or showing tampering, and a legible label showing the factory's name and address, a bottling serial number, and the exact statutory purchaser warning notice.
+- Preservatives are completely banned in manufacturing matured rum, matured local rum, or matured agricultural rum, and heavy metals cannot exceed 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic.
+- Every bottle must have a tamper-evident seal that cannot be opened without breaking or showing tampering, and a legible label showing the factory's name and address, a bottling serial number, and the exact statutory purchaser warning notice.
 
 Officer can:
 - Enforce the preservative ban, heavy-metal limits (0.5 ppm lead, 2 ppm copper, 0.2 ppm arsenic), tamper-evident sealing, and mandatory label details on matured rum bottles (reg.79(1)–(3)).
@@ -77,7 +83,8 @@ matured agricultural rum.
 
 ### What reg.80 means
 
-Every export package of matured rum, matured local rum, or matured agricultural rum must be wired and sealed. The outside of the package must also be legibly marked with the number of bottles, the total contents in litres, and the owner's name.
+- Every export package of matured rum, matured local rum, or matured agricultural rum must be wired and sealed.
+- The outside of the package must also be legibly marked with the number of bottles, the total contents in litres, and the owner's name.
 
 Officer can:
 - Require export packages of matured rum to be wired, sealed, and legibly marked with bottle count, total litre contents, and owner's name (reg.80(a)–(b)).
@@ -115,7 +122,8 @@ exportation.
 
 ### What reg.80A means
 
-The Director-General may, subject to records, issue a certificate of age upon a manufacturer's application for rum, local rum, or agricultural rum matured in Mauritius, or for imported matured rum or imported matured agricultural rum that has undergone at least one year of further maturation in Mauritius under the Director-General's terms and conditions. To qualify as imported matured rum or agricultural rum, it must already have been matured for at least one year in the exporting country and be covered by a certificate of age from the exporting country's competent authority at exportation.
+- The Director-General may, subject to records, issue a certificate of age upon a manufacturer's application for rum, local rum, or agricultural rum matured in Mauritius, or for imported matured rum or imported matured agricultural rum that has undergone at least one year of further maturation in Mauritius under the Director-General's terms and conditions.
+- To qualify as imported matured rum or agricultural rum, it must already have been matured for at least one year in the exporting country and be covered by a certificate of age from the exporting country's competent authority at exportation.
 
 Officer can:
 - Process manufacturer applications for certificates of age and issue them subject to the Director-General's records when eligibility criteria are met (reg.80A(1)–(3)).
@@ -136,7 +144,8 @@ unless the alcohol used for the manufacture contains not more than —
 
 ### What reg.81 means
 
-Denatured alcohol must be manufactured using the alcohol strength, materials, and proportions prescribed in the Eleventh Schedule. In addition, denatured alcohol may not be manufactured, sold, or stored as power alcohol (red) unless the base alcohol stays within strict purity caps: at most 5 mg dry matter per 1,000 g, 15 mg organic acid (as acetic acid) per litre, and 3 mg sulphurous or sulphuric acid per litre.
+- Denatured alcohol must be manufactured using the alcohol strength, materials, and proportions prescribed in the Eleventh Schedule.
+- In addition, denatured alcohol may not be manufactured, sold, or stored as power alcohol (red) unless the base alcohol stays within strict purity caps: at most 5 mg dry matter per 1,000 g, 15 mg organic acid (as acetic acid) per litre, and 3 mg sulphurous or sulphuric acid per litre.
 
 Officer can:
 - Enforce Eleventh Schedule denaturing formulas and the purity limits for power alcohol (red) (reg.81(1)–(2)).
@@ -151,7 +160,8 @@ quantities of not less than 100 litres at a time on such conditions as he may de
 
 ### What reg.82 means
 
-The Director-General may authorise a distiller-bottler in writing to denature alcohol, on conditions determined by the Director-General, provided each denaturing batch is at least 100 litres. Written authorisation is required and batches under 100 litres are not permitted under this regulation.
+- The Director-General may authorise a distiller-bottler in writing to denature alcohol, on conditions determined by the Director-General, provided each denaturing batch is at least 100 litres.
+- Written authorisation is required and batches under 100 litres are not permitted under this regulation.
 
 Officer can:
 - Authorise a distiller-bottler in writing to denature alcohol in batches of at least 100 litres on determined conditions (reg.82).

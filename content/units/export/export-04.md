@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A ship takes on board duty-free cigarettes, spirits, and marine lubricants as stores, as well as bunker fuel authorised for an eligible vessel. Before the ship departs on its outward voyage, an officer finds that the seal on the cigarettes and spirits locker has been unlawfully broken, and the agent also asks whether drawback on a separate consignment of re-exported goods can be paid before the ship leaves Mauritius.
+- **Situation:** A ship takes on board duty-free cigarettes, spirits, and marine lubricants as stores, as well as bunker fuel authorised for an eligible vessel.
+- **Detail:** Before the ship departs on its outward voyage, an officer finds that the seal on the cigarettes and spirits locker has been unlawfully broken, and the agent also asks whether drawback on a separate consignment of re-exported goods can be paid before the ship leaves Mauritius.
 ---answer---
-Under Customs Act s.104(a), tobacco, cigars, cigarettes, spirits, wine, ale, or beer taken on board free of duty, excise duty, and taxes must be placed under seal by an officer and remain under seal until the ship has left Mauritius on the outward voyage, whereas marine lubricants may be placed without seal under s.104(b) if the Director-General is satisfied they are solely for servicing or maintenance. Under s.105(1), unlawfully opening, altering, or breaking a seal under s.104(a) is an offence by the master carrying a fine up to 100,000 rupees (if value does not exceed 1,500 rupees) or the higher of 3 times the underpaid duty, excise duty, and taxes or 200,000 rupees (if value exceeds 1,500 rupees). Under s.106(3), no payment of drawback may be made until the ship carrying the goods has left Mauritius, unless the goods are admitted into a freeport zone exclusively for export under s.106(4).
+- **Answer:** Under Customs Act s.104(a), tobacco, cigars, cigarettes, spirits, wine, ale, or beer taken on board free of duty, excise duty, and taxes must be placed under seal by an officer and remain under seal until the ship has left Mauritius on the outward voyage, whereas marine lubricants may be placed without seal under s.104(b) if the Director-General is satisfied they are solely for servicing or maintenance.
+- **Basis:** Under s.105(1), unlawfully opening, altering, or breaking a seal under s.104(a) is an offence by the master carrying a fine up to 100,000 rupees (if value does not exceed 1,500 rupees) or the higher of 3 times the underpaid duty, excise duty, and taxes or 200,000 rupees (if value exceeds 1,500 rupees).
+- **Basis:** Under s.106(3), no payment of drawback may be made until the ship carrying the goods has left Mauritius, unless the goods are admitted into a freeport zone exclusively for export under s.106(4).
 {% endfloorCase %}
 
 {% streetRule %}
-Duty-free tobacco and alcohol stores must be sealed until departure and breaking a seal or conveying stores away before departure is an offence by the master (s.104–s.105), bunker fuel requires declaration, application, written undertaking, and export entry (s.105A), and drawback on re-export is payable only after the carrying vessel or aircraft leaves Mauritius or upon admission to a freeport zone exclusively for export (s.106).
+- **Rule:** Duty-free tobacco and alcohol stores must be sealed until departure and breaking a seal or conveying stores away before departure is an offence by the master (s.104–s.105), bunker fuel requires declaration, application, written undertaking, and export entry (s.105A), and drawback on re-export is payable only after the carrying vessel or aircraft leaves Mauritius or upon admission to a freeport zone exclusively for export (s.106).
 {% endstreetRule %}
 
 {% why %}
-Section 105(1) states that the master shall "commit an offence and shall, on conviction, be liable to a fine which shall -(a) where the value of the goods does not exceed 1,500 rupees, be not exc". Section 106(1) states that it applies "for the purpose of undergoing processing (including repacking, sorting and grading), manufacturing or repair and are thereafter exported, duty and excise duty paid at the time of". For s.104 and s.105A, the Act does not state their purpose.
+- **Section 105(1):** Section 105(1) states that the master shall "commit an offence and shall, on conviction, be liable to a fine which shall -(a) where the value of the goods does not exceed 1,500 rupees, be not exc".
+- **Section 106(1):** Section 106(1) states that it applies "for the purpose of undergoing processing (including repacking, sorting and grading), manufacturing or repair and are thereafter exported, duty and excise duty paid at the time of".
+- **Purpose:** For s.104 and s.105A, the Act does not state their purpose.
 {% endwhy %}
 
 ### Customs Act s.103
@@ -47,7 +52,8 @@ the servicing or maintenance of the aircraft or ship.
 
 ### What s.104 means
 
-When an aircraft or ship takes duty-free stores on board, tobacco products, spirits, wine, ale, and beer must be sealed by an officer and kept sealed until the vessel or aircraft leaves Mauritius on its outward voyage. Other stores—such as anti-fouling paint, ship's spares and accessories, and marine oil and lubricants—may be placed on board without a seal if the Director-General is satisfied they are solely for servicing or maintaining the aircraft or ship.
+- When an aircraft or ship takes duty-free stores on board, tobacco products, spirits, wine, ale, and beer must be sealed by an officer and kept sealed until the vessel or aircraft leaves Mauritius on its outward voyage.
+- Other stores—such as anti-fouling paint, ship's spares and accessories, and marine oil and lubricants—may be placed on board without a seal if the Director-General is satisfied they are solely for servicing or maintaining the aircraft or ship.
 
 Officer can:
 - Place duty-free tobacco, cigars, cigarettes, spirits, wine, ale, or beer taken on board as stores under seal until the aircraft or ship leaves Mauritius on the outward voyage (s.104(a)).
@@ -87,7 +93,8 @@ whichever is the higher.
 
 ### What s.105 means
 
-If a lock, mark, or seal placed under s.97(1) or s.104(a) is unlawfully opened, altered, or broken, or if stores are unlawfully conveyed away before the aircraft or ship departs on its outward voyage, the master commits an offence. On conviction, the fine is up to 100,000 rupees where the goods' value does not exceed 1,500 rupees, or the higher of 3 times the underpaid duty, excise duty, and taxes or 200,000 rupees where the value exceeds 1,500 rupees.
+- If a lock, mark, or seal placed under s.97(1) or s.104(a) is unlawfully opened, altered, or broken, or if stores are unlawfully conveyed away before the aircraft or ship departs on its outward voyage, the master commits an offence.
+- On conviction, the fine is up to 100,000 rupees where the goods' value does not exceed 1,500 rupees, or the higher of 3 times the underpaid duty, excise duty, and taxes or 200,000 rupees where the value exceeds 1,500 rupees.
 
 Officer can:
 - Report and initiate enforcement action against the master where a lock, mark, or seal under s.97(1) or s.104(a) is unlawfully opened, altered, or broken, or where stores are unlawfully conveyed away before departure (s.105(1)–(2)).
@@ -134,7 +141,9 @@ exceeding 100,000 rupees.
 
 ### What s.105A means
 
-On boarding of a proper officer, the master of an eligible vessel must declare the remaining volume of bunker fuel on board. To receive duty-free bunker fuel, the master or agent must apply to the Director-General, give a prior written undertaking not to unload the fuel in Mauritius waters without prior written authorisation, and ensure the exporter lodges a prescribed bill of entry (or an authorised monthly consolidated bill of entry). Unloading bunker fuel without prior written authorisation is prohibited, and any master or agent who fails to comply with s.105A commits an offence punishable on conviction by a fine up to 100,000 rupees.
+- On boarding of a proper officer, the master of an eligible vessel must declare the remaining volume of bunker fuel on board.
+- To receive duty-free bunker fuel, the master or agent must apply to the Director-General, give a prior written undertaking not to unload the fuel in Mauritius waters without prior written authorisation, and ensure the exporter lodges a prescribed bill of entry (or an authorised monthly consolidated bill of entry).
+- Unloading bunker fuel without prior written authorisation is prohibited, and any master or agent who fails to comply with s.105A commits an offence punishable on conviction by a fine up to 100,000 rupees.
 
 Officer can:
 - Require the master of an eligible vessel, at boarding, to declare the remaining volume of bunker fuel on board (s.105A(1)).
@@ -165,7 +174,8 @@ goods are admitted into a freeport zone exclusively for export.
 
 ### What s.106 means
 
-Import duty and excise duty may be repaid as drawback when imported goods are exported after processing (including repacking, sorting, and grading), manufacturing, or repair, or when they are re-exported unused and unprocessed, subject to prescribed conditions. Drawback cannot be paid until the carrying aircraft or ship has left Mauritius, except where the goods are admitted into a freeport zone exclusively for export, in which case payment is made at the time of admission.
+- Import duty and excise duty may be repaid as drawback when imported goods are exported after processing (including repacking, sorting, and grading), manufacturing, or repair, or when they are re-exported unused and unprocessed, subject to prescribed conditions.
+- Drawback cannot be paid until the carrying aircraft or ship has left Mauritius, except where the goods are admitted into a freeport zone exclusively for export, in which case payment is made at the time of admission.
 
 Officer can:
 - Verify that goods claimed for drawback meet the export or freeport-zone admission conditions before drawback is paid (s.106(1)–(4)).

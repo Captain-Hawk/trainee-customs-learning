@@ -16,17 +16,19 @@ sources:
 ---
 
 {% floorCase %}
-A customs officer requests a firearm for a night patrol, having completed weapon handling training but not yet received a written authorisation from the Director-General. Separately, a compliance team proposes issuing a duty claim on a validated bill of entry that was passed 30 months ago, with no evidence of fraud.
+- **Situation:** A customs officer requests a firearm for a night patrol, having completed weapon handling training but not yet received a written authorisation from the Director-General.
+- **Detail:** Separately, a compliance team proposes issuing a duty claim on a validated bill of entry that was passed 30 months ago, with no evidence of fraud.
 ---answer---
-Under Customs Act s.4B(5)(c), no firearm, ammunition, or other defensive weapon may be provided to an officer unless the officer holds a written authorisation from the Director-General valid for the period determined by the Director-General, so the firearm cannot be issued yet. Under s.7A(1)(b), the Director-General must not make any assessment or claim in respect of a validated bill of entry passed before a period of 2 years unless satisfied that there is prima facie fraud, so the 30-month-old claim is barred.
+- **Answer:** Under Customs Act s.4B(5)(c), no firearm, ammunition, or other defensive weapon may be provided to an officer unless the officer holds a written authorisation from the Director-General valid for the period determined by the Director-General, so the firearm cannot be issued yet.
+- **Basis:** Under s.7A(1)(b), the Director-General must not make any assessment or claim in respect of a validated bill of entry passed before a period of 2 years unless satisfied that there is prima facie fraud, so the 30-month-old claim is barred.
 {% endfloorCase %}
 
 {% streetRule %}
-Firearms require police-approved light weapons, training or a competency test, and written Director-General authorisation (s.4B); inquiries can compel witnesses and documents (s.5); cargo work outside prescribed hours needs permission and attracts overtime charges (s.6–s.7); and validated bills of entry older than 2 years cannot be assessed or queried without prima facie fraud (s.7A).
+- **Rule:** Firearms require police-approved light weapons, training or a competency test, and written Director-General authorisation (s.4B); inquiries can compel witnesses and documents (s.5); cargo work outside prescribed hours needs permission and attracts overtime charges (s.6–s.7); and validated bills of entry older than 2 years cannot be assessed or queried without prima facie fraud (s.7A).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.4B", "customs-act.txt" %}
@@ -56,7 +58,8 @@ valid for such period as the Director-General may determine.
 
 ### What s.4B means
 
-The Director-General may issue light weapons, ammunition, and defensive weapons approved by the Commissioner of Police to an officer when necessary or desirable for discharging duties or exercising powers safely. Before any weapon is provided, the officer must have completed weapon-handling training or a police competency test and must hold a valid written authorisation from the Director-General, and all weapons must be kept in a secure place when not in actual use under procedures drawn up on police advice.
+- The Director-General may issue light weapons, ammunition, and defensive weapons approved by the Commissioner of Police to an officer when necessary or desirable for discharging duties or exercising powers safely.
+- Before any weapon is provided, the officer must have completed weapon-handling training or a police competency test and must hold a valid written authorisation from the Director-General, and all weapons must be kept in a secure place when not in actual use under procedures drawn up on police advice.
 
 Officer can:
 - Receive and use approved light firearms, ammunition, and defensive weapons in the discharge of duties and exercise of powers once trained or tested and holding valid written authorisation from the Director-General (s.4B(1), (4), (5)).
@@ -94,7 +97,8 @@ term not exceeding 2 years.
 
 ### What s.5 means
 
-The Director-General can hold or direct an inquiry into any matter under the Director-General's responsibility and management, or into the conduct of any officer. For the purposes of the Act, the Director-General may order any person to attend as a witness, produce relevant documents, explain them, or state where an unavailable document is; failing to comply carries a fine up to 25,000 rupees, and giving false evidence carries up to 2 years' imprisonment.
+- The Director-General can hold or direct an inquiry into any matter under the Director-General's responsibility and management, or into the conduct of any officer.
+- For the purposes of the Act, the Director-General may order any person to attend as a witness, produce relevant documents, explain them, or state where an unavailable document is; failing to comply carries a fine up to 25,000 rupees, and giving false evidence carries up to 2 years' imprisonment.
 
 Officer can:
 - Conduct an inquiry when directed to do so by the Director-General into a matter under the Director-General's responsibility or into an officer's conduct (s.5(1)).
@@ -113,7 +117,8 @@ days and hours.
 
 ### What s.6 means
 
-Customs working days and hours are set by regulations. No cargo discharge, landing, loading, or receipt work may take place outside those prescribed days and hours unless the Director-General gives permission.
+- Customs working days and hours are set by regulations.
+- No cargo discharge, landing, loading, or receipt work may take place outside those prescribed days and hours unless the Director-General gives permission.
 
 Officer can:
 - Supervise cargo discharge, landing, loading, or receipt outside prescribed working days and hours when the Director-General has granted permission (s.6).
@@ -134,7 +139,8 @@ prescribed hours or beyond.
 
 ### What s.7 means
 
-Whenever the Director-General permits work outside prescribed working days and hours, the officer's services are charged at the prescribed overtime rate. If the officer's continued presence is required up to or beyond prescribed hours, a meal must be provided or a prescribed meal allowance paid.
+- Whenever the Director-General permits work outside prescribed working days and hours, the officer's services are charged at the prescribed overtime rate.
+- If the officer's continued presence is required up to or beyond prescribed hours, a meal must be provided or a prescribed meal allowance paid.
 
 Officer can:
 - Receive a meal or a prescribed meal allowance when continued presence is required up to prescribed hours or beyond during permitted out-of-hours work (s.7(b)).
@@ -161,7 +167,8 @@ facie fraud.
 
 ### What s.7A means
 
-Even though s.24A and other customs laws allow recovery of unpaid amounts, the Director-General is barred from requiring any information or return, or making any assessment or claim, regarding duty, excise duty, and taxes on a validated bill of entry passed more than 2 years earlier. The sole exception is where the Director-General is satisfied that there is prima facie fraud.
+- Even though s.24A and other customs laws allow recovery of unpaid amounts, the Director-General is barred from requiring any information or return, or making any assessment or claim, regarding duty, excise duty, and taxes on a validated bill of entry passed more than 2 years earlier.
+- The sole exception is where the Director-General is satisfied that there is prima facie fraud.
 
 Officer can:
 - Escalate a validated bill of entry passed more than 2 years ago to the Director-General where evidence points to prima facie fraud (s.7A(1)).

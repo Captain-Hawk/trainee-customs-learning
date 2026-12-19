@@ -312,11 +312,38 @@
       });
     });
 
-    // Print: open all folded law details and subsections, restore afterprint
+    // Open/close all details on passenger guide
+    document.querySelectorAll("[data-guide-toggle-all]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const items = Array.from(document.querySelectorAll("details.alc-guide-details"));
+        const anyClosed = items.some((d) => !d.open);
+        items.forEach((d) => {
+          d.open = anyClosed;
+        });
+        btn.textContent = anyClosed ? "Close all" : "Open all";
+      });
+    });
+
+    // Open/close all details on unit pages
+    document.querySelectorAll("[data-unit-toggle-all]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const scope = document.querySelector(".alc-unit-content") || document;
+        const items = Array.from(
+          scope.querySelectorAll("details.alc-law-details, details.alc-law-sub, details.alc-fold-details, details.alc-term-details")
+        );
+        const anyClosed = items.some((d) => !d.open);
+        items.forEach((d) => {
+          d.open = anyClosed;
+        });
+        btn.textContent = anyClosed ? "Close all" : "Open all";
+      });
+    });
+
+    // Print: open all folded law, guide and content details, restore afterprint
     let closedBeforePrint = [];
     window.addEventListener("beforeprint", () => {
       closedBeforePrint = [];
-      document.querySelectorAll("details.alc-law-details, details.alc-law-sub").forEach((d) => {
+      document.querySelectorAll("details.alc-law-details, details.alc-law-sub, details.alc-guide-details, details.alc-fold-details").forEach((d) => {
         if (!d.open) {
           closedBeforePrint.push(d);
           d.open = true;
@@ -339,17 +366,27 @@
       if (!target) return;
 
       let openedAny = false;
-      let cur = target.closest("details.alc-law-sub, details.alc-law-details");
+      let cur = target.closest("details.alc-law-sub, details.alc-law-details, details.alc-guide-details, details.alc-fold-details");
       while (cur) {
         if (!cur.open) {
           cur.open = true;
           openedAny = true;
         }
-        cur = cur.parentElement ? cur.parentElement.closest("details.alc-law-sub, details.alc-law-details") : null;
+        cur = cur.parentElement
+          ? cur.parentElement.closest("details.alc-law-sub, details.alc-law-details, details.alc-guide-details, details.alc-fold-details")
+          : null;
       }
 
       if (target.matches("section.alc-block--law")) {
         const inner = target.querySelector("details.alc-law-details");
+        if (inner && !inner.open) {
+          inner.open = true;
+          openedAny = true;
+        }
+      }
+
+      if (target.matches("section.alc-passenger-topic")) {
+        const inner = target.querySelector("details.alc-guide-details");
         if (inner && !inner.open) {
           inner.open = true;
           openedAny = true;

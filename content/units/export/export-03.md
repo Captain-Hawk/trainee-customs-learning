@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-The master of a fishing vessel bound for the high seas applies to ship bonded spirits and cigarettes as ship's stores free of duty, excise duty, and taxes, in a quantity far exceeding what the crew would normally need for the trip. Two days after departing, engine trouble forces the vessel back to Port Louis, where officers find a large unexplained deficiency in the stores.
+- **Situation:** The master of a fishing vessel bound for the high seas applies to ship bonded spirits and cigarettes as ship's stores free of duty, excise duty, and taxes, in a quantity far exceeding what the crew would normally need for the trip.
+- **Detail:** Two days after departing, engine trouble forces the vessel back to Port Louis, where officers find a large unexplained deficiency in the stores.
 ---answer---
-Under Customs Act s.100(1)(a) and s.102, the Director-General may allow only such stores as appear necessary for the voyage and may restrict the duty-free quantity from a bonded warehouse to what is fair and reasonable in the circumstances. Under s.100(3), because the fishing vessel returned to Mauritius due to unforeseen circumstances with a deficiency in stores exceeding what the Director-General considers reasonable, the master commits an offence liable on conviction to a fine up to 100,000 rupees (if the excess deficiency does not exceed 1,500 rupees) or the higher of 3 times the duty, excise duty, and taxes or 200,000 rupees (if it exceeds 1,500 rupees).
+- **Answer:** Under Customs Act s.100(1)(a) and s.102, the Director-General may allow only such stores as appear necessary for the voyage and may restrict the duty-free quantity from a bonded warehouse to what is fair and reasonable in the circumstances.
+- **Basis:** Under s.100(3), because the fishing vessel returned to Mauritius due to unforeseen circumstances with a deficiency in stores exceeding what the Director-General considers reasonable, the master commits an offence liable on conviction to a fine up to 100,000 rupees (if the excess deficiency does not exceed 1,500 rupees) or the higher of 3 times the duty, excise duty, and taxes or 200,000 rupees (if it exceeds 1,500 rupees).
 {% endfloorCase %}
 
 {% streetRule %}
-Ship's stores may only be used by passengers and crew for the service of the vessel or aircraft and cannot be unshipped without permission (s.98), surplus stores may be entered or warehoused with Director-General authorisation (s.99), and bonded stores shipped on application are free of import duty and taxes but remain subject to export duty and quantity restrictions (s.100–s.102).
+- **Rule:** Ship's stores may only be used by passengers and crew for the service of the vessel or aircraft and cannot be unshipped without permission (s.98), surplus stores may be entered or warehoused with Director-General authorisation (s.99), and bonded stores shipped on application are free of import duty and taxes but remain subject to export duty and quantity restrictions (s.100–s.102).
 {% endstreetRule %}
 
 {% why %}
-Section 100(3) states that the master shall "commit an offence and shall, on conviction, be liable to a fine which shall-(a) where the value of the deficiency in excess does not exceed 1,500 rupe". Section 102 states that it applies "for the purpose of the application, the Director-General may restrict the amount to be taken free of duty, excise duty and taxes to such quantity as he shall consider fair and rea". For s.98, s.99 and s.101, the Act does not state their purpose.
+- **Section 100(3):** Section 100(3) states that the master shall "commit an offence and shall, on conviction, be liable to a fine which shall-(a) where the value of the deficiency in excess does not exceed 1,500 rupe".
+- **Section 102:** Section 102 states that it applies "for the purpose of the application, the Director-General may restrict the amount to be taken free of duty, excise duty and taxes to such quantity as he shall consider fair and rea".
+- **Purpose:** For s.98, s.99 and s.101, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.98", "customs-act.txt" %}
@@ -41,7 +45,8 @@ Director-General.
 
 ### What s.98 means
 
-Ship's stores, whether loaded abroad or in Mauritius, may only be used by passengers and crew for the service of the aircraft or ship. They cannot be unloaded back onto shore unless the Director-General gives permission.
+- Ship's stores, whether loaded abroad or in Mauritius, may only be used by passengers and crew for the service of the aircraft or ship.
+- They cannot be unloaded back onto shore unless the Director-General gives permission.
 
 Officer can:
 - Prevent ship's stores from being unshipped unless the Director-General has granted permission (s.98).
@@ -59,7 +64,8 @@ or ship's stores.
 
 ### What s.99 means
 
-If an aircraft or ship has surplus stores left over, the Director-General has discretion to authorise them to be entered like ordinary merchandise or placed in a warehouse for future use as aircraft or ship's stores. Without the Director-General's authorisation, surplus stores cannot be dealt with in either way.
+- If an aircraft or ship has surplus stores left over, the Director-General has discretion to authorise them to be entered like ordinary merchandise or placed in a warehouse for future use as aircraft or ship's stores.
+- Without the Director-General's authorisation, surplus stores cannot be dealt with in either way.
 
 Officer can:
 - Process surplus ship's stores as entered merchandise or warehoused stores when authorised by the Director-General (s.99).
@@ -99,7 +105,9 @@ rupees, whichever is the higher.
 
 ### What s.100 means
 
-The master of an aircraft or ship bound for a foreign port, or of a fishing vessel bound for a high-seas fishing expedition, must apply on the prescribed form for stores, and the Director-General may allow only what appears necessary for the voyage. Goods are not treated as stores unless duly shipped and listed on the prescribed form; stores shipped otherwise are deemed unentered goods and are liable to forfeiture. If a vessel or aircraft has to return to Mauritius due to unforeseen circumstances and has an unreasonable deficiency in its stores, the master commits an offence carrying a fine based on the value of the excess deficiency.
+- The master of an aircraft or ship bound for a foreign port, or of a fishing vessel bound for a high-seas fishing expedition, must apply on the prescribed form for stores, and the Director-General may allow only what appears necessary for the voyage.
+- Goods are not treated as stores unless duly shipped and listed on the prescribed form; stores shipped otherwise are deemed unentered goods and are liable to forfeiture.
+- If a vessel or aircraft has to return to Mauritius due to unforeseen circumstances and has an unreasonable deficiency in its stores, the master commits an offence carrying a fine based on the value of the excess deficiency.
 
 Officer can:
 - Treat stores shipped without compliance with s.100 as unentered goods liable to forfeiture (s.100(2)).
@@ -122,7 +130,8 @@ duty, if any, as prescribed in the Customs Tariff Act.
 
 ### What s.101 means
 
-Stores genuinely required for the master, crew, or passengers of a departing aircraft or ship may be exported from a bonded warehouse free of duty, excise duty, and taxes. However, whether taken from a bonded warehouse or not, those stores remain liable to any export duty prescribed in the Customs Tariff Act.
+- Stores genuinely required for the master, crew, or passengers of a departing aircraft or ship may be exported from a bonded warehouse free of duty, excise duty, and taxes.
+- However, whether taken from a bonded warehouse or not, those stores remain liable to any export duty prescribed in the Customs Tariff Act.
 
 Officer can:
 - Allow bona fide stores taken from a bonded warehouse for a departing aircraft or ship to be exported free of duty, excise duty, and taxes, while collecting any export duty prescribed under the Customs Tariff Act (s.101(1)–(2)).
@@ -143,7 +152,8 @@ taxes to such quantity as he shall consider fair and reasonable in the circumsta
 
 ### What s.102 means
 
-If the Director-General considers that the quantity of bonded warehouse goods applied for as stores under s.101 exceeds what should normally be required, the Director-General may cut down the duty-free allowance to a fair and reasonable quantity. This prevents excessive quantities of bonded goods from being taken free of duty, excise duty, and taxes under the cover of ship's or aircraft's stores.
+- If the Director-General considers that the quantity of bonded warehouse goods applied for as stores under s.101 exceeds what should normally be required, the Director-General may cut down the duty-free allowance to a fair and reasonable quantity.
+- This prevents excessive quantities of bonded goods from being taken free of duty, excise duty, and taxes under the cover of ship's or aircraft's stores.
 
 Officer can:
 - Enforce any restriction imposed by the Director-General limiting the quantity of bonded stores taken free of duty, excise duty, and taxes to a fair and reasonable amount (s.102).

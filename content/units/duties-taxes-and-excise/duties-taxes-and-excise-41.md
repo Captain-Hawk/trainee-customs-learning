@@ -12,17 +12,19 @@ sources:
 ---
 
 {% floorCase %}
-A distiller-bottler holding a Part I licence asks whether its Rs 120,000 yearly licence authorises it to sell 150 litres of matured alcohol at its factory to another distiller-bottler, while a restaurant operator asks what fee applies to extend its liquor sales outside prescribed hours for a private banquet. What does the Second Schedule authorise in each case?
+- **Situation:** A distiller-bottler holding a Part I licence asks whether its Rs 120,000 yearly licence authorises it to sell 150 litres of matured alcohol at its factory to another distiller-bottler, while a restaurant operator asks what fee applies to extend its liquor sales outside prescribed hours for a private banquet.
+- **Question:** What does the Second Schedule authorise in each case?
 ---answer---
-Under the Second Schedule, Part I (Distiller-bottler, Column 3, item (4)(a)), a distiller-bottler may sell alcohol and liquor at its factory to another distiller-bottler only in containers of not less than 200 litres, so a 150-litre container is not authorised. For the restaurant operator, under the Second Schedule, Part III (Retailer of liquor and alcoholic products (Restaurant) (Extension) (on)), the licence fee is Rs 2,000 to sell by retail outside prescribed hours for consumption on the premises.
+- **Answer:** Under the Second Schedule, Part I (Distiller-bottler, Column 3, item (4)(a)), a distiller-bottler may sell alcohol and liquor at its factory to another distiller-bottler only in containers of not less than 200 litres, so a 150-litre container is not authorised.
+- **Basis:** For the restaurant operator, under the Second Schedule, Part III (Retailer of liquor and alcoholic products (Restaurant) (Extension) (on)), the licence fee is Rs 2,000 to sell by retail outside prescribed hours for consumption on the premises.
 {% endfloorCase %}
 
 {% streetRule %}
-The Second Schedule fixes the yearly or event-based licence fee and the exact scope of business authorised for every Part I manufacturing/importing/shipchandler licence, Part II wholesale and retail licence, and Part III occasional or restaurant extension licence.
+- **Rule:** The Second Schedule fixes the yearly or event-based licence fee and the exact scope of business authorised for every Part I manufacturing/importing/shipchandler licence, Part II wholesale and retail licence, and Part III occasional or restaurant extension licence.
 {% endstreetRule %}
 
 {% why %}
-The Second Schedule gives effect to sections 2, 9, 10, 11, 12, 13, 14, and 51 of the Excise Act by setting out the statutory licence types, fees, and authorised activities.
+- **Purpose:** The Second Schedule gives effect to sections 2, 9, 10, 11, 12, 13, 14, and 51 of the Excise Act by setting out the statutory licence types, fees, and authorised activities.
 {% endwhy %}
 
 {% law "Excise Act", "SECOND SCHEDULE", "excise-act.txt" %}
@@ -214,7 +216,8 @@ Retailer of liquor and alcoholic products (Restaurant) 2,000 To sell by retail, 
 
 ### What SECOND SCHEDULE means
 
-The Second Schedule divides excise licences into three parts: Part I covers manufacturers, bottlers, importers of plastic-bottled or sugar-sweetened products, storage-and-maturation operators, and shipchandlers; Part II covers wholesale dealers and permanent retail establishments; and Part III covers occasional licences and restaurant hour extensions. Each row pairs a specific licence title with its statutory fee in rupees and the exact commercial activities permitted under that licence.
+- The Second Schedule divides excise licences into three parts: Part I covers manufacturers, bottlers, importers of plastic-bottled or sugar-sweetened products, storage-and-maturation operators, and shipchandlers; Part II covers wholesale dealers and permanent retail establishments; and Part III covers occasional licences and restaurant hour extensions.
+- Each row pairs a specific licence title with its statutory fee in rupees and the exact commercial activities permitted under that licence.
 
 Officer can:
 - Verify that a licensee has paid the exact yearly or event fee in Column 2 for its Part I, Part II, or Part III licence category (SECOND SCHEDULE, Parts I–III).

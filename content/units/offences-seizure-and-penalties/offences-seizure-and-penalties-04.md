@@ -16,17 +16,24 @@ sources:
 ---
 
 {% floorCase %}
-Officers seize 500 identical cartons of suspected undeclared goods. A proper officer opens and tests a proportion of the cartons and sends a sample to the Forensic Science Laboratory. The importer receives written notice of the seizure 10 days later and wants to challenge both the laboratory report and the seizure itself. What deadlines and rules govern the testing, claim, and valuation?
+- **Situation:** Officers seize 500 identical cartons of suspected undeclared goods.
+- **Detail:** A proper officer opens and tests a proportion of the cartons and sends a sample to the Forensic Science Laboratory.
+- **Detail:** The importer receives written notice of the seizure 10 days later and wants to challenge both the laboratory report and the seizure itself.
+- **Question:** What deadlines and rules govern the testing, claim, and valuation?
 ---answer---
-Under s.141A(1)–(3), testing a proportion of seized cartons creates a presumption for unopened packages of the same consignment, and the proper officer must request analysis by the Forensic Science Laboratory or an accredited body as soon as possible. The importer may request a second analysis in writing within 14 days of being informed of the report, must cause it to be analysed under the proper officer's supervision within 30 days of the request at the importer's cost (s.141A(4)). To avoid deemed condemnation and sale under s.144, the importer must give written notice claiming the goods within one month of seizure or service of the notice (served within 21 days under s.143(1)) and enter a court action within 3 months of that notice (s.143(2)). Value is the value at the time of seizure (s.145(1)).
+- **Answer:** Under s.141A(1)–(3), testing a proportion of seized cartons creates a presumption for unopened packages of the same consignment, and the proper officer must request analysis by the Forensic Science Laboratory or an accredited body as soon as possible.
+- **Basis:** The importer may request a second analysis in writing within 14 days of being informed of the report, must cause it to be analysed under the proper officer's supervision within 30 days of the request at the importer's cost (s.141A(4)).
+- **Basis:** To avoid deemed condemnation and sale under s.144, the importer must give written notice claiming the goods within one month of seizure or service of the notice (served within 21 days under s.143(1)) and enter a court action within 3 months of that notice (s.143(2)).
+- **Basis:** Value is the value at the time of seizure (s.145(1)).
 {% endfloorCase %}
 
 {% streetRule %}
-Proportional testing of seized consignments creates a rebuttable presumption with a 14-day/30-day counter-analysis right (s.141A); hovering ships failing to depart within 24 hours may be boarded and brought into port (s.142); seizure notices must be served within 21 days and claims made within 1 month plus court action within 3 months (s.143); condemned goods are sold by auction or tender unless the Minister directs destruction or reservation (s.144); and seized goods are valued at the time of seizure regardless of damage during attempts to destroy them (s.145).
+- **Rule:** Proportional testing of seized consignments creates a rebuttable presumption with a 14-day/30-day counter-analysis right (s.141A); hovering ships failing to depart within 24 hours may be boarded and brought into port (s.142); seizure notices must be served within 21 days and claims made within 1 month plus court action within 3 months (s.143); condemned goods are sold by auction or tender unless the Minister directs destruction or reservation (s.144); and seized goods are valued at the time of seizure regardless of damage during attempts to destroy them (s.145).
 {% endstreetRule %}
 
 {% why %}
-Section 141A(3) states that it applies "for the purpose of determining the nature, identity, quantity, quality and weight of the goods". For s.142, s.143, s.144 and s.145, the Act does not state their purpose.
+- **Section 141A(3):** Section 141A(3) states that it applies "for the purpose of determining the nature, identity, quantity, quality and weight of the goods".
+- **Purpose:** For s.142, s.143, s.144 and s.145, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.141A", "customs-act.txt" %}
@@ -74,7 +81,9 @@ Act.
 
 ### What s.141A means
 
-When goods are seized as suspected breaches of customs laws, a proper officer does not have to open every package: opening and testing a chosen proportion is enough, and unopened packages in the same consignment are presumed to match. The proper officer must promptly send a sample to the Forensic Science Laboratory or an accredited body and inform the importer in writing of the report. The importer has 14 days to request a second analysis in writing (and 30 days after that request to have it done under the officer's supervision at the importer's expense); if the two results differ materially, the proper officer may request a third analysis, which is final and conclusive.
+- When goods are seized as suspected breaches of customs laws, a proper officer does not have to open every package: opening and testing a chosen proportion is enough, and unopened packages in the same consignment are presumed to match.
+- The proper officer must promptly send a sample to the Forensic Science Laboratory or an accredited body and inform the importer in writing of the report.
+- The importer has 14 days to request a second analysis in writing (and 30 days after that request to have it done under the officer's supervision at the importer's expense); if the two results differ materially, the proper officer may request a third analysis, which is final and conclusive.
 
 Officer can:
 - Open and test a determined proportion of seized goods and send a sample as soon as possible to the Forensic Science Laboratory or an accredited body (s.141A(1), (3)).
@@ -99,7 +108,8 @@ the National Coast Guard.
 
 ### What s.142 means
 
-An officer on duty can order the master of a ship hovering within Mauritius's territorial waters to depart. If the ship does not leave within 24 hours, an officer can board it, have it brought into port and searched, examine everyone on board (who must answer questions and produce ship and cargo documents), and request assistance from the National Coast Guard.
+- An officer on duty can order the master of a ship hovering within Mauritius's territorial waters to depart.
+- If the ship does not leave within 24 hours, an officer can board it, have it brought into port and searched, examine everyone on board (who must answer questions and produce ship and cargo documents), and request assistance from the National Coast Guard.
 
 Officer can:
 - Require a ship hovering in Mauritius's territorial waters to depart, and if it fails to depart within 24 hours, board it, bring it into port, search it, and examine all persons on board with National Coast Guard assistance if requested (s.142(1)–(3)).
@@ -138,7 +148,9 @@ General may determine; and
 
 ### What s.143 means
 
-Within 21 days of seizing goods, the Director-General must serve a written notice of seizure stating the reasons on the person or agent from whom the goods were seized. The goods are automatically deemed condemned and may be sold under s.144 unless the owner or person from whom they were seized gives written notice of claim within 1 month and files a court action within 3 months of that claim notice. Perishable goods, living animals, or wasting/high-storage-cost goods may be sold immediately with the owner's or agent's consent, with the proceeds held in escrow on the same conditions as the seized goods.
+- Within 21 days of seizing goods, the Director-General must serve a written notice of seizure stating the reasons on the person or agent from whom the goods were seized.
+- The goods are automatically deemed condemned and may be sold under s.144 unless the owner or person from whom they were seized gives written notice of claim within 1 month and files a court action within 3 months of that claim notice.
+- Perishable goods, living animals, or wasting/high-storage-cost goods may be sold immediately with the owner's or agent's consent, with the proceeds held in escrow on the same conditions as the seized goods.
 
 Officer can:
 - Serve (by the Director-General) written notice of seizure stating the reasons within 21 days of seizure, and treat unclaimed goods as condemned for sale under s.144 (s.143(1)–(2)).
@@ -168,7 +180,8 @@ Regional Assembly, a foreign government or a charitable institution.
 
 ### What s.144 means
 
-All seized goods must be delivered into the Director-General's custody. Subject to the claim procedure in s.143(2) or a Court order, the Director-General causes them to be sold by public auction or public tender, unless the Minister directs instead that they be destroyed or reserved for a Ministry, Government department, local authority, statutory body, the Rodrigues Regional Assembly, a foreign government, or a charitable institution.
+- All seized goods must be delivered into the Director-General's custody.
+- Subject to the claim procedure in s.143(2) or a Court order, the Director-General causes them to be sold by public auction or public tender, unless the Minister directs instead that they be destroyed or reserved for a Ministry, Government department, local authority, statutory body, the Rodrigues Regional Assembly, a foreign government, or a charitable institution.
 
 Officer can:
 - Deliver seized goods into the Director-General's custody for sale by public auction or public tender (subject to s.143(2) or a Court order), or for destruction or reservation as directed by the Minister (s.144(1)–(2)).
@@ -188,7 +201,8 @@ make away with them by any person.
 
 ### What s.145 means
 
-Seized goods are valued as at the time of seizure. However, when a fine or penalty is calculated from the value of goods, any damage or injury caused while someone tried to destroy or make away with the goods does not reduce their value.
+- Seized goods are valued as at the time of seizure.
+- However, when a fine or penalty is calculated from the value of goods, any damage or injury caused while someone tried to destroy or make away with the goods does not reduce their value.
 
 Officer can:
 - Value seized goods at the time of seizure, disregarding any reduction in value caused by damage during an attempt to destroy or make away with them when calculating value-based penalties (s.145(1)–(2)).

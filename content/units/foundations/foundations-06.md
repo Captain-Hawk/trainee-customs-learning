@@ -16,17 +16,19 @@ sources:
 ---
 
 {% floorCase %}
-A naval vessel holding a commission from a foreign State arrives at Port Louis carrying commercial cargo laden overseas in addition to its ship's stores. The commanding officer claims diplomatic immunity from Customs inspection and refuses to submit a written account of the cargo or allow a proper officer to board and search the vessel.
+- **Situation:** A naval vessel holding a commission from a foreign State arrives at Port Louis carrying commercial cargo laden overseas in addition to its ship's stores.
+- **Detail:** The commanding officer claims diplomatic immunity from Customs inspection and refuses to submit a written account of the cargo or allow a proper officer to board and search the vessel.
 ---answer---
-Under Customs Act s.165(1), the person in command of any aircraft or ship holding a commission from a foreign State that has on board goods other than aircraft or ship's stores laden in parts beyond the seas must deliver a written account of the quantity, marks, numbers, shippers, and consignees, declare to its truth, and answer questions about those goods. Under s.165(2), any proper officer may board and search the vessel in the same manner as other ships and bring such goods ashore to place them in a customs warehouse.
+- **Answer:** Under Customs Act s.165(1), the person in command of any aircraft or ship holding a commission from a foreign State that has on board goods other than aircraft or ship's stores laden in parts beyond the seas must deliver a written account of the quantity, marks, numbers, shippers, and consignees, declare to its truth, and answer questions about those goods.
+- **Basis:** Under s.165(2), any proper officer may board and search the vessel in the same manner as other ships and bring such goods ashore to place them in a customs warehouse.
 {% endfloorCase %}
 
 {% streetRule %}
-The Minister makes regulations and amends Schedules with penalties up to 200,000 rupees and 5 years' imprisonment (s.163), proper officers may board, search, and land non-stores cargo from foreign commissioned aircraft or ships (s.165), and recovered penalties go into the Consolidated Fund after costs and expenses (s.167).
+- **Rule:** The Minister makes regulations and amends Schedules with penalties up to 200,000 rupees and 5 years' imprisonment (s.163), proper officers may board, search, and land non-stores cargo from foreign commissioned aircraft or ships (s.165), and recovered penalties go into the Consolidated Fund after costs and expenses (s.167).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.163", "customs-act.txt" %}
@@ -66,7 +68,8 @@ transacting business with Customs.
 
 ### What s.163 means
 
-The Minister responsible for finance may make regulations to carry out the Customs Act, implement international treaties or customs agreements, amend the Schedules, levy fees and charges, regulate EU exports and EUR 1 certificates, and—on the Authority's recommendation—license persons transacting business with Customs. Those regulations may create offences carrying fines up to 200,000 rupees, imprisonment up to 5 years, and forfeiture of the goods involved.
+- The Minister responsible for finance may make regulations to carry out the Customs Act, implement international treaties or customs agreements, amend the Schedules, levy fees and charges, regulate EU exports and EUR 1 certificates, and—on the Authority's recommendation—license persons transacting business with Customs.
+- Those regulations may create offences carrying fines up to 200,000 rupees, imprisonment up to 5 years, and forfeiture of the goods involved.
 
 Officer can:
 - Enforce regulations made by the Minister under s.163, including prescribed fees, licensing rules, and forfeiture provisions (s.163(1)–(5)).
@@ -80,7 +83,8 @@ Officer cannot:
 
 ### What s.164 means
 
-In the consolidated MRA copy of the Customs Act, section 164 appears under Part XVIII (Powers of Minister) with no operative text printed. Officers should note its presence as an empty numbered entry and not rely on it for any rule or power.
+- In the consolidated MRA copy of the Customs Act, section 164 appears under Part XVIII (Powers of Minister) with no operative text printed.
+- Officers should note its presence as an empty numbered entry and not rely on it for any rule or power.
 
 Officer can:
 - Record that section 164 contains no operative text in the consolidated MRA copy of the Act (s.164).
@@ -106,7 +110,8 @@ warehouse.
 
 ### What s.165 means
 
-If a foreign State's commissioned aircraft or ship carries goods other than stores that were loaded overseas, the person in command must deliver a signed truthful written account of the goods' quantity, marks, numbers, shippers, and consignees, and answer questions about them. Any proper officer may board and search that aircraft or ship just like any other vessel and bring those non-stores goods ashore into a customs warehouse.
+- If a foreign State's commissioned aircraft or ship carries goods other than stores that were loaded overseas, the person in command must deliver a signed truthful written account of the goods' quantity, marks, numbers, shippers, and consignees, and answer questions about them.
+- Any proper officer may board and search that aircraft or ship just like any other vessel and bring those non-stores goods ashore into a customs warehouse.
 
 Officer can:
 - Require the person in command of a foreign commissioned aircraft or ship carrying non-stores goods laden overseas to deliver a truthful written account and answer questions about those goods (s.165(1)).
@@ -121,7 +126,8 @@ Officer cannot:
 
 ### What s.166 means
 
-In the consolidated MRA text of the Customs Act, section 166 carries only the heading "Rewards" with no operative body text printed. Because no substantive rule is printed under s.166, officers cannot claim or grant a reward solely on the basis of this text.
+- In the consolidated MRA text of the Customs Act, section 166 carries only the heading "Rewards" with no operative body text printed.
+- Because no substantive rule is printed under s.166, officers cannot claim or grant a reward solely on the basis of this text.
 
 Officer can:
 - Note that section 166 appears only as a heading without printed operative text in the MRA copy (s.166).
@@ -137,7 +143,8 @@ paid into the Consolidated Fund.
 
 ### What s.167 means
 
-Every penalty recovered under the Customs Act must be paid into the Consolidated Fund once all costs and expenses have been deducted. Officers and Customs cannot divert recovered penalty monies to any other account.
+- Every penalty recovered under the Customs Act must be paid into the Consolidated Fund once all costs and expenses have been deducted.
+- Officers and Customs cannot divert recovered penalty monies to any other account.
 
 Officer can:
 - Account for recovered penalties so that the net amount after deducting costs and expenses is paid into the Consolidated Fund (s.167).

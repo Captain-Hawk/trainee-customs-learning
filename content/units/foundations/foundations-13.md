@@ -16,17 +16,19 @@ sources:
 ---
 
 {% floorCase %}
-A defendant charged with an offence under the Excise Regulations argues before a District Magistrate that the Magistrate lacks jurisdiction to impose the full statutory penalty. In a separate matter, an importer clears a vehicle on 25 June 2025 that had been shipped on 1 June 2025 and asks whether the pre-6 June 2025 excise duty rates still apply.
+- **Situation:** A defendant charged with an offence under the Excise Regulations argues before a District Magistrate that the Magistrate lacks jurisdiction to impose the full statutory penalty.
+- **Detail:** In a separate matter, an importer clears a vehicle on 25 June 2025 that had been shipped on 1 June 2025 and asks whether the pre-6 June 2025 excise duty rates still apply.
 ---answer---
-Under Excise Act s.55(1), notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try an offence under the Excise Act or any regulations made under it and may impose any penalty provided by the Act. Under s.57A(3B), the pre-6 June 2025 rates in Part I of the First Schedule continue to apply to specified vehicles if shipped before 6 June 2025 (s.57A(3B)(b)) and cleared from Customs on or before 30 June 2025 (s.57A(3B)(d)), so the pre-6 June 2025 rate applies.
+- **Answer:** Under Excise Act s.55(1), notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try an offence under the Excise Act or any regulations made under it and may impose any penalty provided by the Act.
+- **Basis:** Under s.57A(3B), the pre-6 June 2025 rates in Part I of the First Schedule continue to apply to specified vehicles if shipped before 6 June 2025 (s.57A(3B)(b)) and cleared from Customs on or before 30 June 2025 (s.57A(3B)(d)), so the pre-6 June 2025 rate applies.
 {% endfloorCase %}
 
 {% streetRule %}
-Magistrates may try Excise Act and Excise Regulations offences and impose any penalty under the Act (s.55), the Act applies to the Island of Mauritius unless extended by regulations (s.56), the Minister may make regulations with penalties up to 50,000 rupees and 2 years' imprisonment (s.57), and s.57A preserves specific licence and vehicle-rate transitions.
+- **Rule:** Magistrates may try Excise Act and Excise Regulations offences and impose any penalty under the Act (s.55), the Act applies to the Island of Mauritius unless extended by regulations (s.56), the Minister may make regulations with penalties up to 50,000 rupees and 2 years' imprisonment (s.57), and s.57A preserves specific licence and vehicle-rate transitions.
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.55", "excise-act.txt" %}
@@ -46,7 +48,8 @@ Court or a District Court.
 
 ### What s.55 means
 
-A Magistrate has full jurisdiction to try any offence under the Excise Act or its regulations and to impose any penalty provided by the Act, overriding the ordinary sentencing limits in the Courts Act and District and Intermediate Courts (Criminal Jurisdiction) Act. For offences listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether to prosecute before a Judge without a jury, the Intermediate Court, or a District Court.
+- A Magistrate has full jurisdiction to try any offence under the Excise Act or its regulations and to impose any penalty provided by the Act, overriding the ordinary sentencing limits in the Courts Act and District and Intermediate Courts (Criminal Jurisdiction) Act.
+- For offences listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether to prosecute before a Judge without a jury, the Intermediate Court, or a District Court.
 
 Officer can:
 - Refer Excise Act and Excise Regulations offences for prosecution before a Magistrate, or note DPP forum discretion for offences listed in the Fourth Schedule to the MRA Act 2004 (s.55(1)–(2)).
@@ -68,7 +71,8 @@ Island of Mauritius, comprised in the State of Mauritius.
 
 ### What s.56 means
 
-By default, the Excise Act applies to the Island of Mauritius, though the Minister may extend any of its provisions by regulations (with modifications) to other islands of the State of Mauritius. The Act operates alongside, and does not override, the Local Government Act in relation to licences.
+- By default, the Excise Act applies to the Island of Mauritius, though the Minister may extend any of its provisions by regulations (with modifications) to other islands of the State of Mauritius.
+- The Act operates alongside, and does not override, the Local Government Act in relation to licences.
 
 Officer can:
 - Enforce the Excise Act across the Island of Mauritius and, where extended by Ministerial regulations, on other islands of the State of Mauritius (s.56(1)–(2)).
@@ -91,7 +95,8 @@ goods which are the subject matter of the contravention shall be liable to forfe
 
 ### What s.57 means
 
-The Minister may make regulations for the purposes of the Excise Act, amend the Schedules, and levy fees and charges. Those regulations may create offences punishable by up to 50,000 rupees in fines, up to 2 years' imprisonment, and forfeiture of the excisable goods involved.
+- The Minister may make regulations for the purposes of the Excise Act, amend the Schedules, and levy fees and charges.
+- Those regulations may create offences punishable by up to 50,000 rupees in fines, up to 2 years' imprisonment, and forfeiture of the excisable goods involved.
 
 Officer can:
 - Enforce regulations, Schedule amendments, fees, and charges made by the Minister under s.57 (s.57(1)–(3)).
@@ -134,7 +139,8 @@ section 5(g) of the Finance (Miscellaneous Provisions) Act 2010.
 
 ### What s.57A means
 
-Section 57A contains transitional provisions converting pre-2011 excise licences on renewal, extending 2020 plastic-container licences to 14 January 2021, and preserving pre-6 June 2025 excise duty rates for specified vehicles. To qualify for the pre-6 June 2025 vehicle rates under s.57A(3B), the vehicle must have had an import permit, been shipped, or been placed in a bonded warehouse before 6 June 2025, AND be cleared from Customs on or before 30 June 2025.
+- Section 57A contains transitional provisions converting pre-2011 excise licences on renewal, extending 2020 plastic-container licences to 14 January 2021, and preserving pre-6 June 2025 excise duty rates for specified vehicles.
+- To qualify for the pre-6 June 2025 vehicle rates under s.57A(3B), the vehicle must have had an import permit, been shipped, or been placed in a bonded warehouse before 6 June 2025, AND be cleared from Customs on or before 30 June 2025.
 
 Officer can:
 - Verify both the pre-6 June 2025 trigger (import permit, shipment, or bonded warehousing) and clearance on or before 30 June 2025 before applying pre-6 June 2025 vehicle excise rates under s.57A(3B) (s.57A(3B)).
@@ -148,7 +154,8 @@ Officer cannot:
 
 ### What s.58 means
 
-In the consolidated MRA copy of the Excise Act, section 58 appears only as a numbered entry with a dash and no printed operative text. Officers cannot derive any legal rule or authority from s.58 in this consolidated copy.
+- In the consolidated MRA copy of the Excise Act, section 58 appears only as a numbered entry with a dash and no printed operative text.
+- Officers cannot derive any legal rule or authority from s.58 in this consolidated copy.
 
 Officer can:
 - Note that section 58 contains no printed operative text in the consolidated MRA copy of the Excise Act (s.58).

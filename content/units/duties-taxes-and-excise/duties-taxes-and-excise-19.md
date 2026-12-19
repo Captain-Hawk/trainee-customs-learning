@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A manufacturer removes excisable goods from a factory free of excise duty under an approved form, but 10 days pass without the manufacturer producing the recipient's signed acknowledgement to the Director-General. Meanwhile, during a quarterly stocktaking at the same factory, an officer finds a 1.8 per cent deficit in alcohol put to be matured. The manufacturer asks whether full excise duty is now payable on the removed goods and whether the maturation deficit can be disregarded.
+- **Situation:** A manufacturer removes excisable goods from a factory free of excise duty under an approved form, but 10 days pass without the manufacturer producing the recipient's signed acknowledgement to the Director-General.
+- **Detail:** Meanwhile, during a quarterly stocktaking at the same factory, an officer finds a 1.8 per cent deficit in alcohol put to be matured.
+- **Detail:** The manufacturer asks whether full excise duty is now payable on the removed goods and whether the maturation deficit can be disregarded.
 ---answer---
-Under Excise Regulations reg.26(1)(c), the manufacturer must produce the recipient's acknowledgement within 7 days of removal, and under reg.26(2), failure to comply makes the manufacturer liable for the full rate of excise duty payable on the goods. For the stocktaking deficit, under reg.29(2)(a), the Director-General may disregard a manufacturing deficit up to the actual deficit or 2 per cent for alcohol put to be matured, whichever is lesser, so a 1.8 per cent actual deficit falls within that 2 per cent ceiling.
+- **Answer:** Under Excise Regulations reg.26(1)(c), the manufacturer must produce the recipient's acknowledgement within 7 days of removal, and under reg.26(2), failure to comply makes the manufacturer liable for the full rate of excise duty payable on the goods.
+- **Basis:** For the stocktaking deficit, under reg.29(2)(a), the Director-General may disregard a manufacturing deficit up to the actual deficit or 2 per cent for alcohol put to be matured, whichever is lesser, so a 1.8 per cent actual deficit falls within that 2 per cent ceiling.
 {% endfloorCase %}
 
 {% streetRule %}
-Duty-free or reduced-rate removals from a factory must carry a customs declaration or approved form and have a recipient acknowledgement returned within 7 days or full duty applies (reg.26), while licensed premises must stay closed to alcohol sales and non-staff outside opening time (reg.27–28) and factory stocktakings occur quarterly with capped manufacturing deficit allowances (reg.29).
+- **Rule:** Duty-free or reduced-rate removals from a factory must carry a customs declaration or approved form and have a recipient acknowledgement returned within 7 days or full duty applies (reg.26), while licensed premises must stay closed to alcohol sales and non-staff outside opening time (reg.27–28) and factory stocktakings occur quarterly with capped manufacturing deficit allowances (reg.29).
 {% endstreetRule %}
 
 {% why %}
-Their direct effect is to control duty-free and export removals, enforce licensed premises opening hours, and set stocktaking intervals and allowable manufacturing deficits. Regulation 29(1) states that The Director-General shall "cause a stocktaking of the excisable goods in a factory to be made-(a) every quarter". For reg.25, reg.26, reg.27 and reg.28, the Regulations do not state their purpose.
+- **Purpose:** Their direct effect is to control duty-free and export removals, enforce licensed premises opening hours, and set stocktaking intervals and allowable manufacturing deficits.
+- **Regulation 29(1):** Regulation 29(1) states that The Director-General shall "cause a stocktaking of the excisable goods in a factory to be made-(a) every quarter".
+- For reg.25, reg.26, reg.27 and reg.28, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.25", "excise-regulations.txt" %}
@@ -36,7 +41,8 @@ of excise duty to bear a distinctive mark approved by him.
 
 ### What reg.25 means
 
-The Director-General can require that excisable goods destined for export or duty-free delivery carry a distinctive mark that the Director-General has approved. This gives the authority a visible way to identify goods that are not subject to ordinary domestic excise duty.
+- The Director-General can require that excisable goods destined for export or duty-free delivery carry a distinctive mark that the Director-General has approved.
+- This gives the authority a visible way to identify goods that are not subject to ordinary domestic excise duty.
 
 Officer can:
 - Require excisable goods intended for export or delivery free of excise duty to bear a distinctive mark approved by the Director-General (reg.25).
@@ -64,7 +70,8 @@ rate of excise duty payable on the goods.
 
 ### What reg.26 means
 
-When excisable goods are authorised to leave a factory free of excise duty or at a reduced rate, they must travel with either the relevant customs declaration or a completed form approved by the Director-General. The recipient must sign an acknowledgement of receipt on the back of that declaration or form, and the manufacturer has 7 days from removal to produce that acknowledgement to the Director-General or face liability for the full rate of excise duty.
+- When excisable goods are authorised to leave a factory free of excise duty or at a reduced rate, they must travel with either the relevant customs declaration or a completed form approved by the Director-General.
+- The recipient must sign an acknowledgement of receipt on the back of that declaration or form, and the manufacturer has 7 days from removal to produce that acknowledgement to the Director-General or face liability for the full rate of excise duty.
 
 Officer can:
 - Require a customs declaration or approved completed form to accompany duty-free or reduced-rate factory removals (reg.26(1)(a)).
@@ -88,7 +95,9 @@ licensed premises open until 9 p.m. everyday.
 
 ### What reg.27 means
 
-Premises holding a licence listed in column 1 of the Second Schedule may only open and remain open during official opening time. Two exceptions apply: a licensee may still keep the premises open for another lawful trade or business conducted there under another enactment, and holders of licences under items 1, 2, 3, 4, and 7 of the Second Schedule may stay open until 9 p.m. daily from 23 December through 4 January.
+- Premises holding a licence listed in column 1 of the Second Schedule may only open and remain open during official opening time.
+- Two exceptions apply: a licensee may still keep the premises open for another lawful trade or business conducted there under another enactment, and holders of licences under items 1, 2, 3, 4, and 7 of the Second Schedule may stay open until 9 p.m.
+- daily from 23 December through 4 January.
 
 Officer can:
 - Enforce opening-time restrictions on premises licensed under column 1 of the Second Schedule (reg.27(1)).
@@ -110,7 +119,8 @@ premises outside opening time.
 
 ### What reg.28 means
 
-Outside opening time on premises licensed under column 1 of the Second Schedule, nobody may sell liquor, rum, local rum, or compounded spirits, allow them to be consumed, or obtain, consume, or take them away. In addition, only the licensee, the licensee's agent, or the licensee's servant may be or remain on the licensed premises outside opening time.
+- Outside opening time on premises licensed under column 1 of the Second Schedule, nobody may sell liquor, rum, local rum, or compounded spirits, allow them to be consumed, or obtain, consume, or take them away.
+- In addition, only the licensee, the licensee's agent, or the licensee's servant may be or remain on the licensed premises outside opening time.
 
 Officer can:
 - Enforce the prohibition against selling, allowing consumption of, obtaining, consuming, or taking away liquor, rum, local rum, or compounded spirits outside opening time (reg.28(1)).
@@ -147,7 +157,8 @@ lesser;
 
 ### What reg.29 means
 
-The Director-General must arrange a stocktaking of excisable goods in a factory every quarter, except that a different period may be determined for maturing alcohol, alcohol in wooden casks for golden rum, bottled water, goods packed in plastic bottles, and sugar sweetened products. At stocktaking, the Director-General may disregard a manufacturing deficit up to the lesser of the actual deficit or 2 per cent for maturing alcohol, 1.5 per cent for golden rum alcohol in wooden casks, 1 per cent for other excisable products, or another percentage determined by the Director-General.
+- The Director-General must arrange a stocktaking of excisable goods in a factory every quarter, except that a different period may be determined for maturing alcohol, alcohol in wooden casks for golden rum, bottled water, goods packed in plastic bottles, and sugar sweetened products.
+- At stocktaking, the Director-General may disregard a manufacturing deficit up to the lesser of the actual deficit or 2 per cent for maturing alcohol, 1.5 per cent for golden rum alcohol in wooden casks, 1 per cent for other excisable products, or another percentage determined by the Director-General.
 
 Officer can:
 - Conduct factory stocktakings every quarter, or over another period determined by the Director-General for the listed categories (reg.29(1)).

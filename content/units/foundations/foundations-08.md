@@ -16,17 +16,20 @@ sources:
 ---
 
 {% floorCase %}
-On a Friday at 15.30 hours, a shipping agent submits Form No. 1 requesting customs officers to supervise container unloading at the port that evening without making any deposit. The agent claims that because the airport operates 24 hours a day, port attendance requests can be lodged at any time on weekdays.
+- **Situation:** On a Friday at 15.30 hours, a shipping agent submits Form No. 1 requesting customs officers to supervise container unloading at the port that evening without making any deposit.
+- **Detail:** The agent claims that because the airport operates 24 hours a day, port attendance requests can be lodged at any time on weekdays.
 ---answer---
-Under Customs Regulations reg.4(a), 24-hour day-and-night availability applies at an airport for passenger clearance and loading and unloading of cargo, whereas port loading and unloading hours under reg.4(b)(ii) run from 07.00 to 10.00 hours and 11.00 to 15.00 hours on Mondays to Fridays. Under reg.5(2) and (4), an application for out-of-hours attendance on Form No. 1 must be made on a weekday before 15.00 hours (or Saturday before noon), specify the period required, and be accompanied by a deposit determined to cover all charges and expenses.
+- **Answer:** Under Customs Regulations reg.4(a), 24-hour day-and-night availability applies at an airport for passenger clearance and loading and unloading of cargo, whereas port loading and unloading hours under reg.4(b)(ii) run from 07.00 to 10.00 hours and 11.00 to 15.00 hours on Mondays to Fridays.
+- **Basis:** Under reg.5(2) and (4), an application for out-of-hours attendance on Form No. 1 must be made on a weekday before 15.00 hours (or Saturday before noon), specify the period required, and be accompanied by a deposit determined to cover all charges and expenses.
 {% endfloorCase %}
 
 {% streetRule %}
-The Customs flag is a square blue flag with bold white "MAURITIUS Customs" lettering (reg.3), officers wear the Tenth Schedule uniform (reg.3B), normal public attendance follows the reg.4 schedule, and out-of-hours or special attendance requires Form No. 1, a deposit, and filing before 15.00 hours on weekdays or noon on Saturdays (reg.5).
+- **Rule:** The Customs flag is a square blue flag with bold white "MAURITIUS Customs" lettering (reg.3), officers wear the Tenth Schedule uniform (reg.3B), normal public attendance follows the reg.4 schedule, and out-of-hours or special attendance requires Form No. 1, a deposit, and filing before 15.00 hours on weekdays or noon on Saturdays (reg.5).
 {% endstreetRule %}
 
 {% why %}
-Regulation 5(3) states that The Comptroller shall "determine what is to be deemed special attendance". For reg.3, reg.3A, reg.3B and reg.4, the Regulations do not state their purpose.
+- **Regulation 5(3):** Regulation 5(3) states that The Comptroller shall "determine what is to be deemed special attendance".
+- For reg.3, reg.3A, reg.3B and reg.4, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.3", "customs-regulations.txt" %}
@@ -37,7 +40,8 @@ printed in white in bold characters.
 
 ### What reg.3 means
 
-Regulation 3 specifies the official design of the Customs flag. It must be a square blue flag bearing the words "MAURITIUS Customs" printed in bold white characters.
+- Regulation 3 specifies the official design of the Customs flag.
+- It must be a square blue flag bearing the words "MAURITIUS Customs" printed in bold white characters.
 
 Officer can:
 - Identify and fly the official square blue flag bearing "MAURITIUS Customs" in bold white characters (reg.3).
@@ -53,7 +57,8 @@ in the performance of its duties.
 
 ### What reg.3A means
 
-The Director-General has authority to choose and determine any identifiable seal, stamp, or mark that Customs uses when performing its duties. Officers use the seals, stamps, and marks determined by the Director-General.
+- The Director-General has authority to choose and determine any identifiable seal, stamp, or mark that Customs uses when performing its duties.
+- Officers use the seals, stamps, and marks determined by the Director-General.
 
 Officer can:
 - Apply any identifiable seal, stamp, or mark determined by the Director-General in performing Customs duties (reg.3A).
@@ -69,7 +74,8 @@ Tenth Schedule.
 
 ### What reg.3B means
 
-Implementing section 4A of the Customs Act, regulation 3B requires every proper officer to wear the uniform set out in the Tenth Schedule. This gives the concrete specification for the prescribed uniform.
+- Implementing section 4A of the Customs Act, regulation 3B requires every proper officer to wear the uniform set out in the Tenth Schedule.
+- This gives the concrete specification for the prescribed uniform.
 
 Officer can:
 - Wear the uniform specified in the Tenth Schedule when performing duty as a proper officer (reg.3B).
@@ -146,7 +152,8 @@ items (i) to (x) 15.30 hours to12.00 hours
 
 ### What reg.4 means
 
-Regulation 4 sets out the standard hours when customs officers are available to the public. At an airport, officers are available day and night for clearing passengers and loading or unloading cargo; at other places (and for specific tasks at an airport), standard attendance runs on non-public holidays during the itemised Monday-to-Friday and Saturday time slots unless the Director-General authorises otherwise.
+- Regulation 4 sets out the standard hours when customs officers are available to the public.
+- At an airport, officers are available day and night for clearing passengers and loading or unloading cargo; at other places (and for specific tasks at an airport), standard attendance runs on non-public holidays during the itemised Monday-to-Friday and Saturday time slots unless the Director-General authorises otherwise.
 
 Officer can:
 - Provide public customs services during the standard hours listed in reg.4(a) and (b)(i)–(xi) without an overtime request (reg.4).
@@ -174,7 +181,8 @@ is required.
 
 ### What reg.5 means
 
-On request and payment of the fees under reg.7 or reg.8, officers may be allowed to work outside reg.4 days and hours or to provide a special service within those hours. The applicant must apply on Form No. 1 of the First Schedule before 15.00 hours on a weekday or before noon on a Saturday, specify the period of attendance needed, and pay a deposit covering all charges and expenses.
+- On request and payment of the fees under reg.7 or reg.8, officers may be allowed to work outside reg.4 days and hours or to provide a special service within those hours.
+- The applicant must apply on Form No. 1 of the First Schedule before 15.00 hours on a weekday or before noon on a Saturday, specify the period of attendance needed, and pay a deposit covering all charges and expenses.
 
 Officer can:
 - Perform duty outside reg.4 hours or provide special attendance within those hours once an application on Form No. 1 has been approved and the required deposit made (reg.5(1)–(2)).

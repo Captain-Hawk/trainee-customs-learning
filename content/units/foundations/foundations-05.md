@@ -16,17 +16,19 @@ sources:
 ---
 
 {% floorCase %}
-Inside the airport customs area, an officer stops a departing passenger suspected of carrying undeclared gold and high-value currency linked to money laundering, and requests police assistance when the passenger becomes uncooperative. Later, an importer whose warehouse rent accrued during a documented system outage asks the officer at the counter to waive the rent verbally on the spot.
+- **Situation:** Inside the airport customs area, an officer stops a departing passenger suspected of carrying undeclared gold and high-value currency linked to money laundering, and requests police assistance when the passenger becomes uncooperative.
+- **Detail:** Later, an importer whose warehouse rent accrued during a documented system outage asks the officer at the counter to waive the rent verbally on the spot.
 ---answer---
-Under Customs Act s.125(1) and (4), the Director-General has exclusive power within the customs area and airport to enforce customs laws, including security checks and questioning, detaining, and searching persons and their luggage and goods, and this expressly applies to currency, gold, precious metals, or high-value goods that may involve money laundering; police assistance may be requested under s.125(3). Under s.125A(1) and (2), only the Director-General may waive penalty, interest, surcharge, or rent for just or reasonable cause, and must record the reason in writing, so the counter officer cannot grant a verbal waiver.
+- **Answer:** Under Customs Act s.125(1) and (4), the Director-General has exclusive power within the customs area and airport to enforce customs laws, including security checks and questioning, detaining, and searching persons and their luggage and goods, and this expressly applies to currency, gold, precious metals, or high-value goods that may involve money laundering; police assistance may be requested under s.125(3).
+- **Basis:** Under s.125A(1) and (2), only the Director-General may waive penalty, interest, surcharge, or rent for just or reasonable cause, and must record the reason in writing, so the counter officer cannot grant a verbal waiver.
 {% endfloorCase %}
 
 {% streetRule %}
-Customs holds exclusive import/export enforcement power inside customs areas, ports, airports, and freeport zones and nationwide enforcement power across Mauritius (s.125, s.126), while only the Director-General may waive penalties, interest, surcharges, or rent with written reasons (s.125A) and publish Statements of Practice (s.125B).
+- **Rule:** Customs holds exclusive import/export enforcement power inside customs areas, ports, airports, and freeport zones and nationwide enforcement power across Mauritius (s.125, s.126), while only the Director-General may waive penalties, interest, surcharges, or rent with written reasons (s.125A) and publish Statements of Practice (s.125B).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.125", "customs-act.txt" %}
@@ -55,7 +57,8 @@ section 131A.
 
 ### What s.125 means
 
-Within any customs area, port premises, airport, or freeport zone, the Director-General holds exclusive power to enforce customs laws and import/export provisions of other enactments, including security checks and questioning, detaining, and searching persons, luggage, and goods. The Director-General can also enforce those laws anywhere in Mauritius, request police assistance, and exercise these powers where currency, bearer negotiable instruments, precious stones or metals, or high-value goods may involve money laundering, terrorism financing, or an offence under s.131A.
+- Within any customs area, port premises, airport, or freeport zone, the Director-General holds exclusive power to enforce customs laws and import/export provisions of other enactments, including security checks and questioning, detaining, and searching persons, luggage, and goods.
+- The Director-General can also enforce those laws anywhere in Mauritius, request police assistance, and exercise these powers where currency, bearer negotiable instruments, precious stones or metals, or high-value goods may involve money laundering, terrorism financing, or an offence under s.131A.
 
 Officer can:
 - Enforce customs laws and any other enactment "in so far as import or export of goods is concerned" — with exclusive power inside any customs area, port premises, airport, or freeport zone (including security checks, questioning, detaining, and searching persons, luggage, and goods) and power anywhere in Mauritius, including for currency, bearer negotiable instruments, precious stones or metals, or high-value goods that may involve money laundering, terrorism financing, or a s.131A offence (s.125(1), (2), (4)).
@@ -76,7 +79,8 @@ writing, record the reason for waiving the penalty, interest, surcharge or rent.
 
 ### What s.125A means
 
-The Director-General may waive all or part of any penalty, interest, surcharge, or rent imposed under the customs laws if satisfied that the non-compliance was due to a just or reasonable cause. Whenever a waiver is granted, the Director-General must record the reason in writing.
+- The Director-General may waive all or part of any penalty, interest, surcharge, or rent imposed under the customs laws if satisfied that the non-compliance was due to a just or reasonable cause.
+- Whenever a waiver is granted, the Director-General must record the reason in writing.
 
 Officer can:
 - Forward a trader's waiver request and supporting evidence of just or reasonable cause to the Director-General for decision (s.125A(1)).
@@ -92,7 +96,8 @@ relation to the application of specific provisions of the customs laws.
 
 ### What s.125B means
 
-The Director-General is required to issue and publish Statements of Practice from time to time explaining how specific provisions of the customs laws are applied. These published statements give officers and traders guidance on applying particular statutory provisions.
+- The Director-General is required to issue and publish Statements of Practice from time to time explaining how specific provisions of the customs laws are applied.
+- These published statements give officers and traders guidance on applying particular statutory provisions.
 
 Officer can:
 - Consult published Statements of Practice issued by the Director-General when applying specific provisions of the customs laws (s.125B).
@@ -110,7 +115,8 @@ as the assistance of Customs is required for the implementation of such enactmen
 
 ### What s.126 means
 
-This section directly empowers every customs officer to enforce the Customs Act and the Customs Tariff Act. It also empowers every officer to enforce other enactments to the extent that they concern imports or exports and require Customs assistance for their implementation.
+- This section directly empowers every customs officer to enforce the Customs Act and the Customs Tariff Act.
+- It also empowers every officer to enforce other enactments to the extent that they concern imports or exports and require Customs assistance for their implementation.
 
 Officer can:
 - Enforce the Customs Act, the Customs Tariff Act, and any other enactment "in so far as import or export is concerned" and "in so far as the assistance of Customs is required" for its implementation (s.126).
@@ -124,7 +130,8 @@ Officer cannot:
 
 ### What s.150 means
 
-In the consolidated MRA text of the Customs Act, section 150 appears under Subpart III (Protection to Officers) with no operative text printed after the section number. Because the consolidated copy contains no text for s.150, officers cannot rely on s.150 itself as a standalone source of protection or authority from this text.
+- In the consolidated MRA text of the Customs Act, section 150 appears under Subpart III (Protection to Officers) with no operative text printed after the section number.
+- Because the consolidated copy contains no text for s.150, officers cannot rely on s.150 itself as a standalone source of protection or authority from this text.
 
 Officer can:
 - Note that s.150 is listed under Subpart III (Protection to Officers) without printed statutory text in the MRA copy (s.150).

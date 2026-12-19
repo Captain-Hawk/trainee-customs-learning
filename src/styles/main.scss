@@ -1178,3 +1178,124 @@ $alc-chapter-colours: (
     box-shadow: 0 2px 0 #0b0c0c;
   }
 }
+
+// Prompt 14E: Brief cards, topic jump list, sticky right-hand nav, section progress, long folds
+.alc-topic-jump-list {
+  margin-bottom: govuk-spacing(5);
+}
+
+.alc-topic-jump-list__items {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: govuk-spacing(1) govuk-spacing(4);
+
+  @include govuk-media-query($from: tablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.alc-brief-card {
+  background-color: $alc-panel-bg;
+  border: 1px solid $alc-border;
+  border-left: 5px solid var(--alc-chapter-colour, #{govuk-colour("blue")});
+  padding: govuk-spacing(4);
+  margin-bottom: govuk-spacing(4);
+  max-width: 42em;
+}
+
+.alc-brief-list {
+  margin-bottom: 0;
+}
+
+.alc-brief-list__item {
+  margin-bottom: govuk-spacing(2);
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.alc-brief-ref {
+  display: inline-block;
+  margin-left: govuk-spacing(1);
+  font-size: 16px;
+  color: govuk-colour("dark-grey");
+}
+
+.alc-guide-controls {
+  margin-bottom: govuk-spacing(4);
+}
+
+.alc-unit-top-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: govuk-spacing(2);
+  align-items: flex-start;
+
+  .govuk-button {
+    margin-bottom: govuk-spacing(2);
+  }
+}
+
+.alc-in-short {
+  margin-bottom: govuk-spacing(5);
+}
+
+.alc-in-short__body p:last-child,
+.alc-in-short__body ul:last-child {
+  margin-bottom: 0;
+}
+
+.alc-section-progress {
+  color: govuk-colour("dark-grey");
+  font-weight: 600;
+}
+
+.alc-back-to-top {
+  margin-top: govuk-spacing(3);
+  margin-bottom: 0;
+  font-size: 16px;
+
+  @media (min-width: 1020px) {
+    display: none;
+  }
+}
+
+.alc-fold-brief {
+  color: govuk-colour("dark-grey");
+  margin-bottom: govuk-spacing(2);
+}
+
+.alc-guide-details,
+.alc-fold-details {
+  margin-top: govuk-spacing(2);
+  margin-bottom: govuk-spacing(5);
+}
+
+@media (min-width: 1020px) {
+  .alc-unit-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+    gap: govuk-spacing(7);
+    align-items: start;
+  }
+
+  .alc-unit-sidebar {
+    position: sticky;
+    top: govuk-spacing(4);
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+  }
+}
+
+@media print {
+  .alc-guide-details > .govuk-details__text,
+  .alc-fold-details > .govuk-details__text {
+    display: block !important;
+  }
+
+  .alc-guide-details > .govuk-details__summary,
+  .alc-fold-details > .govuk-details__summary {
+    display: none !important;
+  }
+}

@@ -16,17 +16,25 @@ sources:
 ---
 
 {% floorCase %}
-A foreign-flagged cargo ship operating on a coasting voyage between two parts of Mauritius returns to Port Louis from an outer island under the jurisdiction of the State of Mauritius. A proper officer boards the ship to examine the cargo and ship's documents and discovers that the remaining ship's stores are significantly short of the quantity the Director-General considers reasonable. The master also asks to take some duty-free coastwise cargo onward to a foreign port without landing it first. How does the law apply?
+- **Situation:** A foreign-flagged cargo ship operating on a coasting voyage between two parts of Mauritius returns to Port Louis from an outer island under the jurisdiction of the State of Mauritius.
+- **Detail:** A proper officer boards the ship to examine the cargo and ship's documents and discovers that the remaining ship's stores are significantly short of the quantity the Director-General considers reasonable.
+- **Detail:** The master also asks to take some duty-free coastwise cargo onward to a foreign port without landing it first.
+- **Question:** How does the law apply?
 ---answer---
-Because the foreign ship is proceeding on a voyage from one part of Mauritius to another, it is subject to the same laws and regulations as Mauritian ships, including for crew stores (s.112). The proper officer has full authority to board, search the ship, examine all goods laden or unladen, and require production of all documents that ought to be on board (s.113). For the excess deficiency in stores on return from the outer island, the master is liable to pay treble the duty, excise duty, and taxes due on that excess (s.115(2)). As for proceeding abroad with duty-free coastwise goods without landing them, the master may enter the ship and those goods outwards without first landing them only with the authorisation of the Director-General (s.114).
+- **Answer:** Because the foreign ship is proceeding on a voyage from one part of Mauritius to another, it is subject to the same laws and regulations as Mauritian ships, including for crew stores (s.112).
+- **Basis:** The proper officer has full authority to board, search the ship, examine all goods laden or unladen, and require production of all documents that ought to be on board (s.113).
+- **Basis:** For the excess deficiency in stores on return from the outer island, the master is liable to pay treble the duty, excise duty, and taxes due on that excess (s.115(2)).
+- **Basis:** As for proceeding abroad with duty-free coastwise goods without landing them, the master may enter the ship and those goods outwards without first landing them only with the authorisation of the Director-General (s.114).
 {% endfloorCase %}
 
 {% streetRule %}
-Foreign aircraft and ships in coasting trade follow the same rules as Mauritian ones (s.112), officers may board and search them and inspect cargo and documents (s.113), and only Mauritian-produced or legally imported duty-paid goods may be carried coastwise (s.116). Voyages to outer Mauritian islands require a bond for stores with treble-duty liability for unreasonable deficiencies (s.115), and non-dutiable coastwise goods may proceed abroad without landing only with Director-General authorisation (s.114).
+- **Rule:** Foreign aircraft and ships in coasting trade follow the same rules as Mauritian ones (s.112), officers may board and search them and inspect cargo and documents (s.113), and only Mauritian-produced or legally imported duty-paid goods may be carried coastwise (s.116).
+- **Key point:** Voyages to outer Mauritian islands require a bond for stores with treble-duty liability for unreasonable deficiencies (s.115), and non-dutiable coastwise goods may proceed abroad without landing only with Director-General authorisation (s.114).
 {% endstreetRule %}
 
 {% why %}
-Section 115(2) states that the master shall "be liable to pay treble the duty, excise duty and taxes due on such excess". For s.112, s.113, s.114 and s.116, the Act does not state their purpose.
+- **Section 115(2):** Section 115(2) states that the master shall "be liable to pay treble the duty, excise duty and taxes due on such excess".
+- **Purpose:** For s.112, s.113, s.114 and s.116, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.112", "customs-act.txt" %}
@@ -39,7 +47,8 @@ Mauritian aircraft or ships, when so employed, are subject.
 
 ### What s.112 means
 
-Any foreign aircraft or ship travelling from one part of Mauritius to another—whether carrying cargo, passengers, or travelling in ballast—is governed by the exact same laws and regulations as a Mauritian aircraft or ship. This equality of treatment explicitly includes stores carried for the use of the crew as well as all other operational aspects.
+- Any foreign aircraft or ship travelling from one part of Mauritius to another—whether carrying cargo, passengers, or travelling in ballast—is governed by the exact same laws and regulations as a Mauritian aircraft or ship.
+- This equality of treatment explicitly includes stores carried for the use of the crew as well as all other operational aspects.
 
 Officer can:
 - Apply the same coasting trade laws and regulations, including rules on crew stores, to foreign aircraft and ships as to Mauritian aircraft and ships (s.112).
@@ -57,7 +66,8 @@ such aircraft or ship.
 
 ### What s.113 means
 
-A proper officer has the power to board any aircraft or ship in Mauritius that is engaged in coasting trade and search it. While on board, the officer can examine all goods on the vessel or aircraft, inspect goods being loaded or unloaded, and demand production of all documents that should be carried on board.
+- A proper officer has the power to board any aircraft or ship in Mauritius that is engaged in coasting trade and search it.
+- While on board, the officer can examine all goods on the vessel or aircraft, inspect goods being loaded or unloaded, and demand production of all documents that should be carried on board.
 
 Officer can:
 - Go on board any aircraft or ship in Mauritius engaged in coasting trade and search it (s.113).
@@ -79,7 +89,8 @@ same.
 
 ### What s.114 means
 
-If a master brings coastwise goods that are not liable to duty, excise duty, or taxes and wants to carry some or all of them onward to a destination outside Mauritius, the goods do not have to be landed first. However, the master must obtain the Director-General's authorisation to enter the aircraft or ship and those goods outwards for the foreign voyage.
+- If a master brings coastwise goods that are not liable to duty, excise duty, or taxes and wants to carry some or all of them onward to a destination outside Mauritius, the goods do not have to be landed first.
+- However, the master must obtain the Director-General's authorisation to enter the aircraft or ship and those goods outwards for the foreign voyage.
 
 Officer can:
 - Authorise the master of an aircraft or ship to enter outwards both the vessel or aircraft and non-dutiable coastwise goods for a voyage beyond the seas without first landing them (s.114).
@@ -107,7 +118,8 @@ due on such excess.
 
 ### What s.115 means
 
-The master of every aircraft or ship bound for an outer island under the jurisdiction of the State of Mauritius must furnish a bond guaranteeing that only stores considered necessary by the Director-General for the master, crew, and passengers for the round trip will be carried. If, upon returning to a port in the Island of Mauritius, there is an unreasonable deficiency in the remaining stores on board, the master must pay treble the duty, excise duty, and taxes due on the excess deficiency.
+- The master of every aircraft or ship bound for an outer island under the jurisdiction of the State of Mauritius must furnish a bond guaranteeing that only stores considered necessary by the Director-General for the master, crew, and passengers for the round trip will be carried.
+- If, upon returning to a port in the Island of Mauritius, there is an unreasonable deficiency in the remaining stores on board, the master must pay treble the duty, excise duty, and taxes due on the excess deficiency.
 
 Officer can:
 - Require a bond from the master of every aircraft or ship bound for an outer Mauritian island covering necessary stores for the round trip (s.115(1)).
@@ -126,7 +138,8 @@ any, have been paid.
 
 ### What s.116 means
 
-Only two categories of goods may be carried coastwise: goods produced in Mauritius, and goods that have been legally imported into Mauritius with all applicable duty, excise duty, and taxes paid. Unpaid or illegally imported goods are prohibited from coastwise carriage.
+- Only two categories of goods may be carried coastwise: goods produced in Mauritius, and goods that have been legally imported into Mauritius with all applicable duty, excise duty, and taxes paid.
+- Unpaid or illegally imported goods are prohibited from coastwise carriage.
 
 Officer can:
 - Restrict coastwise carriage to goods produced in Mauritius or legally imported goods on which any applicable duty, excise duty, and taxes have been paid (s.116).

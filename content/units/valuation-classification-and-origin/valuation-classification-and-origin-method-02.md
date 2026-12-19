@@ -28,17 +28,24 @@ sources:
 ---
 
 {% floorCase %}
-A trader imports a second-hand car that has been used for 24 months. There is no sale price Customs can accept under Method 1, and no identical, similar, deductive or computed value can be worked out. The FOB price of the car when new is Rs 800,000. The figures are made up for practice. How is the car valued?
+- **Situation:** A trader imports a second-hand car that has been used for 24 months.
+- **Detail:** There is no sale price Customs can accept under Method 1, and no identical, similar, deductive or computed value can be worked out.
+- **Detail:** The FOB price of the car when new is Rs 800,000.
+- **Detail:** The figures are made up for practice.
+- **Question:** How is the car valued?
 ---answer---
-The car is valued under the fall back method, because Methods 1 to 5 cannot be used (s.18F(1)). For a second-hand motor vehicle, reg.10F(c) bases the value on the FOB value when new, reduced by 9 per cent for the first month of use (reg.10F(c)(i)) and one per cent for each later month (reg.10F(c)(ii)), up to 50 per cent. For 24 months the reduction is 9 + 23 = 32 per cent, so the value is 68 per cent of Rs 800,000, which is Rs 544,000.
+- **Answer:** The car is valued under the fall back method, because Methods 1 to 5 cannot be used (s.18F(1)).
+- **Basis:** For a second-hand motor vehicle, reg.10F(c) bases the value on the FOB value when new, reduced by 9 per cent for the first month of use (reg.10F(c)(i)) and one per cent for each later month (reg.10F(c)(ii)), up to 50 per cent.
+- **Basis:** For 24 months the reduction is 9 + 23 = 32 per cent, so the value is 68 per cent of Rs 800,000, which is Rs 544,000.
 {% endfloorCase %}
 
 {% streetRule %}
-When Method 1 fails, step down one method at a time: identical goods, similar goods, deductive, computed, then fall back. Used machinery, used aircraft and ships, and second-hand cars are valued under fall back with fixed reductions for age.
+- **Rule:** When Method 1 fails, step down one method at a time: identical goods, similar goods, deductive, computed, then fall back.
+- **Key point:** Used machinery, used aircraft and ships, and second-hand cars are valued under fall back with fixed reductions for age.
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 ### Methods 2 to 6, one by one

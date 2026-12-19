@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A brewery imports a new copper still without giving prior written notice to the Director-General, and waits three days after importation before making any declaration. At the same brewery, the owner wants to dispose of spent grain residue as animal feed without Director-General approval, and asks when excise duty becomes due on a new shandy line. An officer reviews the brewery's obligations.
+- **Situation:** A brewery imports a new copper still without giving prior written notice to the Director-General, and waits three days after importation before making any declaration.
+- **Detail:** At the same brewery, the owner wants to dispose of spent grain residue as animal feed without Director-General approval, and asks when excise duty becomes due on a new shandy line.
+- **Detail:** An officer reviews the brewery's obligations.
 ---answer---
-Under Excise Regulations reg.63(1), any person intending to construct or import a still must give prior written notice to the Director-General, and under reg.63(2), must make a declaration in the Director-General's register within 24 hours of construction or importation stating where the still will be kept. Under reg.62, beer residue may only be disposed of as animal food, manure, or for another lawful purpose with the Director-General's approval and subject to any conditions determined. Under reg.61, excise duty on shandy is due at the time the mixture of beer and soft drink is made.
+- **Answer:** Under Excise Regulations reg.63(1), any person intending to construct or import a still must give prior written notice to the Director-General, and under reg.63(2), must make a declaration in the Director-General's register within 24 hours of construction or importation stating where the still will be kept.
+- **Basis:** Under reg.62, beer residue may only be disposed of as animal food, manure, or for another lawful purpose with the Director-General's approval and subject to any conditions determined.
+- **Basis:** Under reg.61, excise duty on shandy is due at the time the mixture of beer and soft drink is made.
 {% endfloorCase %}
 
 {% streetRule %}
-Bottled beer and shandy must be properly carbonated, stoppered, and within contaminant caps (reg.59), excise duty is due at wort collection or bulk conditioning for beer and upon mixing for shandy (reg.60–61), beer residue disposal requires approval (reg.62), and constructing, importing, or transferring a still requires written notice and registration within 24 hours (reg.63).
+- **Rule:** Bottled beer and shandy must be properly carbonated, stoppered, and within contaminant caps (reg.59), excise duty is due at wort collection or bulk conditioning for beer and upon mixing for shandy (reg.60–61), beer residue disposal requires approval (reg.62), and constructing, importing, or transferring a still requires written notice and registration within 24 hours (reg.63).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 59 to 63. Their direct effect is to regulate bottled beer and shandy quality, fix excise duty due points, control beer residue disposal, and track the construction, importation, and transfer of stills.
+- The Regulations do not state their purpose for regulations 59 to 63.
+- **Purpose:** Their direct effect is to regulate bottled beer and shandy quality, fix excise duty due points, control beer residue disposal, and track the construction, importation, and transfer of stills.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.59", "excise-regulations.txt" %}
@@ -45,7 +50,8 @@ exceed —
 
 ### What reg.59 means
 
-A manufacturer cannot bottle or sell bottled beer or shandy unless it is carbonated to the Director-General's satisfaction and stoppered with crown corks or other stoppers approved by the Director-General. The product must also stay within upper limits of 0.2 ppm arsenic, 7 ppm copper, 1 ppm lead, and 70 ppm sulphur dioxide.
+- A manufacturer cannot bottle or sell bottled beer or shandy unless it is carbonated to the Director-General's satisfaction and stoppered with crown corks or other stoppers approved by the Director-General.
+- The product must also stay within upper limits of 0.2 ppm arsenic, 7 ppm copper, 1 ppm lead, and 70 ppm sulphur dioxide.
 
 Officer can:
 - Enforce carbonation satisfaction, approved stoppering (crown corks or other approved stoppers), and the contaminant limits (0.2 ppm arsenic, 7 ppm copper, 1 ppm lead, 70 ppm sulphur dioxide) on bottled beer and shandy (reg.59(a)–(c)).
@@ -63,7 +69,8 @@ for fermentation.
 
 ### What reg.60 means
 
-Excise duty on beer becomes due at one of two points. For flat uncarbonated beer imported in bulk to be conditioned in Mauritius, duty is due at the time of conditioning; for all other beer, duty is due when worts are collected in fermenting vessels ready for fermentation.
+- Excise duty on beer becomes due at one of two points.
+- For flat uncarbonated beer imported in bulk to be conditioned in Mauritius, duty is due at the time of conditioning; for all other beer, duty is due when worts are collected in fermenting vessels ready for fermentation.
 
 Officer can:
 - Treat excise duty on beer as due at conditioning for bulk imported flat beer, or at wort collection in fermenting vessels in every other case (reg.60(a)–(b)).
@@ -77,7 +84,8 @@ Officer cannot:
 
 ### What reg.61 means
 
-Excise duty on shandy becomes due immediately when the beer and soft drink are mixed together. Liability does not wait for bottling or removal from the factory.
+- Excise duty on shandy becomes due immediately when the beer and soft drink are mixed together.
+- Liability does not wait for bottling or removal from the factory.
 
 Officer can:
 - Treat excise duty on shandy as due at the moment the beer and soft drink mixture is made (reg.61).
@@ -93,7 +101,8 @@ food or manure or for any other lawful purpose.
 
 ### What reg.62 means
 
-Residue left over after brewing beer may be disposed of as animal food, manure, or for another lawful purpose, provided the Director-General approves the disposal and any conditions determined by the Director-General are followed. Without that approval, disposing of brewing residue is not permitted under this regulation.
+- Residue left over after brewing beer may be disposed of as animal food, manure, or for another lawful purpose, provided the Director-General approves the disposal and any conditions determined by the Director-General are followed.
+- Without that approval, disposing of brewing residue is not permitted under this regulation.
 
 Officer can:
 - Require Director-General approval and compliance with any determined conditions before beer residue is disposed of (reg.62).
@@ -116,7 +125,8 @@ purpose by the Director-General and stating where the still is to be kept.
 
 ### What reg.63 means
 
-Anyone intending to construct or import a still (or have one constructed or imported) must notify the Director-General in writing beforehand, and within 24 hours of construction or importation must declare it in the Director-General's register and state where the still will be kept. An owner cannot sell or transfer a still unless the owner gives written notice to the Director-General and the transferee makes a matching declaration in the register stating where the still will be kept.
+- Anyone intending to construct or import a still (or have one constructed or imported) must notify the Director-General in writing beforehand, and within 24 hours of construction or importation must declare it in the Director-General's register and state where the still will be kept.
+- An owner cannot sell or transfer a still unless the owner gives written notice to the Director-General and the transferee makes a matching declaration in the register stating where the still will be kept.
 
 Officer can:
 - Require prior written notice before constructing or importing a still and a register declaration within 24 hours stating its location (reg.63(1)–(2)).

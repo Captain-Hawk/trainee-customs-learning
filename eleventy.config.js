@@ -23,11 +23,47 @@ function formatDate(val) {
   return String(val).slice(0, 10);
 }
 
+function renderInlineBold(str) {
+  return String(str || "").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+}
+
 function paragraphs(text) {
-  return String(text || "")
+  const chunks = String(text || "")
     .trim()
     .split(/\n\s*\n/)
-    .map((p) => `<p class="govuk-body">${p.trim().replace(/\n/g, "<br>")}</p>`)
+    .map((c) => c.trim())
+    .filter(Boolean);
+
+  return chunks
+    .map((chunk) => {
+      const lines = chunk.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      const allBullets = lines.length > 0 && lines.every((l) => /^-\s+/.test(l));
+      if (allBullets) {
+        const items = lines
+          .map((l) => `<li>${renderInlineBold(l.replace(/^-\s+/, ""))}</li>`)
+          .join("\n");
+        return `<ul class="govuk-list govuk-list--bullet">\n${items}\n</ul>`;
+      }
+      // Handle mixed paragraph + bullet lines within one chunk
+      const out = [];
+      let curBullets = [];
+      const flushBullets = () => {
+        if (curBullets.length) {
+          out.push(`<ul class="govuk-list govuk-list--bullet">\n${curBullets.map((b) => `<li>${renderInlineBold(b)}</li>`).join("\n")}\n</ul>`);
+          curBullets = [];
+        }
+      };
+      for (const l of lines) {
+        if (/^-\s+/.test(l)) {
+          curBullets.push(l.replace(/^-\s+/, ""));
+        } else {
+          flushBullets();
+          out.push(`<p class="govuk-body">${renderInlineBold(l)}</p>`);
+        }
+      }
+      flushBullets();
+      return out.join("\n");
+    })
     .join("\n");
 }
 
@@ -641,21 +677,29 @@ module.exports = function (eleventyConfig) {
 </section>`;
   });
 
-  // Transform: wrap "What s.X means" in section.alc-meaning, convert Officer can/cannot tags, link "See s.X:" pointers
+  // Transform: wrap "What s.X means" in section.alc-meaning, convert Officer can/cannot tags, link "See s.X:" pointers, add Section N of M & Back to top
   eleventyConfig.addTransform("meaningPanels", function (content) {
     if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
     if (!/[\\/]units[\\/]/.test(this.page.outputPath)) return content;
 
     const prefix = pathPrefix.replace(/\/?$/, "/");
+    const meaningRe = /(<h3>What\s+((?:s\.|reg\.|item\s+)[^\s<]+)\s+means<\/h3>[\s\S]*?)(?=<section\s+class="alc-block|<\/div>\s*<nav\s+class="govuk-pagination")/gi;
+    const allMatches = content.match(meaningRe) || [];
+    const totalSections = allMatches.length;
+    let secIdx = 0;
 
     let out = content.replace(
-      /(<h3>What\s+((?:s\.|reg\.)[^\s<]+)\s+means<\/h3>[\s\S]*?)(?=<section\s+class="alc-block|<\/div>\s*<nav\s+class="govuk-pagination")/gi,
+      meaningRe,
       (match, block, secName) => {
+        secIdx++;
         const slug = slugifyId(secName);
+        const progressHtml = totalSections > 0
+          ? `<p class="alc-section-progress govuk-body-s govuk-!-margin-bottom-1">Section ${secIdx} of ${totalSections}</p>\n`
+          : "";
         let inner = block
           .replace(
             /^<h3>(What\s+[^<]+means)<\/h3>/i,
-            `<h3 class="alc-meaning__heading">$1</h3>`
+            `${progressHtml}<h3 class="alc-meaning__heading">$1</h3>`
           )
           .replace(
             /<p>Officer can:<\/p>/gi,
@@ -675,9 +719,55 @@ module.exports = function (eleventyConfig) {
               return m;
             }
           );
-        return `<section class="alc-meaning" id="meaning-${slug}">\n${inner}\n</section>\n`;
+        const backTop = `<p class="alc-back-to-top alc-no-print"><a class="govuk-link" href="#top">Back to top</a></p>`;
+        return `<section class="alc-meaning" id="meaning-${slug}">\n${inner}\n${backTop}\n</section>\n`;
       }
     );
+
+    return out;
+  });
+
+  // Transform: move streetRule into top "In short" card and fold long tables (>5 rows) or long prose (>150 words)
+  eleventyConfig.addTransform("unitBriefAndFolds", function (content) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
+    if (!/[\\/]units[\\/]/.test(this.page.outputPath)) return content;
+
+    let out = content;
+
+    // B1: Move streetRule block into #alc-in-short-slot
+    const streetRe = /<section class="alc-block alc-block--street-rule"[^>]*>[\s\S]*?<div class="alc-street-rule">([\s\S]*?)<\/div>\s*<\/section>/i;
+    const sm = out.match(streetRe);
+    if (sm) {
+      const innerStreet = sm[1].trim();
+      const inShortCard = `<section class="alc-brief-card alc-in-short" id="in-short" aria-labelledby="heading-in-short">
+  <h2 id="heading-in-short" class="govuk-heading-s govuk-!-margin-bottom-2">In short</h2>
+  <div class="alc-in-short__body">${innerStreet}</div>
+</section>`;
+      out = out.replace(streetRe, "");
+      out = out.replace('<div id="alc-in-short-slot"></div>', inShortCard);
+    } else {
+      out = out.replace('<div id="alc-in-short-slot"></div>', "");
+    }
+
+    // B4: Fold govuk-table with > 5 body rows inside unit content
+    out = out.replace(/<table class="govuk-table"[^>]*>[\s\S]*?<\/table>/gi, (tableHtml) => {
+      const tbodyM = tableHtml.match(/<tbody[^>]*>([\s\S]*?)<\/tbody>/i);
+      if (!tbodyM) return tableHtml;
+      const rows = tbodyM[1].match(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi) || [];
+      if (rows.length <= 5) return tableHtml;
+      const firstCols = rows
+        .map((r) => {
+          const cellM = r.match(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/i);
+          return cellM ? cellM[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() : "";
+        })
+        .filter(Boolean);
+      const briefText = firstCols.slice(0, 8).join(", ") + (firstCols.length > 8 ? ` (and ${firstCols.length - 8} more)` : "");
+      return `<p class="govuk-body-s alc-fold-brief"><strong>Covers:</strong> ${escapeHtml(briefText)}</p>
+<details class="govuk-details alc-fold-details">
+  <summary class="govuk-details__summary"><span class="govuk-details__summary-text">Show the full table (${rows.length} rows)</span></summary>
+  <div class="govuk-details__text">${tableHtml}</div>
+</details>`;
+    });
 
     return out;
   });

@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A tobacco manufacturer wants to dispose of leftover tobacco dust by selling it as garden compost without seeking written authorisation from the Director-General, and also removes leaf tobacco from a tobacco warehouse without attaching a copy of the removal application. Elsewhere, a craft brewer imports flat uncarbonated beer in bulk, carbonates it, and removes a 30-litre keg from the factory. An officer checks both operations.
+- **Situation:** A tobacco manufacturer wants to dispose of leftover tobacco dust by selling it as garden compost without seeking written authorisation from the Director-General, and also removes leaf tobacco from a tobacco warehouse without attaching a copy of the removal application.
+- **Detail:** Elsewhere, a craft brewer imports flat uncarbonated beer in bulk, carbonates it, and removes a 30-litre keg from the factory.
+- **Detail:** An officer checks both operations.
 ---answer---
-Under Excise Regulations reg.55, no person may dispose of tobacco waste or dust left over after manufacture except with the Director-General's written authorisation and subject to any conditions imposed. Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco unless authorised by the Director-General, and a copy of the removal application must accompany the leaf tobacco when removed. For the brewer, adding carbon dioxide to flat uncarbonated beer imported in bulk is deemed manufacturing beer under reg.57(e), and removing 30 litres violates reg.58, which prohibits removing beer or shandy from a factory in any quantity less than 45 litres.
+- **Answer:** Under Excise Regulations reg.55, no person may dispose of tobacco waste or dust left over after manufacture except with the Director-General's written authorisation and subject to any conditions imposed.
+- **Basis:** Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco unless authorised by the Director-General, and a copy of the removal application must accompany the leaf tobacco when removed.
+- **Basis:** For the brewer, adding carbon dioxide to flat uncarbonated beer imported in bulk is deemed manufacturing beer under reg.57(e), and removing 30 litres violates reg.58, which prohibits removing beer or shandy from a factory in any quantity less than 45 litres.
 {% endfloorCase %}
 
 {% streetRule %}
-Removing leaf tobacco from a warehouse requires an approved application, Director-General authorisation, and an accompanying copy (reg.54), disposing of tobacco waste requires written authorisation (reg.55), tobacco packets must show Mauritius manufacture (reg.56), beer manufacture covers steeping, fermenting, and carbonating bulk flat beer (reg.57), and beer or shandy cannot leave a factory in quantities under 45 litres (reg.58).
+- **Rule:** Removing leaf tobacco from a warehouse requires an approved application, Director-General authorisation, and an accompanying copy (reg.54), disposing of tobacco waste requires written authorisation (reg.55), tobacco packets must show Mauritius manufacture (reg.56), beer manufacture covers steeping, fermenting, and carbonating bulk flat beer (reg.57), and beer or shandy cannot leave a factory in quantities under 45 litres (reg.58).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 54 to 58. Their direct effect is to control leaf tobacco removals and waste disposal, mandate Mauritius origin marking on tobacco packets, define beer manufacture, and set a 45-litre minimum removal volume for beer and shandy.
+- The Regulations do not state their purpose for regulations 54 to 58.
+- **Purpose:** Their direct effect is to control leaf tobacco removals and waste disposal, mandate Mauritius origin marking on tobacco packets, define beer manufacture, and set a 45-litre minimum removal volume for beer and shandy.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.54", "excise-regulations.txt" %}
@@ -40,7 +45,8 @@ leaf tobacco when it is removed from the tobacco warehouse.
 
 ### What reg.54 means
 
-To remove leaf tobacco from a tobacco warehouse, a manufacturer must submit an application in a form approved by the Director-General. The National Agricultural Products Regulatory Office may not deliver the leaf tobacco without the Director-General's authorisation, and a copy of the removal application must travel with the leaf tobacco upon removal.
+- To remove leaf tobacco from a tobacco warehouse, a manufacturer must submit an application in a form approved by the Director-General.
+- The National Agricultural Products Regulatory Office may not deliver the leaf tobacco without the Director-General's authorisation, and a copy of the removal application must travel with the leaf tobacco upon removal.
 
 Officer can:
 - Require an approved removal application, Director-General authorisation before NAPRO delivery, and an accompanying copy of the application during removal (reg.54(1)–(3)).
@@ -56,7 +62,8 @@ manufacture of tobacco products in a factory.
 
 ### What reg.55 means
 
-Tobacco waste or dust left over after manufacturing tobacco products in a factory cannot be disposed of without the Director-General's written authorisation. Any disposal must also comply with the conditions the Director-General determines to impose.
+- Tobacco waste or dust left over after manufacturing tobacco products in a factory cannot be disposed of without the Director-General's written authorisation.
+- Any disposal must also comply with the conditions the Director-General determines to impose.
 
 Officer can:
 - Prohibit disposal of factory tobacco waste or dust without the Director-General's written authorisation and compliance with imposed conditions (reg.55).
@@ -71,7 +78,8 @@ the tobacco has been manufactured in Mauritius.
 
 ### What reg.56 means
 
-Every individual packet and outer package containing tobacco products must display an indication showing that the tobacco was manufactured in Mauritius. Both inner retail packets and outer packages are covered by this marking requirement.
+- Every individual packet and outer package containing tobacco products must display an indication showing that the tobacco was manufactured in Mauritius.
+- Both inner retail packets and outer packages are covered by this marking requirement.
 
 Officer can:
 - Require every packet and package of tobacco products to bear an indication that the tobacco was manufactured in Mauritius (reg.56).
@@ -97,7 +105,8 @@ shall be deemed to be manufacturing beer.
 
 ### What reg.57 means
 
-A person is legally deemed to be manufacturing beer if they steep malt grains or hops in hot water, ferment hops, malt liquor, other agricultural products or their derivatives (or a combination), carry out alcoholic fermentation of an aqueous extract of germinated cereals with hops or wholesome bitter, or add carbon dioxide to flat uncarbonated beer imported in bulk. Performing any single one of these listed operations is enough to constitute beer manufacture.
+- A person is legally deemed to be manufacturing beer if they steep malt grains or hops in hot water, ferment hops, malt liquor, other agricultural products or their derivatives (or a combination), carry out alcoholic fermentation of an aqueous extract of germinated cereals with hops or wholesome bitter, or add carbon dioxide to flat uncarbonated beer imported in bulk.
+- Performing any single one of these listed operations is enough to constitute beer manufacture.
 
 Officer can:
 - Treat any person carrying out any of the activities in reg.57(a)–(e) as manufacturing beer (reg.57).
@@ -111,7 +120,8 @@ Officer cannot:
 
 ### What reg.58 means
 
-Beer or shandy may not be removed from a factory in any quantity smaller than 45 litres. Smaller removals are prohibited.
+- Beer or shandy may not be removed from a factory in any quantity smaller than 45 litres.
+- Smaller removals are prohibited.
 
 Officer can:
 - Prevent the removal of beer or shandy from a factory in any quantity under 45 litres (reg.58).

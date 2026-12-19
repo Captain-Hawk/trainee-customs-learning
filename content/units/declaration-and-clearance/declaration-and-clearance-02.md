@@ -16,17 +16,26 @@ sources:
 ---
 
 {% floorCase %}
-An importer validates a bill of entry for commercial goods that require a Ministry clearance. The clearance has not yet arrived, and a customs officer also has reasonable suspicion about the consignment's contents. Meanwhile, the Director-General receives information that the same importer under-declared an earlier shipment 2 years ago and demands all invoices and bank drafts for the past 3 years. The importer asks whether the goods can be inspected before clearance, whether Customs can hand them over to the Ministry without clearance, and whether the 2-year-old records must be produced.
+- **Situation:** An importer validates a bill of entry for commercial goods that require a Ministry clearance.
+- **Detail:** The clearance has not yet arrived, and a customs officer also has reasonable suspicion about the consignment's contents.
+- **Detail:** Meanwhile, the Director-General receives information that the same importer under-declared an earlier shipment 2 years ago and demands all invoices and bank drafts for the past 3 years.
+- **Detail:** The importer asks whether the goods can be inspected before clearance, whether Customs can hand them over to the Ministry without clearance, and whether the 2-year-old records must be produced.
 ---answer---
-Under Customs Act s.25B(6), any officer may, upon reasonable suspicion, carry out an inspection prior to clearance or release of the goods from customs control. Under s.25B(3)(a)(i) and (b), where a Government agency clearance has not been received, the Director-General may release the goods by handing them over in the customs area to the relevant Government agency under that agency's seal for onward clearance (or hand over samples under s.25B(3)(a)(ii) if they cannot be sealed). Under s.17(1)(a) and (b), because the Director-General received information of under-declaration, the importer must immediately produce and hand over all books, invoices, and documents—and permit inspection and copying of bank drafts and related records—for any goods imported within the immediately preceding 3 years.
+- **Answer:** Under Customs Act s.25B(6), any officer may, upon reasonable suspicion, carry out an inspection prior to clearance or release of the goods from customs control.
+- **Basis:** Under s.25B(3)(a)(i) and (b), where a Government agency clearance has not been received, the Director-General may release the goods by handing them over in the customs area to the relevant Government agency under that agency's seal for onward clearance (or hand over samples under s.25B(3)(a)(ii) if they cannot be sealed).
+- **Basis:** Under s.17(1)(a) and (b), because the Director-General received information of under-declaration, the importer must immediately produce and hand over all books, invoices, and documents—and permit inspection and copying of bank drafts and related records—for any goods imported within the immediately preceding 3 years.
 {% endfloorCase %}
 
 {% streetRule %}
-Manifested dutiable goods are chargeable unless proved not landed (s.13), entry documents are retained by the trader except permits and Third Schedule documents sent electronically (s.16), the Director-General can demand 3 years of records on suspicion of irregularity (s.17), and clearance runs through the Customs Management System on a risk-management basis with 3-year post-control audit (s.25B).
+- **Rule:** Manifested dutiable goods are chargeable unless proved not landed (s.13), entry documents are retained by the trader except permits and Third Schedule documents sent electronically (s.16), the Director-General can demand 3 years of records on suspicion of irregularity (s.17), and clearance runs through the Customs Management System on a risk-management basis with 3-year post-control audit (s.25B).
 {% endstreetRule %}
 
 {% why %}
-Their direct effect is to govern tare allowances, duty liability on manifested goods, document submission and retention at entry, compulsory document production when smuggling or under-declaration is suspected, and the clearance, agency handover, inspection, and post-control audit of goods. Section 16(1) states that The Director-General shall "save the scanned or electronic document in the Customs Management System operated by the Customs Department of the Authority". Section 17(1) states that exporter shall "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from, all books or documents of any kind i". Section 25B(3) states that it applies "for the purpose of verification, testing or analysis and the goods may, on submission of the clearance from the relevant Government agency, be cleared from customs control". For s.11 and s.13, the Act does not state their purpose.
+- **Purpose:** Their direct effect is to govern tare allowances, duty liability on manifested goods, document submission and retention at entry, compulsory document production when smuggling or under-declaration is suspected, and the clearance, agency handover, inspection, and post-control audit of goods.
+- **Section 16(1):** Section 16(1) states that The Director-General shall "save the scanned or electronic document in the Customs Management System operated by the Customs Department of the Authority".
+- **Section 17(1):** Section 17(1) states that exporter shall "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from, all books or documents of any kind i".
+- **Section 25B(3):** Section 25B(3) states that it applies "for the purpose of verification, testing or analysis and the goods may, on submission of the clearance from the relevant Government agency, be cleared from customs control".
+- **Purpose:** For s.11 and s.13, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.11", "customs-act.txt" %}
@@ -36,7 +45,8 @@ Such allowance for tare shall be made as is prescribed.
 
 ### What s.11 means
 
-An allowance for tare—the weight of packaging or containers—is granted only as prescribed in the regulations. Officers apply the prescribed tare allowance rather than an ad hoc deduction.
+- An allowance for tare—the weight of packaging or containers—is granted only as prescribed in the regulations.
+- Officers apply the prescribed tare allowance rather than an ad hoc deduction.
 
 Officer can:
 - Make the allowance for tare that is prescribed (s.11).
@@ -54,7 +64,8 @@ of the Director-General, that such goods were not landed in Mauritius.
 
 ### What s.13 means
 
-Every dutiable item listed on the import manifest of an aircraft or ship is chargeable with duty, excise duty, and taxes. That liability is lifted only if it is proved to the Director-General's satisfaction that the goods were never landed in Mauritius.
+- Every dutiable item listed on the import manifest of an aircraft or ship is chargeable with duty, excise duty, and taxes.
+- That liability is lifted only if it is proved to the Director-General's satisfaction that the goods were never landed in Mauritius.
 
 Officer can:
 - Charge duty, excise duty, and taxes on all dutiable goods shown on an import manifest unless non-landing in Mauritius is proved to the Director-General's satisfaction (s.13).
@@ -98,7 +109,9 @@ does not comply with the prescribed requirements.
 
 ### What s.16 means
 
-Commercial documents showing value, title, freight, and insurance are required for an entry, but under s.16(2)(a) they are not submitted with the entry and must instead be kept by the person under s.43A. However, any statutory certificate, permit, authorisation, trusted trader certificate, or Third Schedule document must be sent to the Director-General as a scanned or electronic copy (unless directed otherwise) and saved in the Customs Management System. The Director-General may refuse any invoice or certification that lacks prescribed particulars.
+- Commercial documents showing value, title, freight, and insurance are required for an entry, but under s.16(2)(a) they are not submitted with the entry and must instead be kept by the person under s.43A.
+- However, any statutory certificate, permit, authorisation, trusted trader certificate, or Third Schedule document must be sent to the Director-General as a scanned or electronic copy (unless directed otherwise) and saved in the Customs Management System.
+- The Director-General may refuse any invoice or certification that lacks prescribed particulars.
 
 Officer can:
 - Require statutory certificates, permits, authorisations, trusted trader certificates, and Third Schedule documents to be sent electronically and saved in the Customs Management System (s.16(2)(b)–(c)).
@@ -148,7 +161,9 @@ in the name of a person other than the specified importer of the goods shall be
 
 ### What s.17 means
 
-When the Director-General receives information or has reason to believe that goods have been or are intended to be smuggled, under-declared, unlawfully entered, or illegally dealt with—or when goods have been seized or detained—the importer or exporter must immediately hand over all books, invoices, and documents for those goods and any other goods imported or exported in the preceding 3 years, and allow inspection and copying of financial and commercial records. Third parties holding those documents, including brokers, commission agents, commercial enterprises, and parastatal bodies, must also produce them on demand. Refusing to comply, producing false documents (including an invoice in a fictitious name or another person's name), or making false origin representations is an offence carrying a fine up to 200,000 rupees and up to 4 years' imprisonment.
+- When the Director-General receives information or has reason to believe that goods have been or are intended to be smuggled, under-declared, unlawfully entered, or illegally dealt with—or when goods have been seized or detained—the importer or exporter must immediately hand over all books, invoices, and documents for those goods and any other goods imported or exported in the preceding 3 years, and allow inspection and copying of financial and commercial records.
+- Third parties holding those documents, including brokers, commission agents, commercial enterprises, and parastatal bodies, must also produce them on demand.
+- Refusing to comply, producing false documents (including an invoice in a fictitious name or another person's name), or making false origin representations is an offence carrying a fine up to 200,000 rupees and up to 4 years' imprisonment.
 
 Officer can:
 - Request the importer or exporter to immediately produce and hand over all books, invoices, and documents relating to suspect, seized, or detained goods and any other goods imported or exported in the preceding 3 years (s.17(1)(a)).
@@ -205,7 +220,9 @@ body required to give clearance in respect of goods for home consumption.
 
 ### What s.25B means
 
-The Director-General clears or releases goods on a validated bill of entry through the Customs Management System on a risk-management basis once customs formalities and required Government agency permits or clearances are submitted. If a Government agency clearance is still pending, the Director-General may hand over the goods in the customs area under that agency's seal for onward clearance, or hand over samples if the goods cannot be sealed. Any officer may inspect goods prior to clearance or release upon reasonable suspicion, and after clearance the Director-General may conduct a post-control audit within 3 years of bill-of-entry validation (and must forthwith notify the relevant Government agency when goods are cleared under a trusted trader certificate).
+- The Director-General clears or releases goods on a validated bill of entry through the Customs Management System on a risk-management basis once customs formalities and required Government agency permits or clearances are submitted.
+- If a Government agency clearance is still pending, the Director-General may hand over the goods in the customs area under that agency's seal for onward clearance, or hand over samples if the goods cannot be sealed.
+- Any officer may inspect goods prior to clearance or release upon reasonable suspicion, and after clearance the Director-General may conduct a post-control audit within 3 years of bill-of-entry validation (and must forthwith notify the relevant Government agency when goods are cleared under a trusted trader certificate).
 
 Officer can:
 - Clear or release goods through the Customs Management System on a risk-management basis once formalities and required documents are submitted (s.25B(1)–(2)).

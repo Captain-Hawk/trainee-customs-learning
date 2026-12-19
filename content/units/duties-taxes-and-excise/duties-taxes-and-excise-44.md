@@ -15,17 +15,21 @@ sources:
 ---
 
 {% floorCase %}
-During a Sunday inspection, an officer finds a Retailer of liquor and alcoholic products (off) still selling at 7 p.m., while on the same public holiday another officer spends 2 hours supervising excisable goods at a factory and accompanies excisable goods. What trading hours apply to the off-licence retailer, and what overtime and attendance rates apply to the officer?
+- **Situation:** During a Sunday inspection, an officer finds a Retailer of liquor and alcoholic products (off) still selling at 7 p.m., while on the same public holiday another officer spends 2 hours supervising excisable goods at a factory and accompanies excisable goods.
+- **Question:** What trading hours apply to the off-licence retailer, and what overtime and attendance rates apply to the officer?
 ---answer---
-Under the Second Schedule (item 1(c)), a Retailer of liquor and alcoholic products – off may trade on Sundays and public holidays only between 8 a.m. and 6 p.m., so selling at 7 p.m. is outside prescribed hours. Under the Eighth Schedule (item 1(a) and item 2), attendance on a public holiday is Rs 550.00 per hour or part thereof (so Rs 1,100.00 for 2 hours), and accompanying excisable goods or supervising manufacture is Rs 450.00 per day or part thereof.
+- **Answer:** Under the Second Schedule (item 1(c)), a Retailer of liquor and alcoholic products – off may trade on Sundays and public holidays only between 8 a.m.
+- **Basis:** and 6 p.m., so selling at 7 p.m.
+- **Basis:** is outside prescribed hours.
+- **Basis:** Under the Eighth Schedule (item 1(a) and item 2), attendance on a public holiday is Rs 550.00 per hour or part thereof (so Rs 1,100.00 for 2 hours), and accompanying excisable goods or supervising manufacture is Rs 450.00 per day or part thereof.
 {% endfloorCase %}
 
 {% streetRule %}
-The First Schedule lists 8 approved testing/inspection institutions (reg.2 & 99E); the Second Schedule fixes permitted trading days and hours for 9 liquor licence categories (reg.2, 27 & 28); the Fourth Schedule lists 19 Part I licence categories (reg.3); and the Eighth Schedule sets officer attendance, supervision, and travelling expense rates (reg.18 & 19).
+- **Rule:** The First Schedule lists 8 approved testing/inspection institutions (reg.2 & 99E); the Second Schedule fixes permitted trading days and hours for 9 liquor licence categories (reg.2, 27 & 28); the Fourth Schedule lists 19 Part I licence categories (reg.3); and the Eighth Schedule sets officer attendance, supervision, and travelling expense rates (reg.18 & 19).
 {% endstreetRule %}
 
 {% why %}
-These four Schedules operationalise regulations 2, 3, 18, 19, 27, 28, and 99E of the Excise Regulations by naming recognised testing institutions, setting enforceable retail/wholesale liquor trading hours, listing licences covered by regulation 3, and fixing officer overtime and travel charges.
+- **Purpose:** These four Schedules operationalise regulations 2, 3, 18, 19, 27, 28, and 99E of the Excise Regulations by naming recognised testing institutions, setting enforceable retail/wholesale liquor trading hours, listing licences covered by regulation 3, and fixing officer overtime and travel charges.
 {% endwhy %}
 
 {% law "Excise Regulations", "FIRST SCHEDULE", "excise-regulations.txt" %}
@@ -59,7 +63,8 @@ Underwriters Laboratories (UL)
 
 ### What FIRST SCHEDULE means
 
-The First Schedule names the eight testing and inspection institutions recognised under regulations 2 and 99E of the Excise Regulations. Officers check that certificates or test reports submitted under regulation 99E originate from one of these eight listed bodies.
+- The First Schedule names the eight testing and inspection institutions recognised under regulations 2 and 99E of the Excise Regulations.
+- Officers check that certificates or test reports submitted under regulation 99E originate from one of these eight listed bodies.
 
 Officer can:
 - Verify whether a testing or inspection institution named on a submission is one of the eight institutions listed in the First Schedule (FIRST SCHEDULE).
@@ -125,7 +130,8 @@ _______________
 
 ### What SECOND SCHEDULE means
 
-The Second Schedule sets out the lawful days and hours of operation for nine categories of retail and wholesale liquor licences under regulations 2, 27, and 28. Different trading windows apply depending on the licence class and whether the day is a weekday, Saturday, Sunday, or public holiday.
+- The Second Schedule sets out the lawful days and hours of operation for nine categories of retail and wholesale liquor licences under regulations 2, 27, and 28.
+- Different trading windows apply depending on the licence class and whether the day is a weekday, Saturday, Sunday, or public holiday.
 
 Officer can:
 - Check during compliance visits whether a liquor retailer or wholesaler is operating within the exact days and hours prescribed for its licence category (SECOND SCHEDULE, items 1–9).
@@ -163,7 +169,8 @@ ____________________
 
 ### What FOURTH SCHEDULE means
 
-The Fourth Schedule enumerates the 19 excise licence categories (items 1 to 17, including inserted items 5A and 6A) governed by regulation 3 of the Excise Regulations. These correspond to the manufacturing, bottling, importing, storage-and-maturation, and shipchandler licences administered under Part I.
+- The Fourth Schedule enumerates the 19 excise licence categories (items 1 to 17, including inserted items 5A and 6A) governed by regulation 3 of the Excise Regulations.
+- These correspond to the manufacturing, bottling, importing, storage-and-maturation, and shipchandler licences administered under Part I.
 
 Officer can:
 - Confirm whether a licence application or compliance matter falls within one of the 19 licence categories listed in the Fourth Schedule under regulation 3 (FOURTH SCHEDULE, items 1–17).
@@ -200,7 +207,8 @@ _______________
 
 ### What EIGHTH SCHEDULE means
 
-The Eighth Schedule prescribes the hourly attendance fees, daily escort/supervision fee, and travelling-expense reimbursement bases payable under regulations 18 and 19. Hourly charges are Rs 550.00 on a public holiday and Rs 450.00 on any other day (charged per hour or part thereof), while accompanying or supervising manufacture is Rs 450.00 per day or part thereof.
+- The Eighth Schedule prescribes the hourly attendance fees, daily escort/supervision fee, and travelling-expense reimbursement bases payable under regulations 18 and 19.
+- Hourly charges are Rs 550.00 on a public holiday and Rs 450.00 on any other day (charged per hour or part thereof), while accompanying or supervising manufacture is Rs 450.00 per day or part thereof.
 
 Officer can:
 - Assess or verify attendance fees at Rs 550.00 per hour (or part thereof) on a public holiday, Rs 450.00 per hour (or part thereof) on any other day, Rs 450.00 per day (or part thereof) for accompanying or supervising manufacture, plus applicable mileage allowance or travel grant (EIGHTH SCHEDULE, items 1–4).

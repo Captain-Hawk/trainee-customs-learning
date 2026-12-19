@@ -16,17 +16,24 @@ sources:
 ---
 
 {% floorCase %}
-On examination of an imported consignment of canned food and bottled whisky, an officer suspects the canned food is unfit for consumption. The importer also discovers 4 working days after clearing a separate shipment of electronic parts that the parts do not match the order specifications, and asks for a duty refund. Separately, the importer's TradeNet bill of entry omits a buying commission paid to an overseas agent. What can the officer do with the canned food, what conditions apply to the defective-goods refund, and was the commission required on the bill of entry?
+- **Situation:** On examination of an imported consignment of canned food and bottled whisky, an officer suspects the canned food is unfit for consumption.
+- **Detail:** The importer also discovers 4 working days after clearing a separate shipment of electronic parts that the parts do not match the order specifications, and asks for a duty refund.
+- **Detail:** Separately, the importer's TradeNet bill of entry omits a buying commission paid to an overseas agent.
+- **Question:** What can the officer do with the canned food, what conditions apply to the defective-goods refund, and was the commission required on the bill of entry?
 ---answer---
-Under Customs Regulations reg.18(1), any officer may refuse to allow the removal of food items under Customs control on the ground that they are unfit for consumption pending inspection by an officer of the Ministry of Health, who may order their destruction or seizure. Under reg.17A, a refund for goods not according to specifications requires the importer to notify the Director-General in writing within 5 working days of clearance (reg.17A(a)), obtain the seller's agreement to return the goods (reg.17A(b)), and return the goods to the seller within 6 months of that notification (reg.17A(c)). Under reg.27(2), any person entering goods must show on the bill of entry any commission paid or payable to any person in or outside Mauritius, the beneficiary's name, and the place and mode of payment.
+- **Answer:** Under Customs Regulations reg.18(1), any officer may refuse to allow the removal of food items under Customs control on the ground that they are unfit for consumption pending inspection by an officer of the Ministry of Health, who may order their destruction or seizure.
+- **Basis:** Under reg.17A, a refund for goods not according to specifications requires the importer to notify the Director-General in writing within 5 working days of clearance (reg.17A(a)), obtain the seller's agreement to return the goods (reg.17A(b)), and return the goods to the seller within 6 months of that notification (reg.17A(c)).
+- **Basis:** Under reg.27(2), any person entering goods must show on the bill of entry any commission paid or payable to any person in or outside Mauritius, the beneficiary's name, and the place and mode of payment.
 {% endfloorCase %}
 
 {% streetRule %}
-Pre-landing damage may qualify for proportional duty abatement unless caused wilfully or by neglect after landing (reg.17), defective-goods refunds require written notice within 5 working days of clearance and return to the seller within 6 months (reg.17A), officers can block removal of suspected unsound food pending Ministry of Health inspection (reg.18), and electronic entries must use Single Goods Declaration Form No. 36 with full description, value, and commission details (regs.27–28).
+- **Rule:** Pre-landing damage may qualify for proportional duty abatement unless caused wilfully or by neglect after landing (reg.17), defective-goods refunds require written notice within 5 working days of clearance and return to the seller within 6 months (reg.17A), officers can block removal of suspected unsound food pending Ministry of Health inspection (reg.18), and electronic entries must use Single Goods Declaration Form No. 36 with full description, value, and commission details (regs.27–28).
 {% endstreetRule %}
 
 {% why %}
-Their direct effect is to govern duty abatement or refund for damaged or defective goods, control removal of unsound food and potable spirits, require complete statistical and commission disclosures on entries, and prescribe Single Goods Declaration Form No. 36. Regulation 27(1) states that it applies "for the purpose of compiling the trade statistics of Mauritius". For reg.17, reg.17A, reg.18 and reg.28, the Regulations do not state their purpose.
+- **Purpose:** Their direct effect is to govern duty abatement or refund for damaged or defective goods, control removal of unsound food and potable spirits, require complete statistical and commission disclosures on entries, and prescribe Single Goods Declaration Form No. 36.
+- **Regulation 27(1):** Regulation 27(1) states that it applies "for the purpose of compiling the trade statistics of Mauritius".
+- For reg.17, reg.17A, reg.18 and reg.28, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.17", "customs-regulations.txt" %}
@@ -45,7 +52,8 @@ for consumption after landing from the importing aircraft or ship.
 
 ### What reg.17 means
 
-When goods subject to ad valorem duty or excise duty are examined and the importer states in writing that pre-landing damage reduced their value below the declared value, the Comptroller may grant a proportional abatement of duty or excise duty, or waive/refund the whole duty if the goods are totally damaged or ordered destroyed as unfit for consumption. However, no waiver or refund is permitted if there is sufficient evidence that the goods were damaged wilfully or by neglect, or allowed to become unfit after landing.
+- When goods subject to ad valorem duty or excise duty are examined and the importer states in writing that pre-landing damage reduced their value below the declared value, the Comptroller may grant a proportional abatement of duty or excise duty, or waive/refund the whole duty if the goods are totally damaged or ordered destroyed as unfit for consumption.
+- However, no waiver or refund is permitted if there is sufficient evidence that the goods were damaged wilfully or by neglect, or allowed to become unfit after landing.
 
 Officer can:
 - Grant a proportional abatement of ad valorem duty or excise duty for pre-landing damage upon the importer's written statement, or waive/refund the whole duty for totally damaged goods or goods ordered destroyed as unfit for consumption (reg.17(1)).
@@ -66,7 +74,8 @@ under sub-paragraph (a)
 
 ### What reg.17A means
 
-For a duty refund under s.23(1A) of the Act on goods that are defective, obsolete, or not according to specifications, three conditions must all be met. The importer must notify the Director-General in writing within 5 working days of clearance, the seller must agree to the return, and the goods must be returned to the seller within 6 months of that written notification.
+- For a duty refund under s.23(1A) of the Act on goods that are defective, obsolete, or not according to specifications, three conditions must all be met.
+- The importer must notify the Director-General in writing within 5 working days of clearance, the seller must agree to the return, and the goods must be returned to the seller within 6 months of that written notification.
 
 Officer can:
 - Refuse a refund under s.23(1A) unless written notice is given within 5 working days of clearance, the seller agrees to the return, and the goods are returned within 6 months of notification (reg.17A(a)–(c)).
@@ -93,7 +102,8 @@ matured rum, gin and vodka.
 
 ### What reg.18 means
 
-Any customs officer can block the removal of food items under Customs control if they appear unfit for consumption, pending inspection by a Ministry of Health officer who may order their destruction or seizure. Importers of specified potable spirits (whisky, brandy, cognac, rum—matured or unmatured—gin, and vodka) must produce a written warranty or certificate of analysis from a competent person in the exporting country confirming Food and Drugs Act s.4A compliance, or face detention under s.14 of that Act, unless the Comptroller exempts well-known proprietary brands.
+- Any customs officer can block the removal of food items under Customs control if they appear unfit for consumption, pending inspection by a Ministry of Health officer who may order their destruction or seizure.
+- Importers of specified potable spirits (whisky, brandy, cognac, rum—matured or unmatured—gin, and vodka) must produce a written warranty or certificate of analysis from a competent person in the exporting country confirming Food and Drugs Act s.4A compliance, or face detention under s.14 of that Act, unless the Comptroller exempts well-known proprietary brands.
 
 Officer can:
 - Refuse to allow removal of food items under Customs control on the ground that they are unfit for consumption pending Ministry of Health inspection (reg.18(1)).
@@ -115,7 +125,8 @@ place and mode of payment.
 
 ### What reg.27 means
 
-Every person entering goods must provide complete information on the description, quantity, and value of the goods, including any details required by law or for Mauritius's trade statistics. They must also declare on the bill of entry any commission paid or payable to anyone inside or outside Mauritius, naming the beneficiary and stating the place and mode of payment.
+- Every person entering goods must provide complete information on the description, quantity, and value of the goods, including any details required by law or for Mauritius's trade statistics.
+- They must also declare on the bill of entry any commission paid or payable to anyone inside or outside Mauritius, naming the beneficiary and stating the place and mode of payment.
 
 Officer can:
 - Require full description, quantity, value, statutory/statistical particulars, and complete commission details (beneficiary, place, and mode of payment) on every bill of entry (reg.27(1)–(2)).
@@ -134,7 +145,8 @@ shall be certified by the TradeNet User making the entry.
 
 ### What reg.28 means
 
-Every electronic bill of entry must follow Single Goods Declaration Form No. 36 in the First Schedule. Whenever a hard copy of a bill of entry is submitted to the Director-General, its front side (recto) must be certified by the TradeNet User making the entry.
+- Every electronic bill of entry must follow Single Goods Declaration Form No. 36 in the First Schedule.
+- Whenever a hard copy of a bill of entry is submitted to the Director-General, its front side (recto) must be certified by the TradeNet User making the entry.
 
 Officer can:
 - Require electronic bills of entry to conform to Single Goods Declaration Form No. 36 and hard-copy bills of entry to be certified on the recto by the TradeNet User (reg.28(1)–(2)).

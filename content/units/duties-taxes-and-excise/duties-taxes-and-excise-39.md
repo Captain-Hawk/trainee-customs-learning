@@ -12,17 +12,22 @@ sources:
 ---
 
 {% floorCase %}
-A civil service officer holding a substantive appointment in a grade listed in Annex II of Volume 1 of the PRB Report 2026—who has not opted for the monthly car allowance—applies for a first-time concession on a 2-year-old 1,350 c.c. motor car under Part IA Sub-Part B item 5(a)(1)(a). What amount of concession applies, and how often may it be granted?
+- **Situation:** A civil service officer holding a substantive appointment in a grade listed in Annex II of Volume 1 of the PRB Report 2026—who has not opted for the monthly car allowance—applies for a first-time concession on a 2-year-old 1,350 c.c.
+- **Detail:** motor car under Part IA Sub-Part B item 5(a)(1)(a).
+- **Question:** What amount of concession applies, and how often may it be granted?
 ---answer---
-Under Part IA, Sub-Part B, item 5(a)(1)(a), the officer qualifies for a concession of 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher, on a motor car not more than 4 years old with an engine capacity not exceeding 1,400 c.c. or 150 kW (First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a)). This concession is granted not more than once in every 7 years, with replacement permitted where the Director-General is satisfied that the car is damaged in an accident and is a total loss (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
+- **Answer:** Under Part IA, Sub-Part B, item 5(a)(1)(a), the officer qualifies for a concession of 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher, on a motor car not more than 4 years old with an engine capacity not exceeding 1,400 c.c.
+- **Basis:** or 150 kW (First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a)).
+- **Basis:** This concession is granted not more than once in every 7 years, with replacement permitted where the Director-General is satisfied that the car is damaged in an accident and is a total loss (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
 {% endfloorCase %}
 
 {% streetRule %}
-Part IA Sub-Part B expresses concessions as an "AMOUNT OF CONCESSION" (a percentage or rupee cap off the excise duty payable) rather than a net rate; verify PRB Report 2026 eligibility, non-election of the monthly car allowance, vehicle age, engine cap, and renewal interval before approving clearance.
+- **Rule:** Part IA Sub-Part B expresses concessions as an "AMOUNT OF CONCESSION" (a percentage or rupee cap off the excise duty payable) rather than a net rate; verify PRB Report 2026 eligibility, non-election of the monthly car allowance, vehicle age, engine cap, and renewal interval before approving clearance.
 {% endstreetRule %}
 
 {% why %}
-Sub-Part B opens by defining "PRB Report 2003", "PRB Report 2008", "PRB Report 2013", and "PRB Report 2026" so that public-sector motor-vehicle concessions can be tied directly to Pay Research Bureau salary and grading structures. No other statutory purpose is stated in the Schedule.
+- **Purpose:** Sub-Part B opens by defining "PRB Report 2003", "PRB Report 2008", "PRB Report 2013", and "PRB Report 2026" so that public-sector motor-vehicle concessions can be tied directly to Pay Research Bureau salary and grading structures.
+- **Purpose:** No other statutory purpose is stated in the Schedule.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}
@@ -33,7 +38,7 @@ Note: All information in red is being implemented as administrative measures pen
 
 ### What FIRST SCHEDULE means
 
-Items 1 to 15 of Part IA, Sub-Part B set out two groups of amount-based concessions (labelled "AMOUNT OF CONCESSION" in the Schedule's final column): first, time-bound bonded-warehouse and clearance concessions for motor vehicles (items 1 to 4); and second, PRB Report 2026 motor-car and double-cab concessions for employees of the civil service, parastatal and statutory bodies, local authorities, the Rodrigues Regional Assembly, private secondary schools, judges, Permanent Secretaries, and retiring or university-degree officers (items 5 to 15).
+- Items 1 to 15 of Part IA, Sub-Part B set out two groups of amount-based concessions (labelled "AMOUNT OF CONCESSION" in the Schedule's final column): first, time-bound bonded-warehouse and clearance concessions for motor vehicles (items 1 to 4); and second, PRB Report 2026 motor-car and double-cab concessions for employees of the civil service, parastatal and statutory bodies, local authorities, the Rodrigues Regional Assembly, private secondary schools, judges, Permanent Secretaries, and retiring or university-degree officers (items 5 to 15).
 
 | Item No. | Body, organisation or person | Rate of excise duty |
 |---|---|---|
@@ -53,7 +58,7 @@ Items 1 to 15 of Part IA, Sub-Part B set out two groups of amount-based concessi
 | 14 | Officers who would have drawn a monthly salary of 50,100 rupees or more with effect from 1 January 2013, 1 January 2014 and 1 January 2015 with the PRB Report 2013 as per Recommendations specified in the PRB Report 2026 and who have not opted for the monthly car allowance in lieu of duty exemption. | 100 per cent of the excise duty payable on the motor car. |
 | 15 | Officers, though less than 50 years, who have never benefitted from duty exemption on a car but drawing a monthly salary of 48,600 rupees (PRB Report 2013) with effect from 01 January 2015 and those drawing a monthly salary of 36,600 rupees or more in a scale the maximum of which is not less than 54,600 rupees (PRB Report 2013) with effect from 01 January 2015 as per recommendations specified in the PRB Report 2026 and who have not opted for the monthly car allowance in lieu of duty exemption. | 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher; or Up to 250,000 rupees of the excise duty payable on the motor car. |
 
-The MRA copy dated 1 October 2026 marks some entries in red as administrative measures pending gazetting; check the colour of an item in the PDF before relying on it.
+- The MRA copy dated 1 October 2026 marks some entries in red as administrative measures pending gazetting; check the colour of an item in the PDF before relying on it.
 
 Officer can:
 - Apply the tiered renewal concessions (such as 85% once every 8 years or 100% once every 9 years under item 5(a), or higher engine caps on renewal under items 6, 13, and 14) only when the claimant is renewing a motor car previously purchased with the initial paragraph (1) concession or exemption (First Schedule, Part IA, Sub-Part B, items 5, 6, 13, 14).

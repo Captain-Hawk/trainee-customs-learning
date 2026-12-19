@@ -16,17 +16,21 @@ sources:
 ---
 
 {% floorCase %}
-During a factory inspection, an officer finds that a bottler has stored water in tanks inside the factory without written authorisation, is using a newly installed vat that has not been gauged and marked by the Mauritius Standards Bureau, and is loading bottled spirits for removal onto a truck without having forwarded a sample of the product label to the Director-General. The manufacturer also asks to post a bank guarantee instead of paying officer fees in advance.
+- **Situation:** During a factory inspection, an officer finds that a bottler has stored water in tanks inside the factory without written authorisation, is using a newly installed vat that has not been gauged and marked by the Mauritius Standards Bureau, and is loading bottled spirits for removal onto a truck without having forwarded a sample of the product label to the Director-General.
+- **Detail:** The manufacturer also asks to post a bank guarantee instead of paying officer fees in advance.
 ---answer---
-Storing water in a factory without the Director-General's written authorisation violates Excise Regulations reg.22. Using a vat or cask that has not been gauged and marked by the Mauritius Standards Bureau (or another competent body) with a certificate received violates reg.21(1)(b). Removing excisable goods from a factory without forwarding a sample of the label to the Director-General before removal violates reg.24(b) (and the label must show the specific name, quantity or weight, and where appropriate alcoholic strength under reg.24(a)). For advance fees, reg.20(1) requires advance payment, but reg.20(2) allows the Director-General to accept an adequate deposit, bank guarantee, or other guarantee in lieu of advance payment.
+- **Answer:** Storing water in a factory without the Director-General's written authorisation violates Excise Regulations reg.22.
+- **Basis:** Using a vat or cask that has not been gauged and marked by the Mauritius Standards Bureau (or another competent body) with a certificate received violates reg.21(1)(b).
+- **Basis:** Removing excisable goods from a factory without forwarding a sample of the label to the Director-General before removal violates reg.24(b) (and the label must show the specific name, quantity or weight, and where appropriate alcoholic strength under reg.24(a)).
+- **Basis:** For advance fees, reg.20(1) requires advance payment, but reg.20(2) allows the Director-General to accept an adequate deposit, bank guarantee, or other guarantee in lieu of advance payment.
 {% endfloorCase %}
 
 {% streetRule %}
-Fees must be paid in advance unless the Director-General accepts an adequate deposit or bank guarantee (reg.20); manufacturers cannot use another manufacturer's branded containers or ungauged vats/casks, and vats must have glass tubes with cocks on a legible graduated scale (reg.21); storing water in a factory requires written authorisation (reg.22); alcohol, molasses, or sugar cane juice deliveries require an endorsed customs declaration or approved form (reg.23); and excisable goods require compliant labels with a sample forwarded before removal (reg.24).
+- **Rule:** Fees must be paid in advance unless the Director-General accepts an adequate deposit or bank guarantee (reg.20); manufacturers cannot use another manufacturer's branded containers or ungauged vats/casks, and vats must have glass tubes with cocks on a legible graduated scale (reg.21); storing water in a factory requires written authorisation (reg.22); alcohol, molasses, or sugar cane juice deliveries require an endorsed customs declaration or approved form (reg.23); and excisable goods require compliant labels with a sample forwarded before removal (reg.24).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for these provisions; their direct effect is to secure advance payment of fees, ensure accurate measurement and non-misleading packaging in factories, prevent unauthorised water dilution, document raw-material and alcohol deliveries, and enforce container labelling before removal or sale.
+- The Regulations do not state their purpose for these provisions; their direct effect is to secure advance payment of fees, ensure accurate measurement and non-misleading packaging in factories, prevent unauthorised water dilution, document raw-material and alcohol deliveries, and enforce container labelling before removal or sale.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.20", "excise-regulations.txt" %}
@@ -37,7 +41,8 @@ guarantee or other guarantee as, in his opinion is adequate.
 
 ### What reg.20 means
 
-Fees payable under these provisions must be paid in advance. Instead of advance cash payment, the Director-General may accept a deposit, bank guarantee, or other guarantee considered adequate.
+- Fees payable under these provisions must be paid in advance.
+- Instead of advance cash payment, the Director-General may accept a deposit, bank guarantee, or other guarantee considered adequate.
 
 Officer can:
 - Require advance payment of payable fees, or accept a deposit, bank guarantee, or other guarantee that the Director-General considers adequate in lieu of advance payment (reg.20(1)–(2)).
@@ -60,7 +65,8 @@ placed on a graduated scale the figures of which shall be marked in a legible ma
 
 ### What reg.21 means
 
-No one may pack their manufactured excisable goods into a container marked or branded with another manufacturer's name, nor use any vat or cask unless it has been gauged and marked by the Mauritius Standards Bureau (or another competent body) and a certificate received. Every manufacturer must position each vat as directed by the Director-General and fit it with glass tubes with cocks mounted on a legibly marked graduated scale.
+- No one may pack their manufactured excisable goods into a container marked or branded with another manufacturer's name, nor use any vat or cask unless it has been gauged and marked by the Mauritius Standards Bureau (or another competent body) and a certificate received.
+- Every manufacturer must position each vat as directed by the Director-General and fit it with glass tubes with cocks mounted on a legibly marked graduated scale.
 
 Officer can:
 - Prohibit use of another manufacturer's branded containers or ungauged/uncertified vats or casks, and direct vat placement and verify glass tubes with cocks on a legible graduated scale (reg.21(1)–(2)).
@@ -75,7 +81,8 @@ authorisation.
 
 ### What reg.22 means
 
-Storing water inside a factory is prohibited. A person may store water in a factory only with the Director-General's written authorisation.
+- Storing water inside a factory is prohibited.
+- A person may store water in a factory only with the Director-General's written authorisation.
 
 Officer can:
 - Enforce that no water is stored in a factory without the Director-General's written authorisation (reg.22).
@@ -93,7 +100,8 @@ by a form approved by the Director-General and duly filled in by the transferor.
 
 ### What reg.23 means
 
-Alcohol, molasses, or sugar cane juice removed from a factory for delivery cannot be transported or delivered without supporting documentation. It must be accompanied by the relevant customs declaration duly endorsed by the transferor, or—if there is no customs declaration—by a Director-General-approved form duly filled in by the transferor.
+- Alcohol, molasses, or sugar cane juice removed from a factory for delivery cannot be transported or delivered without supporting documentation.
+- It must be accompanied by the relevant customs declaration duly endorsed by the transferor, or—if there is no customs declaration—by a Director-General-approved form duly filled in by the transferor.
 
 Officer can:
 - Check that any transport or delivery of alcohol, molasses, or sugar cane juice from a factory is accompanied by an endorsed customs declaration or an approved form duly filled in by the transferor (reg.23).
@@ -114,7 +122,8 @@ to the removal.
 
 ### What reg.24 means
 
-Excisable goods cannot be removed from a factory, sold, stored, exposed, or offered for sale except in a container bearing a label that states the specific name of the goods, the quantity or weight, and (where appropriate) the alcoholic strength. A sample of the label must also be forwarded to the Director-General before removal.
+- Excisable goods cannot be removed from a factory, sold, stored, exposed, or offered for sale except in a container bearing a label that states the specific name of the goods, the quantity or weight, and (where appropriate) the alcoholic strength.
+- A sample of the label must also be forwarded to the Director-General before removal.
 
 Officer can:
 - Verify that excisable goods removed from a factory, sold, stored, or offered for sale are in containers labelled with specific name, quantity/weight, and (where appropriate) alcoholic strength, and that a label sample was forwarded to the Director-General before removal (reg.24).

@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-An importer with ad valorem warehoused goods and bottled spirits in a bonded warehouse asks for a re-examination and revaluation after water damage from a roof leak, and also requests an allowance for a shortage of 12 bottles of spirits. Who pays for the re-examination and revaluation, can the damaged goods be revalued, and can an allowance be granted for the missing bottled spirits?
+- **Situation:** An importer with ad valorem warehoused goods and bottled spirits in a bonded warehouse asks for a re-examination and revaluation after water damage from a roof leak, and also requests an allowance for a shortage of 12 bottles of spirits.
+- **Question:** Who pays for the re-examination and revaluation, can the damaged goods be revalued, and can an allowance be granted for the missing bottled spirits?
 ---answer---
-Under Customs Act s.80(1) and s.81, both the re-examination (at the owner's request) and the revaluation are at the expense of the owner. Under s.81, the ad valorem goods may be revalued and duty, excise duty, and taxes paid on the revalued result if the Director-General is satisfied that the deterioration is due to accidental causes. However, under s.80(2), no allowance may be made for any deficiency on wines or spirits in bottles.
+- **Answer:** Under Customs Act s.80(1) and s.81, both the re-examination (at the owner's request) and the revaluation are at the expense of the owner.
+- **Basis:** Under s.81, the ad valorem goods may be revalued and duty, excise duty, and taxes paid on the revalued result if the Director-General is satisfied that the deterioration is due to accidental causes.
+- **Basis:** However, under s.80(2), no allowance may be made for any deficiency on wines or spirits in bottles.
 {% endfloorCase %}
 
 {% streetRule %}
-The Director-General has 24-hour access to every part of a warehouse and may break it open without liability (s.79), may re-examine goods with no deficiency allowance for bottled wines or spirits (s.80), may revalue ad valorem goods that deteriorated accidentally (s.81), and may authorise sorting, repacking, and destruction of resulting refuse or damaged goods with duty remission (s.82).
+- **Rule:** The Director-General has 24-hour access to every part of a warehouse and may break it open without liability (s.79), may re-examine goods with no deficiency allowance for bottled wines or spirits (s.80), may revalue ad valorem goods that deteriorated accidentally (s.81), and may authorise sorting, repacking, and destruction of resulting refuse or damaged goods with duty remission (s.82).
 {% endstreetRule %}
 
 {% why %}
-Section 79(1) states that the Director-General may break open a warehouse for the purpose of examining the goods therein. Section 82(1) states that sorting, separating, packing, repacking, and lawful alterations may be authorised as necessary for the preservation, sale, shipment, or legal disposal of the goods. For sections 80 and 81, the Act does not state their purpose.
+- **Section 79(1):** Section 79(1) states that the Director-General may break open a warehouse for the purpose of examining the goods therein.
+- **Section 82(1):** Section 82(1) states that sorting, separating, packing, repacking, and lawful alterations may be authorised as necessary for the preservation, sale, shipment, or legal disposal of the goods.
+- **Purpose:** For sections 80 and 81, the Act does not state their purpose.
 {% endwhy %}
 
 ### s.78
@@ -45,7 +50,8 @@ subsection (1).
 
 ### What s.79 means
 
-The Director-General has the right to enter every part of any warehouse at any hour of the day or night to examine the goods inside, and may break open the warehouse to do so. No liability attaches to the Director-General for taking any action under subsection (1).
+- The Director-General has the right to enter every part of any warehouse at any hour of the day or night to examine the goods inside, and may break open the warehouse to do so.
+- No liability attaches to the Director-General for taking any action under subsection (1).
 
 Officer can:
 - Access every part of any warehouse at all hours of the day and night, examine the goods therein, and break open the warehouse for that purpose without incurring liability (s.79(1)–(2)).
@@ -68,7 +74,8 @@ the original entry with any reduction which the Director-General thinks fit to a
 
 ### What s.80 means
 
-An officer may regauge, remeasure, reweigh, or examine warehoused goods either when directed by the Director-General or at the owner's request and expense. Duty, excise duty, and taxes are payable on the new result unless the Director-General considers the loss excessive—in which case they are paid on the original entry with any reduction the Director-General allows—and no deficiency allowance is permitted for wines or spirits in bottles.
+- An officer may regauge, remeasure, reweigh, or examine warehoused goods either when directed by the Director-General or at the owner's request and expense.
+- Duty, excise duty, and taxes are payable on the new result unless the Director-General considers the loss excessive—in which case they are paid on the original entry with any reduction the Director-General allows—and no deficiency allowance is permitted for wines or spirits in bottles.
 
 Officer can:
 - Regauge, remeasure, reweigh, or examine warehoused goods by direction of the Director-General or at the owner's request and expense (s.80(1)).
@@ -88,7 +95,8 @@ is satisfied that the deterioration is due to accidental causes.
 
 ### What s.81 means
 
-If warehoused goods subject to ad valorem duty have lost value, the owner may apply at their own expense to have them revalued. Duty, excise duty, and taxes are then paid on the revalued amount only if the Director-General is satisfied that the deterioration was caused by accidental causes.
+- If warehoused goods subject to ad valorem duty have lost value, the owner may apply at their own expense to have them revalued.
+- Duty, excise duty, and taxes are then paid on the revalued amount only if the Director-General is satisfied that the deterioration was caused by accidental causes.
 
 Officer can:
 - Revalue warehoused ad valorem goods on the application and at the expense of the owner and assess duty, excise duty, and taxes on the result where satisfied the deterioration is due to accidental causes (s.81).
@@ -116,7 +124,8 @@ excise duty and taxes to be destroyed; and
 
 ### What s.82 means
 
-The Director-General can authorise a person controlling warehoused goods to sort, separate, pack, repack, or make lawful alterations or assortments necessary for preservation, sale, shipment, or legal disposal. Once repacked in proper or approved packages, the Director-General may, at the owner's request, cause or permit any resulting refuse, damaged or surplus goods, or goods not worth the duty, excise duty, and taxes to be destroyed, and remit the duty, excise duty, and taxes on them.
+- The Director-General can authorise a person controlling warehoused goods to sort, separate, pack, repack, or make lawful alterations or assortments necessary for preservation, sale, shipment, or legal disposal.
+- Once repacked in proper or approved packages, the Director-General may, at the owner's request, cause or permit any resulting refuse, damaged or surplus goods, or goods not worth the duty, excise duty, and taxes to be destroyed, and remit the duty, excise duty, and taxes on them.
 
 Officer can:
 - Authorise a person with control over warehoused goods to sort, separate, pack, repack, or make lawful alterations necessary for preservation, sale, shipment, or legal disposal (s.82(1)).

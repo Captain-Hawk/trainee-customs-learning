@@ -14,17 +14,22 @@ sources:
 ---
 
 {% floorCase %}
-An importer clears a commercial shipment of bottled beverages declared as contained in plant-based bottles for home consumption for the first time, but fails to submit a certificate from the bottle manufacturer or the National Environmental Laboratory. At the same port, another importer brings in an electrical appliance for personal use without any certificate of conformity or energy consumption document, and the Mauritius Standards Bureau cannot examine or test it. An officer decides how to clear both consignments.
+- **Situation:** An importer clears a commercial shipment of bottled beverages declared as contained in plant-based bottles for home consumption for the first time, but fails to submit a certificate from the bottle manufacturer or the National Environmental Laboratory.
+- **Detail:** At the same port, another importer brings in an electrical appliance for personal use without any certificate of conformity or energy consumption document, and the Mauritius Standards Bureau cannot examine or test it.
+- **Detail:** An officer decides how to clear both consignments.
 ---answer---
-Under Excise Regulations reg.99F(3)(a)–(b), where an importer declares excisable goods in plant-based bottles but does not submit the required certificate, the plant-based bottles are deemed to be plastic bottles and the Director-General must clear the goods as excisable goods contained in plastic bottles. For the personal-use electrical appliance, under reg.99E(3A)(a) and (b)(ii), the importer must request the Mauritius Standards Bureau to examine or test it prior to clearance, and where it cannot be examined or tested by the Bureau, Customs must clear it under the appropriate Heading and in the subheading attracting the highest rate of excise duty.
+- **Answer:** Under Excise Regulations reg.99F(3)(a)–(b), where an importer declares excisable goods in plant-based bottles but does not submit the required certificate, the plant-based bottles are deemed to be plastic bottles and the Director-General must clear the goods as excisable goods contained in plastic bottles.
+- **Basis:** For the personal-use electrical appliance, under reg.99E(3A)(a) and (b)(ii), the importer must request the Mauritius Standards Bureau to examine or test it prior to clearance, and where it cannot be examined or tested by the Bureau, Customs must clear it under the appropriate Heading and in the subheading attracting the highest rate of excise duty.
 {% endfloorCase %}
 
 {% streetRule %}
-Manufacturers and importers must keep daily excise stamp records with monthly summaries (reg.99D), electrical appliances require manufacturer or First Schedule conformity certificates or Mauritius Standards Bureau verification prior to clearance (reg.99E), and goods declared in plant-based bottles without a qualifying certificate are cleared as plastic bottles—with laboratory FTIR testing and security available where accuracy is doubted (reg.99F).
+- **Rule:** Manufacturers and importers must keep daily excise stamp records with monthly summaries (reg.99D), electrical appliances require manufacturer or First Schedule conformity certificates or Mauritius Standards Bureau verification prior to clearance (reg.99E), and goods declared in plant-based bottles without a qualifying certificate are cleared as plastic bottles—with laboratory FTIR testing and security available where accuracy is doubted (reg.99F).
 {% endstreetRule %}
 
 {% why %}
-Regulation 99D(1) states that importer shall "keep a daily record with a summary at the end of each month, on computer or otherwise, of excise stamps showing, in respect of each type and colour –". Regulation 99F(1) states that the Director-General shall "clear the goods as excisable goods contained in plastic bottles". For reg.99E, the Regulations do not state their purpose.
+- **Regulation 99D(1):** Regulation 99D(1) states that importer shall "keep a daily record with a summary at the end of each month, on computer or otherwise, of excise stamps showing, in respect of each type and colour –".
+- **Regulation 99F(1):** Regulation 99F(1) states that the Director-General shall "clear the goods as excisable goods contained in plastic bottles".
+- For reg.99E, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.99D", "excise-regulations.txt" %}
@@ -43,7 +48,8 @@ of the Act.
 
 ### What reg.99D means
 
-Every manufacturer or importer must keep a daily record—with a month-end summary, on computer or otherwise—of excise stamps broken down by type and colour. The record must track dates, quantities, and serial numbers for stamps issued, forwarded for affixing, returned as spoiled or damaged, and remaining on hand, and forms part of the statutory records under section 24 of the Excise Act.
+- Every manufacturer or importer must keep a daily record—with a month-end summary, on computer or otherwise—of excise stamps broken down by type and colour.
+- The record must track dates, quantities, and serial numbers for stamps issued, forwarded for affixing, returned as spoiled or damaged, and remaining on hand, and forms part of the statutory records under section 24 of the Excise Act.
 
 Officer can:
 - Inspect daily excise stamp records and monthly summaries (including serial numbers by type and colour) as part of section 24 statutory records (reg.99D(1)–(2)).
@@ -105,7 +111,9 @@ Regulations 2015.
 
 ### What reg.99E means
 
-For the levy on energy consumption under section 3E of the Excise Act, an importer of an electrical appliance must deliver a certificate of conformity from the manufacturer or a First Schedule institution alongside the Customs Act s.16 entry documents. If a certificate is not from a First Schedule institution or a purported energy document is not a certificate of conformity, the importer must refer it to the Mauritius Standards Bureau for verification and recommendation before clearance; for personal-use appliances without any certificate or energy document, the importer must request a Bureau test, and if the Bureau cannot test it, Customs clears it in the subheading attracting the highest rate of excise duty. Specific exemptions apply under paragraph (4).
+- For the levy on energy consumption under section 3E of the Excise Act, an importer of an electrical appliance must deliver a certificate of conformity from the manufacturer or a First Schedule institution alongside the Customs Act s.16 entry documents.
+- If a certificate is not from a First Schedule institution or a purported energy document is not a certificate of conformity, the importer must refer it to the Mauritius Standards Bureau for verification and recommendation before clearance; for personal-use appliances without any certificate or energy document, the importer must request a Bureau test, and if the Bureau cannot test it, Customs clears it in the subheading attracting the highest rate of excise duty.
+- Specific exemptions apply under paragraph (4).
 
 Officer can:
 - Require a manufacturer or First Schedule certificate of conformity at entry, or refer non-qualifying documents to the Mauritius Standards Bureau prior to clearance (reg.99E(1)–(2)).
@@ -190,7 +198,9 @@ derivatives; and
 
 ### What reg.99F means
 
-When excisable goods in plant-based bottles are first put for home consumption (or whenever the bottle materials change), the manufacturer or importer must submit a certificate from the bottle manufacturer or the National Environmental Laboratory setting out the materials and confirming no plastic materials or derivatives were used. If no certificate is submitted, the bottles are deemed plastic bottles and cleared accordingly; if the Director-General has reasonable doubt about a manufacturer's certificate, clearance may be suspended (unless security is furnished) while samples undergo Fourier Transform Infrared Spectroscopy testing at the National Environmental Laboratory. If the test finds plastic, the Director-General must issue a written payment notice within 5 working days for the underpayment under Customs Act s.24A plus testing costs, releasing the security upon payment (or releasing it directly if the bottles test plant-based).
+- When excisable goods in plant-based bottles are first put for home consumption (or whenever the bottle materials change), the manufacturer or importer must submit a certificate from the bottle manufacturer or the National Environmental Laboratory setting out the materials and confirming no plastic materials or derivatives were used.
+- If no certificate is submitted, the bottles are deemed plastic bottles and cleared accordingly; if the Director-General has reasonable doubt about a manufacturer's certificate, clearance may be suspended (unless security is furnished) while samples undergo Fourier Transform Infrared Spectroscopy testing at the National Environmental Laboratory.
+- If the test finds plastic, the Director-General must issue a written payment notice within 5 working days for the underpayment under Customs Act s.24A plus testing costs, releasing the security upon payment (or releasing it directly if the bottles test plant-based).
 
 Officer can:
 - Clear goods declared in plant-based bottles as plastic bottles when the required certificate is not submitted (reg.99F(3)).

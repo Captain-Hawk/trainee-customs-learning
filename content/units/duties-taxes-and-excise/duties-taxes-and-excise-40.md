@@ -12,17 +12,23 @@ sources:
 ---
 
 {% floorCase %}
-A returning Mauritian Ambassador applies under Part IA Sub-Part B item 18 for 100 per cent excise duty exemption on a 3-year-old 1,950 c.c. motor car purchased in the country of posting, while a Senior Investigator at the Financial Crimes Commission with 6 years' service in that grade applies under item 28 for a 2-year-old 1,500 c.c. motor car. What approval or concession applies to each?
+- **Situation:** A returning Mauritian Ambassador applies under Part IA Sub-Part B item 18 for 100 per cent excise duty exemption on a 3-year-old 1,950 c.c.
+- **Detail:** motor car purchased in the country of posting, while a Senior Investigator at the Financial Crimes Commission with 6 years' service in that grade applies under item 28 for a 2-year-old 1,500 c.c.
+- **Detail:** motor car.
+- **Question:** What approval or concession applies to each?
 ---answer---
-Under Part IA, Sub-Part B, item 18(1), the Ambassador may receive 100 per cent of the excise duty payable on a motor car up to 4 years old not exceeding 2,000 c.c. or 180 kW purchased in the country of posting, granted once only and subject to the approval of the High-Powered Committee (First Schedule, Part IA, Sub-Part B, item 18). Under item 28(a), the Senior Investigator with at least 5 years' service in that grade qualifies for 70 per cent of the excise duty payable on a motor car not more than 4 years old with an engine capacity not exceeding 1,600 c.c., granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 28).
+- **Answer:** Under Part IA, Sub-Part B, item 18(1), the Ambassador may receive 100 per cent of the excise duty payable on a motor car up to 4 years old not exceeding 2,000 c.c.
+- **Basis:** or 180 kW purchased in the country of posting, granted once only and subject to the approval of the High-Powered Committee (First Schedule, Part IA, Sub-Part B, item 18).
+- **Basis:** Under item 28(a), the Senior Investigator with at least 5 years' service in that grade qualifies for 70 per cent of the excise duty payable on a motor car not more than 4 years old with an engine capacity not exceeding 1,600 c.c., granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 28).
 {% endfloorCase %}
 
 {% streetRule %}
-Items 16 to 30 of Part IA Sub-Part B cover contract executive officers, returning Ambassadors, Roman Catholic and Hindu Education Authority primary-school staff, Financial Crimes Commission officers, and the Director of the Institute for Judicial and Legal Studies—check the exact grade, service threshold, and 4-year car age limit before applying the concession.
+- **Rule:** Items 16 to 30 of Part IA Sub-Part B cover contract executive officers, returning Ambassadors, Roman Catholic and Hindu Education Authority primary-school staff, Financial Crimes Commission officers, and the Director of the Institute for Judicial and Legal Studies—check the exact grade, service threshold, and 4-year car age limit before applying the concession.
 {% endstreetRule %}
 
 {% why %}
-These entries extend the Sub-Part B motor-vehicle concession framework to specified contract executives, diplomatic postings, aided primary-school authorities, the Financial Crimes Commission, and the Institute for Judicial and Legal Studies. The Schedule does not state a separate policy rationale.
+- **Purpose:** These entries extend the Sub-Part B motor-vehicle concession framework to specified contract executives, diplomatic postings, aided primary-school authorities, the Financial Crimes Commission, and the Institute for Judicial and Legal Studies.
+- **Purpose:** The Schedule does not state a separate policy rationale.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}
@@ -33,7 +39,7 @@ Note: All information in red is being implemented as administrative measures pen
 
 ### What FIRST SCHEDULE means
 
-The remaining fifteen active entries in Part IA, Sub-Part B (items 16 to 30, including item 20A and omitting deleted item 24) specify the amount of concession—again labelled "AMOUNT OF CONCESSION" in the Schedule—for contract Responsible and Accounting Officers, contract executives, returning Ambassadors, primary-school heads and educators of the Roman Catholic Education Authority and Hindu Education Authority, five tiers of Financial Crimes Commission officers, and the Director of the Institute for Judicial and Legal Studies.
+- The remaining fifteen active entries in Part IA, Sub-Part B (items 16 to 30, including item 20A and omitting deleted item 24) specify the amount of concession—again labelled "AMOUNT OF CONCESSION" in the Schedule—for contract Responsible and Accounting Officers, contract executives, returning Ambassadors, primary-school heads and educators of the Roman Catholic Education Authority and Hindu Education Authority, five tiers of Financial Crimes Commission officers, and the Director of the Institute for Judicial and Legal Studies.
 
 | Item No. | Body, organisation or person | Rate of excise duty |
 |---|---|---|
@@ -53,7 +59,7 @@ The remaining fifteen active entries in Part IA, Sub-Part B (items 16 to 30, inc
 | 29 | Officers holding substantive appointment at the Financial Crimes Commission who have never benefitted from duty exemption on the purchase of a car and reckon an aggregate of at least 22 years’ service in the public service and at the Financial Crimes Commission and draw a monthly salary of 43,301 rupees or more. | 70 per cent of the excise duty payable on the motor car; or Up to 200,000 rupees of the excise duty payable on the motor car. |
 | 30 | Director of the Institute for Judicial and Legal Studies | 100 per cent of the excise duty payable on the motor car. |
 
-The MRA copy dated 1 October 2026 marks some entries in red as administrative measures pending gazetting; check the colour of an item in the PDF before relying on it.
+- The MRA copy dated 1 October 2026 marks some entries in red as administrative measures pending gazetting; check the colour of an item in the PDF before relying on it.
 
 Officer can:
 - Count prior service at the former Independent Commission Against Corruption, the former Integrity Reporting Services Agency, or the former Asset Recovery Investigation Division toward the 5-year grade service requirement under item 28 (First Schedule, Part IA, Sub-Part B, item 28).

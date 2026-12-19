@@ -16,17 +16,24 @@ sources:
 ---
 
 {% floorCase %}
-A freight forwarding agent authorised in 2018 removes an imported consolidated container from the port to their warehouse without TradeNet authorisation, submits the house manifest 18 hours after the inward manifest was lodged, and leaves several packages in the warehouse for 3 months. The agent also asks an officer working until 19.00 hours on overtime to arrange their own transport and dinner.
+- **Situation:** A freight forwarding agent authorised in 2018 removes an imported consolidated container from the port to their warehouse without TradeNet authorisation, submits the house manifest 18 hours after the inward manifest was lodged, and leaves several packages in the warehouse for 3 months.
+- **Detail:** The agent also asks an officer working until 19.00 hours on overtime to arrange their own transport and dinner.
 ---answer---
-Under Customs Regulations reg.19(1), no freight forwarding agent may remove consolidated cargo from its landing place without the Director-General's authorisation through TradeNet. Under reg.19(2)(c)(ii)(B), since 15 May 2020 the full and complete house manifest must be submitted within 12 hours of the inward manifest, and under reg.19(3), consolidated cargo transferred to the agent's premises must be removed within 2 months of container landing. Finally, under reg.8C and reg.8D, the person requesting attendance under reg.5(2) must provide transport facilities (Thirteenth Schedule) and a meal or meal allowance (Fourteenth Schedule) for continued presence up to 6 p.m. or after.
+- **Answer:** Under Customs Regulations reg.19(1), no freight forwarding agent may remove consolidated cargo from its landing place without the Director-General's authorisation through TradeNet.
+- **Basis:** Under reg.19(2)(c)(ii)(B), since 15 May 2020 the full and complete house manifest must be submitted within 12 hours of the inward manifest, and under reg.19(3), consolidated cargo transferred to the agent's premises must be removed within 2 months of container landing.
+- **Basis:** Finally, under reg.8C and reg.8D, the person requesting attendance under reg.5(2) must provide transport facilities (Thirteenth Schedule) and a meal or meal allowance (Fourteenth Schedule) for continued presence up to 6 p.m.
+- **Basis:** or after.
 {% endfloorCase %}
 
 {% streetRule %}
-Traders requesting attendance under reg.5(2) must provide transport (reg.8C) and meals or allowances from 6 p.m. onward (reg.8D); freight forwarding agents and brokers must follow strict TradeNet, 12-hour house-manifest, 2-month removal, 5-year record, CCTV, and monthly return duties (reg.19); and landing certificates are discretionary on payment of stamp duties and fees (reg.91).
+- **Rule:** Traders requesting attendance under reg.5(2) must provide transport (reg.8C) and meals or allowances from 6 p.m.
+- **Key point:** onward (reg.8D); freight forwarding agents and brokers must follow strict TradeNet, 12-hour house-manifest, 2-month removal, 5-year record, CCTV, and monthly return duties (reg.19); and landing certificates are discretionary on payment of stamp duties and fees (reg.91).
 {% endstreetRule %}
 
 {% why %}
-Regulation 19(7)(j) states a purpose for warehouse CCTV and weighing equipment: to ensure the safety and security of the goods warehoused therein. Regulation 19(13)(a) states a purpose for ranking agents and brokers: to promote compliance in relation to customs laws. For regulations 8C, 8D, and 91, the Act does not state its purpose.
+- **Regulation 19(7)(j):** Regulation 19(7)(j) states a purpose for warehouse CCTV and weighing equipment: to ensure the safety and security of the goods warehoused therein.
+- **Regulation 19(13)(a):** Regulation 19(13)(a) states a purpose for ranking agents and brokers: to promote compliance in relation to customs laws.
+- For regulations 8C, 8D, and 91, the Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.8C", "customs-regulations.txt" %}
@@ -37,7 +44,8 @@ transport of the officer in accordance with the Thirteenth Schedule.
 
 ### What reg.8C means
 
-Any person who applies for out-of-hours or special attendance under reg.5(2) must provide transport facilities for the attending officer. The transport must comply with the Thirteenth Schedule.
+- Any person who applies for out-of-hours or special attendance under reg.5(2) must provide transport facilities for the attending officer.
+- The transport must comply with the Thirteenth Schedule.
 
 Officer can:
 - Require transport facilities in accordance with the Thirteenth Schedule from the person who applied for attendance under reg.5(2) (reg.8C).
@@ -54,7 +62,9 @@ continued presence of an officer up to 6 p.m. or after.
 
 ### What reg.8D means
 
-Implementing section 7(b) of the Customs Act, regulation 8D requires the reg.5(2) applicant to provide a meal or meal allowance whenever an officer's continued presence is needed up to 6 p.m. or later. The meal or allowance must match the Fourteenth Schedule.
+- Implementing section 7(b) of the Customs Act, regulation 8D requires the reg.5(2) applicant to provide a meal or meal allowance whenever an officer's continued presence is needed up to 6 p.m.
+- or later.
+- The meal or allowance must match the Fourteenth Schedule.
 
 Officer can:
 - Claim a meal or meal allowance under the Fourteenth Schedule when continued presence under reg.5(2) extends up to 6 p.m. or after (reg.8D).
@@ -273,7 +283,8 @@ imported or exported by the company.
 
 ### What reg.19 means
 
-Regulation 19 governs the operations, qualifications, and compliance duties of freight forwarding agents and customs brokers. Freight forwarding agents need TradeNet authorisation (Form No. 36) to move consolidated cargo, must lodge the house manifest within 12 hours of the inward manifest, must clear consolidated goods within 2 months of landing, must keep records for at least 5 years, and must provide CCTV, weighing facilities, officer accommodation, and monthly returns by the 15th; brokers must obtain per-consignment written authorisation, perform customer due diligence, remit duties forthwith, complete at least 20 hours of annual CPD, and meet strict age, qualification, experience, character, and exam criteria.
+- Regulation 19 governs the operations, qualifications, and compliance duties of freight forwarding agents and customs brokers.
+- Freight forwarding agents need TradeNet authorisation (Form No. 36) to move consolidated cargo, must lodge the house manifest within 12 hours of the inward manifest, must clear consolidated goods within 2 months of landing, must keep records for at least 5 years, and must provide CCTV, weighing facilities, officer accommodation, and monthly returns by the 15th; brokers must obtain per-consignment written authorisation, perform customer due diligence, remit duties forthwith, complete at least 20 hours of annual CPD, and meet strict age, qualification, experience, character, and exam criteria.
 
 Officer can:
 - Verify TradeNet authorisation, 12-hour house manifest compliance, 2-month cargo removal deadlines, CCTV and weighing access, and 5-year record keeping at freight forwarding agent premises (reg.19(1)–(3), (7)).
@@ -294,7 +305,8 @@ work involved.
 
 ### What reg.91 means
 
-The Director-General has discretion to issue certificates—such as certificates of landing—relating to goods that are or have been under customs control to any interested person. Issue is conditional on paying any statutory stamp duties plus any fees imposed by the Director-General for extra work involved.
+- The Director-General has discretion to issue certificates—such as certificates of landing—relating to goods that are or have been under customs control to any interested person.
+- Issue is conditional on paying any statutory stamp duties plus any fees imposed by the Director-General for extra work involved.
 
 Officer can:
 - Process a request for a certificate of landing or similar certificate once the Director-General approves it and the prescribed stamp duties and any extra-work fees are paid (reg.91).

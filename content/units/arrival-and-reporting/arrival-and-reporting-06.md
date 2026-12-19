@@ -18,17 +18,23 @@ sources:
 ---
 
 {% floorCase %}
-A ship arrives carrying containerised cargo and a consignment of sporting firearms in its hold, and the master submits an inward manifest without declaring where the firearms are kept or producing the clearance certificate from the last port of call. Meanwhile, a consignee of another container fails to produce a complete and certified list of the goods in the container, and a separate batch of landed goods has sat unclaimed for 3 months. How should Customs handle each issue?
+- **Situation:** A ship arrives carrying containerised cargo and a consignment of sporting firearms in its hold, and the master submits an inward manifest without declaring where the firearms are kept or producing the clearance certificate from the last port of call.
+- **Detail:** Meanwhile, a consignee of another container fails to produce a complete and certified list of the goods in the container, and a separate batch of landed goods has sat unclaimed for 3 months.
+- **Question:** How should Customs handle each issue?
 ---answer---
-Under Customs Regulations reg.20(2), the master or agent must produce the certificate of registration and the clearance certificate from the last port of call when submitting the report or manifest, and under reg.20(5) the master must make a written declaration of any arms, ammunition, explosives, and allied products on board and indicate where they are kept. Under reg.21, because the consignee failed to produce a complete and certified list of the containerised goods, the Comptroller may refuse to accept any entry for those goods. For the goods unclaimed for more than 2 months since landing, Customs Act s.61(1) allows the Director-General to sell them by public auction or public tender (using the Customs e-auction system for public tender under s.61(2A)) after giving public notice.
+- **Answer:** Under Customs Regulations reg.20(2), the master or agent must produce the certificate of registration and the clearance certificate from the last port of call when submitting the report or manifest, and under reg.20(5) the master must make a written declaration of any arms, ammunition, explosives, and allied products on board and indicate where they are kept.
+- **Basis:** Under reg.21, because the consignee failed to produce a complete and certified list of the containerised goods, the Comptroller may refuse to accept any entry for those goods.
+- **Basis:** For the goods unclaimed for more than 2 months since landing, Customs Act s.61(1) allows the Director-General to sell them by public auction or public tender (using the Customs e-auction system for public tender under s.61(2A)) after giving public notice.
 {% endfloorCase %}
 
 {% streetRule %}
-Landed goods unclaimed or unremoved for 2 months may be sold by public auction or tender after public notice (or sold/destroyed immediately if perishable), with proceeds applied in a fixed statutory order (s.61). Goods under Customs control may only be transferred under Customs seal, in an approved bonded vehicle under Customs lock/seal, under officer escort, or under an electronic seal with the Eleventh Schedule fee (reg.14A–reg.14B), while inward manifests must use prescribed forms, attach vessel certificates, declare arms in writing, and container consignees must supply certified lists or face entry refusal (reg.20–reg.21).
+- **Rule:** Landed goods unclaimed or unremoved for 2 months may be sold by public auction or tender after public notice (or sold/destroyed immediately if perishable), with proceeds applied in a fixed statutory order (s.61).
+- **Key point:** Goods under Customs control may only be transferred under Customs seal, in an approved bonded vehicle under Customs lock/seal, under officer escort, or under an electronic seal with the Eleventh Schedule fee (reg.14A–reg.14B), while inward manifests must use prescribed forms, attach vessel certificates, declare arms in writing, and container consignees must supply certified lists or face entry refusal (reg.20–reg.21).
 {% endstreetRule %}
 
 {% why %}
-Regulation 20(5) states that the master shall "make a written declaration to the Comptroller and indicate the place where the goods are kept". For s.61, reg.14A, reg.14B and reg.21, the Act does not state their purpose.
+- **Regulation 20(5):** Regulation 20(5) states that the master shall "make a written declaration to the Comptroller and indicate the place where the goods are kept".
+- **Purpose:** For s.61, reg.14A, reg.14B and reg.21, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.61", "customs-act.txt" %}
@@ -111,7 +117,9 @@ goods for the purposes of sale under this section.
 
 ### What s.61 means
 
-If landed goods are not claimed or removed within 2 months of landing (or fall under s.69(2) or s.77(1)), the Director-General may sell them by public auction or public tender after giving public notice, with public tender bids submitted electronically through the Customs e-auction system unless exceptional circumstances apply. Sale proceeds pay duty, excise duty and taxes, penalties and charges, and freight and other charges, with any remaining balance paid into the Consolidated Fund and claimable by an entitled person within 1 year of the sale. Goods (other than seized goods) that cannot fetch enough to cover duty, excise duty, and taxes may be destroyed or reserved for listed public or charitable bodies, perishable goods may be sold forthwith or destroyed at the owner's expense, damaged or short-expiry goods may be revalued for sale, and restricted, abandoned, or condemned goods may be exported, disposed of, or destroyed at the owner's expense with a written claim notice subject to objection and Tribunal appeal.
+- If landed goods are not claimed or removed within 2 months of landing (or fall under s.69(2) or s.77(1)), the Director-General may sell them by public auction or public tender after giving public notice, with public tender bids submitted electronically through the Customs e-auction system unless exceptional circumstances apply.
+- Sale proceeds pay duty, excise duty and taxes, penalties and charges, and freight and other charges, with any remaining balance paid into the Consolidated Fund and claimable by an entitled person within 1 year of the sale.
+- Goods (other than seized goods) that cannot fetch enough to cover duty, excise duty, and taxes may be destroyed or reserved for listed public or charitable bodies, perishable goods may be sold forthwith or destroyed at the owner's expense, damaged or short-expiry goods may be revalued for sale, and restricted, abandoned, or condemned goods may be exported, disposed of, or destroyed at the owner's expense with a written claim notice subject to objection and Tribunal appeal.
 
 Officer can:
 - Sell landed goods unclaimed or unremoved for 2 months by public auction or public tender after public notice, using the Customs e-auction system for tenders (s.61(1), (2A)).
@@ -140,7 +148,8 @@ such by the National Transport Authority and approved by the Comptroller.
 
 ### What reg.14A means
 
-Goods under Customs control under section 25 of the Act cannot be moved from one place to another unless they are secured in one of three ways: inside containers duly sealed by Customs under conditions set by the Director-General, inside an approved bonded vehicle under Customs lock or seal under conditions set by the Comptroller, or accompanied/escorted by a proper officer unless otherwise directed. A bonded vehicle must be a goods vehicle licensed as such by the National Transport Authority and approved by the Comptroller.
+- Goods under Customs control under section 25 of the Act cannot be moved from one place to another unless they are secured in one of three ways: inside containers duly sealed by Customs under conditions set by the Director-General, inside an approved bonded vehicle under Customs lock or seal under conditions set by the Comptroller, or accompanied/escorted by a proper officer unless otherwise directed.
+- A bonded vehicle must be a goods vehicle licensed as such by the National Transport Authority and approved by the Comptroller.
 
 Officer can:
 - Require goods under Customs control being transferred from one place to another to move in Customs-sealed containers, in an approved bonded vehicle under Customs lock or seal, or under escort by a proper officer unless otherwise directed (reg.14A(1)).
@@ -159,7 +168,8 @@ Eleventh Schedule.
 
 ### What reg.14B means
 
-As an alternative to the transfer methods in regulation 14A(1), goods under Customs control may be transferred under an electronic seal affixed by the Director-General on terms and conditions the Director-General determines. Whenever an electronic seal is used under this regulation, the Director-General must levy the fee set out in the Eleventh Schedule.
+- As an alternative to the transfer methods in regulation 14A(1), goods under Customs control may be transferred under an electronic seal affixed by the Director-General on terms and conditions the Director-General determines.
+- Whenever an electronic seal is used under this regulation, the Director-General must levy the fee set out in the Eleventh Schedule.
 
 Officer can:
 - Allow goods to be transferred under an electronic seal affixed by the Director-General on determined terms and conditions, and levy the Eleventh Schedule fee (reg.14B(1)–(2)).
@@ -197,7 +207,10 @@ place where the goods are kept.
 
 ### What reg.20 means
 
-For section 49 cargo reports, the inward manifest must be submitted on Form No. 2A or IMO FAL Forms 1, 2, and 7 (First Schedule Forms Nos. 38, 39, and 44), accompanied by the ship's or aircraft's certificate of registration and the clearance certificate from the last port or airport of call. If the vessel or aircraft is laden, the manifest must clearly separate all goods (including arms and ammunition), goods to be landed in Mauritius, goods for transhipment, and goods remaining on board for another port, with bill of lading or airway bill numbers against each item, and show on the recto only the particulars, weight, measurement, and freight for cargo to be landed. Any arms, ammunition, explosives, or allied products on board require a separate written declaration from the master indicating where they are kept.
+- For section 49 cargo reports, the inward manifest must be submitted on Form No. 2A or IMO FAL Forms 1, 2, and 7 (First Schedule Forms Nos.
+- 38, 39, and 44), accompanied by the ship's or aircraft's certificate of registration and the clearance certificate from the last port or airport of call.
+- If the vessel or aircraft is laden, the manifest must clearly separate all goods (including arms and ammunition), goods to be landed in Mauritius, goods for transhipment, and goods remaining on board for another port, with bill of lading or airway bill numbers against each item, and show on the recto only the particulars, weight, measurement, and freight for cargo to be landed.
+- Any arms, ammunition, explosives, or allied products on board require a separate written declaration from the master indicating where they are kept.
 
 Officer can:
 - Require inward manifests on Form No. 2A or IMO FAL Forms 1, 2, and 7, together with the certificate of registration and last-port clearance certificate (reg.20(1)–(2)).
@@ -215,7 +228,8 @@ refuse to accept any entry for his goods in the container.
 
 ### What reg.21 means
 
-Even if the vessel's inward manifest has been submitted under regulation 20, a consignee of containerised goods must produce a complete and certified list of the goods consigned to them in the container. If the consignee fails to do so, the Comptroller may refuse to accept any entry for those goods.
+- Even if the vessel's inward manifest has been submitted under regulation 20, a consignee of containerised goods must produce a complete and certified list of the goods consigned to them in the container.
+- If the consignee fails to do so, the Comptroller may refuse to accept any entry for those goods.
 
 Officer can:
 - Refuse (through the Comptroller) to accept any entry for goods in a container if the consignee fails to produce a complete and certified list of the goods consigned to them in that container (reg.21).

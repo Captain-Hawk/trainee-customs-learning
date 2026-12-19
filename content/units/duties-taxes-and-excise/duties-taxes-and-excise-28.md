@@ -16,17 +16,20 @@ sources:
 ---
 
 {% floorCase %}
-A distillery manager wants to remove 150 litres of alcohol from the storeroom in an unmarked drum without written authorisation, and also plans to draw alcohol from a vat for rum manufacture immediately after sending a sample to the Chief Government Analyst, before any certificate on furfuraldehyde content is given. An officer inspects the distillery's operations and daily register.
+- **Situation:** A distillery manager wants to remove 150 litres of alcohol from the storeroom in an unmarked drum without written authorisation, and also plans to draw alcohol from a vat for rum manufacture immediately after sending a sample to the Chief Government Analyst, before any certificate on furfuraldehyde content is given.
+- **Detail:** An officer inspects the distillery's operations and daily register.
 ---answer---
-Under Excise Regulations reg.71, alcohol cannot be removed from a storeroom except in vessels containing at least 200 litres each, legibly marked with the contents in litres and the manufacturer's name, unless the Director-General gives written authorisation. Under reg.73(1) and (3), once a sample is taken from a vat or cask for analysis by the Chief Government Analyst, no person may remove alcohol from or add alcohol to that vat or cask unless a certificate is given by the manufacturer certifying that the alcohol does not contain more than one-tenth of a gramme of furfuraldehyde per hectolitre of absolute alcohol.
+- **Answer:** Under Excise Regulations reg.71, alcohol cannot be removed from a storeroom except in vessels containing at least 200 litres each, legibly marked with the contents in litres and the manufacturer's name, unless the Director-General gives written authorisation.
+- **Basis:** Under reg.73(1) and (3), once a sample is taken from a vat or cask for analysis by the Chief Government Analyst, no person may remove alcohol from or add alcohol to that vat or cask unless a certificate is given by the manufacturer certifying that the alcohol does not contain more than one-tenth of a gramme of furfuraldehyde per hectolitre of absolute alcohol.
 {% endfloorCase %}
 
 {% streetRule %}
-Distillers must keep a daily signed storeroom register (reg.69), run distilled alcohol directly through a gauged flowmeter unless dispensed (reg.70), remove storeroom alcohol only in marked vessels of at least 200 litres unless authorised (reg.71), export alcohol only with written authorisation (reg.72), and sample vats for furfuraldehyde before using alcohol for rum or compounded spirits (reg.73).
+- **Rule:** Distillers must keep a daily signed storeroom register (reg.69), run distilled alcohol directly through a gauged flowmeter unless dispensed (reg.70), remove storeroom alcohol only in marked vessels of at least 200 litres unless authorised (reg.71), export alcohol only with written authorisation (reg.72), and sample vats for furfuraldehyde before using alcohol for rum or compounded spirits (reg.73).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 69 to 73. Their direct effect is to track distillery alcohol volumes daily, meter distillation, control storeroom removals and exports, and prevent high-furfuraldehyde alcohol from entering rum or compounded spirits production.
+- The Regulations do not state their purpose for regulations 69 to 73.
+- **Purpose:** Their direct effect is to track distillery alcohol volumes daily, meter distillation, control storeroom removals and exports, and prevent high-furfuraldehyde alcohol from entering rum or compounded spirits production.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.69", "excise-regulations.txt" %}
@@ -36,7 +39,8 @@ and strength of alcohol and feints or low wines deposited in or removed from the
 
 ### What reg.69 means
 
-Every manufacturer must maintain a register and make daily signed entries recording the quantities and strength of all alcohol and feints or low wines deposited into or removed from the storeroom. Both deposits and removals must be signed off each day.
+- Every manufacturer must maintain a register and make daily signed entries recording the quantities and strength of all alcohol and feints or low wines deposited into or removed from the storeroom.
+- Both deposits and removals must be signed off each day.
 
 Officer can:
 - Inspect the manufacturer's register to verify daily signed entries of quantities and strength of alcohol and feints or low wines deposited in or removed from the storeroom (reg.69).
@@ -56,7 +60,8 @@ paragraph (1) for such period as he may determine.
 
 ### What reg.70 means
 
-All alcohol distilled in a distillery must flow directly and immediately through pipes from the still into the storeroom butts, passing through a flowmeter previously gauged and marked by the Legal Metrology Department or another competent body. The Director-General may grant a temporary dispensation from using a flowmeter for a determined period.
+- All alcohol distilled in a distillery must flow directly and immediately through pipes from the still into the storeroom butts, passing through a flowmeter previously gauged and marked by the Legal Metrology Department or another competent body.
+- The Director-General may grant a temporary dispensation from using a flowmeter for a determined period.
 
 Officer can:
 - Require distilled alcohol to pass directly through a gauged and marked flowmeter into storeroom butts unless the Director-General has granted a dispensation (reg.70(1)–(2)).
@@ -74,7 +79,8 @@ legible manner —
 
 ### What reg.71 means
 
-Unless the Director-General gives written authorisation, alcohol may only be removed from a storeroom in vessels holding at least 200 litres each. Every vessel must be legibly marked with its contents in litres and the manufacturer's name.
+- Unless the Director-General gives written authorisation, alcohol may only be removed from a storeroom in vessels holding at least 200 litres each.
+- Every vessel must be legibly marked with its contents in litres and the manufacturer's name.
 
 Officer can:
 - Prohibit removal of alcohol from a storeroom in vessels under 200 litres or without legible litre contents and manufacturer name markings, unless the Director-General gives written authorisation (reg.71(a)–(b)).
@@ -89,7 +95,8 @@ and subject to the terms and conditions specified in the authorisation.
 
 ### What reg.72 means
 
-Exporting alcohol is prohibited unless the Director-General grants written authorisation. The exporter must also comply with all terms and conditions specified in that authorisation.
+- Exporting alcohol is prohibited unless the Director-General grants written authorisation.
+- The exporter must also comply with all terms and conditions specified in that authorisation.
 
 Officer can:
 - Require the Director-General's written authorisation and compliance with its terms and conditions before alcohol is exported (reg.72).
@@ -112,7 +119,9 @@ of furfuraldehyde higher than one-tenth of a gramme per hectolitre of absolute a
 
 ### What reg.73 means
 
-Before removing alcohol from a vat or cask to manufacture rum, local rum, or compounded spirits, the manufacturer must take a sample in a clean bottle and send it to the Chief Government Analyst for analysis. Once sampled, nobody may remove alcohol from or add alcohol to that vat or cask until the manufacturer gives a certificate certifying that the furfuraldehyde proportion does not exceed 0.1 gramme per hectolitre of absolute alcohol. Paragraph (2) was revoked by GN 01 of 2010.
+- Before removing alcohol from a vat or cask to manufacture rum, local rum, or compounded spirits, the manufacturer must take a sample in a clean bottle and send it to the Chief Government Analyst for analysis.
+- Once sampled, nobody may remove alcohol from or add alcohol to that vat or cask until the manufacturer gives a certificate certifying that the furfuraldehyde proportion does not exceed 0.1 gramme per hectolitre of absolute alcohol.
+- Paragraph (2) was revoked by GN 01 of 2010.
 
 Officer can:
 - Require a clean-bottle sample to be forwarded to the Chief Government Analyst before alcohol is removed for rum, local rum, or compounded spirits manufacture (reg.73(1)).

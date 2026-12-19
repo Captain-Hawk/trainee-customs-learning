@@ -21,7 +21,7 @@
 {% endblock %}
 
 {% block main %}
-<article class="alc-unit{% if groupObj %} alc-chapter--{{ groupObj.letter }}{% endif %}" data-unit-page="{{ id }}" data-unit-group="{{ group }}">
+<article id="top" class="alc-unit{% if groupObj %} alc-chapter--{{ groupObj.letter }}{% endif %}" data-unit-page="{{ id }}" data-unit-group="{{ group }}">
   {% if groupObj and groupObj.letter != "m" %}
   <div class="alc-unit-chapter-band alc-unit-chapter-band--{{ groupObj.letter }}">
     <a class="alc-unit-chapter-band__link" href="/chapters/{{ groupObj.slug }}/">
@@ -55,12 +55,17 @@
         Law checked against MRA copy dated 1 October 2026
       </p>
     </div>
-    <div class="alc-no-print">
+    <div class="alc-unit-top-actions alc-no-print">
+      <button type="button" class="govuk-button govuk-button--secondary alc-toggle-all-btn" data-unit-toggle-all>
+        Open all
+      </button>
       <button type="button" class="govuk-button govuk-button--secondary" onclick="window.print()">
         Print this unit
       </button>
     </div>
   </div>
+
+  <div id="alc-in-short-slot"></div>
 
   {# Mobile contents bar (closed by default) #}
   <details class="govuk-details alc-mobile-contents alc-no-print">
@@ -71,8 +76,8 @@
       <nav aria-label="On this page">
         <p class="govuk-body-s govuk-!-font-weight-bold govuk-!-margin-bottom-1">On this page</p>
         <ul class="govuk-list alc-toc-list">
+          <li><a class="govuk-link" href="#in-short">In short</a></li>
           <li><a class="govuk-link" href="#floor-case">Floor case</a></li>
-          <li><a class="govuk-link" href="#street-rule">Street rule</a></li>
           <li><a class="govuk-link" href="#why-this-law-exists">Why this law exists</a></li>
           {% for sec in sections %}
             {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") %}
@@ -88,38 +93,6 @@
   </details>
 
   <div class="alc-unit-layout">
-    <aside class="alc-unit-sidebar alc-no-print" aria-label="Unit and chapter contents">
-      <nav class="alc-toc-box" aria-label="On this page">
-        <h2 class="govuk-heading-s govuk-!-margin-bottom-2">On this page</h2>
-        <ul class="govuk-list alc-toc-list" data-alc-toc>
-          <li><a class="govuk-link alc-toc-link" href="#floor-case">Floor case</a></li>
-          <li><a class="govuk-link alc-toc-link" href="#street-rule">Street rule</a></li>
-          <li><a class="govuk-link alc-toc-link" href="#why-this-law-exists">Why this law exists</a></li>
-          {% for sec in sections %}
-            {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") %}
-            {% set secSlug = secShort | slugifyId %}
-            <li><a class="govuk-link alc-toc-link" href="#law-{{ secSlug }}">Exact legal text: {{ secShort }}</a></li>
-            <li><a class="govuk-link alc-toc-link" href="#meaning-{{ secSlug }}">What {{ secShort }} means</a></li>
-          {% endfor %}
-          <li><a class="govuk-link alc-toc-link" href="#limits">Limits</a></li>
-          <li><a class="govuk-link alc-toc-link" href="#quick-recall">Quick recall</a></li>
-        </ul>
-      </nav>
-
-      {% if chapterUnits.length %}
-      <nav class="alc-chapter-nav" aria-label="In this chapter">
-        <h2 class="govuk-heading-s govuk-!-margin-bottom-2">In this chapter</h2>
-        <ul class="govuk-list alc-chapter-nav__list">
-          {% for u in chapterUnits %}
-          <li class="alc-chapter-nav__item{% if u.data.id == id %} alc-chapter-nav__item--current{% endif %}">
-            <a class="govuk-link" href="{{ u.url }}"{% if u.data.id == id %} aria-current="page"{% endif %}>{{ u.data.title }}</a>
-          </li>
-          {% endfor %}
-        </ul>
-      </nav>
-      {% endif %}
-    </aside>
-
     <div class="alc-unit-content alc-reading-measure">
       {{ content | safe }}
 
@@ -160,6 +133,38 @@
         {% endif %}
       </p>
     </div>
+
+    <aside class="alc-unit-sidebar alc-no-print" aria-label="Unit and chapter contents">
+      <nav class="alc-toc-box" aria-label="On this page">
+        <h2 class="govuk-heading-s govuk-!-margin-bottom-2">On this page</h2>
+        <ul class="govuk-list alc-toc-list" data-alc-toc>
+          <li><a class="govuk-link alc-toc-link" href="#in-short">In short</a></li>
+          <li><a class="govuk-link alc-toc-link" href="#floor-case">Floor case</a></li>
+          <li><a class="govuk-link alc-toc-link" href="#why-this-law-exists">Why this law exists</a></li>
+          {% for sec in sections %}
+            {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") | replace("Customs Tariff Act ", "") %}
+            {% set secSlug = secShort | slugifyId %}
+            <li><a class="govuk-link alc-toc-link" href="#law-{{ secSlug }}">Exact legal text: {{ secShort }}</a></li>
+            <li><a class="govuk-link alc-toc-link" href="#meaning-{{ secSlug }}">What {{ secShort }} means</a></li>
+          {% endfor %}
+          <li><a class="govuk-link alc-toc-link" href="#limits">Limits</a></li>
+          <li><a class="govuk-link alc-toc-link" href="#quick-recall">Quick recall</a></li>
+        </ul>
+      </nav>
+
+      {% if chapterUnits.length %}
+      <nav class="alc-chapter-nav" aria-label="In this chapter">
+        <h2 class="govuk-heading-s govuk-!-margin-bottom-2">In this chapter</h2>
+        <ul class="govuk-list alc-chapter-nav__list">
+          {% for u in chapterUnits %}
+          <li class="alc-chapter-nav__item{% if u.data.id == id %} alc-chapter-nav__item--current{% endif %}">
+            <a class="govuk-link" href="{{ u.url }}"{% if u.data.id == id %} aria-current="page"{% endif %}>{{ u.data.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+      {% endif %}
+    </aside>
   </div>
 </article>
 {% endblock %}

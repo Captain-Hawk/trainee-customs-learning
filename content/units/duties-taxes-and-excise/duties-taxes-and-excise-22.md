@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A beverage producer buys still cider in bulk and adds carbon dioxide to make sparkling cider, while also blending cider with perry in unmarked storage vats. The producer argues that because no fermentation took place on site, no manufacturing occurred and no excise duty is due yet. An officer inspects the premises and checks the wine casks being prepared for removal.
+- **Situation:** A beverage producer buys still cider in bulk and adds carbon dioxide to make sparkling cider, while also blending cider with perry in unmarked storage vats.
+- **Detail:** The producer argues that because no fermentation took place on site, no manufacturing occurred and no excise duty is due yet.
+- **Detail:** An officer inspects the premises and checks the wine casks being prepared for removal.
 ---answer---
-Under Excise Regulations reg.42(c) and (e), blending cider and perry and adding carbon dioxide to cider to make sparkling cider are both deemed to be manufacturing cider or perry. Under reg.43, excise duty on cider, perry, and other alcoholic beverages is due at the time any process specified in reg.42 takes place. For wine storage and removal, reg.40(a)–(b) requires vats or casks to be serially numbered and kept in a place and manner approved by the Director-General, and reg.39 requires removed containers or casks to be marked at each end with the manufacturer's name, a serial number, and the quantity.
+- **Answer:** Under Excise Regulations reg.42(c) and (e), blending cider and perry and adding carbon dioxide to cider to make sparkling cider are both deemed to be manufacturing cider or perry.
+- **Basis:** Under reg.43, excise duty on cider, perry, and other alcoholic beverages is due at the time any process specified in reg.42 takes place.
+- **Basis:** For wine storage and removal, reg.40(a)–(b) requires vats or casks to be serially numbered and kept in a place and manner approved by the Director-General, and reg.39 requires removed containers or casks to be marked at each end with the manufacturer's name, a serial number, and the quantity.
 {% endfloorCase %}
 
 {% streetRule %}
-Wine containers leaving a factory must be marked at each end (reg.39), wine vats must be serially numbered and stored as approved (reg.40), unfortified wines must be free of listed toxic substances (reg.41), and any fermentation, blending, treatment, or carbonation of cider or perry counts as manufacture triggering excise duty immediately (reg.42–43).
+- **Rule:** Wine containers leaving a factory must be marked at each end (reg.39), wine vats must be serially numbered and stored as approved (reg.40), unfortified wines must be free of listed toxic substances (reg.41), and any fermentation, blending, treatment, or carbonation of cider or perry counts as manufacture triggering excise duty immediately (reg.42–43).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 39 to 43. Their direct effect is to enforce traceability of wine containers and vats, ban specified hazardous substances in wine, and define what constitutes manufacture and the duty due point for cider, perry, and other alcoholic beverages.
+- The Regulations do not state their purpose for regulations 39 to 43.
+- **Purpose:** Their direct effect is to enforce traceability of wine containers and vats, ban specified hazardous substances in wine, and define what constitutes manufacture and the duty due point for cider, perry, and other alcoholic beverages.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.39", "excise-regulations.txt" %}
@@ -39,7 +44,8 @@ fortified wine it contains.
 
 ### What reg.39 means
 
-Before any container or cask of listed wine or fortified wine is removed from a factory, the manufacturer must mark both ends of the container or cask. Each end must display the manufacturer's name, a serial number, and the quantity contained.
+- Before any container or cask of listed wine or fortified wine is removed from a factory, the manufacturer must mark both ends of the container or cask.
+- Each end must display the manufacturer's name, a serial number, and the quantity contained.
 
 Officer can:
 - Require every container or cask of listed wine or fortified wine removed from a factory to be marked at each end with the manufacturer's name, a serial number, and the quantity (reg.39).
@@ -60,7 +66,8 @@ the Director-General may approve.
 
 ### What reg.40 means
 
-Every vat or cask used to manufacture or store listed wines and fortified wines must carry a serial number. In addition, vats or casks used for storage must be kept in a location and manner approved by the Director-General.
+- Every vat or cask used to manufacture or store listed wines and fortified wines must carry a serial number.
+- In addition, vats or casks used for storage must be kept in a location and manner approved by the Director-General.
 
 Officer can:
 - Verify that every vat or cask used for wine manufacture or storage is serially numbered (reg.40(a)).
@@ -78,7 +85,8 @@ Officer cannot:
 
 ### What reg.41 means
 
-Unfortified wines—specifically fruit wine, island wine, made wine, admixed wine, and wine—are strictly prohibited from containing any trace of listed heavy metals and their compounds, gamboge, or specified synthetic yellow dyes. There is no permitted tolerance level for any of these banned substances.
+- Unfortified wines—specifically fruit wine, island wine, made wine, admixed wine, and wine—are strictly prohibited from containing any trace of listed heavy metals and their compounds, gamboge, or specified synthetic yellow dyes.
+- There is no permitted tolerance level for any of these banned substances.
 
 Officer can:
 - Enforce the absolute prohibition on antimony, cadmium, chromium, zinc, mercury (and their compounds), gamboge, and picric acid, victoria yellow, manchester yellow, aurantia, or aurine in listed wines (reg.41(a)–(c)).
@@ -100,7 +108,8 @@ shall be deemed to be manufacturing cider, perry or alcoholic beverages, as the 
 
 ### What reg.42 means
 
-Manufacturing cider, perry, or other alcoholic beverages is defined broadly to include not just fermenting saccharine liquor, but also adding ingredients, blending, filtering or pasteurising, and carbonating to make sparkling cider or perry. Any person performing any of these five listed operations is legally deemed to be manufacturing the beverage.
+- Manufacturing cider, perry, or other alcoholic beverages is defined broadly to include not just fermenting saccharine liquor, but also adding ingredients, blending, filtering or pasteurising, and carbonating to make sparkling cider or perry.
+- Any person performing any of these five listed operations is legally deemed to be manufacturing the beverage.
 
 Officer can:
 - Treat any person carrying out any of the processes in reg.42(a)–(e) as manufacturing cider, perry, or alcoholic beverages (reg.42).
@@ -115,7 +124,8 @@ processes specified in regulation 42 has taken place.
 
 ### What reg.43 means
 
-Excise duty on cider, perry, and other alcoholic beverages becomes due immediately when any manufacturing process listed in regulation 42 occurs. Duty is tied to the completion of that process rather than a later sale.
+- Excise duty on cider, perry, and other alcoholic beverages becomes due immediately when any manufacturing process listed in regulation 42 occurs.
+- Duty is tied to the completion of that process rather than a later sale.
 
 Officer can:
 - Treat excise duty on cider, perry, and other alcoholic beverages as due as soon as any process in reg.42 has taken place (reg.43).

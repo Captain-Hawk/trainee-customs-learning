@@ -15,17 +15,19 @@ sources:
 ---
 
 {% floorCase %}
-Laboratory analysis of a batch of bottled local rum stored at a distillery shows 0.8 parts per million of lead and an unapproved synthetic colouring agent. The distiller argues that the lead level is below 1 part per million and that colouring matter needs only the Director-General's verbal approval rather than the Permanent Secretary's approval.
+- **Situation:** Laboratory analysis of a batch of bottled local rum stored at a distillery shows 0.8 parts per million of lead and an unapproved synthetic colouring agent.
+- **Detail:** The distiller argues that the lead level is below 1 part per million and that colouring matter needs only the Director-General's verbal approval rather than the Permanent Secretary's approval.
 ---answer---
-Under Excise Regulations reg.102(2)(a), no person may sell or store rum, local rum, or compounded spirits containing lead exceeding five-tenths of a part per million (0.5 ppm), so 0.8 ppm exceeds the statutory limit and cannot be sold or stored. Under reg.103, subject to reg.49(1)(a), no excisable goods may contain any colouring matter that has not been approved by the Permanent Secretary (of Health), so verbal approval from the Director-General is not valid.
+- **Answer:** Under Excise Regulations reg.102(2)(a), no person may sell or store rum, local rum, or compounded spirits containing lead exceeding five-tenths of a part per million (0.5 ppm), so 0.8 ppm exceeds the statutory limit and cannot be sold or stored.
+- **Basis:** Under reg.103, subject to reg.49(1)(a), no excisable goods may contain any colouring matter that has not been approved by the Permanent Secretary (of Health), so verbal approval from the Director-General is not valid.
 {% endfloorCase %}
 
 {% streetRule %}
-No preservative may be used in manufacturing rum, local rum, or compounded spirits, and stored or sold batches must not exceed 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic (reg.102); excisable goods may only use colouring matter approved by the Permanent Secretary (reg.103); and the Excise Regulations 1994 took effect on 18 June 1994 (reg.105).
+- **Rule:** No preservative may be used in manufacturing rum, local rum, or compounded spirits, and stored or sold batches must not exceed 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic (reg.102); excisable goods may only use colouring matter approved by the Permanent Secretary (reg.103); and the Excise Regulations 1994 took effect on 18 June 1994 (reg.105).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.102", "excise-regulations.txt" %}
@@ -40,7 +42,8 @@ lead, copper or arsenic the upper limits of which exceed —
 
 ### What reg.102 means
 
-Manufacturers are strictly forbidden from using any preservative when making rum, local rum, or compounded spirits. Furthermore, no one may sell or store rum, local rum, or compounded spirits if laboratory testing shows lead above 0.5 ppm, copper above 2 ppm, or arsenic above 0.2 ppm.
+- Manufacturers are strictly forbidden from using any preservative when making rum, local rum, or compounded spirits.
+- Furthermore, no one may sell or store rum, local rum, or compounded spirits if laboratory testing shows lead above 0.5 ppm, copper above 2 ppm, or arsenic above 0.2 ppm.
 
 Officer can:
 - Act against any manufacturer using a preservative in rum, local rum, or compounded spirits, or any person selling or storing them above the reg.102(2) limits for lead, copper, or arsenic (reg.102(1)–(2)).
@@ -55,7 +58,8 @@ has not been approved by the Permanent Secretary.
 
 ### What reg.103 means
 
-Excisable goods must not contain any colouring matter unless the Permanent Secretary (of the Ministry responsible for Health) has approved it. The only stated exception is regulation 49(1)(a).
+- Excisable goods must not contain any colouring matter unless the Permanent Secretary (of the Ministry responsible for Health) has approved it.
+- The only stated exception is regulation 49(1)(a).
 
 Officer can:
 - Challenge or report excisable goods containing colouring matter that lacks approval from the Permanent Secretary, subject to reg.49(1)(a) (reg.103).
@@ -72,7 +76,8 @@ Made by the Minister on 17 June 1994.
 
 ### What reg.105 means
 
-Regulation 105 fixes the commencement date of the Excise Regulations 1994 as 18 June 1994. It also records that the Minister made the regulations on 17 June 1994.
+- Regulation 105 fixes the commencement date of the Excise Regulations 1994 as 18 June 1994.
+- It also records that the Minister made the regulations on 17 June 1994.
 
 Officer can:
 - Reference 18 June 1994 as the date the Excise Regulations 1994 came into operation (reg.105).

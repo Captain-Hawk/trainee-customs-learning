@@ -16,17 +16,26 @@ sources:
 ---
 
 {% floorCase %}
-A commercial aircraft lands at an airport managed by a competent authority, and an importer fails to take delivery of a pallet of electronics landed from the flight. The airline agent leaves the pallet unstored for three days, and a private handling company opens and repacks several cartons on the tarmac without written authorisation from the Director-General. Meanwhile, a freight forwarding agent unstuffs a consolidated container at its own premises. What duties apply to each party?
+- **Situation:** A commercial aircraft lands at an airport managed by a competent authority, and an importer fails to take delivery of a pallet of electronics landed from the flight.
+- **Detail:** The airline agent leaves the pallet unstored for three days, and a private handling company opens and repacks several cartons on the tarmac without written authorisation from the Director-General.
+- **Detail:** Meanwhile, a freight forwarding agent unstuffs a consolidated container at its own premises.
+- **Question:** What duties apply to each party?
 ---answer---
-Under Customs Act s.58(2), because the airport is under the management of a competent authority, that authority (rather than the aircraft agent under s.58(1)) must submit the four-category cargo return to the Director-General, and sections 71 and 71A apply under s.58(3). Under s.59(1), because the importer did not take delivery, the aircraft agent had to cause the goods to be stored in a place approved by the Director-General not later than the day following the day of the aircraft's report inwards (and the Director-General incurs no liability for loss or damage to goods stored under s.59(2)). Under s.60, no person other than the Mauritius Ports Authority or another competent authority may repack or rearrange the contents of landed packages without the Director-General's written authorisation. Finally, under s.57B(1)–(2), the freight forwarding agent must submit a four-category return for the unstuffed consignment at its premises, and sections 71 and 71A apply to it.
+- **Answer:** Under Customs Act s.58(2), because the airport is under the management of a competent authority, that authority (rather than the aircraft agent under s.58(1)) must submit the four-category cargo return to the Director-General, and sections 71 and 71A apply under s.58(3).
+- **Basis:** Under s.59(1), because the importer did not take delivery, the aircraft agent had to cause the goods to be stored in a place approved by the Director-General not later than the day following the day of the aircraft's report inwards (and the Director-General incurs no liability for loss or damage to goods stored under s.59(2)).
+- **Basis:** Under s.60, no person other than the Mauritius Ports Authority or another competent authority may repack or rearrange the contents of landed packages without the Director-General's written authorisation.
+- **Basis:** Finally, under s.57B(1)–(2), the freight forwarding agent must submit a four-category return for the unstuffed consignment at its premises, and sections 71 and 71A apply to it.
 {% endfloorCase %}
 
 {% streetRule %}
-The Mauritius Ports Authority, freight forwarding agents unstuffing consignments at their premises, and aircraft agents or airport authorities must all account for cargo under sections 71 and 71A and submit required cargo returns (s.57A, s.57B, s.58). Undelivered air cargo must be stored in a Director-General-approved place by the day after the inward report at no liability to the Director-General (s.59), and nobody except the MPA or a competent authority may repack landed packages without written authorisation (s.60).
+- **Rule:** The Mauritius Ports Authority, freight forwarding agents unstuffing consignments at their premises, and aircraft agents or airport authorities must all account for cargo under sections 71 and 71A and submit required cargo returns (s.57A, s.57B, s.58).
+- **Key point:** Undelivered air cargo must be stored in a Director-General-approved place by the day after the inward report at no liability to the Director-General (s.59), and nobody except the MPA or a competent authority may repack landed packages without written authorisation (s.60).
 {% endstreetRule %}
 
 {% why %}
-Section 57B(2) states that it applies "For the purpose of accounting of goods at the premises of a freight forwarding agent pursuant to subsection". Section 58(2) states that authority shall "submit to the Director-General, electronically or in such other manner as the Director-General may determine, a return as described under subsection". For s.57A, s.59 and s.60, the Act does not state their purpose.
+- **Section 57B(2):** Section 57B(2) states that it applies "For the purpose of accounting of goods at the premises of a freight forwarding agent pursuant to subsection".
+- **Section 58(2):** Section 58(2) states that authority shall "submit to the Director-General, electronically or in such other manner as the Director-General may determine, a return as described under subsection".
+- **Purpose:** For s.57A, s.59 and s.60, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.57A", "customs-act.txt" %}
@@ -37,7 +46,8 @@ modifications and adaptations as may be necessary.
 
 ### What s.57A means
 
-The warehouse-accounting rules in sections 71 and 71A of the Customs Act apply to the Mauritius Ports Authority. They apply with whatever exceptions, modifications, and adaptations are necessary for the Authority's operations.
+- The warehouse-accounting rules in sections 71 and 71A of the Customs Act apply to the Mauritius Ports Authority.
+- They apply with whatever exceptions, modifications, and adaptations are necessary for the Authority's operations.
 
 Officer can:
 - Apply the goods-accounting requirements of sections 71 and 71A to the Mauritius Ports Authority, with necessary exceptions, modifications, and adaptations (s.57A).
@@ -61,7 +71,8 @@ with such exceptions, modifications and adaptations as may be necessary.
 
 ### What s.57B means
 
-Whenever a freight forwarding agent unstuffs a consignment at its premises, it must submit a return to the Director-General, electronically or in another manner the Director-General determines. The return must show goods that were manifested and unloaded, unloaded but not manifested, short-shipped, and delivered, and sections 71 and 71A apply to that agent for accounting of those goods.
+- Whenever a freight forwarding agent unstuffs a consignment at its premises, it must submit a return to the Director-General, electronically or in another manner the Director-General determines.
+- The return must show goods that were manifested and unloaded, unloaded but not manifested, short-shipped, and delivered, and sections 71 and 71A apply to that agent for accounting of those goods.
 
 Officer can:
 - Require a freight forwarding agent to submit an electronic or otherwise determined return covering all four categories in s.57B(1)(a)–(d) for any unstuffed consignment at its premises (s.57B(1)).
@@ -95,7 +106,8 @@ modifications, adaptations and exceptions as may be necessary.
 
 ### What s.58 means
 
-When an aircraft lands at an airport, a four-category cargo return (manifested and unloaded, manifested but not unloaded, unloaded but not manifested, or removed from the place of landing) must be submitted to the Director-General electronically or in another determined manner. If the airport is managed by a competent authority, that authority submits the return; otherwise the aircraft's agent submits it, and sections 71 and 71A apply to that cargo.
+- When an aircraft lands at an airport, a four-category cargo return (manifested and unloaded, manifested but not unloaded, unloaded but not manifested, or removed from the place of landing) must be submitted to the Director-General electronically or in another determined manner.
+- If the airport is managed by a competent authority, that authority submits the return; otherwise the aircraft's agent submits it, and sections 71 and 71A apply to that cargo.
 
 Officer can:
 - Require the aircraft agent (or, where the airport is managed by a competent authority, that authority) to submit the four-category cargo return in s.58(1)(a)–(d) (s.58(1)–(2)).
@@ -117,7 +129,8 @@ in accordance with subsection (1).
 
 ### What s.59 means
 
-If an importer has not taken delivery of goods unloaded from an aircraft, the aircraft's agent must move the goods into a storage place approved by the Director-General no later than the day after the aircraft's inward report. The Director-General is not liable for any loss or damage to goods stored under this requirement.
+- If an importer has not taken delivery of goods unloaded from an aircraft, the aircraft's agent must move the goods into a storage place approved by the Director-General no later than the day after the aircraft's inward report.
+- The Director-General is not liable for any loss or damage to goods stored under this requirement.
 
 Officer can:
 - Require the aircraft agent to store undelivered air cargo in a place approved by the Director-General not later than the day following the day of the aircraft's inward report (s.59(1)).
@@ -136,7 +149,8 @@ repack or rearrange the contents of any packages landed from an aircraft or ship
 
 ### What s.60 means
 
-Once packages are landed from an aircraft or ship, private parties cannot open and repack or rearrange their contents on their own. Only the Mauritius Ports Authority or another competent authority may do so without special permission; anyone else must first obtain the Director-General's written authorisation.
+- Once packages are landed from an aircraft or ship, private parties cannot open and repack or rearrange their contents on their own.
+- Only the Mauritius Ports Authority or another competent authority may do so without special permission; anyone else must first obtain the Director-General's written authorisation.
 
 Officer can:
 - Prevent any person other than the Mauritius Ports Authority or another competent authority from repacking or rearranging landed packages unless they hold the Director-General's written authorisation (s.60).

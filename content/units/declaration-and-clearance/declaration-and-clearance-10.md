@@ -12,17 +12,19 @@ sources:
 ---
 
 {% floorCase %}
-While checking the Customs Regulations for the text of the Fifth Schedule referenced by regulation 28(2), a trainee officer opens the MRA copy dated 1 October 2026 and finds only a short heading and legal notice citations without any form or table printed beneath it. What does the Fifth Schedule text in the MRA copy actually contain?
+- **Situation:** While checking the Customs Regulations for the text of the Fifth Schedule referenced by regulation 28(2), a trainee officer opens the MRA copy dated 1 October 2026 and finds only a short heading and legal notice citations without any form or table printed beneath it.
+- **Question:** What does the Fifth Schedule text in the MRA copy actually contain?
 ---answer---
-In the MRA copy of the Customs Regulations, the FIFTH SCHEDULE contains only the heading `FIFTH SCHEDULE`, the parenthetical reference `(regulation 28 (2))`, the citation `G.N 113/89 & D.O 40/89`, a horizontal line, and footnote numbers `268 269 270 271` [FIFTH SCHEDULE]. No substantive form, table, or list is printed in the Schedule text of this copy.
+- **Answer:** In the MRA copy of the Customs Regulations, the FIFTH SCHEDULE contains only the heading `FIFTH SCHEDULE`, the parenthetical reference `(regulation 28 (2))`, the citation `G.N 113/89 & D.O 40/89`, a horizontal line, and footnote numbers `268 269 270 271` [FIFTH SCHEDULE].
+- **Basis:** No substantive form, table, or list is printed in the Schedule text of this copy.
 {% endfloorCase %}
 
 {% streetRule %}
-In the MRA copy of the Customs Regulations, the Fifth Schedule (serving regulation 28(2)) prints only the heading, the reference to regulation 28(2), the citation `G.N 113/89 & D.O 40/89`, and footnote numbers 268–271, with no substantive body text.
+- **Rule:** In the MRA copy of the Customs Regulations, the Fifth Schedule (serving regulation 28(2)) prints only the heading, the reference to regulation 28(2), the citation `G.N 113/89 & D.O 40/89`, and footnote numbers 268–271, with no substantive body text.
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+- The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "FIFTH SCHEDULE", "customs-regulations.txt" %}
@@ -35,7 +37,8 @@ ________________________________________________________________________________
 
 ### What FIFTH SCHEDULE means
 
-The Fifth Schedule is linked to regulation 28(2) of the Customs Regulations. In the MRA text copy, however, the Schedule contains no substantive body, form, or list—it prints only the title `FIFTH SCHEDULE`, the parenthetical `(regulation 28 (2))`, the reference `G.N 113/89 & D.O 40/89`, a divider line, and footnote numbers `268 269 270 271`.
+- The Fifth Schedule is linked to regulation 28(2) of the Customs Regulations.
+- In the MRA text copy, however, the Schedule contains no substantive body, form, or list—it prints only the title `FIFTH SCHEDULE`, the parenthetical `(regulation 28 (2))`, the reference `G.N 113/89 & D.O 40/89`, a divider line, and footnote numbers `268 269 270 271`.
 
 Officer can:
 - Verify from the MRA copy that the Fifth Schedule is tied to regulation 28(2) and cites `G.N 113/89 & D.O 40/89` (FIFTH SCHEDULE).

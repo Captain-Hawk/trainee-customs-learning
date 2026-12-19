@@ -15,17 +15,20 @@ sources:
 ---
 
 {% floorCase %}
-A departing visitor presents a refund claim under regulation 90 for tax-free goods with a sales value (excluding duty, excise duty, and taxes) of Rs 5,000, while separately a trader asks whether manufactured cigars (heading 24.02) and gold jewellery (heading 71.13) appear on the First Schedule list of goods under Customs Act section 116A(3)(d). What administrative charges apply to the Rs 5,000 sale under the Sixth Schedule, and are both goods listed in the First Schedule?
+- **Situation:** A departing visitor presents a refund claim under regulation 90 for tax-free goods with a sales value (excluding duty, excise duty, and taxes) of Rs 5,000, while separately a trader asks whether manufactured cigars (heading 24.02) and gold jewellery (heading 71.13) appear on the First Schedule list of goods under Customs Act section 116A(3)(d).
+- **Question:** What administrative charges apply to the Rs 5,000 sale under the Sixth Schedule, and are both goods listed in the First Schedule?
 ---answer---
-Under Customs Regulations SIXTH SCHEDULE Part I, 2% of Rs 5,000 is Rs 100, which does not exceed 200 rupees, so the Part I administrative charge is the minimum 200 rupees; under Part II, because the sales value is 3,000 rupees or above, a 4% charge (Rs 200) applies for the operation of the Voucher Scheme and promotion of tax-free shopping. Under Customs Act FIRST SCHEDULE, both cigars (heading 24.02) and articles of jewellery of precious metal (heading 71.13) are listed goods.
+- **Answer:** Under Customs Regulations SIXTH SCHEDULE Part I, 2% of Rs 5,000 is Rs 100, which does not exceed 200 rupees, so the Part I administrative charge is the minimum 200 rupees; under Part II, because the sales value is 3,000 rupees or above, a 4% charge (Rs 200) applies for the operation of the Voucher Scheme and promotion of tax-free shopping.
+- **Basis:** Under Customs Act FIRST SCHEDULE, both cigars (heading 24.02) and articles of jewellery of precious metal (heading 71.13) are listed goods.
 {% endfloorCase %}
 
 {% streetRule %}
-The Customs Act First Schedule lists 27 tariff headings—covering alcohol, tobacco, explosives, precious-metal jewellery, vessels, weapons, and furniture—for section 116A(3)(d), and the Customs Regulations Sixth Schedule sets the 2% (minimum Rs 200) and 4% (for sales of Rs 3,000 or above) administrative charges on tax-free shopping refunds under regulation 90.
+- **Rule:** The Customs Act First Schedule lists 27 tariff headings—covering alcohol, tobacco, explosives, precious-metal jewellery, vessels, weapons, and furniture—for section 116A(3)(d), and the Customs Regulations Sixth Schedule sets the 2% (minimum Rs 200) and 4% (for sales of Rs 3,000 or above) administrative charges on tax-free shopping refunds under regulation 90.
 {% endstreetRule %}
 
 {% why %}
-Customs Regulations SIXTH SCHEDULE Part II states that the 4% charge is for the operation of the Voucher Scheme and promotion of tax-free shopping. For Customs Act FIRST SCHEDULE and Sixth Schedule Part I, the Act and Regulations do not state their purpose.
+- **Purpose:** Customs Regulations SIXTH SCHEDULE Part II states that the 4% charge is for the operation of the Voucher Scheme and promotion of tax-free shopping.
+- For Customs Act FIRST SCHEDULE and Sixth Schedule Part I, the Act and Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "FIRST SCHEDULE", "customs-act.txt" %}
@@ -89,7 +92,8 @@ and parts thereof.
 
 ### What FIRST SCHEDULE means
 
-The First Schedule to the Customs Act defines the list of goods referenced by section 116A(3)(d), using the heading numbers from Part I of the First Schedule to the Customs Tariff Act. Each description in the second column means the goods falling under the corresponding heading number in the first column, covering alcoholic beverages (22.03–22.08), tobacco (24.01–24.03), explosives (36.01–36.03), precious-metal jewellery and stones (71.13–71.16), vessels (89.03, 89.06), precious-metal watch straps (91.13), arms and ammunition (93.01–93.02, 93.04–93.07), and seats and furniture (94.01, 94.03).
+- The First Schedule to the Customs Act defines the list of goods referenced by section 116A(3)(d), using the heading numbers from Part I of the First Schedule to the Customs Tariff Act.
+- Each description in the second column means the goods falling under the corresponding heading number in the first column, covering alcoholic beverages (22.03–22.08), tobacco (24.01–24.03), explosives (36.01–36.03), precious-metal jewellery and stones (71.13–71.16), vessels (89.03, 89.06), precious-metal watch straps (91.13), arms and ammunition (93.01–93.02, 93.04–93.07), and seats and furniture (94.01, 94.03).
 
 | Heading No. | Description |
 | --- | --- |
@@ -143,7 +147,8 @@ of the Voucher Scheme and promotion of tax-free shopping where the value of the 
 
 ### What SIXTH SCHEDULE means
 
-The Sixth Schedule fixes the administrative charges deducted on tax-free shopping refunds under regulation 90(7)(c), (8), and (17). Part I sets a 2% charge on the sales value (excluding duty, excise duty, and taxes) with a floor of 200 rupees where the calculated 2% does not exceed 200 rupees, while Part II sets a 4% charge for the Voucher Scheme and promotion of tax-free shopping where the sales value is 3,000 rupees or above.
+- The Sixth Schedule fixes the administrative charges deducted on tax-free shopping refunds under regulation 90(7)(c), (8), and (17).
+- Part I sets a 2% charge on the sales value (excluding duty, excise duty, and taxes) with a floor of 200 rupees where the calculated 2% does not exceed 200 rupees, while Part II sets a 4% charge for the Voucher Scheme and promotion of tax-free shopping where the sales value is 3,000 rupees or above.
 
 | Part | Rate | Base | Threshold / Minimum |
 | --- | --- | --- | --- |

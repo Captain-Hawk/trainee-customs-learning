@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A ship that called at Port Louis solely as a calling vessel exempt from reporting inwards under regulation 25 now decides to load bonded stores from a bonded warehouse before leaving. Meanwhile, another exporting ship seeks outward clearance even though its owner still owes unpaid port dues and has not delivered an electronic outward manifest.
+- **Situation:** A ship that called at Port Louis solely as a calling vessel exempt from reporting inwards under regulation 25 now decides to load bonded stores from a bonded warehouse before leaving.
+- **Detail:** Meanwhile, another exporting ship seeks outward clearance even though its owner still owes unpaid port dues and has not delivered an electronic outward manifest.
 ---answer---
-Under Customs Regulations reg.59, a calling ship exempt from reporting inwards under reg.25 is not required to clear outwards unless stores are shipped from a bonded warehouse—so because this calling ship is loading bonded stores, it must clear outwards. For the exporting ship, under reg.57(1)(a) and (c), the Comptroller may refuse to issue a clearance until all port dues, charges, penalties, and duties have been paid or secured by guarantee or deposit and s.95 of the Act has been complied with. Under reg.58 and reg.58A, the outward manifest required under s.95 must be in accordance with Forms Nos. 2A and IMO FAL Form 2 (Form No. 39 of the First Schedule) and delivered electronically through SITA or another electronic system or manner acceptable to the Director-General.
+- **Answer:** Under Customs Regulations reg.59, a calling ship exempt from reporting inwards under reg.25 is not required to clear outwards unless stores are shipped from a bonded warehouse—so because this calling ship is loading bonded stores, it must clear outwards.
+- **Basis:** For the exporting ship, under reg.57(1)(a) and (c), the Comptroller may refuse to issue a clearance until all port dues, charges, penalties, and duties have been paid or secured by guarantee or deposit and s.95 of the Act has been complied with.
+- **Basis:** Under reg.58 and reg.58A, the outward manifest required under s.95 must be in accordance with Forms Nos.
+- **Basis:** 2A and IMO FAL Form 2 (Form No. 39 of the First Schedule) and delivered electronically through SITA or another electronic system or manner acceptable to the Director-General.
 {% endfloorCase %}
 
 {% streetRule %}
-Outward clearance may be refused until all port dues, charges, penalties, duties, departure laws, and s.95 requirements are met (reg.57), outward manifests must use Forms Nos. 2A and IMO FAL Form 2 delivered electronically via SITA or another acceptable system (reg.58–reg.58A), and calling vessels exempt under reg.25 need outward clearance only if they ship stores from a bonded warehouse (reg.59).
+- **Rule:** Outward clearance may be refused until all port dues, charges, penalties, duties, departure laws, and s.95 requirements are met (reg.57), outward manifests must use Forms Nos.
+- **Key point:** 2A and IMO FAL Form 2 delivered electronically via SITA or another acceptable system (reg.58–reg.58A), and calling vessels exempt under reg.25 need outward clearance only if they ship stores from a bonded warehouse (reg.59).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+- The Regulations do not state their purpose.
 {% endwhy %}
 
 ### Customs Regulations reg.56
@@ -52,7 +57,8 @@ aircraft on an electronic platform or in such other manner as he may determine.
 
 ### What reg.57 means
 
-Clearance for a departing aircraft or ship may be refused until all port dues, charges, penalties, and duties on shipped goods have been paid or secured by a required guarantee or deposit, all departure laws have been complied with, and s.95 of the Act has been satisfied. Once those conditions are met, the Director-General may issue clearance on an electronic platform or in another manner he determines.
+- Clearance for a departing aircraft or ship may be refused until all port dues, charges, penalties, and duties on shipped goods have been paid or secured by a required guarantee or deposit, all departure laws have been complied with, and s.95 of the Act has been satisfied.
+- Once those conditions are met, the Director-General may issue clearance on an electronic platform or in another manner he determines.
 
 Officer can:
 - Refuse to issue outward clearance until port dues, charges, penalties, and duties are paid or secured, departure laws are met, and s.95 of the Act is complied with (reg.57(1)(a)–(c)).
@@ -71,7 +77,8 @@ out in Form No.39 of the First Schedule.
 
 ### What reg.58 means
 
-The outward manifest that a master must deliver under s.95 of the Customs Act must follow the prescribed format: Forms Nos. 2A and IMO FAL Form 2 as set out in Form No. 39 of the First Schedule.
+- The outward manifest that a master must deliver under s.95 of the Customs Act must follow the prescribed format: Forms Nos.
+- 2A and IMO FAL Form 2 as set out in Form No. 39 of the First Schedule.
 
 Officer can:
 - Require the outward manifest delivered under s.95 of the Act to be in accordance with Forms Nos. 2A and IMO FAL Form 2 (Form No. 39 of the First Schedule) (reg.58).
@@ -89,7 +96,8 @@ General.
 
 ### What reg.58A means
 
-The outward manifest required by reg.58 must be delivered to the Director-General electronically through SITA, or through another electronic system or manner acceptable to the Director-General. Delivery by any other method is not permitted under this regulation.
+- The outward manifest required by reg.58 must be delivered to the Director-General electronically through SITA, or through another electronic system or manner acceptable to the Director-General.
+- Delivery by any other method is not permitted under this regulation.
 
 Officer can:
 - Require the outward manifest to be delivered electronically through SITA or by another electronic system or manner acceptable to the Director-General (reg.58A(a)–(b)).
@@ -105,7 +113,8 @@ not be required to clear outwards unless stores are shipped from a bonded wareho
 
 ### What reg.59 means
 
-A calling aircraft or ship that is exempt from inward reporting under reg.25 does not need to obtain outward clearance. That exemption ends if the aircraft or ship loads stores from a bonded warehouse, in which case outward clearance is required.
+- A calling aircraft or ship that is exempt from inward reporting under reg.25 does not need to obtain outward clearance.
+- That exemption ends if the aircraft or ship loads stores from a bonded warehouse, in which case outward clearance is required.
 
 Officer can:
 - Require outward clearance from a calling aircraft or ship exempt under reg.25 if it ships stores from a bonded warehouse (reg.59).

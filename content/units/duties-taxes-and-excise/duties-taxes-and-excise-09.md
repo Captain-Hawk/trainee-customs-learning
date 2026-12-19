@@ -16,17 +16,23 @@ sources:
 ---
 
 {% floorCase %}
-Following a risk-based stocktaking at a local excise factory, the Director-General finds a deficit between raw material inputs, excise seals issued, and duty paid, and issues a written notice claiming unpaid excise duty plus 40% penalty and 0.5% monthly interest payable within 28 days. The manufacturer also admits it discarded business records from 4 years ago and has not furnished a security bond with a surety.
+- **Situation:** Following a risk-based stocktaking at a local excise factory, the Director-General finds a deficit between raw material inputs, excise seals issued, and duty paid, and issues a written notice claiming unpaid excise duty plus 40% penalty and 0.5% monthly interest payable within 28 days.
+- **Detail:** The manufacturer also admits it discarded business records from 4 years ago and has not furnished a security bond with a surety.
 ---answer---
-Under Excise Act s.21A(1)–(2), the Director-General uses risk management to control excisable goods at the border and in Mauritius, and under s.22(1) and (3) may conduct a stocktaking at any time and issue a written notice claiming unpaid excise duty based on inputs, measurement, excise seals, or other circumstances, with up to 50% penalty and 0.5% monthly interest payable within 28 days (the manufacturer has 28 days to object under s.22(5)(a)). Discarding records after 4 years breaches s.24(2), which requires keeping all records and business documents for 5 years after completion of the transaction. Failing to furnish a security bond with one sufficient surety breaches s.23(1) and is an offence under s.23(4).
+- **Answer:** Under Excise Act s.21A(1)–(2), the Director-General uses risk management to control excisable goods at the border and in Mauritius, and under s.22(1) and (3) may conduct a stocktaking at any time and issue a written notice claiming unpaid excise duty based on inputs, measurement, excise seals, or other circumstances, with up to 50% penalty and 0.5% monthly interest payable within 28 days (the manufacturer has 28 days to object under s.22(5)(a)).
+- **Basis:** Discarding records after 4 years breaches s.24(2), which requires keeping all records and business documents for 5 years after completion of the transaction.
+- **Basis:** Failing to furnish a security bond with one sufficient surety breaches s.23(1) and is an offence under s.23(4).
 {% endfloorCase %}
 
 {% streetRule %}
-Distiller-bottler goods are controlled like imported goods (s.21); risk management governs excise controls at the border and inland (s.21A); stocktaking deficits and input/seal discrepancies allow a 28-day written demand with up to 50% penalty and 0.5% monthly interest (s.22); manufacturers must furnish a bond with one sufficient surety (s.23); and full written records in English or French must be kept for 5 years (s.24).
+- **Rule:** Distiller-bottler goods are controlled like imported goods (s.21); risk management governs excise controls at the border and inland (s.21A); stocktaking deficits and input/seal discrepancies allow a 28-day written demand with up to 50% penalty and 0.5% monthly interest (s.22); manufacturers must furnish a bond with one sufficient surety (s.23); and full written records in English or French must be kept for 5 years (s.24).
 {% endstreetRule %}
 
 {% why %}
-Section 21 states that it applies "for the purpose of control, be dealt with in the same manner as imported goods of the like nature". Section 21A(1) states that it applies "for the purpose of enforcing control on excisable goods imported or manufactured locally, use risk management for the systematic identification of risk and the implementation of n". Section 23(3) states that the Director-General shall "ensure that the goods are exported in such manner as he may direct". For s.22 and s.24, the Act does not state their purpose.
+- **Section 21:** Section 21 states that it applies "for the purpose of control, be dealt with in the same manner as imported goods of the like nature".
+- **Section 21A(1):** Section 21A(1) states that it applies "for the purpose of enforcing control on excisable goods imported or manufactured locally, use risk management for the systematic identification of risk and the implementation of n".
+- **Section 23(3):** Section 23(3) states that the Director-General shall "ensure that the goods are exported in such manner as he may direct".
+- **Purpose:** For s.22 and s.24, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.21", "excise-act.txt" %}
@@ -37,7 +43,8 @@ with in the same manner as imported goods of the like nature.
 
 ### What s.21 means
 
-Excisable goods manufactured locally by a distiller-bottler must be controlled in the same way as imported goods of the same kind. Officers therefore apply the same control regime to them as to equivalent imports.
+- Excisable goods manufactured locally by a distiller-bottler must be controlled in the same way as imported goods of the same kind.
+- Officers therefore apply the same control regime to them as to equivalent imports.
 
 Officer can:
 - Apply the same control measures to excisable goods manufactured by a distiller-bottler as apply to imported goods of the like nature (s.21).
@@ -56,7 +63,8 @@ border and in Mauritius.
 
 ### What s.21A means
 
-The Director-General may use risk management to systematically identify risks and implement necessary measures to limit exposure on imported or locally manufactured excisable goods. Under s.21A(2), the Director-General must use risk management to exercise control over excisable goods both at the border and in Mauritius.
+- The Director-General may use risk management to systematically identify risks and implement necessary measures to limit exposure on imported or locally manufactured excisable goods.
+- Under s.21A(2), the Director-General must use risk management to exercise control over excisable goods both at the border and in Mauritius.
 
 Officer can:
 - Use risk management to systematically identify risk and implement control measures on imported and locally manufactured excisable goods at the border and in Mauritius (s.21A(1)–(2)).
@@ -134,7 +142,8 @@ Tribunal Act 2025.
 
 ### What s.22 means
 
-The Director-General must conduct factory stocktakings at prescribed times and may conduct them at any other time, with deficits attracting excise duty in the prescribed manner (subject to s.25(3) remission). Where inputs, weighing/measuring methods, excise seals issued, or other circumstances indicate unpaid excise duty, the Director-General may issue a written notice demanding payment within 28 days together with up to 50% penalty and 0.5% monthly interest; the manufacturer has 28 days to object to an independent objection directorate, which must determine the objection within 4 months or it is considered allowed, with a 28-day right of appeal to the Tribunal.
+- The Director-General must conduct factory stocktakings at prescribed times and may conduct them at any other time, with deficits attracting excise duty in the prescribed manner (subject to s.25(3) remission).
+- Where inputs, weighing/measuring methods, excise seals issued, or other circumstances indicate unpaid excise duty, the Director-General may issue a written notice demanding payment within 28 days together with up to 50% penalty and 0.5% monthly interest; the manufacturer has 28 days to object to an independent objection directorate, which must determine the objection within 4 months or it is considered allowed, with a 28-day right of appeal to the Tribunal.
 
 Officer can:
 - Conduct stocktaking of excisable goods in a factory at prescribed times or at any other time (s.22(1)).
@@ -163,7 +172,8 @@ General shall ensure that the goods are exported in such manner as he may direct
 
 ### What s.23 means
 
-Every manufacturer must furnish a security bond with one sufficient surety in the amount required by the Director-General to ensure payment of excise duty on locally manufactured excisable goods, and the Director-General may also order any person to furnish such a bond to secure duty or compliance. Where unpaid excisable goods are meant for export, the Director-General ensures they are exported as directed; non-compliance with s.23 is an offence.
+- Every manufacturer must furnish a security bond with one sufficient surety in the amount required by the Director-General to ensure payment of excise duty on locally manufactured excisable goods, and the Director-General may also order any person to furnish such a bond to secure duty or compliance.
+- Where unpaid excisable goods are meant for export, the Director-General ensures they are exported as directed; non-compliance with s.23 is an offence.
 
 Officer can:
 - Require every manufacturer—and order any other person—to furnish a security bond with one sufficient surety in the required amount (s.23(1)–(2)).
@@ -187,7 +197,8 @@ to which it relates.
 
 ### What s.24 means
 
-Every person must keep in the course of business a full and true written record in English or French of every transaction, plus any other record required by the Director-General. All required records and business documents must be retained for 5 years after completion of the transaction to which they relate.
+- Every person must keep in the course of business a full and true written record in English or French of every transaction, plus any other record required by the Director-General.
+- All required records and business documents must be retained for 5 years after completion of the transaction to which they relate.
 
 Officer can:
 - Require a business to keep full and true written records in English or French of every transaction and any additional records required by the Director-General, retained for 5 years after transaction completion (s.24(1)–(2)).

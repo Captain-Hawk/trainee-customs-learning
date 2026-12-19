@@ -18,17 +18,19 @@ sources:
 ---
 
 {% floorCase %}
-On the day before a parliamentary election poll conducted under the Representation of the People Act, a licensed bar in a town sells local rum to customers, claiming that the prohibition applies only on polling day itself and not on the preceding day or vote-counting day. The bar has no Ministerial exemption.
+- **Situation:** On the day before a parliamentary election poll conducted under the Representation of the People Act, a licensed bar in a town sells local rum to customers, claiming that the prohibition applies only on polling day itself and not on the preceding day or vote-counting day.
+- **Detail:** The bar has no Ministerial exemption.
 ---answer---
-Under Excise Regulations reg.101(1)(a)–(c), no liquor, rum, local rum, or compounded spirits may be sold in any constituency, town, or village on polling day, on any day preceding polling day, or on any day on which vote counting takes place in respect of an election conducted under the Representation of the People Act. Only the Minister may exempt determined establishments under reg.101(2), so the bar's sale on the day before polling day contravenes reg.101(1)(b).
+- **Answer:** Under Excise Regulations reg.101(1)(a)–(c), no liquor, rum, local rum, or compounded spirits may be sold in any constituency, town, or village on polling day, on any day preceding polling day, or on any day on which vote counting takes place in respect of an election conducted under the Representation of the People Act.
+- **Basis:** Only the Minister may exempt determined establishments under reg.101(2), so the bar's sale on the day before polling day contravenes reg.101(1)(b).
 {% endfloorCase %}
 
 {% streetRule %}
-Apply the Excise Regulations 1994 definitions in reg.2, ensure every s.30 search warrant uses the Thirteenth Schedule form (reg.100), and enforce the ban on selling liquor, rum, local rum, or compounded spirits on the day before polling, polling day, and vote-counting day unless the Minister exempts the establishment (reg.101).
+- **Rule:** Apply the Excise Regulations 1994 definitions in reg.2, ensure every s.30 search warrant uses the Thirteenth Schedule form (reg.100), and enforce the ban on selling liquor, rum, local rum, or compounded spirits on the day before polling, polling day, and vote-counting day unless the Minister exempts the establishment (reg.101).
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.59", "excise-act.txt" %}
@@ -37,7 +39,8 @@ The Act does not state its purpose.
 
 ### What s.59 means
 
-In the consolidated MRA copy of the Excise Act, section 59 appears only as a numbered entry followed by a dash with no printed operative text. Officers cannot cite s.59 for any substantive rule or power.
+- In the consolidated MRA copy of the Excise Act, section 59 appears only as a numbered entry followed by a dash with no printed operative text.
+- Officers cannot cite s.59 for any substantive rule or power.
 
 Officer can:
 - Record that section 59 has no printed operative text in the consolidated MRA copy of the Excise Act (s.59).
@@ -51,7 +54,8 @@ Officer cannot:
 
 ### What reg.1 means
 
-Regulation 1 establishes the official short title of the subsidiary legislation as the Excise Regulations 1994. Officers use this citation when referencing rules made under the Excise Act.
+- Regulation 1 establishes the official short title of the subsidiary legislation as the Excise Regulations 1994.
+- Officers use this citation when referencing rules made under the Excise Act.
 
 Officer can:
 - Cite the subsidiary legislation as the Excise Regulations 1994 in official notices and reports (reg.1).
@@ -127,7 +131,8 @@ determine;
 
 ### What reg.2 means
 
-Regulation 2 defines the key terms used across the Excise Regulations 1994, including "certificate of age", "certificate of conformity", "excise stamp", "home consumption", "liquor depot", "preservative", and "sulphur dioxide". Notably, "preservative" excludes sugar, glycerine, herbs, spices, and essential oils used for flavouring purposes, while "sulphur dioxide" includes sulphites of sodium and potassium.
+- Regulation 2 defines the key terms used across the Excise Regulations 1994, including "certificate of age", "certificate of conformity", "excise stamp", "home consumption", "liquor depot", "preservative", and "sulphur dioxide".
+- Notably, "preservative" excludes sugar, glycerine, herbs, spices, and essential oils used for flavouring purposes, while "sulphur dioxide" includes sulphites of sodium and potassium.
 
 Officer can:
 - Apply the reg.2 definitions when checking excise stamps, liquor depots, certificates of age, or prohibited preservatives under the Excise Regulations 1994 (reg.2).
@@ -142,7 +147,8 @@ Schedule.
 
 ### What reg.100 means
 
-Any search warrant issued under section 30 of the Excise Act must follow the prescribed form in the Thirteenth Schedule to the Excise Regulations 1994. Officers preparing or executing a s.30 warrant must verify that it uses that prescribed form.
+- Any search warrant issued under section 30 of the Excise Act must follow the prescribed form in the Thirteenth Schedule to the Excise Regulations 1994.
+- Officers preparing or executing a s.30 warrant must verify that it uses that prescribed form.
 
 Officer can:
 - Prepare and execute a s.30 Excise Act search warrant in the form set out in the Thirteenth Schedule (reg.100).
@@ -164,7 +170,8 @@ with the provisions of paragraph (1).
 
 ### What reg.101 means
 
-Regulation 101 prohibits the sale of liquor, rum, local rum, or compounded spirits in any constituency, town, or village on three election-related days: the day before polling, polling day itself, and vote-counting day. The Minister may exempt specific establishments from this prohibition.
+- Regulation 101 prohibits the sale of liquor, rum, local rum, or compounded spirits in any constituency, town, or village on three election-related days: the day before polling, polling day itself, and vote-counting day.
+- The Minister may exempt specific establishments from this prohibition.
 
 Officer can:
 - Enforce the election-period prohibition on selling liquor, rum, local rum, or compounded spirits on the day before polling, polling day, and vote-counting day against non-exempt establishments (reg.101(1)).

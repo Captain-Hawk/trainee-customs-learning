@@ -16,17 +16,23 @@ sources:
 ---
 
 {% floorCase %}
-During a port inspection, officers find a ship with a disguised bulkhead adapted for smuggling goods and discover that a customs broker submitted a false invoice through the computer system to evade duty. A crew member also sells goods on board the ship in port without written authorisation from the Director-General. Which offences apply to the ship owner, the broker, and the crew member?
+- **Situation:** During a port inspection, officers find a ship with a disguised bulkhead adapted for smuggling goods and discover that a customs broker submitted a false invoice through the computer system to evade duty.
+- **Detail:** A crew member also sells goods on board the ship in port without written authorisation from the Director-General.
+- **Question:** Which offences apply to the ship owner, the broker, and the crew member?
 ---answer---
-The ship owner commits an offence under s.154(1)(f) (secret or disguised place adapted for concealing goods), carrying a fine up to 2 million rupees, and the ship may be detained until the penalty is paid or Court-approved security is given (s.154(1)). The broker—explicitly included in "Every person" under s.158(5)(a)—commits offences under s.158(1)(a) (evading duty) and s.158(3)(a)–(c) (presenting a non-genuine invoice or false entry/document, including computer-produced statements under s.158(4)), and on conviction under s.158(3) is liable to a fine up to 200,000 rupees (s.158(5)(b)). The crew member commits an offence under s.158(2) by selling goods on board a ship in port without the Director-General's prior written authorisation.
+- **Answer:** The ship owner commits an offence under s.154(1)(f) (secret or disguised place adapted for concealing goods), carrying a fine up to 2 million rupees, and the ship may be detained until the penalty is paid or Court-approved security is given (s.154(1)).
+- **Basis:** The broker—explicitly included in "Every person" under s.158(5)(a)—commits offences under s.158(1)(a) (evading duty) and s.158(3)(a)–(c) (presenting a non-genuine invoice or false entry/document, including computer-produced statements under s.158(4)), and on conviction under s.158(3) is liable to a fine up to 200,000 rupees (s.158(5)(b)).
+- **Basis:** The crew member commits an offence under s.158(2) by selling goods on board a ship in port without the Director-General's prior written authorisation.
 {% endfloorCase %}
 
 {% streetRule %}
-Ship and aircraft owners face fines up to 2 million rupees and vessel detention for smuggling, concealment, or neglect by responsible officers (s.154); officer or police collusion carries up to 5 years' imprisonment (s.155); shooting at Customs vessels, drones, or officers carries penal servitude (s.157); s.158 covers evasion, false entries, broker liability, and unauthorised onboard sales; and computer-produced documents are admissible once prescribed conditions are met (s.158A).
+- **Rule:** Ship and aircraft owners face fines up to 2 million rupees and vessel detention for smuggling, concealment, or neglect by responsible officers (s.154); officer or police collusion carries up to 5 years' imprisonment (s.155); shooting at Customs vessels, drones, or officers carries penal servitude (s.157); s.158 covers evasion, false entries, broker liability, and unauthorised onboard sales; and computer-produced documents are admissible once prescribed conditions are met (s.158A).
 {% endstreetRule %}
 
 {% why %}
-Section 154(1) states that it applies "for the purpose of concealing goods or having any hole, pipe or other device adapted for the purpose of smuggling goods". Section 155 states that it applies "for the purpose of seizing or causing the seizure of any aircraft or ship or goods and the police officer obtaining any reward for such seizure". For s.157, s.158 and s.158A, the Act does not state their purpose.
+- **Section 154(1):** Section 154(1) states that it applies "for the purpose of concealing goods or having any hole, pipe or other device adapted for the purpose of smuggling goods".
+- **Section 155:** Section 155 states that it applies "for the purpose of seizing or causing the seizure of any aircraft or ship or goods and the police officer obtaining any reward for such seizure".
+- **Purpose:** For s.157, s.158 and s.158A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.154", "customs-act.txt" %}
@@ -80,7 +86,8 @@ steward;
 
 ### What s.154 means
 
-The owner of an aircraft or ship commits an offence—punishable by a fine up to 2 million rupees—in eight situations, including smuggling, failing to bring to or depart after 24 hours, throwing goods overboard to prevent seizure, unaccounted cargo deficiencies, false bulkheads or smuggling devices, contraventions involving a responsible officer (even by neglect), and illegal coasting trade. The aircraft or ship may be detained until the penalty is paid or Court-approved security is given.
+- The owner of an aircraft or ship commits an offence—punishable by a fine up to 2 million rupees—in eight situations, including smuggling, failing to bring to or depart after 24 hours, throwing goods overboard to prevent seizure, unaccounted cargo deficiencies, false bulkheads or smuggling devices, contraventions involving a responsible officer (even by neglect), and illegal coasting trade.
+- The aircraft or ship may be detained until the penalty is paid or Court-approved security is given.
 
 Officer can:
 - Detain an aircraft or ship whose owner is convicted under s.154(1) until the penalty is paid or security to the satisfaction of the Court is given (s.154(1)).
@@ -108,7 +115,8 @@ not exceeding 5 years.
 
 ### What s.155 means
 
-Any customs officer or police officer who makes a collusive seizure, agrees not to seize forfeitable goods, stages an import or export to obtain a seizure reward, rescues seized goods, or destroys goods or related documents to prevent seizure commits an offence. On conviction, the officer is liable to imprisonment for a term not exceeding 5 years.
+- Any customs officer or police officer who makes a collusive seizure, agrees not to seize forfeitable goods, stages an import or export to obtain a seizure reward, rescues seized goods, or destroys goods or related documents to prevent seizure commits an offence.
+- On conviction, the officer is liable to imprisonment for a term not exceeding 5 years.
 
 Officer can:
 - Report and refer any suspected officer or police collusion under s.155(a)–(d) for prosecution (s.155).
@@ -129,7 +137,8 @@ shall commit an offence and shall, on conviction, be liable to penal servitude.
 
 ### What s.157 means
 
-Anyone who shoots at a ship or remotely piloted surveillance aircraft in Customs service, shoots at an officer, or wounds or maims an officer commits a serious offence. On conviction, the offender is liable to penal servitude.
+- Anyone who shoots at a ship or remotely piloted surveillance aircraft in Customs service, shoots at an officer, or wounds or maims an officer commits a serious offence.
+- On conviction, the offender is liable to penal servitude.
 
 Officer can:
 - Refer any shooting at a Customs ship, remotely piloted surveillance aircraft, or officer, or wounding or maiming of an officer, for prosecution carrying penal servitude (s.157(a)–(c)).
@@ -192,7 +201,8 @@ exporter.
 
 ### What s.158 means
 
-Section 158 creates core customs offences: evading duty, knowingly under-declaring value, smuggling out or exporting prohibited/restricted goods, unlawfully removing or failing to account for bonded/duty-free/storeroom goods, selling goods on board a vessel or aircraft in port without written Director-General authorisation, presenting fake invoices or false entries/documents (including computer-produced statements), misleading officers, refusing to answer questions or produce documents, and breaking locks or seals. Subsection (5) confirms that agents and brokers are covered under subsection (3) and face a fine up to 200,000 rupees on conviction.
+- Section 158 creates core customs offences: evading duty, knowingly under-declaring value, smuggling out or exporting prohibited/restricted goods, unlawfully removing or failing to account for bonded/duty-free/storeroom goods, selling goods on board a vessel or aircraft in port without written Director-General authorisation, presenting fake invoices or false entries/documents (including computer-produced statements), misleading officers, refusing to answer questions or produce documents, and breaking locks or seals.
+- Subsection (5) confirms that agents and brokers are covered under subsection (3) and face a fine up to 200,000 rupees on conviction.
 
 Officer can:
 - Investigate and refer for prosecution any person—including an agent or broker under s.158(5)—who commits an offence listed in s.158(1)–(3) (s.158(1)–(5)).
@@ -218,7 +228,8 @@ to imprisonment for a term not exceeding 3 years and to a fine not exceeding
 
 ### What s.158A means
 
-In legal proceedings under the Customs Act, a statement in a computer-produced document is admissible as evidence of any fact that could be proved by direct oral evidence, provided the prescribed conditions are satisfied. The court may still require oral evidence for special cause, and anyone giving materially false or misleading information under this section commits an offence punishable by up to 3 years' imprisonment and a fine up to 20,000 rupees.
+- In legal proceedings under the Customs Act, a statement in a computer-produced document is admissible as evidence of any fact that could be proved by direct oral evidence, provided the prescribed conditions are satisfied.
+- The court may still require oral evidence for special cause, and anyone giving materially false or misleading information under this section commits an offence punishable by up to 3 years' imprisonment and a fine up to 20,000 rupees.
 
 Officer can:
 - Rely on computer-produced documents as admissible evidence in Customs proceedings once the prescribed conditions are shown to be satisfied (s.158A(1)).

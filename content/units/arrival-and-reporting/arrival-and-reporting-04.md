@@ -16,17 +16,24 @@ sources:
 ---
 
 {% floorCase %}
-A cargo vessel enters a port managed by the Mauritius Ports Authority, and its agent asks to unload part of the cargo at an unapproved coastal jetty without written authorisation from the Director-General. Meanwhile, Customs suspects non-compliance on board and wants to halt unloading immediately, and also needs a reconciliation of what cargo was manifested versus actually unloaded.
+- **Situation:** A cargo vessel enters a port managed by the Mauritius Ports Authority, and its agent asks to unload part of the cargo at an unapproved coastal jetty without written authorisation from the Director-General.
+- **Detail:** Meanwhile, Customs suspects non-compliance on board and wants to halt unloading immediately, and also needs a reconciliation of what cargo was manifested versus actually unloaded.
 ---answer---
-Under Customs Act s.55(1), no person may load goods onto or unload goods from a ship except at a port, quay, wharf, or airport unless the Director-General gives written authorisation. Under s.54(a)–(b), all unloaded goods must either be landed at a place directed by the Director-General or transhipped/removed directly to the receiving ship or aircraft. Under s.55(2), the Director-General may, to ensure compliance with the Act, issue a written direction to the master prohibiting loading, unloading, or delivery of goods. Under s.57, the Mauritius Ports Authority must submit a return to the Director-General showing cargo manifested and unloaded, manifested but not unloaded, unloaded but not manifested, and removed from the place of landing.
+- **Answer:** Under Customs Act s.55(1), no person may load goods onto or unload goods from a ship except at a port, quay, wharf, or airport unless the Director-General gives written authorisation.
+- **Basis:** Under s.54(a)–(b), all unloaded goods must either be landed at a place directed by the Director-General or transhipped/removed directly to the receiving ship or aircraft.
+- **Basis:** Under s.55(2), the Director-General may, to ensure compliance with the Act, issue a written direction to the master prohibiting loading, unloading, or delivery of goods.
+- **Basis:** Under s.57, the Mauritius Ports Authority must submit a return to the Director-General showing cargo manifested and unloaded, manifested but not unloaded, unloaded but not manifested, and removed from the place of landing.
 {% endfloorCase %}
 
 {% streetRule %}
-Goods may only be loaded or unloaded at a port, quay, wharf, or airport unless the Director-General gives written authorisation, and unloaded goods must be landed as directed or transhipped directly (s.54–s.55). Port and airport operators must provide free office accommodation for Customs officers (s.56), the Mauritius Ports Authority must submit four-category cargo returns for ships entering its ports (s.57), and the Director of Shipping may refuse to admit anyone acting as master whose name is not on the ship's certificate of registry (s.53).
+- **Rule:** Goods may only be loaded or unloaded at a port, quay, wharf, or airport unless the Director-General gives written authorisation, and unloaded goods must be landed as directed or transhipped directly (s.54–s.55).
+- **Key point:** Port and airport operators must provide free office accommodation for Customs officers (s.56), the Mauritius Ports Authority must submit four-category cargo returns for ships entering its ports (s.57), and the Director of Shipping may refuse to admit anyone acting as master whose name is not on the ship's certificate of registry (s.53).
 {% endstreetRule %}
 
 {% why %}
-Section 55(2) states that it applies "for the purpose of ensuring compliance with this Act, by written direction to the master of a ship or aircraft, prohibit the loading and unloading or delivery of goods to or from". Section 57 states that Authority shall "submit to the Director-General, electronically or in such other manner as the Director-General may determine, a return showing the cargo which has bee". For s.53, s.54 and s.56, the Act does not state their purpose.
+- **Section 55(2):** Section 55(2) states that it applies "for the purpose of ensuring compliance with this Act, by written direction to the master of a ship or aircraft, prohibit the loading and unloading or delivery of goods to or from".
+- **Section 57:** Section 57 states that Authority shall "submit to the Director-General, electronically or in such other manner as the Director-General may determine, a return showing the cargo which has bee".
+- **Purpose:** For s.53, s.54 and s.56, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.53", "customs-act.txt" %}
@@ -38,7 +45,8 @@ ship as being the master thereof, or until his name has been so endorsed.
 
 ### What s.53 means
 
-A person cannot automatically act as the master of a ship if their name does not appear on the ship's certificate of registry. The Director of Shipping may refuse to admit that person to perform any act as master unless or until their name is inserted in or endorsed on the certificate of registry.
+- A person cannot automatically act as the master of a ship if their name does not appear on the ship's certificate of registry.
+- The Director of Shipping may refuse to admit that person to perform any act as master unless or until their name is inserted in or endorsed on the certificate of registry.
 
 Officer can:
 - Verify whether a person acting as master has been admitted by the Director of Shipping with their name inserted in or endorsed on the ship's certificate of registry (s.53).
@@ -57,7 +65,8 @@ transhipped or removed, as the case may be, or after conveyance thereto.
 
 ### What s.54 means
 
-Once goods are unloaded from an arriving aircraft or ship, they cannot be left anywhere at random. They must either be landed at the place directed by the Director-General, or be transhipped or removed directly (or after conveyance) to the ship or aircraft that will carry them onward.
+- Once goods are unloaded from an arriving aircraft or ship, they cannot be left anywhere at random.
+- They must either be landed at the place directed by the Director-General, or be transhipped or removed directly (or after conveyance) to the ship or aircraft that will carry them onward.
 
 Officer can:
 - Require all unloaded goods to be landed at a place directed by the Director-General, or transhipped/removed directly to the onward ship or aircraft (s.54(a)–(b)).
@@ -78,7 +87,8 @@ unloading or delivery of goods to or from the ship or aircraft, as the case may 
 
 ### What s.55 means
 
-Loading or unloading goods onto or from a ship or aircraft is restricted to a port, quay, wharf, or airport unless the Director-General grants written authorisation to do it elsewhere. In addition, to ensure compliance with the Act, the Director-General may issue a written direction to the master prohibiting loading, unloading, or delivery of goods to or from the vessel or aircraft.
+- Loading or unloading goods onto or from a ship or aircraft is restricted to a port, quay, wharf, or airport unless the Director-General grants written authorisation to do it elsewhere.
+- In addition, to ensure compliance with the Act, the Director-General may issue a written direction to the master prohibiting loading, unloading, or delivery of goods to or from the vessel or aircraft.
 
 Officer can:
 - Enforce the restriction that loading or unloading occur only at a port, quay, wharf, or airport unless written authorisation from the Director-General is held (s.55(1)).
@@ -98,7 +108,8 @@ of the officers employed at that port or airport.
 
 ### What s.56 means
 
-The owner or lessee of every port or airport must provide suitable office accommodation for Customs officers working there. The accommodation must be free of charge, reserved for the exclusive use of those officers, and to the Director-General's satisfaction.
+- The owner or lessee of every port or airport must provide suitable office accommodation for Customs officers working there.
+- The accommodation must be free of charge, reserved for the exclusive use of those officers, and to the Director-General's satisfaction.
 
 Officer can:
 - Occupy suitable office accommodation provided free of charge for the exclusive use of Customs officers employed at a port or airport, to the satisfaction of the Director-General (s.56).
@@ -123,7 +134,8 @@ determine, a return showing the cargo which has been-
 
 ### What s.57 means
 
-Whenever a ship enters a port managed by the Mauritius Ports Authority or another duly authorised authority, the Mauritius Ports Authority must submit a cargo return to the Director-General, electronically or in another manner the Director-General determines. The return must account for cargo in four categories: manifested and unloaded, manifested but not unloaded, unloaded but not manifested, and removed from the place of landing.
+- Whenever a ship enters a port managed by the Mauritius Ports Authority or another duly authorised authority, the Mauritius Ports Authority must submit a cargo return to the Director-General, electronically or in another manner the Director-General determines.
+- The return must account for cargo in four categories: manifested and unloaded, manifested but not unloaded, unloaded but not manifested, and removed from the place of landing.
 
 Officer can:
 - Require the Mauritius Ports Authority to submit an electronic or otherwise determined return covering all four cargo categories in s.57(a)–(d) when a ship enters a port under its management or that of another duly authorised authority (s.57).

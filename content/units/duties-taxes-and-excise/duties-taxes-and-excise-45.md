@@ -14,17 +14,19 @@ sources:
 ---
 
 {% floorCase %}
-A company applies for the transfer of an existing Part II liquor licence to both a new transferee and new premises, while an event organiser applies for a Part III occasional liquor licence for a two-day festival. Which Schedule form must each applicant submit, and which officials must sign the official-use section of the Part III form?
+- **Situation:** A company applies for the transfer of an existing Part II liquor licence to both a new transferee and new premises, while an event organiser applies for a Part III occasional liquor licence for a two-day festival.
+- **Question:** Which Schedule form must each applicant submit, and which officials must sign the official-use section of the Part III form?
 ---answer---
-The Part II licence transfer requires the Sixth Schedule, Part B form (Regulation 4), completing sections 1–6 including both section 4 (Particulars of Transferee) and section 5 (Particulars of New Premises), signed by both the licence holder and the transferee. The Part III occasional licence requires the Seventh Schedule form (Regulation 5), whose "FOR OFFICIAL USE ONLY" section requires both the Report of the Commissioner of Police and the Decision of the Director-General.
+- **Answer:** The Part II licence transfer requires the Sixth Schedule, Part B form (Regulation 4), completing sections 1–6 including both section 4 (Particulars of Transferee) and section 5 (Particulars of New Premises), signed by both the licence holder and the transferee.
+- **Basis:** The Part III occasional licence requires the Seventh Schedule form (Regulation 5), whose "FOR OFFICIAL USE ONLY" section requires both the Report of the Commissioner of Police and the Decision of the Director-General.
 {% endfloorCase %}
 
 {% streetRule %}
-The Fifth Schedule (Regulation 3) contained the statutory licence bond form (repealed by GN 266 of 2022, reg. 9 w.e.f. 3 October 2022); the Sixth Schedule (Regulation 4) sets out Part A (issue) and Part B (transfer) application forms for Part II licences; and the Seventh Schedule (Regulation 5) sets out the application form for Part III occasional and restaurant-extension licences.
+- **Rule:** The Fifth Schedule (Regulation 3) contained the statutory licence bond form (repealed by GN 266 of 2022, reg. 9 w.e.f. 3 October 2022); the Sixth Schedule (Regulation 4) sets out Part A (issue) and Part B (transfer) application forms for Part II licences; and the Seventh Schedule (Regulation 5) sets out the application form for Part III occasional and restaurant-extension licences.
 {% endstreetRule %}
 
 {% why %}
-Standardised application forms under regulations 4 and 5 ensure the Director-General receives uniform applicant, premises, transferee, compliance-history, and police-report details before deciding on Part II and Part III excise licences, while the historical Fifth Schedule bond form shows the former surety structure under regulation 3.
+- **Purpose:** Standardised application forms under regulations 4 and 5 ensure the Director-General receives uniform applicant, premises, transferee, compliance-history, and police-report details before deciding on Part II and Part III excise licences, while the historical Fifth Schedule bond form shows the former surety structure under regulation 3.
 {% endwhy %}
 
 {% law "Excise Regulations", "FIFTH SCHEDULE", "excise-regulations.txt" %}
@@ -56,7 +58,8 @@ Director-General
 
 ### What FIFTH SCHEDULE means
 
-The Fifth Schedule (originally required under regulation 3 and repealed by GN 266 of 2022, reg. 9 with effect from 3 October 2022) prescribed the bond form to be subscribed by an applicant for a licence or transfer of a licence. It recorded: (1) the Applicant (Principal) and any representative; (2) a compulsory 1st Surety and (3) an optional 2nd Surety, all jointly and severally bound to the Mauritius Revenue Authority for a stated sum in Rupees; the bond condition triggering realisation against movable and immovable property upon any breach of the Excise Act 1994 or its regulations during the licence period or while excisable goods remain at the premises; and signatures of the Principal, Surety/Sureties, and the Director-General as witness.
+- The Fifth Schedule (originally required under regulation 3 and repealed by GN 266 of 2022, reg. 9 with effect from 3 October 2022) prescribed the bond form to be subscribed by an applicant for a licence or transfer of a licence.
+- It recorded: (1) the Applicant (Principal) and any representative; (2) a compulsory 1st Surety and (3) an optional 2nd Surety, all jointly and severally bound to the Mauritius Revenue Authority for a stated sum in Rupees; the bond condition triggering realisation against movable and immovable property upon any breach of the Excise Act 1994 or its regulations during the licence period or while excisable goods remain at the premises; and signatures of the Principal, Surety/Sureties, and the Director-General as witness.
 
 Officer can:
 - Identify the repealed Fifth Schedule bond structure when reviewing historical files or pre-October 2022 licences under regulation 3 (FIFTH SCHEDULE).
@@ -152,7 +155,9 @@ Date Director-General
 
 ### What SIXTH SCHEDULE means
 
-The Sixth Schedule is required by regulation 4 for Part II excise licences and contains two distinct forms. Part A (issue of a Part II licence) records: (1) applicant particulars (name, address, NIC/BRN); (2) licence applied for; (3) premises details (address, town/village, district, owned or rented with owner's name, enclosed site plan, and other licences held); (4) compliance history (prior cancelled liquor licence or conviction for an offence or fraud/dishonesty); (5) applicant's signed declaration and capacity; and the Director-General's official decision. Part B (transfer of a Part II licence) records: (1) transferor particulars; (2) nature of licence held; (3) current licensed premises details; (4) transferee particulars (if transferring to another person); (5) new premises particulars (if transferring to new premises); (6) a joint declaration signed by both the licence holder and the transferee with their capacities; and the Director-General's official decision.
+- The Sixth Schedule is required by regulation 4 for Part II excise licences and contains two distinct forms.
+- Part A (issue of a Part II licence) records: (1) applicant particulars (name, address, NIC/BRN); (2) licence applied for; (3) premises details (address, town/village, district, owned or rented with owner's name, enclosed site plan, and other licences held); (4) compliance history (prior cancelled liquor licence or conviction for an offence or fraud/dishonesty); (5) applicant's signed declaration and capacity; and the Director-General's official decision.
+- Part B (transfer of a Part II licence) records: (1) transferor particulars; (2) nature of licence held; (3) current licensed premises details; (4) transferee particulars (if transferring to another person); (5) new premises particulars (if transferring to new premises); (6) a joint declaration signed by both the licence holder and the transferee with their capacities; and the Director-General's official decision.
 
 Officer can:
 - Check that a Part A application includes the site plan note, applicant NIC/BRN, compliance-history answers, and signed declaration, and that a Part B transfer application is signed by both the licence holder and transferee (SIXTH SCHEDULE, Parts A–B).
@@ -191,7 +196,8 @@ Date Director-General
 
 ### What SEVENTH SCHEDULE means
 
-The Seventh Schedule is required by regulation 5 for applying to the Director-General for a Part III licence—either Retailer of liquor and alcoholic products (Occasional) or Retailer of liquor and alcoholic products (Restaurant) (Extension). The form records the applicant's name (a), occupation (b), residence or office address (c), the exact start and end hours and dates, the precise situation of the premises (d), and the occasion (e), followed by the applicant's signature and an official-use section containing both the Report of the Commissioner of Police and the Decision of the Director-General.
+- The Seventh Schedule is required by regulation 5 for applying to the Director-General for a Part III licence—either Retailer of liquor and alcoholic products (Occasional) or Retailer of liquor and alcoholic products (Restaurant) (Extension).
+- The form records the applicant's name (a), occupation (b), residence or office address (c), the exact start and end hours and dates, the precise situation of the premises (d), and the occasion (e), followed by the applicant's signature and an official-use section containing both the Report of the Commissioner of Police and the Decision of the Director-General.
 
 Officer can:
 - Verify that a Part III application specifies the licence type, exact start/end hours and dates, premises location, occasion, applicant signature, and the Report of the Commissioner of Police before the Director-General's decision (SEVENTH SCHEDULE).

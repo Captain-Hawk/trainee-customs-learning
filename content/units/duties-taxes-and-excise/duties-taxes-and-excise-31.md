@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-A distiller-bottler completes denaturing a cask of alcohol in the distillery storeroom but forgets to add the word "Denatured" before "alcohol" on both ends of the cask. The same distiller-bottler plans to deliver 60 per cent ABV alcohol to a domestic buyer and also stores newly received alcohol at its bottling premises in the original sealed drums without Director-General authorisation. An officer inspects the premises.
+- **Situation:** A distiller-bottler completes denaturing a cask of alcohol in the distillery storeroom but forgets to add the word "Denatured" before "alcohol" on both ends of the cask.
+- **Detail:** The same distiller-bottler plans to deliver 60 per cent ABV alcohol to a domestic buyer and also stores newly received alcohol at its bottling premises in the original sealed drums without Director-General authorisation.
+- **Detail:** An officer inspects the premises.
 ---answer---
-Under Excise Regulations reg.83(3), once denaturing in a cask is completed, the word "Denatured" must immediately be marked legibly at each end of the cask before the word "alcohol". Under reg.85(2), no person may deliver alcohol of more than 55 per cent ABV from a distiller-bottler premises except for purposes of export, so domestic delivery at 60 per cent ABV is prohibited. Under reg.86(2), alcohol received at a bottling premises must be transferred to a vat or cask unless the Director-General authorises storage in its original sealed containers.
+- **Answer:** Under Excise Regulations reg.83(3), once denaturing in a cask is completed, the word "Denatured" must immediately be marked legibly at each end of the cask before the word "alcohol".
+- **Basis:** Under reg.85(2), no person may deliver alcohol of more than 55 per cent ABV from a distiller-bottler premises except for purposes of export, so domestic delivery at 60 per cent ABV is prohibited.
+- **Basis:** Under reg.86(2), alcohol received at a bottling premises must be transferred to a vat or cask unless the Director-General authorises storage in its original sealed containers.
 {% endfloorCase %}
 
 {% streetRule %}
-Alcohol for denaturing must be kept separated from potable spirits with casks marked at both ends and updated with "Denatured" upon completion (reg.83), distiller-bottlers must keep denatured and separate factory registers and may not deliver over 55% ABV locally (reg.84–85), and bottling premises must source alcohol only from distiller-bottlers, transfer it to vats unless authorised, and ensure compounded spirits have a density less than water (reg.86–87).
+- **Rule:** Alcohol for denaturing must be kept separated from potable spirits with casks marked at both ends and updated with "Denatured" upon completion (reg.83), distiller-bottlers must keep denatured and separate factory registers and may not deliver over 55% ABV locally (reg.84–85), and bottling premises must source alcohol only from distiller-bottlers, transfer it to vats unless authorised, and ensure compounded spirits have a density less than water (reg.86–87).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 83 to 87. Their direct effect is to separate denatured from potable spirits, mandate distiller-bottler record-keeping and domestic strength caps, and regulate alcohol sourcing, storage, and density at bottling premises.
+- The Regulations do not state their purpose for regulations 83 to 87.
+- **Purpose:** Their direct effect is to separate denatured from potable spirits, mandate distiller-bottler record-keeping and domestic strength caps, and regulate alcohol sourcing, storage, and density at bottling premises.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.83", "excise-regulations.txt" %}
@@ -45,7 +50,8 @@ immediately be marked in a legible manner at each end of the cask before the wor
 
 ### What reg.83 means
 
-Alcohol intended for denaturing must be stored in a vat or cask in the distillery storeroom, separated from spirits meant for human consumption as directed by the Director-General. If stored in a cask, both ends must be legibly marked with the litre contents, the distiller-bottler's name, and the word "alcohol"; as soon as denaturing is finished, the word "Denatured" must immediately be marked before "alcohol" at each end.
+- Alcohol intended for denaturing must be stored in a vat or cask in the distillery storeroom, separated from spirits meant for human consumption as directed by the Director-General.
+- If stored in a cask, both ends must be legibly marked with the litre contents, the distiller-bottler's name, and the word "alcohol"; as soon as denaturing is finished, the word "Denatured" must immediately be marked before "alcohol" at each end.
 
 Officer can:
 - Direct how alcohol intended for denaturing is separated from potable spirits in the distillery storeroom (reg.83(1)).
@@ -61,7 +67,8 @@ of all denatured alcohol manufactured and delivered by him.
 
 ### What reg.84 means
 
-Every distiller-bottler must keep a register at the distillery recording particulars of all denatured alcohol manufactured and delivered. The register must be maintained on site at the distillery.
+- Every distiller-bottler must keep a register at the distillery recording particulars of all denatured alcohol manufactured and delivered.
+- The register must be maintained on site at the distillery.
 
 Officer can:
 - Inspect the distiller-bottler's distillery register of all denatured alcohol manufactured and delivered (reg.84).
@@ -81,7 +88,8 @@ distiller-bottler premises except for purposes of export.
 
 ### What reg.85 means
 
-A distiller-bottler must maintain two separate registers: one for all goods (excisable or not) received and used in manufacture at the factory, and another for all excisable goods manufactured at and removed from the factory. In addition, nobody may deliver alcohol exceeding 55 per cent alcohol by volume from distiller-bottler premises unless it is for export.
+- A distiller-bottler must maintain two separate registers: one for all goods (excisable or not) received and used in manufacture at the factory, and another for all excisable goods manufactured at and removed from the factory.
+- In addition, nobody may deliver alcohol exceeding 55 per cent alcohol by volume from distiller-bottler premises unless it is for export.
 
 Officer can:
 - Require separate registers for manufacturing inputs and manufactured/removed excisable goods (reg.85(1)(a)–(b)).
@@ -100,7 +108,8 @@ bottling premises in its original sealed containers.
 
 ### What reg.86 means
 
-A distiller-bottler or a manufacturer of local rum and compounded spirits made from local rum may only purchase or obtain alcohol from a distiller-bottler. Once alcohol arrives at a bottling premises, the manufacturer must transfer it into a vat or cask unless the Director-General authorises storing it in its original sealed containers.
+- A distiller-bottler or a manufacturer of local rum and compounded spirits made from local rum may only purchase or obtain alcohol from a distiller-bottler.
+- Once alcohol arrives at a bottling premises, the manufacturer must transfer it into a vat or cask unless the Director-General authorises storing it in its original sealed containers.
 
 Officer can:
 - Enforce the requirement that distiller-bottlers and local rum/compounded spirits manufacturers source alcohol only from a distiller-bottler (reg.86(1)).
@@ -117,7 +126,8 @@ than that of water.
 
 ### What reg.87 means
 
-A distiller-bottler or manufacturer of local rum and compounded spirits made from local rum is prohibited from manufacturing, selling, or storing any compounded spirits whose density is not less than that of water. The prohibition covers production, sale, and storage alike.
+- A distiller-bottler or manufacturer of local rum and compounded spirits made from local rum is prohibited from manufacturing, selling, or storing any compounded spirits whose density is not less than that of water.
+- The prohibition covers production, sale, and storage alike.
 
 Officer can:
 - Prohibit the manufacture, sale, or storage of compounded spirits that do not have a density less than that of water (reg.87).

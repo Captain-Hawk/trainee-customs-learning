@@ -16,17 +16,23 @@ sources:
 ---
 
 {% floorCase %}
-A cargo ship arriving from Reunion Island submits its inward manifest 2 hours before arrival and begins breaking bulk before the Director-General has allowed it. On the same day, a foreign pleasure boat enters Mauritius and its owner later decides to extend its stay by three weeks without notifying Customs. What rules apply to each vessel, and what penalty applies to the late cargo report?
+- **Situation:** A cargo ship arriving from Reunion Island submits its inward manifest 2 hours before arrival and begins breaking bulk before the Director-General has allowed it.
+- **Detail:** On the same day, a foreign pleasure boat enters Mauritius and its owner later decides to extend its stay by three weeks without notifying Customs.
+- **Question:** What rules apply to each vessel, and what penalty applies to the late cargo report?
 ---answer---
-Under Customs Act s.49(1)(a)(i), a ship arriving from Reunion Island must deliver its inward manifest not later than 5 hours before arrival, and under s.49(2)(a) every report must be made before bulk is broken unless otherwise especially allowed by the Director-General. For failing to comply with s.49(1), the person is liable under s.49(3) to a penalty of 500 rupees for each day of non-compliance (including Saturdays and public holidays), up to a maximum of 5,000 rupees, claimed by written notice under s.49(4). For the foreign pleasure boat, s.48(1) requires a written declaration in prescribed form on the purpose and duration of stay, and s.48(2) requires immediate notification to the Director-General of any change in the content of that declaration.
+- **Answer:** Under Customs Act s.49(1)(a)(i), a ship arriving from Reunion Island must deliver its inward manifest not later than 5 hours before arrival, and under s.49(2)(a) every report must be made before bulk is broken unless otherwise especially allowed by the Director-General.
+- **Basis:** For failing to comply with s.49(1), the person is liable under s.49(3) to a penalty of 500 rupees for each day of non-compliance (including Saturdays and public holidays), up to a maximum of 5,000 rupees, claimed by written notice under s.49(4).
+- **Basis:** For the foreign pleasure boat, s.48(1) requires a written declaration in prescribed form on the purpose and duration of stay, and s.48(2) requires immediate notification to the Director-General of any change in the content of that declaration.
 {% endfloorCase %}
 
 {% streetRule %}
-Every arriving ship or aircraft must submit a full inward manifest within strict pre-arrival or post-loading deadlines and before breaking bulk, or face a daily penalty of 500 rupees capped at 5,000 rupees (s.49). Foreign pleasure boats must declare their purpose and stay and report changes immediately (s.48), transit vessels with no Mauritius cargo must deposit their loading-port manifest until outward clearance (s.50), wrecked ships must still report cargo as far as possible (s.51), and ship tonnage follows the certificate of registry (s.52).
+- **Rule:** Every arriving ship or aircraft must submit a full inward manifest within strict pre-arrival or post-loading deadlines and before breaking bulk, or face a daily penalty of 500 rupees capped at 5,000 rupees (s.49).
+- **Key point:** Foreign pleasure boats must declare their purpose and stay and report changes immediately (s.48), transit vessels with no Mauritius cargo must deposit their loading-port manifest until outward clearance (s.50), wrecked ships must still report cargo as far as possible (s.51), and ship tonnage follows the certificate of registry (s.52).
 {% endstreetRule %}
 
 {% why %}
-Section 49(4) states that The Director-General shall "issue to the master, owner or duly authorised agent of a ship or an aircraft a written notice claiming the amount of penalty referred to in subsection". For s.48, s.50, s.51 and s.52, the Act does not state their purpose.
+- **Section 49(4):** Section 49(4) states that The Director-General shall "issue to the master, owner or duly authorised agent of a ship or an aircraft a written notice claiming the amount of penalty referred to in subsection".
+- **Purpose:** For s.48, s.50, s.51 and s.52, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.48", "customs-act.txt" %}
@@ -45,7 +51,9 @@ may be payable in respect of the boat or any cargo or stores in the boat.
 
 ### What s.48 means
 
-When a foreign pleasure boat enters Mauritius, its owner or master must give the Director-General a written declaration in the prescribed form stating why the boat is in Mauritius and how long it will stay. If anything in that declaration changes, the owner or master must notify the Director-General immediately. Making this declaration does not affect any duty, excise duty, or taxes payable on the boat, its cargo, or its stores.
+- When a foreign pleasure boat enters Mauritius, its owner or master must give the Director-General a written declaration in the prescribed form stating why the boat is in Mauritius and how long it will stay.
+- If anything in that declaration changes, the owner or master must notify the Director-General immediately.
+- Making this declaration does not affect any duty, excise duty, or taxes payable on the boat, its cargo, or its stores.
 
 Officer can:
 - Require the owner or master of an entering foreign pleasure boat to submit a written declaration in prescribed form stating the purpose of its presence and duration of stay, and to notify any change immediately (s.48(1)–(2)).
@@ -113,7 +121,9 @@ accordance with the Revenue Tribunal Act 2025.
 
 ### What s.49 means
 
-The master, owner, or duly authorised agent of every ship or aircraft arriving from abroad must deliver a full and complete inward manifest covering the vessel or aircraft, cargo, and passengers within strict statutory deadlines: for ships from Reunion Island or Madagascar, at least 5 hours before arrival; for ships from any other port, within 24 hours after loading at the last port of departure; for flights up to 4 hours, when the wheels retract after take-off; and for flights over 4 hours, at least 4 hours before arrival. The report must be made before bulk is broken unless the Director-General specially allows otherwise, though obvious errors may be amended with permission. Non-compliance with subsection (1) attracts a penalty of 500 rupees per day (including Saturdays and public holidays) capped at 5,000 rupees, claimed by written notice, with a right to object under s.24A(3) and appeal to the Revenue Tribunal.
+- The master, owner, or duly authorised agent of every ship or aircraft arriving from abroad must deliver a full and complete inward manifest covering the vessel or aircraft, cargo, and passengers within strict statutory deadlines: for ships from Reunion Island or Madagascar, at least 5 hours before arrival; for ships from any other port, within 24 hours after loading at the last port of departure; for flights up to 4 hours, when the wheels retract after take-off; and for flights over 4 hours, at least 4 hours before arrival.
+- The report must be made before bulk is broken unless the Director-General specially allows otherwise, though obvious errors may be amended with permission.
+- Non-compliance with subsection (1) attracts a penalty of 500 rupees per day (including Saturdays and public holidays) capped at 5,000 rupees, claimed by written notice, with a right to object under s.24A(3) and appeal to the Revenue Tribunal.
 
 Officer can:
 - Require a full and complete inward manifest in electronic form (including via SITA or another approved system) or another acceptable manner within the deadlines in s.49(1)(a)–(b) and before bulk is broken (s.49(1)–(2)(a)).
@@ -135,7 +145,8 @@ outwards.
 
 ### What s.50 means
 
-If a loaded ship or aircraft arrives in Mauritius carrying no goods destined for any Mauritian port, the master must still deposit the manifest from its loading port when reporting arrival. Customs holds that manifest and returns it to the master when the ship or aircraft clears outwards.
+- If a loaded ship or aircraft arrives in Mauritius carrying no goods destined for any Mauritian port, the master must still deposit the manifest from its loading port when reporting arrival.
+- Customs holds that manifest and returns it to the master when the ship or aircraft clears outwards.
 
 Officer can:
 - Require the master of a laden ship or aircraft with no goods for Mauritius to deposit the loading-port manifest on reporting arrival (s.50(1)).
@@ -154,7 +165,8 @@ possible for him to do so.
 
 ### What s.51 means
 
-If a ship is lost or wrecked on the coast of Mauritius, the reporting obligation does not disappear. The master, owner, or duly authorised agent must report the ship and its cargo without unnecessary delay by delivering a manifest to the Director-General so far as it is possible to do so.
+- If a ship is lost or wrecked on the coast of Mauritius, the reporting obligation does not disappear.
+- The master, owner, or duly authorised agent must report the ship and its cargo without unnecessary delay by delivering a manifest to the Director-General so far as it is possible to do so.
 
 Officer can:
 - Require the master, owner, or duly authorised agent of a ship lost or wrecked on the coast of Mauritius to deliver a manifest reporting the ship and cargo without unnecessary delay, so far as possible (s.51).
@@ -170,7 +182,8 @@ certificate of registry of such ship.
 
 ### What s.52 means
 
-Whenever the Customs Act refers to a ship's tonnage, the official figure is the tonnage recorded in the ship's certificate of registry. Officers use that registered figure rather than estimating tonnage separately.
+- Whenever the Customs Act refers to a ship's tonnage, the official figure is the tonnage recorded in the ship's certificate of registry.
+- Officers use that registered figure rather than estimating tonnage separately.
 
 Officer can:
 - Use the tonnage specified in the ship's certificate of registry as the ship's tonnage for the purposes of the Act (s.52).

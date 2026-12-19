@@ -13,17 +13,19 @@ sources:
 ---
 
 {% floorCase %}
-A customs broker submits an import bill of entry for air-freighted electronics and later lodges an amendment to correct the consignment details, while also submitting a separate export bill of entry on the same day. Which documents relating to entry of goods are listed in the Third Schedule, and what processing fees apply to the import bill of entry, the export bill of entry, and the amended bill of entry under the Fifth Schedule?
+- **Situation:** A customs broker submits an import bill of entry for air-freighted electronics and later lodges an amendment to correct the consignment details, while also submitting a separate export bill of entry on the same day.
+- **Question:** Which documents relating to entry of goods are listed in the Third Schedule, and what processing fees apply to the import bill of entry, the export bill of entry, and the amended bill of entry under the Fifth Schedule?
 ---answer---
-Under the Customs Act THIRD SCHEDULE (serving s.16(2)(b) and s.16B(4)), the listed documents relating to entry of any goods are the bill of lading, seaway bill or airway bill, as the case may be [THIRD SCHEDULE], and the invoice [THIRD SCHEDULE]. Under the Customs Act FIFTH SCHEDULE (serving s.35(3)), the processing fee per bill of entry is Rs 140 for an import bill of entry [FIFTH SCHEDULE, item 1], Rs 70 for an export bill of entry [FIFTH SCHEDULE, item 2], and Rs 50 for every amended bill of entry [FIFTH SCHEDULE, item 3].
+- **Answer:** Under the Customs Act THIRD SCHEDULE (serving s.16(2)(b) and s.16B(4)), the listed documents relating to entry of any goods are the bill of lading, seaway bill or airway bill, as the case may be [THIRD SCHEDULE], and the invoice [THIRD SCHEDULE].
+- **Basis:** Under the Customs Act FIFTH SCHEDULE (serving s.35(3)), the processing fee per bill of entry is Rs 140 for an import bill of entry [FIFTH SCHEDULE, item 1], Rs 70 for an export bill of entry [FIFTH SCHEDULE, item 2], and Rs 50 for every amended bill of entry [FIFTH SCHEDULE, item 3].
 {% endfloorCase %}
 
 {% streetRule %}
-The Third Schedule lists the two statutory documents relating to entry of any goods under s.16(2)(b) and s.16B(4) (transport document and invoice), and the Fifth Schedule sets the processing fee per bill of entry under s.35(3): Rs 140 for import, Rs 70 for export, and Rs 50 for every amendment.
+- **Rule:** The Third Schedule lists the two statutory documents relating to entry of any goods under s.16(2)(b) and s.16B(4) (transport document and invoice), and the Fifth Schedule sets the processing fee per bill of entry under s.35(3): Rs 140 for import, Rs 70 for export, and Rs 50 for every amendment.
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+- The Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "THIRD SCHEDULE", "customs-act.txt" %}
@@ -39,7 +41,8 @@ Invoice
 
 ### What THIRD SCHEDULE means
 
-The Third Schedule serves Customs Act s.16(2)(b) and s.16B(4) by specifying the documents relating to the entry of any goods. It lists the applicable transport document (bill of lading, seaway bill, or airway bill, depending on the mode of carriage) and the invoice.
+- The Third Schedule serves Customs Act s.16(2)(b) and s.16B(4) by specifying the documents relating to the entry of any goods.
+- It lists the applicable transport document (bill of lading, seaway bill, or airway bill, depending on the mode of carriage) and the invoice.
 
 | Documents relating to entry of any goods |
 | --- |
@@ -65,7 +68,8 @@ PER BILL OF ENTRY
 
 ### What FIFTH SCHEDULE means
 
-The Fifth Schedule serves Customs Act s.35(3) by fixing the processing fee in rupees payable per bill of entry. It sets separate flat amounts for an import bill of entry, an export bill of entry, and every amended bill of entry.
+- The Fifth Schedule serves Customs Act s.35(3) by fixing the processing fee in rupees payable per bill of entry.
+- It sets separate flat amounts for an import bill of entry, an export bill of entry, and every amended bill of entry.
 
 | Item | Description | Processing fee per bill of entry (Rs) |
 | --- | --- | --- |

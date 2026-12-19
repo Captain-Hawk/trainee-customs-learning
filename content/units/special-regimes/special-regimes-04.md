@@ -16,17 +16,23 @@ sources:
 ---
 
 {% floorCase %}
-A shipping agent submits a paper transhipment declaration for cargo arriving at Port Louis that must leave the customs area before re-export. At the same wharf, the master of a small vessel trading solely round the coast of Mauritius refuses to tell a boarding officer what cargo is on board because the master thinks coasting rules do not apply to local coastal runs. Meanwhile, an importer asks to take small samples of goods still under Customs control without passing a bill of entry. What does each regulation require?
+- **Situation:** A shipping agent submits a paper transhipment declaration for cargo arriving at Port Louis that must leave the customs area before re-export.
+- **Detail:** At the same wharf, the master of a small vessel trading solely round the coast of Mauritius refuses to tell a boarding officer what cargo is on board because the master thinks coasting rules do not apply to local coastal runs.
+- **Detail:** Meanwhile, an importer asks to take small samples of goods still under Customs control without passing a bill of entry.
+- **Question:** What does each regulation require?
 ---answer---
-Transhipment entries must be made on Single Goods Declaration Form No. 36 electronically through TradeNet (receiving the entry from the cargo community system), and if transhipment goods must leave the customs area prior to transhipment they must be warehoused as the Comptroller directs (reg.73(1)–(2)). Although Form No. 22 under reg.74 does not apply to a vessel trading solely round the coast of Mauritius, the master must still, when required by any officer, declare the quantity and description of all goods on board with full particulars of the place and date of loading and discharge (reg.75). The importer may take small quantities of samples without entry only by applying in writing to the Comptroller with the importing craft's report details, warehousing date if applicable, package marks and numbers, and an undertaking to pay duty, excise duty, and taxes on the samples when perfect entries are passed (reg.76(1)–(2)).
+- **Answer:** Transhipment entries must be made on Single Goods Declaration Form No. 36 electronically through TradeNet (receiving the entry from the cargo community system), and if transhipment goods must leave the customs area prior to transhipment they must be warehoused as the Comptroller directs (reg.73(1)–(2)).
+- **Basis:** Although Form No. 22 under reg.74 does not apply to a vessel trading solely round the coast of Mauritius, the master must still, when required by any officer, declare the quantity and description of all goods on board with full particulars of the place and date of loading and discharge (reg.75).
+- **Basis:** The importer may take small quantities of samples without entry only by applying in writing to the Comptroller with the importing craft's report details, warehousing date if applicable, package marks and numbers, and an undertaking to pay duty, excise duty, and taxes on the samples when perfect entries are passed (reg.76(1)–(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-Transhipment entries go electronically via TradeNet on Form No. 36 and goods leaving the customs area must be warehoused as directed (reg.73); coasting craft to or from dependencies declare cargo on Form No. 22 (reg.74), goods to or from Agalega, Rodrigues, or St Brandon use Forms 33–35 (reg.74A), and round-Mauritius coasters must still declare cargo particulars on officer demand (reg.75). Importers may take small samples without entry only on written application with a duty-payment undertaking (reg.76).
+- **Rule:** Transhipment entries go electronically via TradeNet on Form No. 36 and goods leaving the customs area must be warehoused as directed (reg.73); coasting craft to or from dependencies declare cargo on Form No. 22 (reg.74), goods to or from Agalega, Rodrigues, or St Brandon use Forms 33–35 (reg.74A), and round-Mauritius coasters must still declare cargo particulars on officer demand (reg.75).
+- **Key point:** Importers may take small samples without entry only on written application with a duty-payment undertaking (reg.76).
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+- The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.73", "customs-regulations.txt" %}
@@ -44,7 +50,8 @@ they shall be warehoused as the Comptroller may direct.
 
 ### What reg.73 means
 
-Transhipment entries under section 110 of the Customs Act must be lodged on Single Goods Declaration Form No. 36 electronically through TradeNet, which receives the entry from the cargo community system. If transhipment goods have to leave the customs area before being transhipped, they must be warehoused as directed by the Comptroller.
+- Transhipment entries under section 110 of the Customs Act must be lodged on Single Goods Declaration Form No. 36 electronically through TradeNet, which receives the entry from the cargo community system.
+- If transhipment goods have to leave the customs area before being transhipped, they must be warehoused as directed by the Comptroller.
 
 Officer can:
 - Require transhipment entries to be made electronically through TradeNet on Single Goods Declaration Form No. 36 (reg.73(1)–(1A)).
@@ -66,7 +73,8 @@ Comptroller as the clearance for the intended voyage.
 
 ### What reg.74 means
 
-Whenever a coasting aircraft or ship arrives from or is about to depart for a dependency of Mauritius, the master must declare all cargo carried on Form No. 22 and supply the copies required by the Comptroller. For a departing coasting craft, once all legal requirements are met, the Comptroller issues one copy of Form No. 22 as clearance for the intended voyage.
+- Whenever a coasting aircraft or ship arrives from or is about to depart for a dependency of Mauritius, the master must declare all cargo carried on Form No. 22 and supply the copies required by the Comptroller.
+- For a departing coasting craft, once all legal requirements are met, the Comptroller issues one copy of Form No. 22 as clearance for the intended voyage.
 
 Officer can:
 - Require the master of a coasting aircraft or ship arriving from or departing to a dependency of Mauritius to declare all cargo on Form No. 22 and furnish required copies (reg.74(1)).
@@ -83,7 +91,7 @@ shall be entered under the appropriate Form No. 33, 34 or 35 as specified in the
 
 ### What reg.74A means
 
-Goods imported from, exported to, or re-exported to Agalega, Rodrigues, or St Brandon must be entered using the appropriate form—Form No. 33, 34, or 35—specified in the First Schedule.
+- Goods imported from, exported to, or re-exported to Agalega, Rodrigues, or St Brandon must be entered using the appropriate form—Form No. 33, 34, or 35—specified in the First Schedule.
 
 Officer can:
 - Require goods imported from or exported or re-exported to Agalega, Rodrigues, or St Brandon to be entered on the appropriate Form No. 33, 34, or 35 (reg.74A).
@@ -102,7 +110,8 @@ the place and date of loading and discharge.
 
 ### What reg.75 means
 
-A coasting vessel engaged solely in trade round the coast of Mauritius does not have to file Form No. 22 under regulation 74. However, whenever any officer requires it, the master must declare the quantity and description of all goods on board along with full particulars of the place and date of loading and discharge.
+- A coasting vessel engaged solely in trade round the coast of Mauritius does not have to file Form No. 22 under regulation 74.
+- However, whenever any officer requires it, the master must declare the quantity and description of all goods on board along with full particulars of the place and date of loading and discharge.
 
 Officer can:
 - Require the master of a coasting vessel trading solely round the coast of Mauritius to declare the quantity, description, and loading and discharge places and dates of all goods on board (reg.75).
@@ -124,7 +133,8 @@ perfect entries are passed for the goods.
 
 ### What reg.76 means
 
-An importer may take small quantities of samples from goods under Customs control without first passing an entry, provided a written application is made to the Comptroller. The application must state the importing aircraft or ship's report name and date, the warehousing date if applicable, and the package marks and numbers, and must include an undertaking to pay duty, excise duty, and taxes on the samples when perfect entries are passed.
+- An importer may take small quantities of samples from goods under Customs control without first passing an entry, provided a written application is made to the Comptroller.
+- The application must state the importing aircraft or ship's report name and date, the warehousing date if applicable, and the package marks and numbers, and must include an undertaking to pay duty, excise duty, and taxes on the samples when perfect entries are passed.
 
 Officer can:
 - Allow an importer to take small quantities of samples from goods under Customs control without entry upon a compliant written application containing the required particulars and duty-payment undertaking (reg.76(1)–(2)).

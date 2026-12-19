@@ -16,17 +16,22 @@ sources:
 ---
 
 {% floorCase %}
-Acting on reasonable suspicion that a van is carrying illicitly distilled alcohol, an excise officer stops and searches the vehicle, finds unmarked spirit containers, arrests the driver without a warrant, searches the driver, and seizes both the van and the alcohol. The officer asks how long the driver may be held before referral to the Police, when a notice of seizure must be served, and what to do if the seized alcohol is suspected to be injurious to health.
+- **Situation:** Acting on reasonable suspicion that a van is carrying illicitly distilled alcohol, an excise officer stops and searches the vehicle, finds unmarked spirit containers, arrests the driver without a warrant, searches the driver, and seizes both the van and the alcohol.
+- **Detail:** The officer asks how long the driver may be held before referral to the Police, when a notice of seizure must be served, and what to do if the seized alcohol is suspected to be injurious to health.
 ---answer---
-Under Excise Act s.32(1), an officer may stop and search any vehicle upon reasonable suspicion of evidence of an offence under the Act (failing to stop or permit search is an offence under s.32(2)). Under s.33(1)–(3), an officer may arrest without warrant a person reasonably suspected of having committed or being about to commit an offence, search the arrested person without warrant, and must refer the person to the Police as soon as practicable and at any rate within 24 hours of arrest. Under s.34(1)–(2), the officer may seize the excisable goods and vehicle, and the Director-General must serve a notice of seizure stating the reasons within 21 days of seizure. If the Director-General reasonably suspects the seized excisable goods contain a substance that renders or is likely to render them injurious to health, s.34(5) allows causing the goods to be destroyed.
+- **Answer:** Under Excise Act s.32(1), an officer may stop and search any vehicle upon reasonable suspicion of evidence of an offence under the Act (failing to stop or permit search is an offence under s.32(2)).
+- **Basis:** Under s.33(1)–(3), an officer may arrest without warrant a person reasonably suspected of having committed or being about to commit an offence, search the arrested person without warrant, and must refer the person to the Police as soon as practicable and at any rate within 24 hours of arrest.
+- **Basis:** Under s.34(1)–(2), the officer may seize the excisable goods and vehicle, and the Director-General must serve a notice of seizure stating the reasons within 21 days of seizure.
+- **Basis:** If the Director-General reasonably suspects the seized excisable goods contain a substance that renders or is likely to render them injurious to health, s.34(5) allows causing the goods to be destroyed.
 {% endfloorCase %}
 
 {% streetRule %}
-The Director-General may issue a prescribed search warrant on reasonable suspicion (s.30), with officers entitled to police and other assistance (s.31); officers may on reasonable suspicion stop and search vehicles (s.32), arrest and search suspects without warrant provided they refer them to Police within 24 hours (s.33), and seize suspect goods, apparatus, or vehicles with a 21-day notice of seizure stating reasons (s.34).
+- **Rule:** The Director-General may issue a prescribed search warrant on reasonable suspicion (s.30), with officers entitled to police and other assistance (s.31); officers may on reasonable suspicion stop and search vehicles (s.32), arrest and search suspects without warrant provided they refer them to Police within 24 hours (s.33), and seize suspect goods, apparatus, or vehicles with a 21-day notice of seizure stating reasons (s.34).
 {% endstreetRule %}
 
 {% why %}
-Section 32(1) states its purpose: ascertaining whether a vehicle contains any evidence of the commission of an offence under the Act. For sections 30, 31, 33, and 34, the Act does not state its purpose; their direct effect is to equip officers with warrant-based premises search, vehicle stop-and-search, warrantless arrest/search, and seizure/disposal powers.
+- **Section 32(1):** Section 32(1) states its purpose: ascertaining whether a vehicle contains any evidence of the commission of an offence under the Act.
+- For sections 30, 31, 33, and 34, the Act does not state its purpose; their direct effect is to equip officers with warrant-based premises search, vehicle stop-and-search, warrantless arrest/search, and seizure/disposal powers.
 {% endwhy %}
 
 {% law "Excise Act", "s.30", "excise-act.txt" %}
@@ -39,7 +44,8 @@ search of any premises and the seizure of any goods, apparatus and record or doc
 
 ### What s.30 means
 
-When the Director-General reasonably suspects that an Excise Act offence has been, is being, or is likely to be committed, the Director-General may issue a search warrant in the prescribed form to an officer. The warrant authorises searching any premises and seizing goods, apparatus, records, or documents.
+- When the Director-General reasonably suspects that an Excise Act offence has been, is being, or is likely to be committed, the Director-General may issue a search warrant in the prescribed form to an officer.
+- The warrant authorises searching any premises and seizing goods, apparatus, records, or documents.
 
 Officer can:
 - Execute a search warrant issued in the prescribed form by the Director-General to search any premises and seize goods, apparatus, records, or documents upon reasonable suspicion of an Excise Act offence (s.30).
@@ -55,7 +61,8 @@ such other persons as he thinks necessary.
 
 ### What s.31 means
 
-An officer executing a search warrant issued under s.30 may be assisted by any police officer. The officer may also take assistance from any other persons the officer thinks necessary.
+- An officer executing a search warrant issued under s.30 may be assisted by any police officer.
+- The officer may also take assistance from any other persons the officer thinks necessary.
 
 Officer can:
 - Take assistance from any police officer and such other persons as the officer thinks necessary when acting under a s.30 search warrant (s.31).
@@ -74,7 +81,8 @@ by any such officer shall commit an offence.
 
 ### What s.32 means
 
-Upon reasonable suspicion, an officer may stop and search any vehicle to check whether it contains evidence of an Excise Act offence. A driver who fails to stop or refuses to permit the search commits an offence.
+- Upon reasonable suspicion, an officer may stop and search any vehicle to check whether it contains evidence of an Excise Act offence.
+- A driver who fails to stop or refuses to permit the search commits an offence.
 
 Officer can:
 - Stop and search any vehicle upon reasonable suspicion to ascertain whether it contains evidence of an Excise Act offence (s.32(1)).
@@ -93,7 +101,8 @@ arrest, be referred to the Police.
 
 ### What s.33 means
 
-An officer may arrest without warrant anyone reasonably suspected of having committed or being about to commit an Excise Act offence, and may search the arrested person without warrant. Every arrested person must be referred to the Police as soon as practicable and in any event within 24 hours of arrest.
+- An officer may arrest without warrant anyone reasonably suspected of having committed or being about to commit an Excise Act offence, and may search the arrested person without warrant.
+- Every arrested person must be referred to the Police as soon as practicable and in any event within 24 hours of arrest.
 
 Officer can:
 - Arrest without warrant any person reasonably suspected of having committed or being about to commit an Excise Act offence, and search that arrested person without warrant (s.33(1)–(2)).
@@ -142,7 +151,8 @@ excisable goods, injurious to health, he may cause the goods to be destroyed.
 
 ### What s.34 means
 
-An officer who reasonably suspects that excisable goods, apparatus, materials, vehicles, or articles are connected to an Excise Act offence may seize them and produce them to a Court (or to the Director-General for s.50 compounding). The Director-General must serve a notice of seizure stating reasons within 21 days; the claimant has 1 month to give written claim notice and 3 months from that notice to file a court action, failing which the Director-General may sell or dispose of the goods (with escrow proceeds for wasting/perishable criminal-proceeding sales), and may destroy seized excisable goods reasonably suspected to be injurious to health.
+- An officer who reasonably suspects that excisable goods, apparatus, materials, vehicles, or articles are connected to an Excise Act offence may seize them and produce them to a Court (or to the Director-General for s.50 compounding).
+- The Director-General must serve a notice of seizure stating reasons within 21 days; the claimant has 1 month to give written claim notice and 3 months from that notice to file a court action, failing which the Director-General may sell or dispose of the goods (with escrow proceeds for wasting/perishable criminal-proceeding sales), and may destroy seized excisable goods reasonably suspected to be injurious to health.
 
 Officer can:
 - Seize excisable goods, apparatus, material, vehicles, or articles reasonably suspected of being the subject matter of or used in an Excise Act offence (s.34(1)).
