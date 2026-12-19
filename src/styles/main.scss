@@ -1349,3 +1349,53 @@ $alc-chapter-colours: (
   margin-top: 0;
   margin-bottom: govuk-spacing(3);
 }
+
+// Site search
+.alc-header__search {
+  display: flex;
+  gap: govuk-spacing(1);
+  align-items: center;
+  position: relative;
+  margin-left: auto;
+}
+.alc-header__search-input {
+  width: 190px;
+  min-height: 40px;
+  padding: 5px 8px;
+  font-size: 16px;
+}
+.alc-header__search-button {
+  min-height: 40px;
+  padding: 0 govuk-spacing(3);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: govuk-colour("black");
+  background: govuk-colour("white");
+  border: 2px solid govuk-colour("white");
+  &:focus { @include govuk-focused-text; }
+}
+[data-alc-search] { position: relative; }
+.alc-suggest {
+  position: absolute;
+  z-index: 50;
+  left: 0;
+  right: 0;
+  top: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: govuk-colour("white");
+  color: govuk-colour("black");
+  border: 2px solid govuk-colour("black");
+  min-width: 260px;
+}
+.alc-suggest__option {
+  padding: 8px 10px;
+  cursor: pointer;
+  font-size: 19px;
+  &[aria-selected="true"], &:hover { background: govuk-colour("blue"); color: govuk-colour("white"); }
+}
+.alc-search__big { width: 100%; max-width: 560px; }
+.alc-search__snippet mark { background: #ffdd00; color: govuk-colour("black"); padding: 0 1px; }
+.alc-search-group { margin-bottom: govuk-spacing(4); list-style: none; }

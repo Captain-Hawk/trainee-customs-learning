@@ -81,129 +81,206 @@
   }
 
   function initSearch() {
-    const input = document.getElementById("alc-search-input");
+    const inputs = Array.from(document.querySelectorAll("[data-alc-search-input]"));
+    if (!inputs.length) return;
     const resultsEl = document.getElementById("alc-search-results");
     const statusEl = document.getElementById("alc-search-status");
-    if (!input || !resultsEl || !statusEl) return;
+    const pageInput = document.getElementById("alc-search-input");
+    const GROUP_ORDER = ["Units", "Allowances", "Quick reference", "Definitions", "Summaries"];
+    const PER_GROUP = 5;
+    let engine = null;
+    let loading = null;
+    let showAll = false;
 
-    let indexPromise = null;
-    function getIndex() {
-      if (!indexPromise) {
-        indexPromise = fetch(PREFIX + "search-index.json")
-          .then((r) => (r.ok ? r.json() : []))
-          .catch(() => []);
+    function loadScript(src, ready) {
+      return new Promise((resolve, reject) => {
+        if (ready()) return resolve();
+        const s = document.createElement("script");
+        s.src = src;
+        s.onload = resolve;
+        s.onerror = reject;
+        document.head.appendChild(s);
+      });
+    }
+    function getEngine() {
+      if (engine) return Promise.resolve(engine);
+      if (!loading) {
+        loading = Promise.all([
+          loadScript(PREFIX + "assets/minisearch.js", () => window.MiniSearch),
+          loadScript(PREFIX + "assets/search-core.js", () => window.ALCSearchCore),
+          fetch(PREFIX + "search-index.json").then((r) => r.json())
+        ]).then(([, , idx]) => {
+          const core = window.ALCSearchCore;
+          const ms = new window.MiniSearch(core.miniOptions());
+          ms.addAll(idx.docs);
+          engine = { ms, core, synonyms: idx.synonyms || [] };
+          return engine;
+        });
       }
-      return indexPromise;
+      return loading;
     }
 
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+    function esc(str) {
+      return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
-
-    function normQuery(str) {
-      return String(str || "")
-        .toLowerCase()
-        .replace(/[“”"'‘’]/g, "")
-        .replace(/\s+/g, " ")
-        .trim();
+    function href(url) {
+      return PREFIX + url;
     }
-
-    function singularise(word) {
-      if (word.endsWith("ies") && word.length > 4) return word.slice(0, -3) + "y";
-      if (word.endsWith("es") && word.length > 4) return word.slice(0, -2);
-      if (word.endsWith("s") && word.length > 3) return word.slice(0, -1);
-      return word;
-    }
-
-    input.addEventListener("input", async () => {
-      const q = normQuery(input.value);
-      if (!q) {
-        resultsEl.hidden = true;
-        resultsEl.innerHTML = "";
-        statusEl.textContent = "";
-        return;
+    function snippet(r, words) {
+      const text = (r.text || r.law || "").replace(/\s+/g, " ");
+      if (!text) return "";
+      const low = text.toLowerCase();
+      let at = -1;
+      for (const w of words) {
+        const i = low.indexOf(w);
+        if (i !== -1 && (at === -1 || i < at)) at = i;
       }
+      const start = Math.max(0, at === -1 ? 0 : at - 60);
+      let part = text.slice(start, start + 170);
+      let html = esc(part);
+      words
+        .filter((w) => w.length > 1)
+        .sort((a, b) => b.length - a.length)
+        .forEach((w) => {
+          html = html.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[a-z0-9]*)", "gi"), "<mark>$1</mark>");
+        });
+      return (start > 0 ? "&hellip;" : "") + html + (start + 170 < text.length ? "&hellip;" : "");
+    }
 
-      const qSing = singularise(q);
-      const items = await getIndex();
+    function renderResults(q) {
+      return getEngine().then((e) => {
+        const { results, fallback } = e.core.runSearch(e.ms, q, e.synonyms);
+        const words = e.core.tokenize(q).filter((w) => !/^s\d/.test(w) && !/^reg\d/.test(w));
+        const groups = {};
+        results.forEach((r) => (groups[r.group] = groups[r.group] || []).push(r));
+        let html = "";
+        GROUP_ORDER.slice().sort((a, b) => (groups[b] ? groups[b][0].score : -1) - (groups[a] ? groups[a][0].score : -1)).forEach((g) => {
+          const list = groups[g];
+          if (!list) return;
+          const shown = showAll ? list : list.slice(0, PER_GROUP);
+          html += `<li class="alc-search-group"><h3 class="govuk-heading-s govuk-!-margin-bottom-2">${g} (${list.length})</h3><ul class="govuk-list">`;
+          shown.forEach((r) => {
+            const sub = [r.chapter, r.label].filter(Boolean).join(" · ");
+            html += `<li class="alc-search__item" data-result-type="${esc(r.kind)}">
+              <a class="govuk-link govuk-!-font-weight-bold" href="${esc(href(r.url))}">${esc(r.title)}</a>
+              <div class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0">${esc(sub)}</div>
+              <div class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0 alc-search__snippet">${snippet(r, words)}</div></li>`;
+          });
+          html += "</ul></li>";
+        });
+        const total = results.length;
+        statusEl.textContent = total === 1 ? "1 result found." : `${total} results found.`;
+        resultsEl.hidden = !total && !q;
+        let lead = "";
+        if (!total) lead = `<li class="govuk-body">No results for &ldquo;${esc(q)}&rdquo;. Try fewer words or part of a word.</li>`;
+        else if (fallback) lead = `<li class="govuk-inset-text govuk-!-margin-top-0">No result has all your words. Showing results with some of them.</li>`;
+        const more = !showAll && Object.values(groups).some((l) => l.length > PER_GROUP)
+          ? `<li><a class="govuk-link" href="#" data-alc-show-all>Show all ${total} results</a></li>` : "";
+        resultsEl.innerHTML = lead + html + more;
+        resultsEl.hidden = false;
+        const link = resultsEl.querySelector("[data-alc-show-all]");
+        if (link) link.addEventListener("click", (ev) => { ev.preventDefault(); showAll = true; renderResults(q); });
+      });
+    }
 
-      const defMatches = [];
-      const unitMatches = [];
+    function runPage(q, push) {
+      if (!resultsEl) return;
+      showAll = false;
+      if (!q.trim()) { resultsEl.hidden = true; resultsEl.innerHTML = ""; statusEl.textContent = ""; }
+      else renderResults(q);
+      if (push) {
+        const u = new URL(window.location.href);
+        if (q.trim()) u.searchParams.set("q", q); else u.searchParams.delete("q");
+        window.history.replaceState(null, "", u.toString());
+      }
+    }
 
-      for (const item of items) {
-        if (item.type === "Definition") {
-          const termNorm = normQuery(item.term);
-          const formsNorm = (item.forms || []).map(normQuery);
-          const exactOrForm =
-            termNorm === q ||
-            termNorm === qSing ||
-            formsNorm.includes(q) ||
-            formsNorm.includes(qSing) ||
-            termNorm.includes(q) ||
-            formsNorm.some((f) => f.includes(q));
-          if (exactOrForm) {
-            const rank = termNorm === q || formsNorm.includes(q) || termNorm === qSing ? 0 : 1;
-            defMatches.push({ item, rank });
-          }
-        } else {
-          const inTitle = normQuery(item.title).includes(q);
-          const inId = normQuery(item.id).includes(q);
-          const inGroup = normQuery(item.groupTitle).includes(q);
-          const inSections = (item.sections || []).some((s) => normQuery(s).includes(q));
-          if (inTitle || inId || inGroup || inSections) {
-            unitMatches.push(item);
-          }
+    // One combobox per input
+    inputs.forEach((input, n) => {
+      const isPage = input === pageInput;
+      const wrap = input.closest("[data-alc-search]") || input.parentNode;
+      const list = document.createElement("ul");
+      list.id = "alc-suggest-" + n;
+      list.className = "alc-suggest";
+      list.setAttribute("role", "listbox");
+      list.hidden = true;
+      wrap.appendChild(list);
+      const live = document.createElement("div");
+      live.className = "govuk-visually-hidden";
+      live.setAttribute("aria-live", "polite");
+      wrap.appendChild(live);
+      input.setAttribute("role", "combobox");
+      input.setAttribute("aria-autocomplete", "list");
+      input.setAttribute("aria-expanded", "false");
+      input.setAttribute("aria-controls", list.id);
+      let items = [];
+      let active = -1;
+
+      function close() {
+        list.hidden = true;
+        input.setAttribute("aria-expanded", "false");
+        input.removeAttribute("aria-activedescendant");
+        active = -1;
+      }
+      function setActive(i) {
+        const opts = list.querySelectorAll("[role=option]");
+        opts.forEach((o, k) => o.setAttribute("aria-selected", k === i ? "true" : "false"));
+        active = i;
+        if (i >= 0 && opts[i]) input.setAttribute("aria-activedescendant", opts[i].id);
+        else input.removeAttribute("aria-activedescendant");
+      }
+      function pick(text) {
+        input.value = text;
+        close();
+        submit();
+      }
+      function submit() {
+        const q = input.value.trim();
+        if (isPage && resultsEl) { runPage(q, true); return; }
+        window.location.href = PREFIX + "?q=" + encodeURIComponent(q);
+      }
+      function suggest() {
+        const q = input.value.trim();
+        if (q.length < 2) { close(); live.textContent = ""; return; }
+        getEngine().then((e) => {
+          if (input.value.trim() !== q) return;
+          const sug = e.ms.autoSuggest(q, e.core.searchOpts({ combineWith: "AND" })).slice(0, 8);
+          items = sug.map((s) => s.suggestion);
+          list.innerHTML = items.map((s, i) => `<li role="option" id="${list.id}-${i}" aria-selected="false" class="alc-suggest__option">${esc(s)}</li>`).join("");
+          list.hidden = !items.length;
+          input.setAttribute("aria-expanded", items.length ? "true" : "false");
+          active = -1;
+          live.textContent = items.length ? `${items.length} suggestions. Use up and down arrows, Enter to choose.` : "";
+        });
+      }
+      input.addEventListener("input", () => {
+        suggest();
+        if (isPage && resultsEl) runPage(input.value.trim(), true);
+      });
+      input.addEventListener("keydown", (ev) => {
+        if (ev.key === "ArrowDown" && items.length) { ev.preventDefault(); list.hidden = false; setActive((active + 1) % items.length); }
+        else if (ev.key === "ArrowUp" && items.length) { ev.preventDefault(); setActive((active - 1 + items.length) % items.length); }
+        else if (ev.key === "Escape") { close(); }
+        else if (ev.key === "Enter") {
+          ev.preventDefault();
+          if (active >= 0 && items[active]) pick(items[active]); else { close(); submit(); }
         }
-      }
-
-      defMatches.sort((a, b) => a.rank - b.rank || a.item.term.localeCompare(b.item.term));
-      const total = defMatches.length + unitMatches.length;
-
-      statusEl.textContent =
-        total === 1 ? "1 matching result found." : `${total} matching results found.`;
-
-      if (!total) {
-        resultsEl.hidden = true;
-        resultsEl.innerHTML = "";
-        return;
-      }
-
-      const defHtml = defMatches
-        .map(({ item: d }) => {
-          return `<li class="alc-search-def-card" data-result-type="Definition">
-            <p class="govuk-!-margin-bottom-1">
-              <strong class="govuk-tag govuk-tag--blue">Definition</strong>
-              <strong class="govuk-!-margin-left-2">${escapeHtml(d.term)}</strong>
-            </p>
-            <p class="govuk-body govuk-!-margin-bottom-2">${escapeHtml(d.definition)}</p>
-            <p class="govuk-body-s govuk-!-margin-bottom-0">
-              ${escapeHtml(d.instrument)}, ${escapeHtml(d.section)}
-              &middot; <a class="govuk-link" href="${escapeHtml(d.glossaryUrl)}">View in glossary</a>
-              &middot; <a class="govuk-link" href="${escapeHtml(d.unitUrl)}">Open unit</a>
-            </p>
-          </li>`;
-        })
-        .join("");
-
-      const unitHtml = unitMatches
-        .map((m) => {
-          const secs = (m.sections || []).join(", ");
-          return `<li class="alc-search__item" data-result-type="Unit">
-            <a class="govuk-link govuk-!-font-weight-bold" href="${escapeHtml(m.url)}">${escapeHtml(m.title)}</a>
-            <div class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0">
-              ${escapeHtml(m.groupTitle)}${secs ? ` &middot; ${escapeHtml(secs)}` : ""}
-            </div>
-          </li>`;
-        })
-        .join("");
-
-      resultsEl.innerHTML = defHtml + unitHtml;
-      resultsEl.hidden = false;
+      });
+      list.addEventListener("mousedown", (ev) => {
+        const li = ev.target.closest("[role=option]");
+        if (li) { ev.preventDefault(); pick(items[Array.from(list.children).indexOf(li)]); }
+      });
+      input.addEventListener("blur", () => setTimeout(close, 120));
+      const form = input.closest("form");
+      if (form) form.addEventListener("submit", (ev) => { ev.preventDefault(); close(); submit(); });
     });
+
+    const initial = new URLSearchParams(window.location.search).get("q");
+    if (initial && resultsEl) {
+      if (pageInput) pageInput.value = initial;
+      document.querySelectorAll("[data-alc-search-input]").forEach((i) => { if (i !== pageInput) i.value = initial; });
+      runPage(initial, false);
+    }
   }
 
   function initGlossaryFilter() {

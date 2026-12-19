@@ -32,15 +32,17 @@
     "verify:print": "node scripts/verify-print.js",
     "verify:study-buttons": "node scripts/verify-study-buttons.js",
     "verify:guide-toggle": "node scripts/verify-guide-toggle.js",
-    "verify:built": "npm run verify:law-render && npm run verify:law-toggle && npm run verify:study-buttons && npm run verify:guide-toggle && npm run verify:rename && npm run verify:badges",
+    "verify:search": "node scripts/verify-search.js && node scripts/verify-search-ui.js",
+    "verify:built": "npm run verify:search && npm run verify:law-render && npm run verify:law-toggle && npm run verify:study-buttons && npm run verify:guide-toggle && npm run verify:rename && npm run verify:badges",
     "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units && npm run verify:contrast && npm run verify:law-render && npm run verify:nav && npm run verify:glossary && npm run verify:summaries && npm run verify:schedules && npm run verify:official && npm run verify:quickref && npm run verify:allowances && npm run verify:why && npm run verify:pointwise && npm run verify:examples",
-    "build:site": "npm run verify && npm run build:css && eleventy && npm run verify:built",
+    "build:site": "npm run verify && npm run build:css && eleventy && node scripts/build-search-index.js && npm run verify:built",
     "build:pdf": "node scripts/build-pdf.js",
     "build": "npm run build:site"
   },
   "dependencies": {
     "@fontsource-variable/public-sans": "^5.3.1",
-    "govuk-frontend": "^5.8.0"
+    "govuk-frontend": "^5.8.0",
+    "minisearch": "^7.2.0"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",

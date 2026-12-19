@@ -32,15 +32,28 @@ permalink: /index.html
 </section>
 
 <section class="alc-search" aria-labelledby="search-heading">
-  <h2 id="search-heading" class="govuk-heading-m govuk-!-margin-bottom-2">Search units and sections</h2>
-  <div class="govuk-form-group govuk-!-margin-bottom-0">
-    <label class="govuk-label" for="alc-search-input">
-      Enter a unit title or section number (for example, &ldquo;Customs Act s.127&rdquo; or &ldquo;Foundations&rdquo;)
+  <h2 id="search-heading" class="govuk-heading-m govuk-!-margin-bottom-2">Search the whole site</h2>
+  <form class="govuk-form-group govuk-!-margin-bottom-0" role="search" data-alc-search>
+    <label class="govuk-label govuk-label--s" for="alc-search-input">
+      Type any words, in any order. Half words work too (for example &ldquo;airport allowance&rdquo;, &ldquo;seize vehicle&rdquo; or &ldquo;s.156&rdquo;).
     </label>
-    <input class="govuk-input" id="alc-search-input" name="q" type="search" autocomplete="off" placeholder="Search unit titles or section numbers">
-  </div>
+    <input class="govuk-input govuk-input--width-30 alc-search__big" id="alc-search-input" name="q" type="search" autocomplete="off" placeholder="Search units, allowances, time limits, definitions" data-alc-search-input>
+  </form>
+  <details class="govuk-details govuk-!-margin-top-3 govuk-!-margin-bottom-0">
+    <summary class="govuk-details__summary"><span class="govuk-details__summary-text">How to search</span></summary>
+    <div class="govuk-details__text">
+      <ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-0">
+        <li>Type words in any order. All your words must match; if nothing has them all, you see results with some of them.</li>
+        <li>Part of a word is enough: &ldquo;allow&rdquo; finds allowance, &ldquo;passeng&rdquo; finds passenger. Small typing mistakes are forgiven.</li>
+        <li>Section numbers: &ldquo;156&rdquo;, &ldquo;s156&rdquo;, &ldquo;s.156&rdquo; and &ldquo;section 156&rdquo; all find s.156, and s.156A only if you type 156A.</li>
+        <li>Numbers can be written as words or digits (&ldquo;seven days&rdquo; or &ldquo;7 days&rdquo;).</li>
+        <li>Everyday words work: airport, car, booze, fine, tax, ship.</li>
+        <li>Suggestions appear as you type. Use the arrow keys and Enter, or click one. Esc closes them.</li>
+      </ul>
+    </div>
+  </details>
   <p id="alc-search-status" class="govuk-body-s govuk-!-margin-top-2 govuk-!-margin-bottom-0" aria-live="polite"></p>
-  <ul id="alc-search-results" class="alc-search__results" hidden></ul>
+  <ul id="alc-search-results" class="alc-search__results govuk-list" hidden></ul>
 </section>
 
 <section aria-labelledby="groups-heading">

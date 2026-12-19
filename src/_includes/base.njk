@@ -18,6 +18,11 @@
   <header class="alc-header" role="banner">
     <div class="govuk-width-container alc-header__container">
       <a href="/" class="alc-header__brand">{{ site.name }}</a>
+      <form class="alc-header__search" role="search" action="/" method="get" data-alc-search>
+        <label class="govuk-visually-hidden" for="alc-header-search-input">Search the whole site</label>
+        <input class="govuk-input alc-header__search-input" id="alc-header-search-input" name="q" type="search" autocomplete="off" placeholder="Search the site" data-alc-search-input>
+        <button type="submit" class="alc-header__search-button">Search</button>
+      </form>
       <nav aria-label="Primary navigation">
         <ul class="alc-header__nav">
           <li><a href="/" class="alc-header__nav-link">Home</a></li>
