@@ -37,6 +37,12 @@
   </div>
   {% endif %}
 
+  {% if groupObj and groupObj.letter != "m" %}
+  <a class="govuk-back-link alc-no-print" href="/chapters/{{ groupObj.slug }}/">Back to Chapter {{ groupObj.chapterNumber }}: {{ groupObj.title }}</a>
+  {% else %}
+  <a class="govuk-back-link alc-no-print" href="/">Back to home</a>
+  {% endif %}
+
   <div class="alc-unit-top-bar">
     <div>
       <h1 class="govuk-heading-xl alc-unit-heading govuk-!-margin-bottom-2">{{ title }}</h1>
@@ -145,6 +151,14 @@
         {% endif %}
       </nav>
       {% endif %}
+
+      <p class="govuk-!-margin-top-6 alc-no-print">
+        {% if groupObj and groupObj.letter != "m" %}
+        <a class="govuk-back-link alc-no-print" href="/chapters/{{ groupObj.slug }}/">Back to Chapter {{ groupObj.chapterNumber }}: {{ groupObj.title }}</a>
+        {% else %}
+        <a class="govuk-back-link alc-no-print" href="/">Back to home</a>
+        {% endif %}
+      </p>
     </div>
   </div>
 </article>

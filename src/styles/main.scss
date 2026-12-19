@@ -1111,3 +1111,70 @@ $alc-chapter-colours: (
     display: none !important;
   }
 }
+
+
+// Prompt 14C: Welcome text and Study this unit buttons
+.alc-welcome__title {
+  font-family: $govuk-font-family;
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 1.2;
+  color: govuk-colour("black");
+  margin: 0 0 govuk-spacing(3) 0;
+
+  @include govuk-media-query($from: tablet) {
+    font-size: 36px;
+  }
+}
+
+.alc-chapter-unit-row {
+  display: flex;
+  flex-direction: column;
+  gap: govuk-spacing(2);
+  margin-bottom: govuk-spacing(4);
+
+  @include govuk-media-query($from: tablet) {
+    flex-direction: row;
+    align-items: stretch;
+    gap: govuk-spacing(3);
+  }
+
+  > .alc-chapter-unit-card {
+    flex: 1 1 auto;
+    margin-bottom: 0;
+  }
+}
+
+.alc-study-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #00703c;
+  color: #ffffff;
+
+  @include govuk-media-query($from: tablet) {
+    flex: 0 0 13em;
+    width: 13em;
+  }
+
+  &:hover {
+    background-color: #005a30;
+    color: #ffffff;
+  }
+
+  &:active {
+    background-color: #002d18;
+    color: #ffffff;
+    top: 2px;
+  }
+
+  &:focus:not(:active):not(:hover),
+  &:focus {
+    background-color: #ffdd00;
+    color: #0b0c0c;
+    box-shadow: 0 2px 0 #0b0c0c;
+  }
+}

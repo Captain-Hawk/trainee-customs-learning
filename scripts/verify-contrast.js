@@ -119,6 +119,11 @@ function main() {
   const searchDef = extractColorFromRule(css, ".alc-search-def-card");
   pushPair("Search definition card (.alc-search-def-card)", searchDef.color, searchDef.bg);
 
+  pushPair("Study button normal (#ffffff on #00703c)", "#ffffff", "#00703c");
+  pushPair("Study button hover (#ffffff on #005a30)", "#ffffff", "#005a30");
+  pushPair("Study button active (#ffffff on #002d18)", "#ffffff", "#002d18");
+  pushPair("Study button focus (#0b0c0c on #ffdd00)", "#0b0c0c", "#ffdd00");
+
   const termDetails = extractColorFromRule(css, ".alc-term-details");
   pushPair("Inline term details (.alc-term-details)", termDetails.color, termDetails.bg);
 
