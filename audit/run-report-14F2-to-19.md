@@ -11,9 +11,9 @@ Status: all eight prompts done. None stopped. Every deploy was green.
 | 16 Procedure flowcharts | done | e734cde | #92 green | 32 law charts in 27 units, 7 method charts, 39 SVGs; 224 boxes checked; full PDF 925 pages |
 | 17 Light and dark mode | done | 7da9cce | #93 green | 54 light and 55 dark contrast pairs, minimum 4.62:1; full PDF 925 pages |
 | 18 Conventions look-up | done | a91b6d4 | #94 green | 36 conventions, 22 with law Not confirmed; conventions PDF 12 pages; full PDF 937 pages |
-| 19 Consumer protection goods | done | see below | see below | 4 units added; 3 under review; chapter PDF 31 pages; full PDF 964 pages |
+| 19 Consumer protection goods | done | feba896 (content), 2d41b88 (one fix: run report page held banned words) | #95 red (verify-rename on the report page), #96 green | 4 units added; 3 under review; chapter PDF 31 pages; full PDF 964 pages |
 
-Prompt 19 commit hash and Actions run are filled in after the push (see the final message).
+Prompt 19: the first push (feba896) failed verify-rename because this report, built as a site page, contained the old site name words. One fix (2d41b88) made run #96 green.
 
 ## Deviations from the prompts
 
