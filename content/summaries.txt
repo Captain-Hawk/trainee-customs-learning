@@ -1,0 +1,393 @@
+// Chapter summaries for Aditee's Learning Corner.
+// Written from Kris's distilled notes and checked line by line against the MRA copies dated 1 October 2026.
+// Format: "# a" starts chapter a, "## Topic" starts a topic, "- Point | s.49(1) CA; reg.22(1) CR" is one point.
+// Every point ends with " | " and its section references. scripts/verify-summaries.js checks them.
+
+# a
+## Key words in the law
+- "Goods" means all kinds of articles, wares, merchandise, animals and movable property, whether for sale or not. | s.2 CA
+- "Cargo" means goods carried in an aircraft or ship, except the stores used on board and the genuine personal baggage that passengers, crew and the master carry with them. | s.2 CA
+- "Dutiable goods" means goods subject to any duty, excise duty, taxes or related charges. | s.2 CA
+- "Prohibited goods" means goods whose import or export the law prohibits, and the term includes restricted goods. | s.2 CA
+- "Smuggling" means importing or exporting goods, or trying to, with intent to defraud or evade duty, excise duty or taxes, or to evade a prohibition or restriction. | s.2 CA
+- "Clearance" means completing the customs and other Government agency formalities so goods can enter for home consumption, be exported or go under another customs procedure. | s.2 CA
+- "Release" means handing goods over, under seal or as the Director-General decides, to the relevant Government agency for its own clearance once customs formalities are complete. | s.2 CA
+- The "proper officer" is the officer the Director-General instructs to carry out a specific provision of the law. | s.2 CA
+- "Importer" includes the owner, the agent and anyone in possession of or beneficially interested in the goods at the time of import. | s.2 CA
+- "Duty" includes special duty, surcharge, penalty and interest, and "taxes" include VAT on imports. | s.2 CA
+## Who enforces the law
+- The Director-General has exclusive power to enforce customs laws in the customs area, port premises, airport and freeport zone. | s.125(1) CA
+- The Director-General can enforce customs laws anywhere in Mauritius and can ask the police for help. | s.125(2) CA; s.125(3) CA
+- Every officer can enforce the Customs Act, the Customs Tariff Act and any other law so far as import or export is concerned. | s.126 CA
+- An officer can open packages and examine, weigh, mark and seal any goods under customs control, at the owner's risk. | s.127(1) CA
+- Examination can include testing, drilling, dismantling, detector dogs, and x-ray or other imaging equipment. | s.127(1A) CA
+- The owner pays the cost of examination, including moving the goods to and from the place of examination. | s.127(2) CA
+- An officer gets a firearm only for use on duty, only after weapon training or a Police competency test, and only with the Director-General's written authorisation. | s.4B(5) CA
+## Agents, brokers and customs clerks
+- Only a person the Director-General authorises in writing can act as an agent or broker for entry and clearance. | s.117 CA
+- A broker gives a bond of Rs 250,000, and a freight forwarding agent gives a bond of at least Rs 1 million. | s.118(2) CA; s.118(3) CA
+- A broker must be 18 or over, have the set schooling with 5 years as a customs clerk or 10 years in clearance work, hold a character certificate from the DPP and pass the written and oral exam. | reg.19(11) CR
+- The Director-General can suspend or revoke an agent's or broker's authority for fraud, dishonesty, crime or misconduct, incapacity, failing to keep the bond or licence, or not practising for one year. | s.119(4) CA
+- Nobody can act as a customs clerk without being registered with the Director-General. | s.120(3) CA
+- Before suspending or cancelling a clerk's registration, the Director-General must let the clerk answer the charge in writing. | s.120(5) CA
+- Making an entry without authority from the importer, exporter or consignee is an offence, with a fine of up to Rs 20,000. | s.121 CA
+- An agent or broker acting for the owner is treated as the owner and is personally liable for the duty, excise duty and taxes. | s.123(1) CA
+- Unless the owner satisfies the Director-General otherwise, the owner is liable for what their authorised agent or clerk does and declares. | s.124(1) CA
+- An owner is imprisoned for an agent's or clerk's offence only if the owner actually consented to it. | s.124(2) CA
+## General penalty under the Regulations
+- Breaking the Customs Regulations where no specific penalty is set carries a fine of up to Rs 100,000, and the court can order forfeiture of the goods. | reg.94(2) CR; reg.94(3) CR
+
+# b
+## When goods are under customs control
+- Imported goods are under customs control from import until they are removed for home consumption or exported, whichever comes first. | s.25(1)(a) CA
+- Goods under drawback are under customs control from the drawback claim until export. | s.25(1)(b) CA
+- Goods for export are under customs control from the moment they reach an approved place of loading until export. | s.25(1)(c) CA
+- Goods under customs control must not be moved, altered or interfered with, except as the Act allows. | s.25(2)(a) CA
+- Goods under customs control leave Customs or go to anyone only with the Director-General's written authorisation. | s.25(2)(b) CA
+- When a law enforcement agency arrives with a warrant for a consignment in a customs-controlled warehouse, the goods are examined, weighed and secured in front of the proper officer. | s.25(2)(c) CA
+
+# c
+## Ships and aircraft arriving
+- A ship from abroad enters only a port, unless bad weather or another reasonable cause forces it elsewhere. | s.44(1) CA
+- A ship in Mauritius territorial waters must stop for boarding when a Customs or Government vessel flying the proper ensign signals it. | s.45 CA
+- An arriving ship or aircraft must stop for boarding at the appointed boarding station. | s.46(1) CA
+- Only the Port Pilot and authorised health officers can board a ship or aircraft before the proper officer. | s.47 CA
+- The owner or master of a foreign pleasure boat gives a written declaration on Form No. 31 of the boat's purpose and length of stay. | s.48(1) CA; reg.26(1) CR
+- A pleasure boat staying more than 90 days in a year needs security, and its total stay in a year cannot exceed 183 days. | reg.26(2) CR
+- When a ship is wrecked on the coast, the master, owner or agent reports the ship and cargo without unnecessary delay. | s.51 CA
+## The cargo report (inward manifest)
+- The master, owner or authorised agent reports by delivering the inward manifest to the Director-General. | s.49(1) CA
+- A ship from Reunion or Madagascar reports no later than 5 hours before arrival. | s.49(1)(a) CA
+- A ship from any other port reports no later than 24 hours after loading at its last port. | s.49(1)(a) CA
+- An aircraft on a flight of 4 hours or less reports when its wheels reach its body after take-off. | s.49(1)(b) CA
+- An aircraft on a flight of more than 4 hours reports no later than 4 hours before arrival. | s.49(1)(b) CA
+- The Director-General can let the master, owner or agent correct obvious errors after the report is in. | s.49(2)(b) CA
+- A late cargo report costs Rs 500 a day, Saturdays and public holidays included, up to Rs 5,000. | s.49(3) CA
+- A freight forwarding agent submits the full house manifest within 12 hours of the inward manifest. | reg.19(2)(c) CR
+- The manifest shows all goods on board including arms and ammunition, goods to land, goods for transhipment, goods staying on board, and the bill of lading or airway bill number of each item. | reg.20(3) CR
+- The master also declares small addressed packages that are not on the manifest. | reg.23(1) CR
+- The master or agent accounts for discrepancies and corrects the manifest within 5 working days of landing or berthing. | reg.22(1) CR
+- The Rs 500-a-day penalty for late manifest corrections is not charged for the period from 2 February 2022 to 30 June 2028. | reg.94A CR
+## Landing, examination and control
+- Unloaded goods are landed where the Director-General directs, or transhipped directly. | s.54 CA
+- Goods are loaded or unloaded only at a port, quay, wharf or airport, unless the Director-General authorises another place in writing. | s.55(1) CA
+- Customs control includes the right to examine all goods under control. | s.27(1) CA
+- The importer or exporter does all handling for the examination, at their own expense and risk. | s.27(2) CA
+- Customs is not liable for loss or damage to goods under its control unless an officer caused it wilfully or by negligence. | s.28 CA
+- Goods under control move only in Customs-sealed containers, in bonded vehicles under Customs lock or seal, or escorted by a proper officer unless the Comptroller directs otherwise. | reg.14A(1) CR
+- The Director-General can allow goods to move under an electronic seal instead. | reg.14B(1) CR
+- Goods sent by post or courier are under customs control. | s.29 CA
+- Derelict goods, flotsam, jetsam and lagan that come ashore pay the same duty as goods of the same kind imported. | s.12 CA
+- When an importer does not collect goods landed from an aircraft, the aircraft's agent stores them in an approved place by the day after the inward report. | s.59(1) CA
+## Passengers and crew
+- Genuine personal luggage of passengers, master and crew comes in or goes out without an entry, subject to the prescribed conditions. | s.32 CA
+- Every passenger, master and crew member declares all goods in their baggage on arrival and opens, unpacks and repacks packages when asked. | reg.79 CR
+- Merchandise for sale carried in a person's baggage is declared as cargo on a bill of entry. | reg.82(2) CR
+- Parcels and genuine trade samples not for sale, sent by post or courier, need no entry but still need an electronic declaration. | reg.82(1) CR; reg.82(1A) CR
+- A passenger can pay duty on part of the goods and leave the rest in the Customs Warehouse, where rent is charged if they are not removed within 3 days. | reg.83 CR
+- Customs can examine unaccompanied baggage covered by the person's declaration in the same way as accompanied baggage. | reg.84 CR
+## Uncleared and abandoned goods
+- Goods not claimed or removed within 2 months of landing can be sold by public auction or tender after public notice. | s.61(1) CA
+- The Director-General can have perishable goods sold at once, or destroyed at the owner's expense. | s.61(8)(a) CA
+- An importer who abandons goods tells the Comptroller in writing at once, and the goods are destroyed or disposed of before an officer at the owner's expense. | reg.35 CR
+- At a customs sale, the lowest selling price is 50% of the value plus duty and taxes the first time, 25% the second time and 2% the third time, plus administrative charges. | reg.35A(8) CR
+- No goods are sold below that lowest price without the Comptroller's approval. | reg.35A(9) CR
+- The appointed sale company pays the net proceeds to the Comptroller within 7 days of the sale. | reg.35A(12) CR
+- The balance of sale proceeds goes to the Consolidated Fund, and a person entitled to it can claim it within one year of the sale. | s.61(5) CA
+
+# d
+## Entries
+- Import entries are made for home consumption, warehousing, transhipment or transit. | s.30(1) CA
+- The importer submits the bill of entry once the manifest is in, and no later than 5 working days after berthing or landing. | s.9A(1) CA
+- A late bill of entry costs Rs 500 a day, up to Rs 5,000. | s.9A(4) CA
+- Duty, excise duty and taxes are paid within 14 working days of validation, or the Director-General cancels the bill of entry. | s.9A(2)(a) CA; s.9A(7) CA
+- For goods on a bill of entry, the rate is the one in force when Customs validates the bill by giving it a number, subject only to the Revenue (Temporary Protection) Act. | s.9(1) CA; s.9(2) CA
+- Every entry is a self-assessment of the particulars in it. | s.35(2) CA
+- Once the Director-General passes an entry, the goods count as entered and the entry is the officer's warrant to deal with them. | s.36 CA
+- An importer without full particulars can be authorised to make a provisional entry, paying the estimated duty and a deposit. | s.37 CA
+- The perfect entry is due within 3 months of the provisional entry, plus up to 3 more months if allowed, or the deposit is forfeited. | s.38(1) CA
+- An importer who has all particulars completes the perfect entry at once; failing to is an offence with a fine of up to 3 times the duty, excise duty and taxes involved. | s.38(3) CA; s.38(4) CA
+- The Director-General can release relief consignments for disaster victims at any time, free of duty, excise duty and taxes. | s.30(3) CA
+- An exporter submits the bill of entry before the full outward manifest goes in, and an unused export bill of entry is cancelled within 7 days of the outward manifest. | s.9C(1) CA; s.9C(3) CA
+## Documents
+- Invoices, bills of lading and other value documents are kept by the person, not sent in with the entry. | s.16(2)(a) CA
+- Certificates, permits, authorisations and trusted trader certificates are sent as scanned or electronic copies, unless the Director-General directs otherwise. | s.16(2)(b) CA
+- The Director-General can refuse an invoice that lacks the prescribed particulars. | s.16(3) CA
+- An invoice shows the parties, the goods, the FOB value, packing, transport and shipping charges, total cost with freight and insurance, and commissions, with the exporter's signed statement that no other invoice exists or will be issued; the Comptroller can accept other invoices on conditions. | reg.13(1) CR; reg.13(3) CR
+## Clearance and release
+- The Director-General clears or releases goods on a validated bill of entry on a risk management basis. | s.25B(1) CA
+- When a Government agency's clearance is missing, Customs can release the goods under that agency's seal to the agency in the customs area. | s.25B(3) CA
+- Any officer can inspect goods before clearance on reasonable suspicion. | s.25B(6) CA
+- The Director-General can carry out a post-control audit within 3 years of the bill of entry's validation. | s.25B(7)(a) CA
+- Dutiable goods on the import manifest pay duty unless the Director-General is satisfied they were never landed in Mauritius. | s.13 CA
+## Security
+- The Director-General can require security and refuse to deliver goods or pass an entry until it is given. | s.39(1) CA
+- Security is a bond with at least one adequate surety, a bank guarantee, a cash deposit, or a mix, accepted by the Director-General. | s.39(3) CA
+- A security binds everyone who signs it jointly and severally for the full amount. | s.39(4) CA
+- The Director-General can demand fresh security when the existing one is not sufficient. | s.41 CA
+- A general bond can cover all transactions for an approved time and amount. | s.42 CA
+- The Director-General can cancel a security after 3 years from its date or from the time set for performance, whichever is later. | s.43 CA
+## Short-landed and damaged goods
+- No refund for a shortage unless an officer verified it before the package left Customs control, and no claim under Rs 200 a consignment. | reg.16(3) CR
+- Duty on damaged goods can be reduced in proportion when the importer states in writing that the damage happened before landing. | reg.17(1) CR
+- No duty is waived or refunded when goods were damaged wilfully or by neglect, or became unfit after landing. | reg.17(2) CR
+- A refund for defective or obsolete goods needs written notice within 5 working days of clearance, the seller's agreement, and return within 6 months of the notice. | reg.17A CR
+
+# e
+## The six methods, in order
+- Duty by value uses the transaction value: the price actually paid or payable for export to Mauritius, plus the costs of sale and delivery, freight and insurance. | s.18(1) CA; s.18A CA
+- When transaction value cannot be used, the order is identical goods, similar goods, deductive method, then computed method. | s.18(2) CA
+- The importer can ask in writing to swap the deductive and computed methods. | s.18(3) CA
+- The fall back method is used only when none of the first five methods works. | s.18(4) CA
+## Transaction value in detail
+- Added to the price when not already in it: commissions except buying commissions, brokerage, packing, insurance, goods or services the importer supplied, royalties and licence fees, and transport to Mauritius. | reg.10A(1)(a) CR
+- Taken off the price: construction, erection, assembly, maintenance or technical assistance carried out after import. | reg.10A(1)(b) CR
+- Transaction value is accepted only when the sale is at arm's length and the price is not tied to another condition. | reg.10A(2) CR
+- Persons are related when one has an interest in the other's business or property, they share an interest, a third person has an interest in either, or they are family. | reg.10A(3) CR
+- When there is not enough information to make the additions, transaction value is not used. | reg.10A(4) CR
+## The other methods
+- When more than one identical-goods value qualifies, the lowest one is used, and the same rule applies to similar goods. | reg.10B(4) CR; reg.10C CR
+- The deductive method uses the unit price at the first trade level after import, in the greatest total quantity. | reg.10D(1) CR
+- When there is no sale at about the time of import, the deductive method uses the earliest sale before 90 days after import. | reg.10D(3) CR
+- The computed method adds materials and processing, packing, transport, insurance, and the usual profit and general expenses. | reg.10E(1) CR
+- Used machinery and equipment: the new FOB value less up to 15% a year, at most 60% in total. | reg.10F CR
+- Used aircraft and ships: the new FOB value less 9% for the first month and 1% for each month after, at most 56%. | reg.10F CR
+- Second-hand motor vehicles: the new FOB value less 9% for the first month and 1% for each month after, at most 50%. | reg.10F CR
+## When the value is disputed
+- When goods are declared at the wrong value, the Director-General determines the value and the importer pays duty on it. | s.19(1) CA
+- While the value is being settled, goods can be delivered once the declared duty is paid, a deposit or bank guarantee covers the difference, and samples are given. | s.19(2A) CA
+- The importer sends the documents asked for within 28 days of the delivery authorisation. | s.19(2B) CA
+- The Director-General makes the final decision within 14 days of receiving the documents. | s.19(2C) CA
+- The importer passes an amendment bill of entry and pays any extra within 7 days of that decision. | s.19(2D) CA
+- When classification or origin is disputed, the Director-General determines it, and the payment under protest rules apply. | s.20(1) CA; s.20(2) CA
+
+# f
+## Paying duty
+- Duty, excise duty and taxes are paid on entered goods unless the goods are warehoused or free of duty. | s.8(1) CA
+- An SME or VAT-registered person who gives a bond and is tax compliant pays for a month's clearances within 16 working days after the month ends, or for June, 2 working days before June ends. | s.9A(3) CA
+- An SME or VAT-registered person who misses those dates pays the duty with penalty and interest. | s.9A(3A) CA
+- A VAT-registered person can defer VAT on imported plant and machinery with a duty-paid value of Rs 500,000 or more, used in the business, when tax compliant, not bankrupt, in liquidation or in receivership, bonded and keeping proper books. | s.9B(2) CA
+- The duty-paid value is the value of the capital goods plus the duty, excise duty and taxes on them. | s.9B(4) CA
+## Recovering duty
+- The correct duty is a debt to the Authority from the moment it should have been paid. | s.14(1) CA
+- Underpaid duty is recovered with a penalty of up to 50% and interest of 0.5% a month. | s.14(1A) CA
+- The debt is secured by a special privilege and a right to keep the goods until paid. | s.14(2) CA
+- Late payment adds a 5% penalty and interest of 0.5% for each month or part of a month. | s.14A(2) CA; s.14B(2) CA
+- No limitation period stops Customs recovering duty. | s.148(2) CA
+- A notice of underpayment asks for the duty, a penalty of up to 50% and interest of 0.5% a month, payable within 28 days. | s.24A(1) CA
+- To object, the person writes within 28 days, gives detailed grounds and pays 5% of the amount or Rs 5 million, whichever is lower, or the objection lapses. | s.24A(3) CA
+- The Director-General decides within 4 months, or the objection counts as allowed. | s.24A(4) CA
+## Payment under protest
+- An owner who disputes the duty but wants the goods pays the sum demanded under protest. | s.15(1) CA
+- The Director-General clears the goods and, within 5 working days, issues a notice of assessment with a penalty of up to 50% of the difference. | s.15(1A) CA
+- For goods already cleared, the notice of assessment is issued within 2 years of the bill of entry's validation. | s.15(1B)(a) CA
+- The owner can object within 28 days of the notice. | s.15(2)(a) CA
+## Refunds
+- A refund can be claimed for goods damaged, pilfered, lost or destroyed in the voyage, duty paid by error of fact or law, reduced dumping duty, goods destroyed as unfit, or selected prohibited goods re-exported. | s.23(1) CA
+- Duty can be refunded on cleared goods returned to the seller as defective, obsolete or not to specification. | s.23(1A) CA
+- A refund claim is made within 3 years of payment, and no refund under Rs 250 is made. | s.23(3) CA; s.23(3A) CA
+- A wrongly refunded amount is demanded within 3 years and paid within 28 days, or interest of 0.5% a month runs. | s.24(1) CA; s.24(2) CA; s.24(3) CA
+## Excise duty
+- Excise duty is charged on the excisable goods in the First Schedule of the Excise Act, at the rates in that Schedule. | s.3(1) EA; s.3(2) EA
+- A general duty exemption in another law does not exempt anyone from excise duty. | s.3(4) EA
+- A motor car above the CO2 threshold pays a CO2 levy; a car at or below it gets a rebate, which never exceeds the excise duty. | s.3C(2) EA; s.3C(4) EA; s.3C(5) EA
+- The importer of a motor car submits its CO2 emission certificate at importation, unless one is already on record for that make and model code. | s.3C(6) EA
+- An energy consumption levy is charged on the appliances in Part IV of the First Schedule when removed for home consumption. | s.3E EA
+- To stop stockpiling before a Budget rate rise, the Director-General can cap the quantities entered during the controlled period, which runs from 1 April to the day after the Budget unless another period is prescribed. | s.3F(1) EA; s.3F(6) EA
+- For excisable goods other than molasses and sugar cane juice, a manufacturer submits an entry when goods go into an excise warehouse and when they leave the factory, and the entry is a self-assessment. | s.4(1) EA; s.4(4) EA
+- No excisable goods go in or out until the entry is validated, and goods leaving the factory need security. | s.4(2) EA
+- Excisable goods exported under Customs control or as ship's stores pay no excise duty. | s.8 EA
+- Excisable goods other than leaf tobacco are made only in a factory, by the prescribed or approved process. | s.16 EA
+- An excise refund is claimed within 3 years of payment, and no refund under Rs 250 is made. | s.52(1) EA; s.52(3) EA
+- Exporting or recycling over 1,000 kg of waste plastic bottles in a year earns Rs 15 a kg exported or Rs 30 a kg recycled, claimed within 15 days after each quarter. | s.52A EA
+- Exporting or recycling over 1,000 kg of waste tyres in a year earns Rs 2,000 a tonne, or Rs 25 for each tyre retreaded locally, claimed within 15 days after each quarter. | s.52B EA
+- An officer can seize excisable goods, apparatus, material or vehicles on reasonable suspicion of an excise offence, and notice is served within 21 days. | s.34(1) EA; s.34(2) EA
+- On conviction, the court orders forfeiture of any still, molasses, sugar cane juice or wash produced to it. | s.36(1) EA
+- Excise offences are compounded in the same way as customs offences. | s.50 EA
+## Excise stamps
+- Cigarettes, spirits of heading 22.08 over 50 ml, and beer and wine of the listed headings must carry an excise stamp when made in or imported into Mauritius. | reg.99A(1) ER
+- No stamp is needed for exports, ship's stores, freeport goods, duty-free shop goods, scheme shop sales to departing travellers, direct imports by diplomatic missions, or passengers' allowance goods not for sale. | reg.99A(3) ER
+- Listed goods without a stamp are presumed to be duty-unpaid and are liable to seizure and forfeiture. | reg.99B(3) ER
+- The manufacturer or importer applies for stamps at least 60 days before making or importing the goods. | reg.99C(1) ER
+- Spoiled stamps not returned to the Director-General count as used and are taxed at the highest rate of the last 4 quarters. | reg.99C(5) ER
+- The manufacturer or importer keeps a daily record of stamps issued, used, returned and left. | reg.99D(1) ER
+
+# g
+## Bonded warehouses
+- The Director-General appoints bonded warehouses on application. | s.67(1) CA
+- The Minister can direct the appointment of a central bonded warehouse. | s.68 CA
+- An appointment can be revoked when the warehouse has not operated for 6 months in a row, or for misconduct, dishonesty, malpractice or fraud. | s.67(3) CA
+- Every bonded warehouse has CCTV, with online access for the Director-General. | s.67(3A) CA
+- Before any goods go in, the proprietor gives a general bond with one sufficient surety; the Mauritius Ports Authority and the State Trading Corporation are exempt. | s.70 CA
+- The proprietor stacks goods for easy examination, provides lights, scales and labour, and pays duty on goods removed without authority or not produced. | s.72 CA
+- Doors open onto a street unless the Comptroller allows otherwise, and windows have iron bars at least 12 mm thick and no more than 10 cm apart. | reg.40(2) CR; reg.41(1) CR
+- A wine and spirits warehouse cannot adjoin or connect with the premises of a wine or spirits dealer. | reg.42 CR
+- No duty-paid goods stay in a bonded warehouse. | reg.46(1) CR
+- No package is opened without the Comptroller's authorisation and an officer present. | reg.47(1) CR
+- The proprietor counts all stock every 12 months, within 3 months after the period, and sends an auditor-certified statement within one month; duty on any shortfall is paid when the statement goes in. | reg.45(2) CR
+## Warehoused goods
+- Warehoused goods can be entered for home consumption, export or ship's stores. | s.74 CA
+- Goods sold to a freeport operator leave the bonded warehouse and cannot enter any other bonded warehouse. | s.74A CA
+- Goods entered for warehousing today can stay 24 months from entry. | s.76(1)(c) CA
+- When goods are not cleared in time, the Director-General gives 15 days' notice, moves them and sells them. | s.77(1) CA
+- Failing to clear warehoused goods in time is an offence, with a fine of up to Rs 100,000. | s.77(2) CA
+- Re-examined goods pay duty on the new result, unless the Director-General finds the loss excessive. | s.80(1) CA
+- No allowance is made for a shortage of wines or spirits in bottles. | s.80(2) CA
+- Goods that lost value through accident can be revalued at the owner's request and expense. | s.81 CA
+- Goods not worth their duty can be destroyed after one month's notice, with duty remitted, but rent is still owed. | s.83(1) CA; s.83(2) CA
+- Goods entered for warehousing but cleared before reaching the warehouse count as warehoused. | s.84 CA
+## Customs warehouse
+- The Director-General appoints the customs warehouse by notice in the Gazette, and it is wholly under Customs control. | s.85 CA; s.89 CA
+- It holds abandoned goods, seized goods awaiting a decision, forfeited goods, and passengers' dutiable goods awaiting payment or reshipment. | s.86 CA
+- Rent per quarter ton or cubic metre is Rs 10 a day for the first week and Rs 50 a day after that. | reg.38(1) CR
+- Passengers' baggage removed within 3 clear days pays no rent. | reg.38(2) CR
+- The Authority pays no compensation for damage caused by fire or other inevitable accident in the customs warehouse. | s.90 CA
+
+# h
+## Temporary admission
+- The Director-General can allow temporary admission for 6 months, extendable by 6 months, when the importer gives adequate security. | s.21(1)(a) CA
+- The Director-General can waive security for goods covered by temporary admission documents under an international convention, with the Minister's approval. | s.21(2) CA
+- Customs can mark, seal or sample the goods to identify them. | s.21(3) CA
+- Goods can stay for good when the importer pays the duty plus interest of 0.5% a month for the deferred period. | s.21(4) CA
+- No duty is due on goods destroyed or lost by accident or force majeure. | s.21(6) CA
+- Failing to re-export, selling or buying, or altering the goods is an offence, with a fine of at least 3 times the duty, and the goods are forfeited. | s.21(8) CA
+- A deposit left unclaimed 6 months after the period ends goes to the Consolidated Fund. | reg.14 CR
+- Inward processing is allowed on the conditions the Director-General sets. | s.21A CA
+## Duty-free shops and the Deferred Duty and Tax Scheme
+- Goods for a duty-free shop are free of duty, while goods for a scheme shop are entered with duty deferred. | s.22(1) CA
+- A duty-free shop sells free of duty to passengers leaving for or arriving from abroad, departing crew, other duty-free shops and scheme shops. | reg.90A(2) CR
+- A scheme shop needs approved premises, VAT registration and the approved logo on display. | reg.90(2) CR
+- A scheme shop operator gives a bond and keeps a full and true record of all transactions. | reg.90(4) CR
+- Duty-free sales to visitors and departing citizens are delivered at the port or airport at the time of departure. | reg.90(6)(a) CR
+- A visitor who pays duty at the shop claims the refund on departure, and refunds under Rs 300 are not paid. | reg.90(7) CR; reg.90(8) CR
+- Goods left unclaimed for 8 days after departure go to the proper officer. | reg.90(9) CR
+- The operator sends a monthly return and pays the duty due within 20 days after each month. | reg.90(10) CR
+- The operator counts stock every 12 months, within one month after the period, and pays at once for any shortfall. | reg.90(11) CR
+- The Director-General can order a stock count at any time, at the operator's expense. | reg.90(12) CR
+## Transit and transhipment
+- Goods manifested for transit or transhipment can be transhipped without duty, on the owner's application. | s.110(1) CA
+- Transhipment happens only after the entry is passed. | s.110(2) CA
+- Goods that leave the customs area first can be put under security and Customs seal. | s.110(3) CA
+- Transhipping without authority is an offence, and the goods are liable to forfeiture. | s.110(4) CA
+- The transhipment entry is made on Single Goods Declaration Form No. 36 through TradeNet. | reg.73(1) CR; reg.73(1A) CR
+## Coasting trade and Rodrigues
+- Only goods produced in Mauritius, or imported legally with duty paid, are carried coastwise. | s.116 CA
+- A coasting vessel takes no goods in or out at sea or abroad and does not touch a foreign port, unless forced to. | s.111(1) CA
+- A master who touched a foreign port and does not declare it in writing on arrival faces a fine of up to Rs 2 million. | s.111(2) CA
+- A shortage of stores beyond what is reasonable, on return from an outer island, costs the master treble the duty. | s.115(2) CA
+- Specified goods entering Rodrigues are entered free of duty. | s.116B CA
+- A passenger from Rodrigues has a duty-free allowance of Rs 20,000, or Rs 10,000 under age 12, on goods bought there and carried with them, unless other amounts are prescribed. | s.116C(3) CA
+- Customs offences and penalties apply to goods moving between the two islands as if imported or exported. | s.116E CA
+## Freeport zones
+- Every freeport zone has CCTV and a warehouse management system, with online access for the Director-General. | s.15(1) FA
+- The Director-General or an authorised officer can stop and search any person or vehicle entering or leaving a freeport zone. | s.15(2) FA
+- Machinery for exclusive freeport use, and goods for export or re-export, enter free of duty, excise duty and VAT. | s.16(1) FA
+- Goods leaving the zone for elsewhere in Mauritius are entered with duty, excise duty and VAT, unless exported. | s.17(1) FA
+- Goods entering or leaving a freeport zone are entered through TradeNet unless otherwise authorised. | s.19(1) FA
+- A freeport offence carries a fine of up to Rs 500,000 and up to 5 years in prison. | s.22(2) FA
+
+# i
+## Export entries
+- Goods other than passengers' baggage are loaded for export only after an electronic bill of entry and payment of any duty. | s.92(1) CA
+- The export bill of entry is made on Single Goods Declaration Form No. 36, and no delivery permit is given before it is passed. | reg.60(1) CR; reg.60(2) CR
+- Goods loaded for export are not unloaded in Mauritius without the Director-General's authorisation. | s.91 CA
+- Goods entered but not shipped are reported at once, and the entry is amended within 7 working days after clearance. | s.93 CA
+- Rum and spirits for export are on the wharf or at the airport by 15:30 on the day of shipment. | reg.61(2) CR
+## Outward manifest and clearance
+- The outward manifest goes in no later than 4 hours before departure for an aircraft, and 24 hours for a ship. | reg.20A(1) CR
+- A late outward manifest costs Rs 500 a day, up to Rs 5,000. | reg.20A(4) CR
+- A master leaves Mauritius only with a clearance certificate, except a vessel calling only for bunkers, provisions and stores. | s.94 CA
+- The certificate is issued only after the outward manifest, the information asked for and full legal compliance. | s.95 CA
+- Clearance can be refused until port dues, charges, penalties and duties are paid or secured. | reg.57(1) CR
+## Ship's and aircraft's stores
+- An officer can seal dutiable stores on board, and the seal is not broken in port without the Director-General's permission. | s.97(1) CA; s.97(2) CA
+- The master and crew fully disclose all dutiable stores on board. | s.97(3) CA
+- Failing to disclose: up to Rs 100,000 for goods worth Rs 1,500 or less; above that, 3 times the duty or Rs 200,000, whichever is higher, plus forfeiture. | s.97(4) CA
+- Duty-free tobacco, spirits, wine and beer stores stay sealed until the vessel leaves. | s.104 CA
+- Breaking a Customs seal on stores carries the same fines as failing to disclose. | s.105(1) CA
+- Stores from bond for a vessel leaving Mauritius are exported free of duty. | s.101(1) CA
+- Stores allowed per person per week: 250 g of tobacco, 1 litre of spirits and 1 litre of wine. | reg.66(1) CR
+- Crew allowance per day in port: 30 g of tobacco, 150 cc of spirits, 300 cc of wine and 500 cc of beer. | reg.63(1) CR
+- A Customs-Approved Storeroom holds aircraft supplies free of duty for departing flights, under the Director-General's approval. | s.97A(1) CA
+- A storeroom operator is registered, gives a bond, keeps records and sends a monthly return within 20 days. | reg.61A CR
+## Bunker fuel
+- An eligible vessel can take bunker fuel free of duty when the Director-General authorises it. | s.105A(3) CA
+- The master or agent gives a written undertaking not to unload the fuel in Mauritius waters without written authorisation. | s.105A(4) CA
+- Breaking the bunker fuel rules is an offence, with a fine of up to Rs 100,000. | s.105A(7) CA
+## Drawback
+- Drawback repays duty on imported goods exported after processing or repair, or exported unused. | s.106(1) CA; s.106(2) CA
+- Drawback is paid after the vessel leaves Mauritius, or when goods enter a freeport zone only for export. | s.106(3) CA; s.106(4) CA
+- Only the actual exporter claims drawback. | s.107 CA
+- Drawback after manufacture is claimed on Form No. 32, with arrangements made with the Comptroller before export. | reg.67 CR
+- Same-state drawback is claimed within 6 months of import, and only when the FOB value at export exceeds the CIF value at import. | reg.68 CR
+- A drawback claim is made within 3 months of the export entry, and no claim under Rs 500 is considered unless several claims together reach Rs 5,000. | reg.69(1) CR; reg.69(3) CR; reg.69(4) CR
+- The export entry carries the words "Exported under Drawback". | reg.70 CR
+- A false drawback claim forfeits the goods and carries up to Rs 100,000, or 3 times the drawback or Rs 200,000, whichever is higher, for goods worth over Rs 1,500. | s.108 CA
+
+# j
+## Prohibited and restricted goods
+- The Minister can prohibit the import or export of any goods by regulations. | s.62 CA
+- Base or counterfeit coin, articles with false maker or place names, and goods banned by other laws are prohibited imports. | s.63 CA
+- Goods imported or exported in breach of a condition or restriction count as prohibited. | s.64 CA; s.66 CA
+- Prohibited goods on a ship or aircraft passing through are not unlawfully imported when they are on the manifest and are not landed or transhipped, or are landed or transhipped with authority. | s.65 CA
+- Importing selected prohibited goods carries a penalty of up to Rs 100,000, after which the Director-General can allow export and refund the duty. | s.156A(1) CA; s.156A(3) CA
+## Intellectual property
+- The owner or authorised user of a patent, design, mark, copyright or other listed right can apply in writing to suspend clearance of infringing goods. | s.66A(1) CA
+- The application covers up to 2 years and comes with proof of ownership, prima facie evidence of infringement, a description of the goods and security. | s.66A(2) CA; s.66A(3) CA; s.66A(4) CA
+- The Director-General grants or rejects the application within 7 days. | s.66B(1) CA
+- Acting alone, the Director-General can suspend clearance for 21 working days and invite the right holder to apply. | s.66A(1A) CA
+- Goods are released when legal proceedings are not confirmed within 10 working days, extendable by 10, or 3 working days for refrigerated goods. | s.66C(1) CA; s.66C(1A) CA; s.66C(2) CA
+- Goods can be destroyed when the owner admits infringement and the right holder agrees not to sue. | s.66C(4) CA
+## Cash and valuables crossing the border
+- Anyone carrying currency, bearer negotiable instruments, precious stones or metals, or high-value goods worth more than Rs 500,000 declares them. | s.131A(1) CA
+- An officer who suspects an undeclared amount above the limit, or money laundering, requires a declaration. | s.131A(1A) CA
+- Failing to declare or declaring falsely: a fine of at least 20% of the amount, up to Rs 5 million, and up to 5 years in prison. | s.131A(5) CA
+- On conviction, the court can confiscate what was carried. | s.131A(5B) CA
+
+# k
+## Officers' powers
+- A proper officer can board, search and secure goods on any aircraft or ship within Mauritius, its territorial waters and air space. | s.128(1) CA
+- An officer stationed on a ship gets suitable accommodation and food from the master. | s.128(2) CA
+- An officer can patrol freely along the coast, shores and beaches. | s.129 CA
+- An officer can question anyone landing or embarking, and scan their travel documents. | s.131 CA
+- An officer with reasonable cause can detain and search a person, and the person goes to the police or is released within 24 hours. | s.132(1) CA; s.132(1B) CA
+- A female is searched only by a female officer. | s.132(2) CA
+- A Magistrate can order a medical examination of a person suspected of hiding drugs, currency or precious stones or metals inside their body. | s.132(5) CA
+- An officer can stop and search vehicles on reasonable suspicion, and refusing to stop is an offence. | s.133 CA; s.134 CA
+- Ignoring an officer's direction to stop using a phone or other electronic device where a prohibition sign is displayed carries a fine of up to Rs 100,000. | s.134A(4) CA
+- The Director-General can issue a search warrant, and licensed premises can be searched without one. | s.135(1) CA; s.135(2) CA
+- An officer can arrest without warrant for smuggling, prohibited imports or exports, money laundering under s.131A, or assaulting an officer. | s.137(1) CA
+- An arrested person goes to the police within 24 hours, and reasonable force can be used. | s.137(2) CA; s.137(4) CA
+- A ship hovering in territorial waters that does not leave within 24 hours of being told can be boarded and brought into port. | s.142(1) CA
+## Seizure
+- Seizable goods include smuggled, unclaimed, prohibited and concealed duty-unpaid goods, dangerous drugs, and goods sent under false names or addresses. | s.151(1) CA
+- All seized goods are liable to forfeiture. | s.151(2) CA
+- Seizure extends to vehicles, aircraft or ships knowingly used, to the packages, and to anything built to hide goods. | s.152 CA; s.153 CA
+- Notice of seizure is served within 21 days. | s.143(1) CA
+- Seized goods count as condemned unless the owner claims in writing within one month and sues within 3 months of that notice. | s.143(2) CA
+- The burden of proving a seizure illegal lies on the person who says so. | s.147 CA
+## Offences and penalties
+- The owner of a ship or aircraft used in smuggling or found with hiding places faces a fine of up to Rs 2 million. | s.154(1) CA
+- An officer or police officer who colludes over a seizure faces up to 5 years in prison. | s.155 CA
+- Evading duty, declaring a false value, smuggling out, or unlawful removal from a warehouse or scheme shop is an offence. | s.158(1) CA
+- A false invoice, false entry, misleading an officer, refusing to answer or breaking a seal is an offence. | s.158(3) CA
+- An agent or broker convicted of a document offence faces a fine of up to Rs 200,000. | s.158(5)(b) CA
+- Giving false information about a computer document carries up to 3 years in prison and a fine of up to Rs 20,000. | s.158A(3) CA
+- A photo or video with date, time and position stamped on it is prima facie evidence when the conditions are met. | s.158B(2) CA
+- When several people share a penalty, each of them is liable for the whole of it. | s.159 CA
+- An import offence with no set penalty: up to Rs 100,000 for goods worth Rs 1,500 or less; above that, 3 times the duty or Rs 200,000, whichever is higher. | s.160(1) CA
+- An export offence with no set penalty: a fine of up to Rs 200,000 and up to 5 years in prison. | s.160(2) CA
+## Compounding
+- A committee of the Director-General and 3 management officers examines whether to compound an offence. | s.162(1) CA
+- Compounding needs the DPP's consent and the offender's written agreement to pay. | s.162(2) CA
+- A compounding agreement is final, and no further proceedings follow. | s.162(4) CA; s.162(5) CA
+
+# l
+## Smuggling
+- Smuggling into Mauritius, importing prohibited or restricted goods, or unlawfully possessing smuggled or duty-unpaid goods is an offence. | s.156(1) CA
+- The fine is up to Rs 100,000 for goods worth Rs 1,500 or less; above that, 3 times the duty or Rs 200,000, whichever is higher. | s.156(2)(a) CA
+- The offender also faces up to 8 years in prison, and the goods are liable to forfeiture. | s.156(2)(b) CA
+## Drugs
+- Dangerous drugs unlawfully imported or possessed can be seized. | s.151(1)(h) CA
+- Refusing a Magistrate-ordered medical examination for drugs hidden in the body carries a fine of up to Rs 1 million and up to 10 years in prison. | s.132(5) CA
+- The Director-General can authorise a controlled delivery of suspect dutiable goods to identify the people involved. | s.142A(1) CA
