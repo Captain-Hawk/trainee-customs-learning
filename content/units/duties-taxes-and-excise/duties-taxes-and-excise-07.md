@@ -16,12 +16,15 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** On 20 January, an excise licensee applies to renew a Part II licence that expired on 31 December, and during an inspection of the licensed premises an officer finds no signboard or under-18 warning notice displayed and sees beer being sold to a 17-year-old customer.
+- **Situation:** On 20 January, an excise licensee applies to renew a Part II licence that expired on 31 December.
+- **Inspection:** During an inspection of the licensed premises an officer finds no signboard or under-18 warning notice displayed and sees beer being sold to a 17-year-old customer.
 - **Factory direction:** Separately, a factory manufacturer ignores a s.25(1) direction and asks for a fee refund if Customs orders the factory closed.
 ---answer---
 - **Answer 1:** Under Excise Act s.11(1)(b), a Part II licence expires on 31 December, and under s.12(2), renewing it more than 14 days after expiry (on 20 January) attracts a 50% surcharge.
-- **Answer 2:** Selling beer to a person under 18 and failing to display the required signboard and bold under-18 notice breach s.15(1) and (2), which under s.15(4) is an offence carrying a fine up to 50,000 rupees and imprisonment up to 2 years.
-- **Answer 3:** For the factory ignoring a s.25(1) direction, s.11(4)(a)–(b) allows the Director-General by written notice to require factory closure and suspend the licence until compliance or licence expiry (whichever is earlier), with no refund of the licence fee for the closure period.
+- **Answer 2:** Selling beer to a person under 18 and failing to display the required signboard and bold under-18 notice breach s.15(1) and (2).
+- **Answer 2, penalty:** Under s.15(4) it is an offence carrying a fine up to 50,000 rupees and imprisonment up to 2 years.
+- **Answer 3:** For the factory ignoring a s.25(1) direction, s.11(4)(a)–(b) allows the Director-General by written notice to require factory closure and suspend the licence until compliance or licence expiry (whichever is earlier).
+- **Answer 3, fee:** There is no refund of the licence fee for the closure period (s.11(4)(a)–(b)).
 {% endfloorCase %}
 
 {% streetRule %}

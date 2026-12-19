@@ -18,8 +18,10 @@ sources:
 - **Personal-use appliance:** At the same port, another importer brings in an electrical appliance for personal use without any certificate of conformity or energy consumption document, and the Mauritius Standards Bureau cannot examine or test it.
 - **Officer decision:** An officer decides how to clear both consignments.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.99F(3)(a)–(b), where an importer declares excisable goods in plant-based bottles but does not submit the required certificate, the plant-based bottles are deemed to be plastic bottles and the Director-General must clear the goods as excisable goods contained in plastic bottles.
-- **Answer 2:** For the personal-use electrical appliance, under reg.99E(3A)(a) and (b)(ii), the importer must request the Mauritius Standards Bureau to examine or test it prior to clearance, and where it cannot be examined or tested by the Bureau, Customs must clear it under the appropriate Heading and in the subheading attracting the highest rate of excise duty.
+- **Answer 1:** Under Excise Regulations reg.99F(3)(a)–(b), where an importer declares excisable goods in plant-based bottles but does not submit the required certificate, the plant-based bottles are deemed to be plastic bottles.
+- **Answer 1, result:** The Director-General must clear the goods as excisable goods contained in plastic bottles (reg.99F(3)(a)–(b)).
+- **Answer 2:** For the personal-use electrical appliance, under reg.99E(3A)(a) and (b)(ii), the importer must request the Mauritius Standards Bureau to examine or test it prior to clearance.
+- **Answer 2, fallback:** Where it cannot be examined or tested by the Bureau, Customs must clear it under the appropriate Heading and in the subheading attracting the highest rate of excise duty (reg.99E(3A)(a) and (b)(ii)).
 {% endfloorCase %}
 
 {% streetRule %}

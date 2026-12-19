@@ -17,7 +17,9 @@ sources:
 - **Permit validity:** During a compliance check, a trainee officer questions whether that permit became invalid when the Freeport Act 2001 and Freeport Regulations 2001 were repealed, and asks how the commencement date of the current Act is fixed.
 - **Question:** What do sections 27 and 28 say?
 ---answer---
-- **Answer 1:** Although the Freeport Act 2001 and the Freeport Regulations 2001 are repealed (s.27(1)), any licence issued or permit or authorisation granted under those repealed enactments and in force immediately before the coming into operation of the current Act is deemed to have been issued or granted under the current Act and remains valid for the period specified in it (s.27(2)(a)).
+- **Answer 1:** The Freeport Act 2001 and the Freeport Regulations 2001 are repealed (s.27(1)).
+- **Answer 1, saving:** Any licence issued or permit or authorisation granted under those repealed enactments and in force immediately before the coming into operation of the current Act (s.27(2)(a)).
+- **Answer 1, result:** It is deemed to have been issued or granted under the current Act and remains valid for the period specified in it (s.27(2)(a)).
 - **Answer 2:** Similarly, any act or thing done under the repealed enactments is deemed to have been done under the current Act (s.27(2)(b)).
 - **Answer 3:** As for commencement, the Act comes into operation on a date fixed by Proclamation, and different dates may be fixed for different provisions (s.28(1)–(2)).
 {% endfloorCase %}

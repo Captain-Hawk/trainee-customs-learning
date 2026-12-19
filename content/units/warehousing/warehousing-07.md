@@ -145,7 +145,8 @@ Officer cannot:
 
 {% limits %}
 - **Boundary:** Under reg.40(2), bonded warehouse doors must open onto a street or public thoroughfare unless otherwise allowed.
-- **Boundary:** Under reg.41, exact physical minimums apply: window iron bars at least 12 mm diameter/thickness and max 10 cm apart (reg.41(1)); ventilation mesh/sheet apertures max 6 mm (reg.41(2)); vault ventilation holes max 20 cm diameter with two iron bars at least 18 mm diameter (reg.41(5)).
+- **Boundary:** Under reg.41, exact physical minimums apply: window iron bars at least 12 mm diameter/thickness and max 10 cm apart (reg.41(1)).
+- **Boundary, openings:** Ventilation mesh/sheet apertures are at most 6 mm (reg.41(2)); vault ventilation holes are at most 20 cm diameter with two iron bars at least 18 mm diameter (reg.41(5)).
 - **Boundary:** Under reg.42, the non-contiguity and non-communication bar applies specifically to bonded warehouses storing wines and spirits next to wine or spirit dealers or retailers.
 - **Boundary:** Under reg.43, separation from adjoining places must be by a permanent partition of directed materials.
 {% endlimits %}

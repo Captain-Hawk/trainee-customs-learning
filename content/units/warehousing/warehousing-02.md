@@ -20,8 +20,11 @@ sources:
 - **Missing cartons:** The proprietor cannot produce the cartons, has not recorded any release in the warehouse computer system, and says the cartons were moved out by staff without Director-General authority.
 - **Question:** Who must pay the duty, excise duty, and taxes, and what record-keeping duties were breached?
 ---answer---
-- **Answer 1:** Under Customs Act s.72(d), the proprietor or occupier must pay the duty, excise duty, and taxes due on all warehoused goods removed without authority of the Director-General and on all warehoused goods not produced to the officer on demand, unless otherwise accounted for to the Director-General's satisfaction.
-- **Answer 2:** Under s.71A(1) and (2), upon release of goods by the Director-General the proprietor must forthwith record the release in the computer system and reconcile the warehouse computer records of removals and balances with the Customs Management System; under s.71A(3), any proper officer must have online access to those computerised records at all times.
+- **Answer 1:** Under Customs Act s.72(d), the proprietor or occupier must pay the duty, excise duty, and taxes due on all warehoused goods removed without authority of the Director-General (s.72(d)).
+- **Answer 1, missing goods:** The same payment is due on all warehoused goods not produced to the officer on demand, unless otherwise accounted for to the Director-General's satisfaction (s.72(d)).
+- **Answer 2, record:** Under s.71A(1), upon release of goods by the Director-General the proprietor must forthwith record the release in the computer system.
+- **Answer 2, reconcile:** The proprietor must also reconcile the warehouse computer records of removals and balances with the Customs Management System (s.71A(2)).
+- **Answer 2, access:** Under s.71A(3), any proper officer must have online access to those computerised records at all times.
 {% endfloorCase %}
 
 {% streetRule %}

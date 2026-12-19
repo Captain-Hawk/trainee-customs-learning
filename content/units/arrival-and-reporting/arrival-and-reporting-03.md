@@ -20,8 +20,10 @@ sources:
 - **Pleasure boat stay:** On the same day, a foreign pleasure boat enters Mauritius and its owner later decides to extend its stay by three weeks without notifying Customs.
 - **Question:** What rules apply to each vessel, and what penalty applies to the late cargo report?
 ---answer---
-- **Answer 1:** Under Customs Act s.49(1)(a)(i), a ship arriving from Reunion Island must deliver its inward manifest not later than 5 hours before arrival, and under s.49(2)(a) every report must be made before bulk is broken unless otherwise especially allowed by the Director-General.
-- **Answer 2:** For failing to comply with s.49(1), the person is liable under s.49(3) to a penalty of 500 rupees for each day of non-compliance (including Saturdays and public holidays), up to a maximum of 5,000 rupees, claimed by written notice under s.49(4).
+- **Answer 1, manifest:** Under Customs Act s.49(1)(a)(i), a ship arriving from Reunion Island must deliver its inward manifest not later than 5 hours before arrival (s.49(1)(a)(i)).
+- **Answer 1, timing:** Under s.49(2)(a) every report must be made before bulk is broken unless otherwise especially allowed by the Director-General.
+- **Answer 2, penalty:** For failing to comply with s.49(1), the person is liable under s.49(3) to a penalty of 500 rupees for each day of non-compliance (including Saturdays and public holidays) (including Saturdays and public holidays).
+- **Answer 2, cap:** The penalty is up to a maximum of 5,000 rupees, claimed by written notice under s.49(4).
 - **Answer 3:** For the foreign pleasure boat, s.48(1) requires a written declaration in prescribed form on the purpose and duration of stay, and s.48(2) requires immediate notification to the Director-General of any change in the content of that declaration.
 {% endfloorCase %}
 
@@ -196,7 +198,8 @@ Officer cannot:
 
 {% limits %}
 - **Manifest amendments:** Under s.49(2)(b), post-submission amendment of a cargo report is limited to obvious errors permitted by the Director-General.
-- **Penalty cap and appeal:** Under s.49(3), the daily penalty of 500 rupees for non-compliance with s.49(1) is capped at a total of 5,000 rupees, and under s.49(5) the recipient may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
+- **Penalty cap:** Under s.49(3), the daily penalty of 500 rupees for non-compliance with s.49(1) is capped at a total of 5,000 rupees.
+- **Appeal:** Under s.49(5), the recipient may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
 - **Transit manifest return:** Under s.50(2), a loading-port manifest deposited by a transit vessel with no Mauritius cargo must be returned to the master on outward clearance.
 - **Wrecked ship limit:** Under s.51, a wrecked ship's manifest must be delivered only so far as it may be possible for the master, owner, or agent to do so.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).

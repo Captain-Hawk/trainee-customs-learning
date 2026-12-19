@@ -20,7 +20,8 @@ sources:
 - **Non-quay request:** Elsewhere, a shipping agent submits a written request to unload cargo at a place other than a legal quay but refuses to undertake to pay the expenses of officers attending there.
 - **Question:** What rules apply to both situations?
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.80(2), entering the green channel is a deemed declaration that the person has no restricted, prohibited, or dutiable goods and no currency, bearer negotiable instruments, precious stones or metals (including gold, diamond, and jewellery), or high-value goods exceeding 500,000 rupees or its foreign-currency equivalent.
+- **Answer 1, goods:** Under Customs Regulations reg.80(2), entering the green channel is a deemed declaration that the person has no restricted, prohibited, or dutiable goods.
+- **Answer 1, currency and valuables:** The deemed declaration also covers no currency, bearer negotiable instruments, precious stones or metals (including gold, diamond, and jewellery), or high-value goods exceeding 500,000 rupees or its foreign-currency equivalent (reg.80(2)).
 - **Answer 2:** Under reg.80(3), being found in possession of jewellery worth more than 500,000 rupees in the green channel is an offence and makes the goods liable to seizure.
 - **Answer 3:** Under reg.79, every passenger on arrival is liable to declare all goods in their baggage and to open, unpack, and repack any packages required for Customs examination.
 - **Answer 4:** For the non-quay unloading request, reg.36 allows the Comptroller to permit loading or unloading away from legal quays only on written request and on the applicant's undertaking to bear any expenses incurred for officers' attendance.

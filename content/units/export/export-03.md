@@ -16,11 +16,14 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** The master of a fishing vessel bound for the high seas applies to ship bonded spirits and cigarettes as ship's stores free of duty, excise duty, and taxes, in a quantity far exceeding what the crew would normally need for the trip.
+- **Situation:** The master of a fishing vessel bound for the high seas applies to ship bonded spirits and cigarettes as ship's stores free of duty, excise duty, and taxes.
+- **Quantity:** The quantity applied for far exceeds what the crew would normally need for the trip.
 - **Return to port:** Two days after departing, engine trouble forces the vessel back to Port Louis, where officers find a large unexplained deficiency in the stores.
 ---answer---
 - **Answer 1:** Under Customs Act s.100(1)(a) and s.102, the Director-General may allow only such stores as appear necessary for the voyage and may restrict the duty-free quantity from a bonded warehouse to what is fair and reasonable in the circumstances.
-- **Answer 2:** Under s.100(3), because the fishing vessel returned to Mauritius due to unforeseen circumstances with a deficiency in stores exceeding what the Director-General considers reasonable, the master commits an offence liable on conviction to a fine up to 100,000 rupees (if the excess deficiency does not exceed 1,500 rupees) or the higher of 3 times the duty, excise duty, and taxes or 200,000 rupees (if it exceeds 1,500 rupees).
+- **Answer 2:** Under s.100(3), the master commits an offence because the fishing vessel returned to Mauritius due to unforeseen circumstances with a deficiency in stores exceeding what the Director-General considers reasonable.
+- **Answer 2, fine:** The offence is liable on conviction to a fine up to 100,000 rupees if the excess deficiency does not exceed 1,500 rupees (s.100(3)).
+- **Answer 2, higher fine:** If it exceeds 1,500 rupees, the fine is the higher of 3 times the duty, excise duty, and taxes or 200,000 rupees (s.100(3)).
 {% endfloorCase %}
 
 {% streetRule %}

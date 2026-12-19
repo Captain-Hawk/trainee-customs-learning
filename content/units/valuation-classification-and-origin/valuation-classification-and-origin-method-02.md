@@ -35,7 +35,8 @@ sources:
 - **Question:** How is the car valued?
 ---answer---
 - **Answer 1:** The car is valued under the fall back method, because Methods 1 to 5 cannot be used (s.18F(1)).
-- **Answer 2:** For a second-hand motor vehicle, reg.10F(c) bases the value on the FOB value when new, reduced by 9 per cent for the first month of use (reg.10F(c)(i)) and one per cent for each later month (reg.10F(c)(ii)), up to 50 per cent.
+- **Answer 2:** For a second-hand motor vehicle, reg.10F(c) bases the value on the FOB value when new, reduced by 9 per cent for the first month of use (reg.10F(c)(i)).
+- **Answer 2, later months:** The reduction is one per cent for each later month (reg.10F(c)(ii)), up to 50 per cent.
 - **Answer 3:** For 24 months the reduction is 9 + 23 = 32 per cent, so the value is 68 per cent of Rs 800,000, which is Rs 544,000 (reg.10F).
 {% endfloorCase %}
 
@@ -50,21 +51,42 @@ sources:
 
 ### Methods 2 to 6, one by one
 
-| Method | What you do, in plain words | Law |
-|---|---|---|
-| 2. Identical goods | Use the accepted value of the same goods, from the same producer and country, exported to Mauritius at or about the same time. Adjust for a different commercial level or quantity. If there are several, take the lowest. | s.18B, reg.10B(1) to (4) |
-| 3. Similar goods | Same as Method 2, but with goods that closely resemble these and do the same job. | s.18C, reg.10C |
-| 4. Deductive | Start from the unit price at which the goods are first sold in Mauritius, in the greatest total quantity, at arm's length. Take off profit and general expenses (or commission), inland transport and insurance, and Mauritius duty and taxes. | s.18D, reg.10D(1) and (2) |
-| 5. Computed | Add up materials and making costs, packing, transport to Mauritius, insurance, and the usual profit and general expenses for such goods. | s.18E, reg.10E(1) |
-| 6. Fall back | Use Methods 1 to 5 again in a reasonable manner, adjusted as needed. Never use the six bases banned in s.18F(3). | s.18F(2), s.18F(3) |
+**2. Identical goods**
+- What you do: Use the accepted value of the same goods, from the same producer and country, exported to Mauritius at or about the same time.
+- What you do, then: Adjust for a different commercial level or quantity. If there are several, take the lowest.
+- Law: s.18B, reg.10B(1) to (4)
+
+**3. Similar goods**
+- What you do: Same as Method 2, but with goods that closely resemble these and do the same job.
+- Law: s.18C, reg.10C
+
+**4. Deductive**
+- What you do: Start from the unit price at which the goods are first sold in Mauritius, in the greatest total quantity, at arm's length.
+- What you do, then: Take off profit and general expenses (or commission), inland transport and insurance, and Mauritius duty and taxes.
+- Law: s.18D, reg.10D(1) and (2)
+
+**5. Computed**
+- What you do: Add up materials and making costs, packing, transport to Mauritius, insurance, and the usual profit and general expenses for such goods.
+- Law: s.18E, reg.10E(1)
+
+**6. Fall back**
+- What you do: Use Methods 1 to 5 again in a reasonable manner, adjusted as needed. Never use the six bases banned in s.18F(3).
+- Law: s.18F(2), s.18F(3)
 
 ### Worked examples (made-up figures)
 
-Method 2: two earlier imports of identical goods, at the same commercial level and quantity, were valued at Rs 50,000 and Rs 48,000. Take the lowest: Rs 48,000 (reg.10B(4)).
+**Method 2**
+- Two earlier imports of identical goods, at the same commercial level and quantity, were valued at Rs 50,000 and Rs 48,000.
+- Take the lowest: Rs 48,000 (reg.10B(4)).
 
-Method 4 (one unit): first sale price in Mauritius Rs 1,000, minus profit and general expenses Rs 200, minus inland transport and insurance Rs 50, minus duty and taxes Rs 150. Value: Rs 600 (reg.10D(2)(a) to (c)). If none is sold at or about the time of import, use the earliest sale in the same condition within 90 days after import (reg.10D(3)).
+**Method 4 (one unit)**
+- First sale price in Mauritius Rs 1,000, minus profit and general expenses Rs 200, minus inland transport and insurance Rs 50, minus duty and taxes Rs 150.
+- Value: Rs 600 (reg.10D(2)(a) to (c)).
+- If none is sold at or about the time of import, use the earliest sale in the same condition within 90 days after import (reg.10D(3)).
 
-Method 5 (one unit): materials and making Rs 400 + packing Rs 20 + transport Rs 60 + insurance Rs 10 + usual profit and general expenses Rs 110. Value: Rs 600 (reg.10E(1)(a) to (e)).
+**Method 5 (one unit)**
+- Materials and making Rs 400 + packing Rs 20 + transport Rs 60 + insurance Rs 10 + usual profit and general expenses Rs 110.
+- Value: Rs 600 (reg.10E(1)(a) to (e)).
 
 ### Used machinery, aircraft, ships and motor vehicles
 
@@ -123,7 +145,13 @@ Some people listed in Part IA of the Excise Act First Schedule may import a car 
 | 2. Exempt | Exempted excise = CIF A x excise rate for a car of your entitled cc |
 | 3. Pay | Excise payable = (CIF x excise rate for the car you choose) - exempted excise |
 
-MRA's own example: entitled to 1,500 cc, chooses a 2,200 cc petrol car with CIF Rs 900,000. CIF A = 1,500 / 2,200 x 900,000 = Rs 613,636. Exempted = Rs 613,636 x 55% = Rs 337,500. Payable = (Rs 900,000 x 100%) - Rs 337,500 = Rs 562,500. VAT: (Rs 900,000 + Rs 562,500) x 15% = Rs 219,375. The 55% and 100% rates match the Excise Act First Schedule of 1 October 2026 for new petrol cars.
+**MRA's own example**
+- Entitled to 1,500 cc, chooses a 2,200 cc petrol car with CIF Rs 900,000.
+- CIF A = 1,500 / 2,200 x 900,000 = Rs 613,636.
+- Exempted = Rs 613,636 x 55% = Rs 337,500.
+- Payable = (Rs 900,000 x 100%) - Rs 337,500 = Rs 562,500.
+- VAT: (Rs 900,000 + Rs 562,500) x 15% = Rs 219,375.
+- The 55% and 100% rates match the Excise Act First Schedule of 1 October 2026 for new petrol cars.
 
 You can:
 - Take the lowest value when more than one identical or similar transaction value meets the conditions (reg.10B(4), reg.10C).

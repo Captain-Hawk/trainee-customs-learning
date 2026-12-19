@@ -17,7 +17,8 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed courier operator brings in parcels from abroad, and at the same time a 35-ton net tonnage vessel arrives carrying commercial cargo without written permission from the Director-General.
-- **Examination dispute:** When an officer directs that the courier parcels be opened and weighed for examination, a parcel is accidentally damaged during unpacking by the importer's handler, and the importer claims Customs must pay for both the unpacking labour and the damage.
+- **Examination dispute:** When an officer directs that the courier parcels be opened and weighed for examination, a parcel is accidentally damaged during unpacking by the importer's handler.
+- **Importer's claim:** The importer claims Customs must pay for both the unpacking labour and the damage.
 ---answer---
 - **Answer 1:** Under Customs Act s.29, goods imported through a person holding a courier service licence under the Postal Services Act are subject to Customs control, which includes the right to examine them under s.27(1).
 - **Answer 2:** Under s.27(2), bringing goods to the place of examination, weighing, unpacking, repacking, and opening and closing packages must be performed by and at the expense and risk of the importer or exporter.

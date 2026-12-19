@@ -108,36 +108,22 @@
     </div>
     <details class="govuk-details alc-guide-details" data-guide-details="{{ topic.id }}">
       <summary class="govuk-details__summary">
-        <span class="govuk-details__summary-text">Read the full rules and law</span>
+        <span class="govuk-details__summary-text">Read the full rules and law ({{ topic.rows.length }})</span>
       </summary>
       <div class="govuk-details__text">
-        <div class="alc-table-wrap">
-          <table class="govuk-table">
-            <thead class="govuk-table__head">
-              <tr class="govuk-table__row">
-                <th scope="col" class="govuk-table__header">Allowance</th>
-                <th scope="col" class="govuk-table__header">Rule</th>
-                <th scope="col" class="govuk-table__header">Law</th>
-                <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
-              </tr>
-            </thead>
-            <tbody class="govuk-table__body">
-              {% for row in topic.rows %}
-              <tr class="govuk-table__row">
-                <td class="govuk-table__cell govuk-!-font-weight-bold">{{ row.figure }}</td>
-                <td class="govuk-table__cell">{{ row.rule }}</td>
-                <td class="govuk-table__cell">{{ row.ref }}</td>
-                <td class="govuk-table__cell alc-no-print">
-                  {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
-                </td>
-              </tr>
-              {% endfor %}
-            </tbody>
-          </table>
+        <div class="alc-rule-items">
+          {% for row in topic.rows %}
+          <div class="alc-rule-item">
+            <p class="govuk-body govuk-!-font-weight-bold govuk-!-margin-bottom-1">{{ row.figure }}</p>
+            <ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-2">
+              {% for pt in row.rule | rulePoints %}<li>{{ pt }}</li>{% endfor %}
+            </ul>
+            <p class="alc-rule-item__law">Law: {{ row.ref }}</p>
+          </div>
+          {% endfor %}
         </div>
-        {% if topic.id == "crew" %}
-        <p class="govuk-body govuk-!-margin-bottom-0">Crew allowances are taught in full in the Export chapter. <a class="govuk-link" href="/units/export-07/">Read in Export</a>.</p>
-        {% endif %}
+        {% set unitLink = topic.rows[0].unit %}
+        {% if unitLink %}<p class="govuk-body govuk-!-margin-bottom-0 alc-no-print"><a class="govuk-link" href="/units/{{ unitLink }}/">Read the full unit</a></p>{% endif %}
       </div>
     </details>
   </div>

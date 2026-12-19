@@ -22,8 +22,10 @@ sources:
 - **Question:** What deadlines and rules govern the testing, claim, and valuation?
 ---answer---
 - **Answer:** Under s.141A(1)–(3), testing a proportion of seized cartons creates a presumption for unopened packages of the same consignment, and the proper officer must request analysis by the Forensic Science Laboratory or an accredited body as soon as possible.
-- **Second analysis:** The importer may request a second analysis in writing within 14 days of being informed of the report, must cause it to be analysed under the proper officer's supervision within 30 days of the request at the importer's cost (s.141A(4)).
-- **Claim and court action:** To avoid deemed condemnation and sale under s.144, the importer must give written notice claiming the goods within one month of seizure or service of the notice (served within 21 days under s.143(1)) and enter a court action within 3 months of that notice (s.143(2)).
+- **Second analysis:** The importer may request a second analysis in writing within 14 days of being informed of the report (s.141A(4)).
+- **Second analysis, conduct:** The importer must cause it to be analysed under the proper officer's supervision within 30 days of the request at the importer's cost (s.141A(4)).
+- **Claim and court action:** To avoid deemed condemnation and sale under s.144, the importer must give written notice claiming the goods within one month of seizure or service of the notice (served within 21 days under s.143(1)).
+- **Court action:** The importer must also enter a court action within 3 months of that notice (s.143(2)).
 - **Valuation rule:** Value is the value at the time of seizure (s.145(1)).
 {% endfloorCase %}
 
@@ -119,7 +121,8 @@ the National Coast Guard.
 - Request assistance from the National Coast Guard.
 
 Officer can:
-- Require a ship hovering in Mauritius's territorial waters to depart, and if it fails to depart within 24 hours, board it, bring it into port, search it, and examine all persons on board with National Coast Guard assistance if requested (s.142(1)–(3)).
+- Require a ship hovering in Mauritius's territorial waters to depart (s.142(1)–(3)).
+- Board the ship, bring it into port, search it, and examine all persons on board if it fails to depart within 24 hours, with National Coast Guard assistance if requested (s.142(1)–(3)).
 
 Officer cannot:
 - Cannot board and bring a hovering ship into port before 24 hours have elapsed after requiring the master to depart (s.142(1)).

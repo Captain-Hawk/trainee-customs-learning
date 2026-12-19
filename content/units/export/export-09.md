@@ -15,10 +15,12 @@ sources:
 
 {% floorCase %}
 - **Situation:** An exporter wants to send a small consignment of goods abroad through the Post Office and claim drawback.
-- **Parcel and entry:** The exporter packs and seals the parcel at the factory before bringing it to the Post Office, and omits the words "Exported under Drawback" from the export entry because the goods are listed in the Second Schedule for standard drawback rates.
+- **Parcel and entry:** The exporter packs and seals the parcel at the factory before bringing it to the Post Office.
+- **Entry wording:** The exporter omits the words "Exported under Drawback" from the export entry because the goods are listed in the Second Schedule for standard drawback rates.
 ---answer---
 - **Answer 1:** Under Customs Regulations reg.70, all entries for goods exported under drawback must bear the words "Exported under Drawback" under the description of the goods (reg.70), so omitting that wording breaches reg.70.
-- **Answer 2:** Under reg.71, any goods to be exported under drawback through the Post Office must be produced to the proper officer for examination and must be packed and posted under the officer's supervision (reg.71), so pre-packing and sealing the parcel before examination does not comply.
+- **Answer 2:** Under reg.71, any goods to be exported under drawback through the Post Office must be produced to the proper officer for examination.
+- **Answer 2, packing:** They must be packed and posted under the officer's supervision, so pre-packing and sealing the parcel before examination does not comply (reg.71).
 - **Answer 3:** Under reg.72, payment for drawback at standard rates may be made for goods specified in the Second Schedule notwithstanding reg.67 (including reg.67(a)–(c)), but reg.72 does not waive reg.70 or reg.71.
 {% endfloorCase %}
 

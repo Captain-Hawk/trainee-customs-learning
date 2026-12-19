@@ -24,7 +24,8 @@ sources:
 - **Missing proof:** The importer has no proof of origin with the bill of entry and asks you to accept the SADC rate anyway.
 - **Question:** What do you check, and what are the importer's options?
 ---answer---
-- **Answer 1:** The SADC rate applies only if the furniture is originating under the SADC Protocol on Trade: either wholly obtained there, or substantially transformed there under the agreement's rule for that product, and the claim must be made at import with the proof of origin the agreement asks for (MRA Rules of Origin Handbook, 12 October 2026).
+- **Answer 1:** The SADC rate applies only if the furniture is originating under the SADC Protocol on Trade: either wholly obtained there, or substantially transformed there under the agreement's rule for that product (MRA Rules of Origin Handbook).
+- **Answer 1, claim:** The claim must be made at import with the proof of origin the agreement asks for (MRA Rules of Origin Handbook, 12 October 2026).
 - **Answer 2:** Without that proof, the General rate applies (MRA Rules of Origin Handbook (updated 12 October 2026)).
 - **Answer 3:** If you are not satisfied with the origin, the Director-General determines it on the information available (s.20(1)).
 - **Answer 4:** The importer may apply in writing for an origin ruling, given within 150 days (s.19B(1), s.19B(3)(b)).
@@ -50,10 +51,13 @@ Goods obtained or produced wholly in a given country shall be taken as being ori
 | Idea | Plain words | Source |
 |---|---|---|
 | Wholly obtained | Grown, born, caught, mined or made in one country with nothing from outside | Handbook, origin criteria |
-| Substantial transformation | Made from outside materials, but worked enough in the country to change it. Agreements measure this by a change in tariff classification, a value-added or material-content rule, or a specific process for that product | Handbook, substantial transformation |
+| Substantial transformation | Made from outside materials, but worked enough in the country to change it | Handbook, substantial transformation |
+| Substantial transformation (continued) | Agreements measure this by a change in tariff classification, a value-added or material-content rule, or a specific process for that product | Handbook, substantial transformation |
 | Insufficient processing | Simple operations listed in each agreement, such as packing or labelling, never give origin on their own | Handbook, insufficient working or processing |
-| Cumulation and tolerance | Materials from other partners in the same agreement may count as local (cumulation); a small share of non-originating material may be allowed up to the agreement's limit (tolerance) | Handbook, cumulation; tolerance |
-| Direct transport and proof | The goods arriving must be the same goods that left, under the agreement's transport rule, and the claim is made at import with the agreement's proof of origin | Handbook, direct transport; proofs of origin |
+| Cumulation and tolerance | Materials from other partners in the same agreement may count as local (cumulation) | Handbook, cumulation; tolerance |
+| Cumulation and tolerance (continued) | A small share of non-originating material may be allowed up to the agreement's limit (tolerance) | Handbook, cumulation; tolerance |
+| Direct transport and proof | The goods arriving must be the same goods that left, under the agreement's transport rule | Handbook, direct transport; proofs of origin |
+| Direct transport and proof (continued) | The claim is made at import with the agreement's proof of origin | Handbook, direct transport; proofs of origin |
 
 ### Check an origin claim in four steps
 

@@ -19,8 +19,10 @@ sources:
 - **Situation:** A customs officer requests a firearm for a night patrol, having completed weapon handling training but not yet received a written authorisation from the Director-General.
 - **Old entry claim:** Separately, a compliance team proposes issuing a duty claim on a validated bill of entry that was passed 30 months ago, with no evidence of fraud.
 ---answer---
-- **Answer 1:** Under Customs Act s.4B(5)(c), no firearm, ammunition, or other defensive weapon may be provided to an officer unless the officer holds a written authorisation from the Director-General valid for the period determined by the Director-General, so the firearm cannot be issued yet.
-- **Answer 2:** Under s.7A(1)(b), the Director-General must not make any assessment or claim in respect of a validated bill of entry passed before a period of 2 years unless satisfied that there is prima facie fraud, so the 30-month-old claim is barred.
+- **Answer 1:** Under Customs Act s.4B(5)(c), no firearm, ammunition, or other defensive weapon may be provided to an officer unless the officer holds a written authorisation from the Director-General valid for the period determined by the Director-General.
+- **Answer 1, result:** The firearm cannot be issued yet (s.4B(5)(c)).
+- **Answer 2:** Under s.7A(1)(b), the Director-General must not make any assessment or claim in respect of a validated bill of entry passed before a period of 2 years unless satisfied that there is prima facie fraud.
+- **Answer 2, result:** The 30-month-old claim is barred (s.7A(1)(b)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -69,7 +71,9 @@ Officer can:
 - Receive and use approved light firearms, ammunition, and defensive weapons in the discharge of duties and exercise of powers once trained or tested and holding valid written authorisation from the Director-General (s.4B(1), (4), (5)).
 
 Officer cannot:
-- Cannot be provided with a firearm, ammunition, or other defensive weapon unless it is for use in discharging duties and exercising powers, the officer has undergone appropriate weapon-handling training or a competency test conducted by the Commissioner of Police, and the officer holds a valid written authorisation from the Director-General (s.4B(5)(a)–(c)).
+- Cannot be provided with a firearm, ammunition, or other defensive weapon unless it is for use in discharging duties and exercising powers.
+- Cannot be provided with one unless the officer has undergone appropriate weapon-handling training or a competency test conducted by the Commissioner of Police.
+- Cannot be provided with one unless the officer holds a valid written authorisation from the Director-General (s.4B(5)(a)–(c)).
 
 {% law "Customs Act", "s.5", "customs-act.txt" %}
 5. Power to hold inquiries
@@ -180,7 +184,8 @@ Officer can:
 - Escalate a validated bill of entry passed more than 2 years ago to the Director-General where evidence points to prima facie fraud (s.7A(1)).
 
 Officer cannot:
-- Cannot require information or a return, or make an assessment or claim for duty, excise duty, and taxes on a validated bill of entry passed before a period of 2 years unless the Director-General is satisfied there is prima facie fraud (s.7A(1)).
+- Cannot require information or a return, or make an assessment or claim for duty, excise duty, and taxes on a validated bill of entry passed before a period of 2 years.
+- Cannot do so unless the Director-General is satisfied there is prima facie fraud (s.7A(1)).
 
 {% limits %}
 - **Firearm conditions:** Under s.4B(4)–(5), firearms are limited to light weapons approved by the Commissioner of Police and cannot be issued without training or a police competency test and valid written authorisation from the Director-General.

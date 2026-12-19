@@ -18,10 +18,14 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer brings in a second-hand motor vehicle that has been used for 48 months and asks how its value is calculated under the fall back method in section 18F.
-- **Amounts involved:** On a separate shipment of new equipment, the importer financed the purchase under a written loan agreement at the prevailing market interest rate, with the interest charge shown separately on the invoice, and asks whether that interest is included in customs value.
+- **Amounts involved:** On a separate shipment of new equipment, the importer financed the purchase under a written loan agreement at the prevailing market interest rate.
+- **Question:** The interest charge is shown separately on the invoice, and the importer asks whether that interest is included in customs value.
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.10F(c), a second-hand motor vehicle valued under section 18F is based on its FOB value when new, reduced by 9 per cent for the first month of use and 1 per cent for each subsequent month, up to a maximum reduction of 50 per cent; after 48 months (9% + 47% = 56%), the reduction is capped at 50 per cent (reg.10F(c)(i)–(ii)).
-- **Answer 2:** Under reg.10G, the interest charges are not regarded as part of customs value provided they are distinguished from the price paid or payable, the financing arrangement is in writing, the importer can demonstrate the goods are actually sold at the declared price, and the interest rate does not exceed the prevailing rate in the country and at the time the finance was provided (reg.10G(a)–(d)).
+- **Answer 1:** Under Customs Regulations reg.10F(c), a second-hand motor vehicle valued under section 18F is based on its FOB value when new.
+- **Answer 1, reduction:** The value is reduced by 9 per cent for the first month of use and 1 per cent for each subsequent month, up to a maximum reduction of 50 per cent (reg.10F(c)).
+- **Answer 1, result:** After 48 months (9% + 47% = 56%), the reduction is capped at 50 per cent (reg.10F(c)(i)–(ii)).
+- **Answer 2:** Under reg.10G, the interest charges are not regarded as part of customs value provided they are distinguished from the price paid or payable, and the financing arrangement is in writing.
+- **Answer 2, basis:** The importer can demonstrate the goods are actually sold at the declared price, and the interest rate does not exceed the prevailing rate in the country and at the time the finance was provided (reg.10G(a)–(d)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -172,7 +176,8 @@ Officer can:
 - Exclude financing interest charges from customs value when all four conditions in reg.10G(a)–(d) are satisfied (reg.10G).
 
 Officer cannot:
-- Cannot exclude interest charges if they are not distinguished from the price, if the financing arrangement is not in writing, if the importer cannot demonstrate the declared sale price, or if the interest rate exceeds the prevailing rate where and when finance was provided (reg.10G(a)–(d)).
+- Cannot exclude interest charges if they are not distinguished from the price, or if the financing arrangement is not in writing.
+- Cannot exclude interest charges if the importer cannot demonstrate the declared sale price, or if the interest rate exceeds the prevailing rate where and when finance was provided (reg.10G(a)–(d)).
 
 **Customs Regulations reg.11** — Repealed (Government Notice No. 176 of 1999).
 
@@ -193,5 +198,7 @@ Q: What are the maximum total depreciation reductions under Customs Regulations 
 A: 60 per cent for used machinery and equipment (reg.10F(a)), 56 per cent for used aircraft or used ships (reg.10F(b)(ii)), and 50 per cent for second-hand motor vehicles (reg.10F(c)).
 ---
 Q: What four conditions must be met under Customs Regulations reg.10G for financing interest charges to be excluded from customs value?
-A: The charges must be distinguished from the price paid or payable (reg.10G(a)), the financing arrangement must be in writing (reg.10G(b)), the importer must be able to demonstrate the goods are actually sold at the declared price (reg.10G(c)), and the interest rate must not exceed the prevailing level in the country where and at the time when the finance was provided (reg.10G(d)).
+A: The charges must be distinguished from the price paid or payable (reg.10G(a)), and the financing arrangement must be in writing (reg.10G(b)).
+
+The importer must be able to demonstrate the goods are actually sold at the declared price (reg.10G(c)), and the interest rate must not exceed the prevailing level in the country where and at the time when the finance was provided (reg.10G(d)).
 {% endrecall %}

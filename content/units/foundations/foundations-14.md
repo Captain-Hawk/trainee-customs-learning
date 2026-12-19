@@ -18,10 +18,12 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** On the day before a parliamentary election poll conducted under the Representation of the People Act, a licensed bar in a town sells local rum to customers, claiming that the prohibition applies only on polling day itself and not on the preceding day or vote-counting day.
+- **Situation:** On the day before a parliamentary election poll conducted under the Representation of the People Act, a licensed bar in a town sells local rum to customers.
+- **Claim:** The bar claims that the prohibition applies only on polling day itself and not on the preceding day or vote-counting day.
 - **No exemption:** The bar has no Ministerial exemption.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.101(1)(a)–(c), no liquor, rum, local rum, or compounded spirits may be sold in any constituency, town, or village on polling day, on any day preceding polling day, or on any day on which vote counting takes place in respect of an election conducted under the Representation of the People Act.
+- **Answer 1:** Under Excise Regulations reg.101(1)(a)–(c), no liquor, rum, local rum, or compounded spirits may be sold in any constituency, town, or village on polling day on polling day.
+- **Answer 1, other days:** The same ban applies on any day preceding polling day, or on any day on which vote counting takes place in respect of an election conducted under the Representation of the People Act (reg.101(1)(a)–(c)).
 - **Answer 2:** Only the Minister may exempt determined establishments under reg.101(2), so the bar's sale on the day before polling day contravenes reg.101(1)(b).
 {% endfloorCase %}
 

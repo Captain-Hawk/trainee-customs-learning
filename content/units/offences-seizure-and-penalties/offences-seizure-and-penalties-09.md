@@ -17,7 +17,8 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** During an inspection, officers find a still together with wash on unlicensed premises, and a licensed operator who had his licence revoked with immediate effect refuses to surrender the licence within 7 days and tears down the revocation notice posted on the premises.
+- **Situation:** During an inspection, officers find a still together with wash on unlicensed premises.
+- **Revoked operator:** A licensed operator who had his licence revoked with immediate effect refuses to surrender the licence within 7 days and tears down the revocation notice posted on the premises.
 - **Question:** What evidentiary rules, offences, and penalties apply?
 ---answer---
 - **Answer 1:** Under Excise Act s.47(c), the presence of a still together with wash on any premises is evidence of unlawful distillation of excisable goods unless the contrary is proved.

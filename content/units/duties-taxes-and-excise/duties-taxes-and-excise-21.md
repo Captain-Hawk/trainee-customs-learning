@@ -16,7 +16,8 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A local winery receives alcohol on Monday to manufacture fortified fruit wine, but the production manager wants to hold the alcohol and mix it with the fruit wine on Wednesday instead, while also adding an unapproved colouring matter and a preservative other than sulphur dioxide.
+- **Situation:** A local winery receives alcohol on Monday to manufacture fortified fruit wine, but the production manager wants to hold the alcohol and mix it with the fruit wine on Wednesday instead.
+- **Additives:** The production manager is also adding an unapproved colouring matter and a preservative other than sulphur dioxide.
 - **Question:** An officer inspects the plan and is asked when excise duty becomes due and whether these steps are permitted.
 ---answer---
 - **Alcohol use:** Under Excise Regulations reg.36, alcohol or liquor received for manufacturing fortified fruit wine cannot be used on a day other than the day it is received at the factory unless the Director-General gives written authorisation.

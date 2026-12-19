@@ -19,7 +19,9 @@ sources:
 - **Situation:** Inside the airport customs area, an officer stops a departing passenger suspected of carrying undeclared gold and high-value currency linked to money laundering, and requests police assistance when the passenger becomes uncooperative.
 - **Waiver request:** Later, an importer whose warehouse rent accrued during a documented system outage asks the officer at the counter to waive the rent verbally on the spot.
 ---answer---
-- **Answer 1:** Under Customs Act s.125(1) and (4), the Director-General has exclusive power within the customs area and airport to enforce customs laws, including security checks and questioning, detaining, and searching persons and their luggage and goods, and this expressly applies to currency, gold, precious metals, or high-value goods that may involve money laundering; police assistance may be requested under s.125(3).
+- **Answer 1:** Under Customs Act s.125(1) and (4), the Director-General has exclusive power within the customs area and airport to enforce customs laws.
+- **Answer 1, checks:** The power includes security checks and questioning, detaining, and searching persons and their luggage and goods (s.125(1) and (4)).
+- **Answer 1, currency:** It expressly applies to currency, gold, precious metals, or high-value goods that may involve money laundering; police assistance may be requested under s.125(3).
 - **Answer 2:** Under s.125A(1) and (2), only the Director-General may waive penalty, interest, surcharge, or rent for just or reasonable cause, and must record the reason in writing, so the counter officer cannot grant a verbal waiver.
 {% endfloorCase %}
 
@@ -64,7 +66,9 @@ section 131A.
 - The Director-General can also enforce those laws anywhere in Mauritius, request police assistance, and exercise these powers where currency, bearer negotiable instruments, precious stones or metals, or high-value goods may involve money laundering, terrorism financing, or an offence under s.131A.
 
 Officer can:
-- Enforce customs laws and any other enactment "in so far as import or export of goods is concerned" — with exclusive power inside any customs area, port premises, airport, or freeport zone (including security checks, questioning, detaining, and searching persons, luggage, and goods) and power anywhere in Mauritius, including for currency, bearer negotiable instruments, precious stones or metals, or high-value goods that may involve money laundering, terrorism financing, or a s.131A offence (s.125(1), (2), (4)).
+- Enforce customs laws and any other enactment "in so far as import or export of goods is concerned" (s.125(1), (2), (4)).
+- Use exclusive power inside any customs area, port premises, airport, or freeport zone (including security checks, questioning, detaining, and searching persons, luggage, and goods) (s.125(1), (2), (4)).
+- Use power anywhere in Mauritius, including for currency, bearer negotiable instruments, precious stones or metals, or high-value goods that may involve money laundering, terrorism financing, or a s.131A offence (s.125(1), (2), (4)).
 - Seek police assistance through the Director-General when needed to enforce customs laws (s.125(3)).
 
 Officer cannot:

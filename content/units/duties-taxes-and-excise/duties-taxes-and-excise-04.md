@@ -16,10 +16,12 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** An importer brings in a new motor car for home consumption and asks whether to submit a CO2 emission certificate to claim a CO2 rebate, while another importer clears electrical appliances listed in Part IV of the First Schedule for home consumption.
+- **Situation:** An importer brings in a new motor car for home consumption and asks whether to submit a CO2 emission certificate to claim a CO2 rebate.
+- **Appliances:** Another importer clears electrical appliances listed in Part IV of the First Schedule for home consumption.
 - **STC import:** Meanwhile, the State Trading Corporation imports liquid petroleum gas and asks when its MID levy must be paid.
 ---answer---
-- **Answer 1:** Under Excise Act s.3CA(1), section 3C relating to the CO2 levy or CO2 rebate on motor cars is suspended until lifted or replaced by an Act of Parliament (the transitional window in s.3CA(2) applied only to cars cleared on or before 31 October 2016).
+- **Answer 1:** Under Excise Act s.3CA(1), section 3C relating to the CO2 levy or CO2 rebate on motor cars is suspended until lifted or replaced by an Act of Parliament.
+- **Answer 1, transition:** The transitional window in s.3CA(2) applied only to cars cleared on or before 31 October 2016.
 - **Answer 2:** For the electrical appliances in Part IV of the First Schedule, an energy consumption levy is chargeable when removed for home consumption under s.3E.
 - **Answer 3:** For the State Trading Corporation's imported LPG, s.3B requires payment of MID levy within 30 days of the date of importation (or such other prescribed period), notwithstanding s.3A.
 {% endfloorCase %}

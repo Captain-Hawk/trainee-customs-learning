@@ -17,12 +17,18 @@ sources:
 
 {% floorCase %}
 - **Situation:** A freeport operator's stored goods suffer water damage from a roof leak, and the operator applies for revaluation to reduce the duties payable.
-- **Officer visit:** When an authorised Customs officer visits the operator's premises during business hours to examine the goods and inspect the hard-copy TradeNet declarations and supporting documents from 4 years ago, the operator says it threw the paper copies away after filing electronically and blocks the officer from entering the warehouse.
+- **Officer visit:** An authorised Customs officer visits the operator's premises during business hours to examine the goods and inspect the hard-copy TradeNet declarations and supporting documents from 4 years ago.
+- **Operator's response:** The operator says it threw the paper copies away after filing electronically and blocks the officer from entering the warehouse.
 - **Question:** What rules apply?
 ---answer---
-- **Answer 1:** For the damaged goods, the Director-General may, on application and at the certificate holder's expense, reassess the value of deteriorated, lost, or destroyed goods, and if satisfied the owner is not responsible, duty, excise duty, and VAT are reassessed accordingly (s.18(1)–(2)).
-- **Answer 2:** For the discarded paper records, although a TradeNet user does not submit hard copies to Customs when filing electronically, it must keep a hard copy of the electronic declaration in an approved form together with the specified documents at its business premises and make them available on demand (s.19(2)(b)); moreover, all records and specified documents must be kept for at least 5 years after transaction completion or until export or home-consumption removal, whichever is later (s.20(4)), and failing to keep or make them available is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment (s.20(5)).
-- **Answer 3:** Finally, the holder must permit inspection of records and access to premises at all reasonable times (s.21), and obstructing a duly authorised Customs officer is an offence carrying a fine up to 500,000 rupees and up to 5 years' imprisonment (s.22(1)(d), (2)).
+- **Answer 1:** For the damaged goods, the Director-General may, on application and at the certificate holder's expense, reassess the value of deteriorated, lost, or destroyed goods (s.18(1)–(2)).
+- **Answer 1, result:** If satisfied the owner is not responsible, duty, excise duty, and VAT are reassessed accordingly (s.18(1)–(2)).
+- **Answer 2:** For the discarded paper records, although a TradeNet user does not submit hard copies to Customs when filing electronically, it must keep a hard copy of the electronic declaration in an approved form (s.19(2)(b)).
+- **Answer 2, keeping:** The hard copy and the specified documents must be kept at its business premises and made available on demand (s.19(2)(b)).
+- **Answer 2, period:** Moreover, all records and specified documents must be kept for at least 5 years after transaction completion or until export or home-consumption removal, whichever is later (s.20(4)).
+- **Answer 2, offence:** Failing to keep or make them available is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment (s.20(5)).
+- **Answer 3:** Finally, the holder must permit inspection of records and access to premises at all reasonable times (s.21).
+- **Answer 3, offence:** Obstructing a duly authorised Customs officer is an offence carrying a fine up to 500,000 rupees and up to 5 years' imprisonment (s.22(1)(d), (2)).
 {% endfloorCase %}
 
 {% streetRule %}

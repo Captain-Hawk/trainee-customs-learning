@@ -15,10 +15,12 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A departing visitor presents a refund claim under regulation 90 for tax-free goods with a sales value (excluding duty, excise duty, and taxes) of Rs 5,000, while separately a trader asks whether manufactured cigars (heading 24.02) and gold jewellery (heading 71.13) appear on the First Schedule list of goods under Customs Act section 116A(3)(d).
+- **Situation:** A departing visitor presents a refund claim under regulation 90 for tax-free goods with a sales value of Rs 5,000, excluding duty, excise duty, and taxes.
+- **Listed goods:** Separately, a trader asks whether manufactured cigars (heading 24.02) and gold jewellery (heading 71.13) appear on the First Schedule list of goods under Customs Act section 116A(3)(d).
 - **Question:** What administrative charges apply to the Rs 5,000 sale under the Sixth Schedule, and are both goods listed in the First Schedule?
 ---answer---
-- **Answer 1:** Under Customs Regulations SIXTH SCHEDULE Part I, 2% of Rs 5,000 is Rs 100, which does not exceed 200 rupees, so the Part I administrative charge is the minimum 200 rupees; under Part II, because the sales value is 3,000 rupees or above, a 4% charge (Rs 200) applies for the operation of the Voucher Scheme and promotion of tax-free shopping.
+- **Answer 1, Part I:** Under Customs Regulations SIXTH SCHEDULE Part I, 2% of Rs 5,000 is Rs 100, which does not exceed 200 rupees, so the Part I administrative charge is the minimum 200 rupees.
+- **Answer 1, Part II:** Under Part II, because the sales value is 3,000 rupees or above, a 4% charge (Rs 200) applies for the operation of the Voucher Scheme and promotion of tax-free shopping (Customs Regulations SIXTH SCHEDULE Part II).
 - **Answer 2:** Under Customs Act FIRST SCHEDULE, both cigars (heading 24.02) and articles of jewellery of precious metal (heading 71.13) are listed goods.
 {% endfloorCase %}
 
@@ -123,7 +125,8 @@ and parts thereof.
 | 93.02 | Revolvers and pistols, other than those of heading No. 93.03 or 93.04. |
 | 93.04 | Other arms (for example, spring, air or gas guns and pistols, truncheons), excluding those of heading No. 93.07. |
 | 93.05 | Parts and accessories of articles of headings Nos. 93.01 to 93.04. |
-| 93.06 | Bombs, grenades, torpedoes, mines, missiles, and similar munitions of war and parts thereof; cartridges and other ammunition and projectiles and parts thereof, including shot and cartridge wads. |
+| 93.06 | Bombs, grenades, torpedoes, mines, missiles, and similar munitions of war and parts thereof; |
+| 93.06 (continued) | cartridges and other ammunition and projectiles and parts thereof, including shot and cartridge wads. |
 | 93.07 | Swords, cutlasses, bayonets, lances and, similar arms and parts thereof and scabbards and sheaths thereof. |
 | 94.01 | Seats (other than those of heading No. 94.02), whether or not convertible into beds, and parts thereof. |
 | 94.03 | Other furniture and parts thereof. |
@@ -161,7 +164,8 @@ of the Voucher Scheme and promotion of tax-free shopping where the value of the 
 | PART II | Four per cent | Value of the sales, excluding duty, excise duty and taxes (for operation of the Voucher Scheme and promotion of tax-free shopping) | Where the value of the sales is 3,000 rupees or above |
 
 Officer can:
-- Apply the Part I administrative charge of 2% (minimum 200 rupees) and, where sales value is 3,000 rupees or above, the Part II charge of 4% on the sales value excluding duty, excise duty, and taxes under regulation 90 (Customs Regulations SIXTH SCHEDULE Parts I and II).
+- Apply the Part I administrative charge of 2% (minimum 200 rupees) on the sales value excluding duty, excise duty, and taxes under regulation 90 (Customs Regulations SIXTH SCHEDULE Part I).
+- Apply the Part II charge of 4% where sales value is 3,000 rupees or above, on the sales value excluding duty, excise duty, and taxes under regulation 90 (Customs Regulations SIXTH SCHEDULE Part II).
 
 Officer cannot:
 - Cannot charge less than 200 rupees under Part I where the calculated 2% amount does not exceed 200 rupees (Customs Regulations SIXTH SCHEDULE Part I).

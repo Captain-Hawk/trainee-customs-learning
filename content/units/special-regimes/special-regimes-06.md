@@ -17,12 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A third party freeport developer wants to provide warehousing facilities inside a freeport zone to an enterprise for duty-free storage of goods entered after 1 October 2018, and asks how long those goods can stay stored before clearance.
-- **Fencing and Excise Act:** At the same time, the developer has not yet fenced the zone or secured the entry and exit points to the Director-General's satisfaction, and asks whether the Excise Act applies to goods manufactured inside the zone that will later be entered for local consumption.
+- **Fencing and Excise Act:** At the same time, the developer has not yet fenced the zone or secured the entry and exit points to the Director-General's satisfaction.
+- **Excise question:** The developer asks whether the Excise Act applies to goods manufactured inside the zone that will later be entered for local consumption.
 - **Question:** What applies?
 ---answer---
-- **Answer 1:** First, nothing in the Freeport Act affects the customs laws or the Ports Act (s.3(1)), and while the Excise Act does not apply to goods manufactured or produced in a freeport zone, it does apply once those goods are entered for consumption in Mauritius (s.3(2)).
+- **Answer 1:** First, nothing in the Freeport Act affects the customs laws or the Ports Act (s.3(1)).
+- **Answer 1, excise:** The Excise Act does not apply to goods manufactured or produced in a freeport zone, but it does apply once those goods are entered for consumption in Mauritius (s.3(2)).
 - **Answer 2:** Second, the freeport developer must properly enclose, maintain, and guard the freeport zone and determine appropriate entry and exit points to the satisfaction of the Director-General (s.5).
-- **Answer 3:** Third, providing warehousing facilities to an enterprise for duty-free storage requires authorisation from the Economic Development Board in consultation with the Director-General (s.7(3)(a)(i)(A)); goods entered on or after 1 October 2018 may be stored for a maximum period of 24 months (s.7(3)(aa)(ii)), though the Director-General in consultation with the Economic Development Board may extend that period by up to 72 months except for goods stored in a bonded warehouse (s.7(3)(aab)), and the place provided is deemed a bonded warehouse (s.7(3)(bb)(i)).
+- **Answer 3:** Third, providing warehousing facilities to an enterprise for duty-free storage requires authorisation from the Economic Development Board in consultation with the Director-General (s.7(3)(a)(i)(A)).
+- **Answer 3, storage period:** Goods entered on or after 1 October 2018 may be stored for a maximum period of 24 months (s.7(3)(aa)(ii)).
+- **Answer 3, extension:** The Director-General in consultation with the Economic Development Board may extend that period by up to 72 months except for goods stored in a bonded warehouse (s.7(3)(aab)).
+- **Answer 3, bonded status:** The place provided is deemed a bonded warehouse (s.7(3)(bb)(i)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -57,7 +62,8 @@ licences shall not apply to a holder of a certificate under this Act.
 ### What s.3 means
 
 - Section 3 clarifies how the Freeport Act interacts with other Mauritian laws.
-- The customs laws and the Ports Act continue to apply in full without restriction, and the Excise Act does not apply to goods manufactured or produced in a freeport zone unless those goods are entered for consumption in Mauritius.
+- The customs laws and the Ports Act continue to apply in full without restriction.
+- The Excise Act does not apply to goods manufactured or produced in a freeport zone unless those goods are entered for consumption in Mauritius.
 - Leases under the Act are exempt from the Landlord and Tenant Act and Non-Citizens (Property Restriction) Act, licensees are exempt from classified trade rules under the Trades and Industries Classification Act.
 - Certificate holders are exempt from Local Government Act rates, levies, and licences.
 
@@ -246,9 +252,12 @@ operator authorised to carry out any of the freeport activities specified in ite
 
 ### What s.7 means
 
+**Authorised activities**
 - Only the activities listed in the Second Schedule are authorised freeport activities.
 - No activity may take place in a freeport zone except for developing the zone, providing goods and services wholly and exclusively to freeport developers.
 - Operators, or specific activities authorised by the Economic Development Board in consultation with the Director-General (such as warehousing facilities, support services, local exhibitions, or space rental).
+
+**Storage and bonded status**
 - Goods stored under s.7(3)(a)(i)(A) or s.7(2)(c) are subject to a maximum storage period of 24 months if entered on or after 1 October 2018 (42 months if entered earlier), extendable by the Director-General in consultation with.
 - The Board by up to 72 months except for bonded warehouse goods, and failure to clear triggers section 77 of the Customs Act.
 - Warehousing facilities provided under s.7(3)(ba) are deemed bonded warehouses.

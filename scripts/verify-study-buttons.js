@@ -23,9 +23,9 @@ function main() {
   // 1. Check index.html welcome text
   const indexHtml = fs.readFileSync(path.join(DIST, "index.html"), "utf8");
   const posTitle = indexHtml.indexOf("Customs Legislation Repository");
-  const posH1 = indexHtml.indexOf("What do you want to learn today?");
+  const posH1 = indexHtml.indexOf("Follow the goods");
   if (posTitle === -1 || posH1 === -1 || posTitle > posH1) {
-    fail("index.html must contain \"Customs Legislation Repository\" before \"What do you want to learn today?\"");
+    fail("index.html must contain \"Customs Legislation Repository\" before \"Follow the goods\"");
   }
   const p1 = "This reference is built on how the brain learns best. Each unit is a small step, so it doesn't overload you (cognitive load). Worked examples apply the law to everyday situations, words come with flowcharts (dual coding), and short questions help you recall what you learned (retrieval practice).";
   const p2 = "It follows the goods, from the moment they arrive in Mauritius through every procedure that applies, and everything that can happen in between, such as warehousing, drawback, seizure and appeal.";

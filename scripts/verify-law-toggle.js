@@ -191,7 +191,7 @@ function main() {
       }
       const sumMatch = secHtml.match(/<summary class="govuk-details__summary">\s*<span class="govuk-details__summary-text">([\s\S]*?)<\/span>\s*<\/summary>/i);
       const sumText = sumMatch ? decodeHtml(sumMatch[1]).trim() : "";
-      if (sumText !== "Read the law as it is") {
+      if (!/^Read the law as it is(: .*)?$/.test(sumText)) {
         fail(`${unitId} (${srcLaws[i].section}): summary text is "${sumText}", expected "Read the law as it is"`);
       }
       if (!/<details\b[^>]*alc-law-details[^>]*>[\s\S]*?<div class="alc-law-box"/i.test(secHtml)) {

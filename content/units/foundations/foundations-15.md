@@ -18,7 +18,8 @@ sources:
 - **Situation:** Laboratory analysis of a batch of bottled local rum stored at a distillery shows 0.8 parts per million of lead and an unapproved synthetic colouring agent.
 - **Distiller argument:** The distiller argues that the lead level is below 1 part per million and that colouring matter needs only the Director-General's verbal approval rather than the Permanent Secretary's approval.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.102(2)(a), no person may sell or store rum, local rum, or compounded spirits containing lead exceeding five-tenths of a part per million (0.5 ppm), so 0.8 ppm exceeds the statutory limit and cannot be sold or stored.
+- **Answer 1:** Under Excise Regulations reg.102(2)(a), no person may sell or store rum, local rum, or compounded spirits containing lead exceeding five-tenths of a part per million (0.5 ppm).
+- **Answer 1, result:** So 0.8 ppm exceeds the statutory limit and cannot be sold or stored (reg.102(2)(a)).
 - **Answer 2:** Under reg.103, subject to reg.49(1)(a), no excisable goods may contain any colouring matter that has not been approved by the Permanent Secretary (of Health), so verbal approval from the Director-General is not valid.
 {% endfloorCase %}
 

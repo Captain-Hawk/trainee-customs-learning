@@ -20,8 +20,11 @@ sources:
 - **Short shipment:** Because of a space shortage on board, only 150 cartons are actually shipped and 50 cartons remain on the quay.
 - **Relanding request:** Meanwhile, the master asks whether 10 cartons already loaded on board for export can be unshipped and relanded in Mauritius without prior approval.
 ---answer---
-- **Answer 1:** Under Customs Act s.91, no goods in any ship or aircraft for export may be unshipped or relanded in Mauritius without the prior authorisation of the Director-General (s.91), so the 10 cartons already on board cannot be relanded without that authorisation.
-- **Answer 2:** Under s.92(1), the goods had to be covered by an electronic bill of entry before loading (s.92(1)), and under s.93, because the 50 cartons entered for export were not shipped according to the entry, the exporter must immediately report the short shipment to the Director-General and amend the entry not later than 7 working days after the clearance of the ship (s.93).
+- **Answer 1, rule:** Under Customs Act s.91, no goods in any ship or aircraft for export may be unshipped or relanded in Mauritius without the prior authorisation of the Director-General (s.91).
+- **Answer 1, result:** The 10 cartons already on board cannot be relanded without that authorisation (s.91).
+- **Answer 2, bill of entry:** Under s.92(1), the goods had to be covered by an electronic bill of entry before loading (s.92(1)).
+- **Answer 2, short shipment:** Under s.93, because the 50 cartons entered for export were not shipped according to the entry, the exporter must immediately report the short shipment to the Director-General (s.93).
+- **Answer 2, amendment:** The exporter must amend the entry not later than 7 working days after the clearance of the ship (s.93).
 {% endfloorCase %}
 
 {% streetRule %}

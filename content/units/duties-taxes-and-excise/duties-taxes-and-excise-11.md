@@ -16,11 +16,14 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** Acting on reasonable suspicion that a van is carrying illicitly distilled alcohol, an excise officer stops and searches the vehicle, finds unmarked spirit containers, arrests the driver without a warrant, searches the driver, and seizes both the van and the alcohol.
-- **Officer's questions:** The officer asks how long the driver may be held before referral to the Police, when a notice of seizure must be served, and what to do if the seized alcohol is suspected to be injurious to health.
+- **Situation:** Acting on reasonable suspicion that a van is carrying illicitly distilled alcohol, an excise officer stops and searches the vehicle, and finds unmarked spirit containers.
+- **Officer's actions:** The officer arrests the driver without a warrant, searches the driver, and seizes both the van and the alcohol.
+- **Officer's questions:** The officer asks how long the driver may be held before referral to the Police, and when a notice of seizure must be served.
+- **Injurious alcohol:** The officer also asks what to do if the seized alcohol is suspected to be injurious to health.
 ---answer---
 - **Answer 1:** Under Excise Act s.32(1), an officer may stop and search any vehicle upon reasonable suspicion of evidence of an offence under the Act (failing to stop or permit search is an offence under s.32(2)).
-- **Answer 2:** Under s.33(1)–(3), an officer may arrest without warrant a person reasonably suspected of having committed or being about to commit an offence, search the arrested person without warrant, and must refer the person to the Police as soon as practicable and at any rate within 24 hours of arrest.
+- **Answer 2:** Under s.33(1)–(3), an officer may arrest without warrant a person reasonably suspected of having committed or being about to commit an offence, and search the arrested person without warrant.
+- **Answer 2, referral:** The officer must refer the person to the Police as soon as practicable and at any rate within 24 hours of arrest (s.33(1)–(3)).
 - **Answer 3:** Under s.34(1)–(2), the officer may seize the excisable goods and vehicle, and the Director-General must serve a notice of seizure stating the reasons within 21 days of seizure.
 - **Answer 4:** If the Director-General reasonably suspects the seized excisable goods contain a substance that renders or is likely to render them injurious to health, s.34(5) allows causing the goods to be destroyed.
 {% endfloorCase %}

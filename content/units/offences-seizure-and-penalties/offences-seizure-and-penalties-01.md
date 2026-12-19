@@ -23,7 +23,8 @@ sources:
 ---answer---
 - **Answer:** The officer may question her about dutiable, other, or prohibited goods and inspect and scan her passport into the Customs Management System (s.131(1)–(2)).
 - **Detention and search:** On reasonable cause to believe she is unlawfully carrying prohibited goods, an officer may detain and search her (s.132(1)), including by x-ray scanning or imaging equipment (s.132(3)).
-- **Limits on search:** However, a female cannot be searched except by a female officer (s.132(2)), and every detained person must be referred to the Police or released as soon as practicable and in any event not later than 24 hours from the commencement of detention (s.132(1B)).
+- **Limits on search:** However, a female cannot be searched except by a female officer (s.132(2)) (s.132(2)).
+- **Detention time limit:** Every detained person must be referred to the Police or released as soon as practicable and in any event not later than 24 hours from the commencement of detention (s.132(1B)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -192,7 +193,8 @@ imprisonment for a term not exceeding 10 years.
 Officer can:
 - Detain and search a person where there is reasonable cause to believe they are unlawfully carrying goods subject to Customs control or prohibited goods, or where s.131A(4) applies (s.132(1), (1A)).
 - Effect a search using x-ray scanning, imaging equipment, or another device determined by the Director-General (s.132(3)).
-- Swear an information on oath before a Magistrate to seek an order for medical examination and appropriate medical treatment by a Government medical officer where internal concealment of dangerous drugs, currency, precious stones, precious metals, or jewellery is reasonably suspected (s.132(5)(a)).
+- Swear an information on oath before a Magistrate to seek an order for medical examination and appropriate medical treatment by a Government medical officer (s.132(5)(a)).
+- Do so where internal concealment of dangerous drugs, currency, precious stones, precious metals, or jewellery is reasonably suspected (s.132(5)(a)).
 
 Officer cannot:
 - Cannot detain a person later than 24 hours from the commencement of detention without referring the person to the Police or releasing them (s.132(1B)).
@@ -200,9 +202,14 @@ Officer cannot:
 - Cannot compel an internal medical examination where a Magistrate has not made an order on an information on oath from a proper officer (s.132(5)(a)).
 
 {% limits %}
+**Where and when the powers apply**
+
 - **Geographic scope:** Under s.128(1), boarding, search, and securing powers apply within the borders of Mauritius, including its territorial waters and air space.
 - **Authority required:** Under s.128(5), tampering with an officer's fastening, mark, lock, or seal is prohibited without the Director-General's authority while the goods remain subject to Customs control.
 - **Boundary:** Under s.132(1), detention and search require reasonable cause to believe the person is unlawfully carrying goods under Customs control or prohibited goods (or fall under s.131A(4)).
+
+**Limits during detention**
+
 - **Time limit:** Under s.132(1B), detention must end by referral to the Police or release as soon as practicable and not later than 24 hours from commencement.
 - **Boundary:** Under s.132(2), a female shall not be searched except by a female officer.
 - **Boundary:** Under s.132(5)(a), an internal medical examination requires a Magistrate's order on information on oath from a proper officer.

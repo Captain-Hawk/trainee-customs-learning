@@ -22,8 +22,11 @@ sources:
 - **Importer's question:** The importer asks whether the goods can be inspected before clearance, whether Customs can hand them over to the Ministry without clearance, and whether the 2-year-old records must be produced.
 ---answer---
 - **Answer 1:** Under Customs Act s.25B(6), any officer may, upon reasonable suspicion, carry out an inspection prior to clearance or release of the goods from customs control.
-- **Answer 2:** Under s.25B(3)(a)(i) and (b), where a Government agency clearance has not been received, the Director-General may release the goods by handing them over in the customs area to the relevant Government agency under that agency's seal for onward clearance (or hand over samples under s.25B(3)(a)(ii) if they cannot be sealed).
-- **Answer 3:** Under s.17(1)(a) and (b), because the Director-General received information of under-declaration, the importer must immediately produce and hand over all books, invoices, and documents—and permit inspection and copying of bank drafts and related records—for any goods imported within the immediately preceding 3 years.
+- **Answer 2:** Under s.25B(3)(a)(i) and (b), where a Government agency clearance has not been received, the Director-General may release the goods.
+- **Answer 2, handover:** The release is by handing them over in the customs area to the relevant Government agency under that agency's seal for onward clearance (s.25B(3)(a)(i) and (b)).
+- **Answer 2, samples:** Samples may be handed over under s.25B(3)(a)(ii) if the goods cannot be sealed.
+- **Answer 3:** Under s.17(1)(a) and (b), because the Director-General received information of under-declaration, the importer must immediately produce and hand over all books, invoices, and documents, for any goods imported within the immediately preceding 3 years.
+- **Answer 3, inspection:** The importer must also permit inspection and copying of bank drafts and related records (s.17(1)(a) and (b)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -35,7 +38,8 @@ sources:
 
 {% why %}
 - **s.16(2)(c):** The Director-General must "save the scanned or electronic document in the Customs Management System operated by the Customs Department of the Authority".
-- **s.17(1)(b):** An importer or exporter must "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from, all books or documents of any kind including price lists, bank drafts, orders, letters of credit, invoices, wherein any entry or memorandum appears, in any way, to relate to any such goods".
+- **s.17(1)(b):** An importer or exporter must "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from"
+- **s.17(1)(b) (continued):** It covers "all books or documents of any kind including price lists, bank drafts, orders, letters of credit, invoices, wherein any entry or memorandum appears, in any way, to relate to any such goods".
 - **s.25B(3), purpose:** Samples may be handed over "for the purpose of verification, testing or analysis and the goods may, on submission of the clearance from the relevant Government agency, be cleared from customs control".
 - For sections s.11 and s.13, the Act does not state their purpose.
 {% endwhy %}

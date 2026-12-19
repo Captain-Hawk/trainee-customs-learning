@@ -21,7 +21,8 @@ sources:
 - **Question:** The manufacturer asks whether full excise duty is now payable on the removed goods and whether the maturation deficit can be disregarded.
 ---answer---
 - **Answer 1:** Under Excise Regulations reg.26(1)(c), the manufacturer must produce the recipient's acknowledgement within 7 days of removal, and under reg.26(2), failure to comply makes the manufacturer liable for the full rate of excise duty payable on the goods.
-- **Answer 2:** For the stocktaking deficit, under reg.29(2)(a), the Director-General may disregard a manufacturing deficit up to the actual deficit or 2 per cent for alcohol put to be matured, whichever is lesser, so a 1.8 per cent actual deficit falls within that 2 per cent ceiling.
+- **Answer 2:** For the stocktaking deficit, under reg.29(2)(a), the Director-General may disregard a manufacturing deficit up to the actual deficit or 2 per cent for alcohol put to be matured, whichever is lesser.
+- **Answer 2, result:** A 1.8 per cent actual deficit falls within that 2 per cent ceiling (reg.29(2)(a)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -163,7 +164,8 @@ lesser;
 
 - The Director-General must arrange a stocktaking of excisable goods in a factory every quarter.
 - Except that a different period may be determined for maturing alcohol, alcohol in wooden casks for golden rum, bottled water, goods packed in plastic bottles, and sugar sweetened products.
-- At stocktaking, the Director-General may disregard a manufacturing deficit up to the lesser of the actual deficit or 2 per cent for maturing alcohol, 1.5 per cent for golden rum alcohol in wooden casks, 1 per cent for other excisable products, or another percentage determined by the Director-General.
+- At stocktaking, the Director-General may disregard a manufacturing deficit up to the lesser of the actual deficit or 2 per cent for maturing alcohol, or 1.5 per cent for golden rum alcohol in wooden casks.
+- The Director-General may disregard 1 per cent for other excisable products, or another percentage determined by the Director-General.
 
 Officer can:
 - Conduct factory stocktakings every quarter, or over another period determined by the Director-General for the listed categories (reg.29(1)).

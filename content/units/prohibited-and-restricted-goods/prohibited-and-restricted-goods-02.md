@@ -146,7 +146,8 @@ suspension.
 
 Officer can:
 - Receive written IP suspension and local-market detention applications specifying a period up to 2 years with supporting evidence, goods particulars, and adequate security (s.66A(1)–(4)).
-- Suspend clearance of imported or exported goods for 21 working days, detain goods on the local market, and notify and invite the right holder to apply within 21 working days where the Director-General has reason to believe an IP right is or is likely to be infringed (s.66A(1A)(a)).
+- Suspend clearance of imported or exported goods for 21 working days and detain goods on the local market where the Director-General has reason to believe an IP right is or is likely to be infringed (s.66A(1A)(a)).
+- Notify and invite the right holder to apply within 21 working days where the Director-General has reason to believe an IP right is or is likely to be infringed (s.66A(1A)(a)).
 
 Officer cannot:
 - Cannot keep goods suspended or detained under s.66A(1A) if no application is lodged within 21 working days; the Director-General must immediately waive the suspension and clear or release the goods (s.66A(1A)(b)(i)).
@@ -199,9 +200,14 @@ Officer cannot:
 - Cannot omit giving public notice after granting an application under s.66B(3) or deciding to act under s.66A(1A)(a) (s.66BA).
 
 {% limits %}
+**Transit goods and own-initiative suspension**
+
 - **Authority required:** Under s.65, prohibited goods consigned to a foreign place are exempt from being deemed unlawfully imported only if specified on the manifest and not landed or transhipped without authority.
 - **Authority required:** Under s.66A(1A)(a)(i) and (b)(i), an own-initiative suspension lasts 21 working days; if no application is lodged within that period, the Director-General must immediately waive the suspension and clear or release the goods.
 - **Authority required:** Under s.66A(1A)(b)(ii), if an owner or authorised user fails to lodge an application for 2 consecutive cases within 6 months, the Director-General must not act under s.66A(1A) until an application under s.66A(1) is lodged.
+
+**IP applications and other law**
+
 - **Time limit:** Under s.66A(2), an IP suspension application cannot specify a period exceeding 2 years.
 - **Authority required:** Under s.66B(1) and (2), the Director-General must decide within 7 days of receipt and must reject the application if adequate security under s.66A(4) is not furnished.
 - **Where the law is silent:** The law is silent on this: what specific amount or form of security counts as "adequate security" under s.66A(4).

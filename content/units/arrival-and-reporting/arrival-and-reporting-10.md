@@ -16,7 +16,9 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A departing air passenger carries cash worth 650,000 rupees in foreign currency without filing a declaration, while an arriving passenger brings commercial watches intended for sale inside his personal suitcase and asks to clear half of his dutiable baggage now and leave the rest in the Customs Warehouse for five days without paying rent.
+- **Situation:** A departing air passenger carries cash worth 650,000 rupees in foreign currency without filing a declaration.
+- **Arriving passenger:** An arriving passenger brings commercial watches intended for sale inside his personal suitcase.
+- **Warehouse request:** The passenger asks to clear half of his dutiable baggage now and leave the rest in the Customs Warehouse for five days without paying rent.
 - **Courier fee remittance:** Meanwhile, a courier agent collects processing fees on non-commercial trade samples and asks when those fees must be remitted.
 - **Question:** What rules apply?
 ---answer---

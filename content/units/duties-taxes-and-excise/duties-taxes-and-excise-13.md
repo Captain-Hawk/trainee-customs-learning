@@ -21,7 +21,10 @@ sources:
 ---answer---
 - **Answer 1:** Under Excise Act s.38A, nothing in the Act renders an officer's act unlawful when, in discharging functions to detect an offence under the Act, the officer offers to buy tobacco products, spirits, alcoholic products, wine, ale, or beer.
 - **Answer 2:** Under s.38B, section 158B of the Customs Act (photograph, video, or other image of goods as evidence) applies to excisable goods with necessary modifications.
-- **Answer 3:** For the refund claim, s.52(1) allows applying within 3 years of payment (provided the amount is not less than the Fifth Schedule minimum under s.52(3)); upon written refusal under s.52(4), the claimant has 28 days to object under s.52(5)(a), the independent objection directorate must determine it within 4 months or it is deemed allowed under s.52(6)(b)–(c), and any refund carries tax-free interest at the Bank of Mauritius Key Rate under s.52(9).
+- **Answer 3:** For the refund claim, s.52(1) allows applying within 3 years of payment (provided the amount is not less than the Fifth Schedule minimum under s.52(3)).
+- **Answer 3, objection:** Upon written refusal under s.52(4), the claimant has 28 days to object under s.52(5)(a).
+- **Answer 3, deadline:** The independent objection directorate must determine it within 4 months or it is deemed allowed under s.52(6)(b)–(c).
+- **Answer 3, interest:** Any refund carries tax-free interest at the Bank of Mauritius Key Rate under s.52(9).
 {% endfloorCase %}
 
 {% streetRule %}

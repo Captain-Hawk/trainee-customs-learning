@@ -20,8 +20,10 @@ sources:
 - **Importer's refusal:** The importer tries to pass the entry without the bank's consent and refuses to answer an officer's questions about the machinery's specifications, arguing that the bill of entry speaks for itself.
 - **Question:** Can Customs pass the entry without the bank's consent, and must the importer answer the officer's questions?
 ---answer---
-- **Answer 1:** Under Customs Act s.33(1), once the holder of a draft with a bill of lading in guarantee of payment gives written notice to the Director-General, the Director-General must not allow the passing of entry of those goods without the holder's written consent.
-- **Answer 2:** Under s.35(1) and (2), any person making an entry must, if required by the Director-General, answer questions relating to the goods referred to in the entry, and the entry is deemed to be a self-assessment with respect to the particulars contained in it.
+- **Answer 1:** Under Customs Act s.33(1), once the holder of a draft with a bill of lading in guarantee of payment gives written notice to the Director-General, the Director-General must not allow the passing of entry of those goods.
+- **Answer 1, consent:** The passing of entry is not allowed without the holder's written consent (s.33(1)).
+- **Answer 2:** Under s.35(1) and (2), any person making an entry must, if required by the Director-General, answer questions relating to the goods referred to in the entry.
+- **Answer 2, self-assessment:** The entry is deemed to be a self-assessment with respect to the particulars contained in it (s.35(2)).
 - **Answer 3:** Under s.30A, importing the machinery in multiple or split shipments under the same classification is permitted only if allowed by the Director-General on such conditions as the Director-General determines.
 {% endfloorCase %}
 
@@ -194,7 +196,8 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- **Time limit:** Under s.30(5)(c)–(d), a consolidated air-import bill of entry must be validated at month-end (or not later than 2 days before the end of June) and paid within 5 working days from month-end (or not later than 2 days before the end of June).
+- **Time limit:** Under s.30(5)(c)–(d), a consolidated air-import bill of entry must be validated at month-end (or not later than 2 days before the end of June).
+- **Payment limit:** It must be paid within 5 working days from month-end (or not later than 2 days before the end of June).
 - **Authority required:** Under s.33(1), the Director-General cannot pass an entry after written notice from a draft-holder without the holder's written consent.
 - **Boundary:** Under s.33(2), delivery to a draft-holder is available only before the goods are disposed of as unclaimed.
 - **Where the law is silent:** The law is silent on this: the specific form of notice a draft-holder must use under s.33(1), other than that it must be in writing.

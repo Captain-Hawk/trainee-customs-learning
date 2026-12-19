@@ -16,11 +16,15 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** During an annual stocktaking in a freeport zone, a freeport developer discovers that a quantity of imported electronics is missing and cannot be accounted for, and also learns that a freeport operator inside the zone is breaching the Freeport Act.
-- **Search and exhibition:** Meanwhile, a customs officer authorised in writing by the Director-General wants to stop and search a delivery van leaving the zone, and a certificate holder removes goods from the zone for display at an exhibition without intending to sell them.
+- **Situation:** During an annual stocktaking in a freeport zone, a freeport developer discovers that a quantity of imported electronics is missing and cannot be accounted for.
+- **Breach:** The developer also learns that a freeport operator inside the zone is breaching the Freeport Act.
+- **Search and exhibition:** Meanwhile, a customs officer authorised in writing by the Director-General wants to stop and search a delivery van leaving the zone.
+- **Exhibition:** A certificate holder removes goods from the zone for display at an exhibition without intending to sell them.
 - **Question:** What rules apply?
 ---answer---
-- **Answer 1:** The freeport developer is responsible and accountable to the Director-General for goods entering and leaving the zone and is liable for any duty, excise duty, and VAT on goods missing or not properly accounted for (s.14(4)(a), (c)); upon submitting the auditor-certified annual stock statement, the developer must pay duty, excise duty, and VAT on the missing goods at the same time (s.14(5)(b)).
+- **Answer 1:** The freeport developer is responsible and accountable to the Director-General for goods entering and leaving the zone (s.14(4)(a), (c)).
+- **Answer 1, liability:** The developer is liable for any duty, excise duty, and VAT on goods missing or not properly accounted for (s.14(4)(a), (c)).
+- **Answer 1, payment:** Upon submitting the auditor-certified annual stock statement, the developer must pay duty, excise duty, and VAT on the missing goods at the same time (s.14(5)(b)).
 - **Answer 2:** For the non-compliant freeport operator, the developer must immediately report the breach in writing to both the Director-General and the Chief Executive Officer (s.14(3)).
 - **Answer 3:** The authorised officer has full power to stop and search any person or vehicle entering or leaving a freeport zone at any time (s.15(2)(c)).
 - **Answer 4:** Finally, goods removed for display at exhibitions and not intended for sale are entered free of duty, excise duty, and VAT (s.17(2)).

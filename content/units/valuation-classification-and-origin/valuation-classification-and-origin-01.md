@@ -21,7 +21,8 @@ sources:
 - **Parties:** The importer also asks whether the computed method can be used before the deductive method if similar-goods valuation fails.
 ---answer---
 - **Answer 1:** Under Customs Act s.18(2), valuation methods must be applied in sequential order: identical goods (s.18B), then similar goods (s.18C), then deductive (s.18D), then computed (s.18E).
-- **Answer 2:** Because no identical goods are available, the officer moves to similar goods under s.18C(1); under s.18C(3), goods produced by a different person in the same country must be taken into consideration where no similar goods are produced by the same producer.
+- **Answer 2:** Because no identical goods are available, the officer moves to similar goods under s.18C(1).
+- **Answer 2, producer:** Under s.18C(3), goods produced by a different person in the same country must be taken into consideration where no similar goods are produced by the same producer.
 - **Answer 3:** If similar-goods valuation also fails, the importer may by notice in writing to the Director-General opt to reverse the sequence of the deductive method (s.18D) and the computed method (s.18E) under s.18(3).
 {% endfloorCase %}
 
@@ -134,7 +135,8 @@ Officer can:
 - Treat goods as identical despite minor differences in appearance that do not affect value, provided they match in physical characteristics, quality, reputation, country of production, and producer (s.18B(2)(a)).
 
 Officer cannot:
-- Cannot treat goods as identical if they incorporate engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius and supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export (s.18B(2)(b)).
+- Cannot treat goods as identical if they incorporate engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius (s.18B(2)(b)).
+- Cannot treat them as identical where those items were supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export (s.18B(2)(b)).
 - Cannot use s.18B when the value can be determined under s.18A or when the prescribed conditions are not satisfied (s.18B(1)).
 
 {% law "Customs Act", "s.18C", "customs-act.txt" %}
@@ -205,7 +207,8 @@ Officer cannot:
 {% limits %}
 - **Authority required:** Under s.18(2)–(4), valuation methods must be applied in strict sequential order (s.18A, s.18B, s.18C, s.18D, s.18E, s.18F); only the sequence of s.18D and s.18E may be reversed, and only by written notice from the importer to the Director-General.
 - **Boundary:** Under s.18A, s.18B(1), and s.18C(1), each transaction-value method applies only if the prescribed conditions are satisfied.
-- **Boundary:** Under s.18B(2)(b) and s.18C(2)(b), neither identical goods nor similar goods include goods incorporating engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius and supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export.
+- **Boundary:** Under s.18B(2)(b) and s.18C(2)(b), neither identical goods nor similar goods include goods incorporating engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius.
+- **Boundary, supply:** The exclusion applies where those items were supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export (s.18B(2)(b) and s.18C(2)(b)).
 {% endlimits %}
 
 {% recall %}

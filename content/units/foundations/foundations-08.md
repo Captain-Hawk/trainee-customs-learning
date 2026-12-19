@@ -19,8 +19,10 @@ sources:
 - **Situation:** On a Friday at 15.30 hours, a shipping agent submits Form No. 1 requesting customs officers to supervise container unloading at the port that evening without making any deposit.
 - **Agent argument:** The agent claims that because the airport operates 24 hours a day, port attendance requests can be lodged at any time on weekdays.
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.4(a), 24-hour day-and-night availability applies at an airport for passenger clearance and loading and unloading of cargo, whereas port loading and unloading hours under reg.4(b)(ii) run from 07.00 to 10.00 hours and 11.00 to 15.00 hours on Mondays to Fridays.
-- **Answer 2:** Under reg.5(2) and (4), an application for out-of-hours attendance on Form No. 1 must be made on a weekday before 15.00 hours (or Saturday before noon), specify the period required, and be accompanied by a deposit determined to cover all charges and expenses.
+- **Answer 1:** Under Customs Regulations reg.4(a), 24-hour day-and-night availability applies at an airport for passenger clearance and loading and unloading of cargo.
+- **Answer 1, port hours:** Port loading and unloading hours under reg.4(b)(ii) run from 07.00 to 10.00 hours and 11.00 to 15.00 hours on Mondays to Fridays.
+- **Answer 2:** Under reg.5(2) and (4), an application for out-of-hours attendance on Form No. 1 must be made on a weekday before 15.00 hours (or Saturday before noon).
+- **Answer 2, content:** The application must specify the period required and be accompanied by a deposit determined to cover all charges and expenses (reg.5(2), (4)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -186,13 +188,15 @@ is required.
 ### What reg.5 means
 
 - On request and payment of the fees under reg.7 or reg.8, officers may be allowed to work outside reg.4 days and hours or to provide a special service within those hours.
-- The applicant must apply on Form No. 1 of the First Schedule before 15.00 hours on a weekday or before noon on a Saturday, specify the period of attendance needed, and pay a deposit covering all charges and expenses.
+- The applicant must apply on Form No. 1 of the First Schedule before 15.00 hours on a weekday or before noon on a Saturday.
+- The applicant must specify the period of attendance needed and pay a deposit covering all charges and expenses.
 
 Officer can:
 - Perform duty outside reg.4 hours or provide special attendance within those hours once an application on Form No. 1 has been approved and the required deposit made (reg.5(1)–(2)).
 
 Officer cannot:
-- Cannot accept an out-of-hours or special attendance application that is not made on Form No. 1 with the required deposit, does not specify the period required, or is lodged after 15.00 hours on a weekday or after noon on a Saturday (reg.5(2), (4)).
+- Cannot accept an out-of-hours or special attendance application that is not made on Form No. 1 with the required deposit, or that does not specify the period required (reg.5(2), (4)).
+- Cannot accept such an application lodged after 15.00 hours on a weekday or after noon on a Saturday (reg.5(2), (4)).
 
 {% limits %}
 - **Public holiday hours:** Under reg.4(b), standard attendance hours apply only on days other than public holidays unless otherwise authorised by the Director-General.

@@ -113,7 +113,8 @@
 - Invoices, bills of lading and other value documents are kept by the person, not sent in with the entry. | s.16(2)(a) CA
 - Certificates, permits, authorisations and trusted trader certificates are sent as scanned or electronic copies, unless the Director-General directs otherwise. | s.16(2)(b) CA
 - The Director-General can refuse an invoice that lacks the prescribed particulars. | s.16(3) CA
-- An invoice shows the parties, the goods, the FOB value, packing, transport and shipping charges, total cost with freight and insurance, and commissions, with the exporter's signed statement that no other invoice exists or will be issued; the Comptroller can accept other invoices on conditions. | reg.13(1) CR; reg.13(3) CR
+- An invoice shows the parties, the goods, the FOB value, packing, transport and shipping charges, total cost with freight and insurance, and commissions, with the exporter's signed statement that no other invoice exists or will be issued. | reg.13(1) CR
+- The Comptroller can accept other invoices on conditions. | reg.13(3) CR
 ## Clearance and release
 - The Director-General clears or releases goods on a validated bill of entry on a risk management basis. | s.25B(1) CA
 - When a Government agency's clearance is missing, Customs can release the goods under that agency's seal to the agency in the customs area. | s.25B(3) CA
@@ -166,7 +167,8 @@
 - Duty, excise duty and taxes are paid on entered goods unless the goods are warehoused or free of duty. | s.8(1) CA
 - An SME or VAT-registered person who gives a bond and is tax compliant pays for a month's clearances within 16 working days after the month ends, or for June, 2 working days before June ends. | s.9A(3) CA
 - An SME or VAT-registered person who misses those dates pays the duty with penalty and interest. | s.9A(3A) CA
-- A VAT-registered person can defer VAT on imported plant and machinery with a duty-paid value of Rs 500,000 or more, used in the business, when tax compliant, not bankrupt, in liquidation or in receivership, bonded and keeping proper books. | s.9B(2) CA
+- A VAT-registered person can defer VAT on imported plant and machinery with a duty-paid value of Rs 500,000 or more, used in the business. | s.9B(2) CA
+- This applies when the person is tax compliant, not bankrupt, in liquidation or in receivership, bonded and keeping proper books. | s.9B(2) CA
 - The duty-paid value is the value of the capital goods plus the duty, excise duty and taxes on them. | s.9B(4) CA
 ## Recovering duty
 - The correct duty is a debt to the Authority from the moment it should have been paid. | s.14(1) CA
@@ -395,7 +397,9 @@
 
 # n
 ## What a passenger can bring
-- A passenger aged 18 or over gets one alcohol and tobacco option: 250 g tobacco + 1 litre spirits + 2 litres wine, ale or beer, or 250 g tobacco + 2 litres spirits, or 250 g tobacco + 4 litres wine, ale or beer. | item E8 CTA
+- A passenger aged 18 or over gets one alcohol and tobacco option: 250 g tobacco + 1 litre spirits + 2 litres wine, ale or beer. | item E8 CTA
+- Or 250 g tobacco + 2 litres spirits. | item E8 CTA
+- Or 250 g tobacco + 4 litres wine, ale or beer. | item E8 CTA
 - Duty and VAT are payable on alcohol and tobacco above the allowance, even when bought at a duty-free shop. | item E8 CTA
 - Other goods are duty-free up to a total value of Rs 30,000 for a passenger aged 12 or over on a Mauritian passport, and Rs 15,000 for anyone under 12 or on another passport. | item E10 CTA
 - Tobacco, wines and spirits, arms and ammunition and goods for sale are never in the value allowance. | item E10 CTA
@@ -407,5 +411,6 @@
 ## Channels and crew
 - Entering the green channel is a declaration of nothing prohibited, restricted or dutiable and nothing over Rs 500,000; being found with any of it is an offence and the goods are liable to seizure. | reg.80(2) CR; reg.80(3) CR
 - Goods for sale carried in baggage are declared as cargo on a bill of entry. | reg.82(2) CR
-- The master and each crew member can keep per day 30 g tobacco, 150 cc spirits, 300 cc wine and 500 cc ale or beer from stores already on board, for their own use on board while in Mauritius. | reg.63(1) CR; reg.63(2) CR
+- The master and each crew member can keep per day 30 g tobacco, 150 cc spirits, 300 cc wine and 500 cc ale or beer from stores already on board. | reg.63(1) CR
+- It is for their own use on board while in Mauritius. | reg.63(2) CR
 - None of the crew allowance is landed without paying duty, excise duty and taxes. | reg.63(3) CR

@@ -20,8 +20,12 @@ sources:
 - **Compounding request:** The importer asks to compound the offence instead of going to court.
 - **Question:** What makes the photograph prima facie evidence, and what steps are required to compound the offence?
 ---answer---
-- **Answer 1:** Under s.158B(2)–(3), the photograph is prima facie evidence of the date, time, and position if those details are simultaneously superimposed, the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer, the photo was taken by a proper officer, and any digitally transmitted image is verified and confirmed; the officer may also give an appended certificate under s.158B(4).
-- **Answer 2:** To compound the offence under s.162, the Director-General must set up a committee of himself as Chairperson and 3 management officers (s.162(1)); if the committee recommends compounding, the Director-General needs the consent of the Director of Public Prosecutions and the offender's written agreement—witnessed by an officer—to pay unpaid duties/taxes, up to 50% penalty, 0.5% monthly interest from the offence date, and an amount up to the maximum pecuniary penalty (s.162(2)–(3)).
+- **Answer 1:** Under s.158B(2)–(3), the photograph is prima facie evidence of the date, time, and position if those details are simultaneously superimposed on it.
+- **Answer 1, conditions:** The camera must be directly connected to an accurate instrument verified as soon as possible by a proper officer, and the photo must be taken by a proper officer (s.158B(3)).
+- **Answer 1, transmission:** Any digitally transmitted image must be verified and confirmed, and the officer may also give an appended certificate under s.158B(4).
+- **Answer 2:** To compound the offence under s.162, the Director-General must set up a committee of himself as Chairperson and 3 management officers (s.162(1)).
+- **Answer 2, consent:** If the committee recommends compounding, the Director-General needs the consent of the Director of Public Prosecutions and the offender's written agreement, witnessed by an officer (s.162(2)–(3)).
+- **Answer 2, payment:** The agreement is to pay unpaid duties/taxes, up to 50% penalty, 0.5% monthly interest from the offence date, and an amount up to the maximum pecuniary penalty (s.162(2)–(3)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -32,7 +36,8 @@ sources:
 {% endstreetRule %}
 
 {% why %}
-- **s.158B(2), purpose:** "for the purpose of enforcing Customs laws and simultaneously the date and time and position from which the photograph, the video or other image is taken are superimposed on the photograph, video or other image, it shall be prima facie evidence".
+- **s.158B(2), purpose:** "for the purpose of enforcing Customs laws and simultaneously the date and time and position from which the photograph, the video or other image is taken are superimposed"
+- **s.158B(2) (continued):** "on the photograph, video or other image, it shall be prima facie evidence".
 - **s.162(1):** The Director-General shall "set up a committee consisting of himself as Chairperson and 3 other officers of the management team of the Authority to examine the question".
 - For s.159, s.160, and s.161, the Act does not state their purpose.
 {% endwhy %}
@@ -152,7 +157,8 @@ Intermediate Court or a District Court.
 
 ### What s.161 means
 
-- Despite general sentencing limits in the Courts Act and the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try every Customs Act offence except shooting offences under s.157 and can impose any penalty the Act provides.
+- Despite general sentencing limits in the Courts Act and the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try every Customs Act offence except shooting offences under s.157.
+- The Magistrate can impose any penalty the Act provides.
 - For sections listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether prosecution takes place before a Judge without a jury, the Intermediate Court, or a District Court.
 
 Officer can:
@@ -216,7 +222,8 @@ Officer cannot:
 - Cannot initiate further proceedings against a person in respect of a compounded offence (s.162(5)(b)).
 
 {% limits %}
-- **Boundary:** Under s.158B(3), superimposed date, time, and position are prima facie evidence only if the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer, the image is taken by a proper officer, and any digitally transmitted image is verified and confirmed.
+- **Boundary:** Under s.158B(3), superimposed date, time, and position are prima facie evidence only if the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer.
+- **Image conditions:** The image must be taken by a proper officer, and any digitally transmitted image must be verified and confirmed.
 - **Boundary:** Under s.161(1), a Magistrate does not have jurisdiction to try an offence under section 157.
 - **Authority required:** Under s.162(1)–(3), compounding requires a committee of the Director-General and 3 management officers, committee recommendation, DPP consent, and a written agreement witnessed by an officer.
 - **Boundary:** Under s.162(5)(b), once an offence is compounded, no further proceedings may be initiated against the person for that offence.

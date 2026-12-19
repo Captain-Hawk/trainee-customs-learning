@@ -12,10 +12,13 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** During an excise licence review, an officer checks two legacy licences held on 31 December 2010: a "Retailer of liquor and alcoholic products (Boarding House)" licence and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence.
+- **Situation:** During an excise licence review, an officer checks two legacy licences held on 31 December 2010.
+- **Licences:** One is a "Retailer of liquor and alcoholic products (Boarding House)" licence, and the other is a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence.
 - **Question:** Under what licence categories are those two licences renewed on or after 1 January 2011?
 ---answer---
-- **Answer:** Under Excise Act THIRD SCHEDULE (serving section 57A(1)), a "Retailer of liquor and alcoholic products (Boarding House)" licence held on 31 December 2010 is renewed on or after 1 January 2011 as "Retailer of liquor and alcoholic products - Hotel/Guest House", and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence is renewed as "Retailer of liquor and alcoholic products - Restaurant".
+- **Answer:** Under Excise Act THIRD SCHEDULE (serving section 57A(1)), a "Retailer of liquor and alcoholic products (Boarding House)" licence held on 31 December 2010 is renewed on or after 1 January 2011.
+- **Answer, renewed as:** It is renewed as "Retailer of liquor and alcoholic products - Hotel/Guest House" (THIRD SCHEDULE).
+- **Answer, second licence:** A "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence is renewed as "Retailer of liquor and alcoholic products - Restaurant" (THIRD SCHEDULE).
 {% endfloorCase %}
 
 {% streetRule %}

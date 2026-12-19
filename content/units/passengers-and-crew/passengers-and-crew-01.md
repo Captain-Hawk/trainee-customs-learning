@@ -20,7 +20,9 @@ sources:
 - **Channel choice:** Both walk towards the green channel.
 - **Question:** What does the law allow them?
 ---answer---
-- **Answer:** A passenger aged 18 or over gets one of two options: option (a) is 250 grammes of tobacco, 1 litre of spirits and 2 litres of wine, ale or beer; option (b) is 250 grammes of tobacco plus either 2 litres of spirits or 4 litres of wine, ale or beer (item E8(2)).
+- **Answer:** A passenger aged 18 or over gets one of two options (item E8(2)).
+- **Option (a):** 250 grammes of tobacco, 1 litre of spirits and 2 litres of wine, ale or beer (item E8(2)).
+- **Option (b):** 250 grammes of tobacco plus either 2 litres of spirits or 4 litres of wine, ale or beer (item E8(2)).
 - **Cigarettes:** Her cigarettes are within the 250 grammes (item E8).
 - **Alcohol excess:** Her alcohol fits neither option in full: under option (a) 1 litre of whisky is above the allowance, and under option (b) the 2 litres of wine are above it (item E8).
 - **Duty and green channel:** Duty and VAT are payable on the quantity above the allowance (item E8(2)), so she has dutiable goods and the green channel is not for her (reg.80(2) CR).

@@ -23,7 +23,8 @@ sources:
 - **Question:** Is the Authority liable for the fire damage, and is rent chargeable on the passenger's baggage?
 ---answer---
 - **Answer 1:** Under Customs Act s.88(1) and (2), combustible or inflammable goods cannot be deposited in the customs warehouse without the Director-General's authorisation, and may instead be deposited in another approved place.
-- **Answer 2:** Under s.88(4), the Authority is not responsible for any damage those goods sustain while deposited in another place and dealt with under s.88 (and under s.90, no compensation is payable by the Authority for damage to goods in the customs warehouse by fire or other inevitable accident).
+- **Answer 2, damage:** Under s.88(4), the Authority is not responsible for any damage those goods sustain while deposited in another place and dealt with under s.88.
+- **Answer 2, fire:** Under s.90, no compensation is payable by the Authority for damage to goods in the customs warehouse by fire or other inevitable accident.
 - **Answer 3:** For the passenger's baggage, under Customs Regulations reg.38(2), no rent is chargeable on passengers' baggage removed within three clear days from the date of its receipt into the Customs Warehouse.
 {% endfloorCase %}
 

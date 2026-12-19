@@ -16,13 +16,16 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** During an inspection of a licensed distillery, an officer discovers that the licensee has relocated a distillation tank without written authorisation, is storing wash at an unapproved off-site warehouse, and plans to transfer alcohol from the distillery to another premises without prescribed transfer documents.
+- **Situation:** During an inspection of a licensed distillery, an officer discovers that the licensee has relocated a distillation tank without written authorisation.
+- **Wash storage:** The licensee is storing wash at an unapproved off-site warehouse.
+- **Transfer:** The licensee plans to transfer alcohol from the distillery to another premises without prescribed transfer documents.
 - **Sampling request:** The officer also wants to take a free sample of the manufactured spirit for laboratory analysis.
 ---answer---
 - **Answer 1:** Relocating factory apparatus other than a cask without the Director-General's written authorisation violates Excise Act s.17(b).
 - **Answer 2:** Storing wash anywhere other than a factory where wash may be used in manufacturing excisable goods violates s.18(b).
 - **Answer 3:** Transferring alcohol from a distillery to another place in Mauritius without prescribed supporting documents violates s.19(2)(b).
-- **Answer 4:** Under s.20(1), the Director-General (or a person authorised by the Permanent Secretary) may take a reasonable quantity of any excisable goods other than leaf tobacco, free of charge, as a sample for analysis or control from any person found in possession of the goods.
+- **Answer 4:** Under s.20(1), the Director-General (or a person authorised by the Permanent Secretary) may take a reasonable quantity of any excisable goods other than leaf tobacco (s.20(1)).
+- **Answer 4, sample:** The goods are taken free of charge as a sample for analysis or control from any person found in possession of the goods (s.20(1)).
 {% endfloorCase %}
 
 {% streetRule %}

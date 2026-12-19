@@ -12,10 +12,12 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A distiller-bottler holding a Part I licence asks whether its Rs 120,000 yearly licence authorises it to sell 150 litres of matured alcohol at its factory to another distiller-bottler, while a restaurant operator asks what fee applies to extend its liquor sales outside prescribed hours for a private banquet.
+- **Situation:** A distiller-bottler holding a Part I licence asks whether its Rs 120,000 yearly licence authorises it to sell 150 litres of matured alcohol at its factory to another distiller-bottler.
+- **Restaurant query:** A restaurant operator asks what fee applies to extend its liquor sales outside prescribed hours for a private banquet.
 - **Question:** What does the Second Schedule authorise in each case?
 ---answer---
-- **Distiller-bottler sale:** Under the Second Schedule, Part I (Distiller-bottler, Column 3, item (4)(a)), a distiller-bottler may sell alcohol and liquor at its factory to another distiller-bottler only in containers of not less than 200 litres, so a 150-litre container is not authorised.
+- **Distiller-bottler sale:** Under the Second Schedule, Part I (Distiller-bottler, Column 3, item (4)(a)), a distiller-bottler may sell alcohol and liquor at its factory to another distiller-bottler only in containers of not less than 200 litres.
+- **Distiller-bottler result:** So a 150-litre container is not authorised (Second Schedule, Part I, Column 3, item (4)(a)).
 - **Restaurant extension:** For the restaurant operator, under the Second Schedule, Part III (Retailer of liquor and alcoholic products (Restaurant) (Extension) (on)), the licence fee is Rs 2,000 to sell by retail outside prescribed hours for consumption on the premises.
 {% endfloorCase %}
 
@@ -228,7 +230,8 @@ Officer can:
 - Check that a licensee's operations stay strictly within the authorised business in Column 3, such as a distiller-bottler selling in containers of not less than 200 litres or a shipchandler selling for consumption on ships only (SECOND SCHEDULE, Part I).
 
 Officer cannot:
-- Cannot permit a Part I, Part II, or Part III licensee to conduct activities outside Column 3 for its licence—for example, a manufacturer of medicinal tinctures and drugs selling to non-pharmacists, or a wholesale dealer selling by retail (SECOND SCHEDULE, Parts I–II).
+- Cannot permit a Part I, Part II, or Part III licensee to conduct activities outside Column 3 for its licence (SECOND SCHEDULE, Parts I–II).
+- Cannot, for example, permit a manufacturer of medicinal tinctures and drugs to sell to non-pharmacists, or a wholesale dealer to sell by retail (SECOND SCHEDULE, Parts I–II).
 
 {% limits %}
 - **Boundary:** The entry for "Importer or manufacturer of plastic containers, plates, bowls, cups and trays" in Part I was repealed by GN 24 of 2021 with effect from 15.01.2021.

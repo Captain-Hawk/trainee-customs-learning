@@ -15,7 +15,11 @@ sources:
 - **Situation:** Before a mixed container arrives carrying veterinary medicines, live plant cuttings, and radio communication equipment, a junior officer asks which border agencies belong to the Coordinated Border Management Unit under s.16D(1)(a) so that pre-arrival coordination can be routed correctly.
 - **Question:** Using the Fourth Schedule, which listed bodies cover veterinary services, plant protection, pharmacy, and information and communication technologies?
 ---answer---
-- **Answer:** Under the Customs Act FOURTH SCHEDULE (serving s.16D(1)(a)), the relevant listed agencies of the Coordinated Border Management Unit are: the Division of Veterinary Services (the Ministry of Agro-Industry and Food Security) [FOURTH SCHEDULE, item 6], the National Plant Protection Office (Ministry of Agro-Industry and Food Security) [FOURTH SCHEDULE, item 11], the Pharmacy Board (Ministry of Health and Quality of Life) [FOURTH SCHEDULE, item 12], and the Information and Communication Technologies Authority [FOURTH SCHEDULE, item 8], alongside Customs [FOURTH SCHEDULE, item 1].
+- **Answer:** Under the Customs Act FOURTH SCHEDULE (serving s.16D(1)(a)), the relevant listed agencies of the Coordinated Border Management Unit are Customs [FOURTH SCHEDULE, item 1] and the four agencies below.
+- **Answer, veterinary:** The Division of Veterinary Services (the Ministry of Agro-Industry and Food Security) [FOURTH SCHEDULE, item 6].
+- **Answer, plant protection:** The National Plant Protection Office (Ministry of Agro-Industry and Food Security) [FOURTH SCHEDULE, item 11].
+- **Answer, pharmacy:** The Pharmacy Board (Ministry of Health and Quality of Life) [FOURTH SCHEDULE, item 12].
+- **Answer, communications:** The Information and Communication Technologies Authority [FOURTH SCHEDULE, item 8].
 {% endfloorCase %}
 
 {% streetRule %}

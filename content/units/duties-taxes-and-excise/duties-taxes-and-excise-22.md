@@ -22,7 +22,8 @@ sources:
 ---answer---
 - **Cider and perry:** Under Excise Regulations reg.42(c) and (e), blending cider and perry and adding carbon dioxide to cider to make sparkling cider are both deemed to be manufacturing cider or perry.
 - **Duty timing:** Under reg.43, excise duty on cider, perry, and other alcoholic beverages is due at the time any process specified in reg.42 takes place.
-- **Wine vats and containers:** For wine storage and removal, reg.40(a)–(b) requires vats or casks to be serially numbered and kept in a place and manner approved by the Director-General, and reg.39 requires removed containers or casks to be marked at each end with the manufacturer's name, a serial number, and the quantity.
+- **Wine vats and containers:** For wine storage and removal, reg.40(a)–(b) requires vats or casks to be serially numbered and kept in a place and manner approved by the Director-General.
+- **Wine container marking:** Under reg.39, removed containers or casks must be marked at each end with the manufacturer's name, a serial number, and the quantity.
 {% endfloorCase %}
 
 {% streetRule %}

@@ -21,8 +21,13 @@ sources:
 - **Brewer stamp shortfall:** Meanwhile, a local brewer applies for excise stamps 30 days before manufacturing and fails to return 500 stamps accounted as spoiled during the last four calendar quarters.
 - **Officer check:** An officer checks the rules.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.99B(1), no person may in the course of business sell or transfer Twelfth Schedule excisable goods unless affixed with an excise stamp issued under reg.99C(3), and under reg.99B(3), unstamped Twelfth Schedule goods (outside reg.99A(3) exemptions) are presumed manufactured or imported without payment of duty, excise duty, and taxes unless the contrary is proved, and are liable to seizure and forfeiture.
-- **Answer 2:** For the brewer, reg.99C(1) requires applying for excise stamps not later than 60 days prior to manufacture or importation, and under reg.99C(5)(b), spoiled or damaged stamps not returned to the Director-General are deemed used and attract duty, excise duty, and taxes at the highest rate over the last 4 calendar quarters (subject to a possible up to 1 per cent allowance under reg.99C(5)(d)).
+- **Answer 1, stamp:** Under Excise Regulations reg.99B(1), no person may in the course of business sell or transfer Twelfth Schedule excisable goods unless affixed with an excise stamp issued under reg.99C(3).
+- **Answer 1, presumption:** Under reg.99B(3), unstamped Twelfth Schedule goods (outside reg.99A(3) exemptions) are presumed manufactured or imported without payment of duty, excise duty, and taxes unless the contrary is proved.
+- **Answer 1, seizure:** Unstamped goods are liable to seizure and forfeiture (reg.99B(3)).
+- **Answer 2, application:** For the brewer, reg.99C(1) requires applying for excise stamps not later than 60 days prior to manufacture or importation.
+- **Answer 2, spoiled stamps:** Under reg.99C(5)(b), spoiled or damaged stamps not returned to the Director-General are deemed used.
+- **Answer 2, duty:** They attract duty, excise duty, and taxes at the highest rate over the last 4 calendar quarters (reg.99C(5)(b)).
+- **Answer 2, allowance:** A possible allowance of up to 1 per cent may apply (reg.99C(5)(d)).
 {% endfloorCase %}
 
 {% streetRule %}

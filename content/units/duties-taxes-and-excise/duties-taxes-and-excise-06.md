@@ -19,9 +19,12 @@ sources:
 - **Situation:** A licensed beverage manufacturer pays its monthly excise duty three weeks late and also exports a batch of excisable drinks under Customs control as ship's stores.
 - **Composite licence:** Meanwhile, a company applies for a composite licence covering two activities in Part I and Part II of the Second Schedule without submitting a certificate of character for its principal officer.
 ---answer---
-- **Answer 1:** For the late excise duty payment, Excise Act s.7(1)–(2) imposes a 5% late payment penalty on the unpaid excise duty, and s.7A(1)–(2) charges interest at 0.5% of the unpaid excise duty for each month or part of a month it remains unpaid.
+- **Answer 1:** For the late excise duty payment, Excise Act s.7(1)–(2) imposes a 5% late payment penalty on the unpaid excise duty.
+- **Answer 1, interest:** s.7A(1)–(2) charges interest at 0.5% of the unpaid excise duty for each month or part of a month it remains unpaid.
 - **Answer 2:** For the exported drinks, s.8 provides that no excise duty is paid on excisable goods exported under Customs control or exported as ship's stores.
-- **Answer 3:** For the composite licence, s.9(2)(a)–(b) allows applying for a composite licence at the sum total of the individual fees, but under s.10(1)(c)(ii) a body corporate applying for a Part I or Part II Second Schedule licence must submit a certificate of character issued by the Director of Public Prosecutions in the name of its Director or principal officer.
+- **Answer 3:** For the composite licence, s.9(2)(a)–(b) allows applying for a composite licence at the sum total of the individual fees.
+- **Answer 3, certificate:** Under s.10(1)(c)(ii) a body corporate applying for a Part I or Part II Second Schedule licence must submit a certificate of character.
+- **Answer 3, issuer:** The certificate is issued by the Director of Public Prosecutions in the name of its Director or principal officer (s.10(1)(c)(ii)).
 {% endfloorCase %}
 
 {% streetRule %}

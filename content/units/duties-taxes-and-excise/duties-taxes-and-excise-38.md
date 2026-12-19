@@ -16,8 +16,10 @@ sources:
 - **Low-sugar beverage:** Separately, a registered importer clears a sugar-sweetened beverage containing 3.5 grammes of sugar per 100 millilitres under item 91.
 - **Question:** How is excise duty assessed on each consignment?
 ---answer---
-- **Answer 1:** Under Part IA, Sub-Part A, item 77, articles re-imported after repairs within 2 years of export on proof they were sent from Mauritius are charged excise duty on the value of the repairs at the rate of excise duty chargeable on the articles (First Schedule, Part IA, Sub-Part A, item 77).
-- **Answer 2:** Under item 91, a sugar-sweetened product with total sugar content not exceeding 4 grammes per 100 millilitres qualifies for a 0% rate of excise duty when imported by a registered importer (First Schedule, Part IA, Sub-Part A, item 91).
+- **Answer 1:** Under Part IA, Sub-Part A, item 77, articles re-imported after repairs within 2 years of export on proof they were sent from Mauritius are charged excise duty on the value of the repairs (First Schedule, item 77).
+- **Answer 1, rate:** The rate is the rate of excise duty chargeable on the articles (First Schedule, Part IA, Sub-Part A, item 77).
+- **Answer 2:** Under item 91, a sugar-sweetened product with total sugar content not exceeding 4 grammes per 100 millilitres qualifies for a 0% rate of excise duty (First Schedule, item 91).
+- **Answer 2, condition:** The product must be imported by a registered importer (First Schedule, Part IA, Sub-Part A, item 91).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -46,10 +48,8 @@ DUTY
 
 | Item No. | Body, organisation or person | Rate of excise duty |
 |---|---|---|
-| 37 | A small sugar cane planter, a planter engaged in hydroponic activities or sheltered farming, a tea grower, a vegetable grower, a flower grower, a fruit grower, a tobacco grower, a bee-keeper, a poultry farmer, a pig breeder or a cattle breeder | 0% |
 | 38 | A fishermen’s cooperative society | 0% |
 | 38A | An artisanal fisher registered with the Ministry responsible for the subject of Fisheries and Blue Economy | 0% |
-| 39 | An enterprise having a valid registration certificate, issued under section 5 of the Small and Medium Enterprises Act, with a turnover of at least 3 million rupees, which has been in operation for at least 2 years in the manufacturing of goods locally with value addition of 25 per cent or more | 0% |
 | 40 | The World Hindi Secretariat | 0% |
 | 41 | Expatriate staff of the World Hindi Secretariat who have not been allocated a car by the Secretariat | 0% |
 | 43 | The Government | 0 per cent |
@@ -57,7 +57,6 @@ DUTY
 | 49 | Any non-governmental organisation | 0 % |
 | 50 | Any person engaged in rice cultivation on a minimum area of 100 arpents | 0% |
 | 52 | Any private hospital holding a licence under the Private Health Institutions Act | 0% |
-| 53 | A person, deaf or blind – (a) with disability of 60% and above, as certified by the Medical Board of the Ministry responsible for the subject of social security; and (b) who is in gainful employment as certified by the Medical Board of the Ministry responsible for the subject of social security | 0% |
 | 55 | An importer | 45 per cent |
 | 56 | An importer | 0 per cent |
 | 57 | An importer | 0 per cent |
@@ -75,7 +74,6 @@ DUTY
 | 77 | Any person | The rate applicable on the articles |
 | 77A | Any person | 0% |
 | 79 | A trade union confederation | 0% |
-| 87 | Any person engaged in the implementation of a Government project funded by a foreign State or a donor organisation to the extent of at least 50 per cent of the estimated project value from grant or concessionary financing, as the Ministry responsible for the subject of Finance may approve | 0 per cent |
 | 88 | Any person | 0% |
 | 89 | Any person registered with the Customs Department of the Mauritius Revenue Authority | 10% |
 | 91 | Any importer or manufacturer registered with the Customs Department of the Mauritius Revenue Authority | 0% |
@@ -85,16 +83,57 @@ DUTY
 | 96 | A Non-Governmental Organisation registered with the National Social Inclusion Foundation | 0% |
 | 97 | Benevolent and charitable institutions affiliated with the Mauritius Council of Social Services or receiving a subsidy from Government | 0 per cent |
 | 98 | Any person holder of a Public Service Vehicle (Contract Bus) Licence issued by the National Land Transport Authority for conveying school children | 0 per cent |
-| 99 | (1) Any passenger importing goods under item E8 or E10 of Part II of the First Schedule to the Customs Tariff Act; (2) Any person importing goods by post or by courier services | 0 per cent |
-| 100 | (1) Any passenger importing goods under item E8 or E10 of Part II of the First Schedule to the Customs Tariff Act; (2) Any person importing goods by post or by courier services | 0 per cent of the excise duty payable on plastic bottles containing goods |
-| 101 | (1) Any passenger importing goods under item E9 of Part II of the First Schedule to the Customs Tariff Act; (2) Any person importing non-marketable samples under item E19 of Part II of the First Schedule to the Customs Tariff Act; (3) Any holder of a Mauritian Diaspora Certificate under the Economic Development Board (Mauritian Diaspora Scheme) Regulations 2023 | 0 per cent |
-| 102 | (1) Any passenger importing good under item E9 of Part II of the First Schedule to the Customs Tariff Act; (2) Any person importing non-marketable samples under item E19 of Part II of the First Schedule to the Customs Tariff Act; (3) Any holder of a Mauritian Diaspora Certificate under the Economic Development Board (Mauritian Diaspora Scheme) Regulations 2023 | 0 per cent of the excise duty payable on plastic bottles containing goods |
 | 103 | Any Person | 0 per cent of the excise duty payable on plastic bottles containing goods |
+
+Items with longer descriptions, set out one by one:
+
+**Item 37**
+- Body, organisation or person: A small sugar cane planter, a planter engaged in hydroponic activities or sheltered farming, a tea grower, a vegetable grower, a flower grower, a fruit grower,
+- Body, organisation or person (continued): a tobacco grower, a bee-keeper, a poultry farmer, a pig breeder or a cattle breeder.
+- Rate of excise duty: 0%
+
+**Item 39**
+- Body, organisation or person: An enterprise having a valid registration certificate, issued under section 5 of the Small and Medium Enterprises Act, with a turnover of at least 3 million rupees,
+- Body, organisation or person (continued): which has been in operation for at least 2 years in the manufacturing of goods locally with value addition of 25 per cent or more.
+- Rate of excise duty: 0%
+
+**Item 53**
+- Body, organisation or person: A person, deaf or blind – (a) with disability of 60% and above, as certified by the Medical Board of the Ministry responsible for the subject of social security;
+- Body, organisation or person (continued): and (b) who is in gainful employment as certified by the Medical Board of the Ministry responsible for the subject of social security.
+- Rate of excise duty: 0%
+
+**Item 87**
+- Body, organisation or person: Any person engaged in the implementation of a Government project funded by a foreign State or a donor organisation,
+- Body, organisation or person (continued): to the extent of at least 50 per cent of the estimated project value from grant or concessionary financing, as the Ministry responsible for the subject of Finance may approve.
+- Rate of excise duty: 0 per cent
+
+**Item 99**
+- Body, organisation or person (1): Any passenger importing goods under item E8 or E10 of Part II of the First Schedule to the Customs Tariff Act;
+- Body, organisation or person (2): Any person importing goods by post or by courier services.
+- Rate of excise duty: 0 per cent
+
+**Item 100**
+- Body, organisation or person (1): Any passenger importing goods under item E8 or E10 of Part II of the First Schedule to the Customs Tariff Act;
+- Body, organisation or person (2): Any person importing goods by post or by courier services.
+- Rate of excise duty: 0 per cent of the excise duty payable on plastic bottles containing goods
+
+**Item 101**
+- Body, organisation or person (1): Any passenger importing goods under item E9 of Part II of the First Schedule to the Customs Tariff Act;
+- Body, organisation or person (2): Any person importing non-marketable samples under item E19 of Part II of the First Schedule to the Customs Tariff Act;
+- Body, organisation or person (3): Any holder of a Mauritian Diaspora Certificate under the Economic Development Board (Mauritian Diaspora Scheme) Regulations 2023.
+- Rate of excise duty: 0 per cent
+
+**Item 102**
+- Body, organisation or person (1): Any passenger importing good under item E9 of Part II of the First Schedule to the Customs Tariff Act;
+- Body, organisation or person (2): Any person importing non-marketable samples under item E19 of Part II of the First Schedule to the Customs Tariff Act;
+- Body, organisation or person (3): Any holder of a Mauritian Diaspora Certificate under the Economic Development Board (Mauritian Diaspora Scheme) Regulations 2023.
+- Rate of excise duty: 0 per cent of the excise duty payable on plastic bottles containing goods
 
 - The MRA copy dated 1 October 2026 marks some entries in red as administrative measures pending gazetting; check the colour of an item in the PDF before relying on it.
 
 Officer can:
-- Allow 0% excise duty on re-imported duty-paid goods (item 75) or re-imported Mauritian produce (item 76) where no drawback was paid on export and re-importation occurs within 2 years (or such other period as the Director-General specifies under item 75) (First Schedule, Part IA, Sub-Part A, items 75–76).
+- Allow 0% excise duty on re-imported duty-paid goods (item 75) or re-imported Mauritian produce (item 76) where no drawback was paid on export (First Schedule, Part IA, Sub-Part A, items 75–76).
+- Allow that 0% rate where re-importation occurs within 2 years (or such other period as the Director-General specifies under item 75) (First Schedule, Part IA, Sub-Part A, items 75–76).
 - Charge excise duty solely on the value of repairs at the rate chargeable on the articles for goods re-imported after repairs within 2 years under item 77 (First Schedule, Part IA, Sub-Part A, item 77).
 
 Officer cannot:

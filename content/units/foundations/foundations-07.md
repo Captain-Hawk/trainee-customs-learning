@@ -21,7 +21,9 @@ sources:
 - **Situation:** In May 2026, an importer submits a bill of entry 7 working days after the vessel berthed at the wharf, and a trainee officer proposes charging a late-submission penalty.
 - **Definition query:** Separately, a freight forwarder asks what "house manifest" means in the Customs Regulations 1989.
 ---answer---
-- **Answer 1:** Under Customs Act s.168(3A), an importer who does not submit a bill of entry between submission of the inward manifest under s.49 and 5 working days after the vessel is berthed or the aircraft has landed is not liable to pay any penalty to the Director-General for the period starting on 10 March 2021 and ending on 30 June 2028, so no penalty applies in May 2026.
+- **Answer 1, condition:** Under Customs Act s.168(3A), the importer does not submit a bill of entry between submission of the inward manifest under s.49 and 5 working days after the vessel is berthed or the aircraft has landed.
+- **Answer 1, relief:** Such an importer is not liable to pay any penalty to the Director-General for the period starting on 10 March 2021 and ending on 30 June 2028 (s.168(3A)).
+- **Answer 1, result:** So no penalty applies in May 2026 (s.168(3A)).
 - **Answer 2:** Under Customs Regulations reg.2, "house manifest" means a list of information treated as a cargo manifest for the house waybills associated with the freight forwarder's consolidation.
 {% endfloorCase %}
 

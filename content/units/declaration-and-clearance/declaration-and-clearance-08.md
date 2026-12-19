@@ -21,7 +21,8 @@ sources:
 - **Question:** What can Customs claim for the late exemption receipt, and must Customs collect the 180-rupee underpayment?
 ---answer---
 - **Answer 1:** Under Customs Regulations reg.29(1)(b), the importer had 15 days after clearance to submit the scanned copy of the request form showing receipt by the beneficiary.
-- **Answer 2:** Because it was not submitted in time (and no just or reasonable cause applies under reg.29(4A)), under reg.29(2)–(4) the importer is liable to pay forthwith the duty, excise duty, and taxes on the goods plus a penalty of 2,000 rupees per day of non-compliance up to a maximum of 20,000 rupees, claimed by written notice from the Director-General.
+- **Answer 2:** Because it was not submitted in time (and no just or reasonable cause applies under reg.29(4A)), under reg.29(2)–(4) the importer is liable to pay forthwith the duty, excise duty, and taxes on the goods.
+- **Answer 2, penalty:** The importer also pays a penalty of 2,000 rupees per day of non-compliance up to a maximum of 20,000 rupees, claimed by written notice from the Director-General (reg.29(3)).
 - **Answer 3:** Under reg.30(2), where a bill of entry amendment results in duty being overpaid or underpaid by less than 250 rupees, no refund or claim is made by the Director-General—so the 180-rupee underpayment is not claimed.
 {% endfloorCase %}
 

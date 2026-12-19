@@ -20,9 +20,12 @@ sources:
 - **Freeport request:** The owner asks to sell the goods to a freeport operator and transfer them into another bonded warehouse inside the freeport zone instead of clearing them.
 - **Question:** Can the goods be moved to another bonded warehouse, and what action can the Director-General take because the 24-month period has expired?
 ---answer---
-- **Answer 1:** Under Customs Act s.74A, where goods in an approved bonded warehouse are sold or transferred to an operator in a freeport zone, they must be removed from that bonded warehouse and must not enter any other bonded warehouse, whether in or outside a freeport zone.
+- **Answer 1:** Under Customs Act s.74A, where goods in an approved bonded warehouse are sold or transferred to an operator in a freeport zone, they must be removed from that bonded warehouse.
+- **Answer 1, restriction:** The goods must not enter any other bonded warehouse, whether in or outside a freeport zone (s.74A).
 - **Answer 2:** Under s.76(1)(c), goods entered as from 1 November 2017 (outside the 2 November 2019 to 31 December 2020 window in s.76(2)) may be warehoused for 24 months.
-- **Answer 3:** Because they were not cleared within that period, under s.77(1) the Director-General may give 15 days' written notice to the owner and transfer the goods to a customs warehouse or an approved auction warehouse for sale under s.61, and under s.77(2) failing to clear them in time is an offence carrying a fine up to 100,000 rupees.
+- **Answer 3:** Because they were not cleared within that period, under s.77(1) the Director-General may give 15 days' written notice to the owner.
+- **Answer 3, transfer:** The Director-General may then transfer the goods to a customs warehouse or an approved auction warehouse for sale under s.61.
+- **Answer 3, offence:** Under s.77(2), failing to clear them in time is an offence carrying a fine up to 100,000 rupees.
 {% endfloorCase %}
 
 {% streetRule %}
@@ -74,7 +77,8 @@ freeport zone.
 
 ### What s.74A means
 
-- When goods stored in an approved bonded warehouse (or a place deemed to be a bonded warehouse under s.7(3)(bb)(i) of the Freeport Act) are sold or transferred to a freeport zone operator, they must be removed from that bonded warehouse.
+- Goods stored in an approved bonded warehouse that are sold or transferred to a freeport zone operator must be removed from that bonded warehouse.
+- The same applies to goods in a place deemed to be a bonded warehouse under s.7(3)(bb)(i) of the Freeport Act.
 - Once removed, they are prohibited from entering any other bonded warehouse, whether inside or outside a freeport zone.
 
 Officer can:

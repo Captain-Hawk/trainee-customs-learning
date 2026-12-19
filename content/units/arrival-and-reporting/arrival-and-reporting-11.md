@@ -16,13 +16,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** A delivery truck finishes unloading cargo inside the Customs Area and then parks near a covered cargo shed while the driver lights a cigarette and waits to pick up a paid fare.
-- **Exit gate and quay cargo:** Meanwhile, another truck leaves the exit gate carrying cleared goods without handing over the Comptroller's required documents to the gate officer, and an importer complains that uncontainerised cargo left on the quay overnight was damaged by rain and wants Customs to compensate him.
+- **Exit gate:** Meanwhile, another truck leaves the exit gate carrying cleared goods without handing over the Comptroller's required documents to the gate officer.
+- **Quay cargo:** An importer complains that uncontainerised cargo left on the quay overnight was damaged by rain and wants Customs to compensate him.
 - **Question:** What rules apply?
 ---answer---
 - **Answer 1:** Under Customs Regulations reg.86(1)–(3), no vehicle may ply for hire or park in the Customs Area, and after unloading goods every vehicle must immediately proceed outside the Customs Area.
-- **Answer 2:** Under reg.89(1)–(2), no fire or naked light may be lit on any quay or covered place occupied by goods under Customs control, and no person may smoke in any shed or covered place occupied by goods under Customs control.
+- **Answer 2:** Under reg.89(1)–(2), no fire or naked light may be lit on any quay or covered place occupied by goods under Customs control.
+- **Answer 2, smoking:** No person may smoke in any shed or covered place occupied by goods under Customs control (reg.89(2)).
 - **Answer 3:** Under reg.87, goods removed from the Customs Area must be accompanied by the documents required by the Comptroller, which must be handed over to the officer at the exit gate.
-- **Answer 4:** Under reg.88(1), Customs incurs no liability for any loss of or damage to goods left on any quay (and under reg.88(2), non-sealed-container goods on the quay may be watched by an officer outside normal working days and hours at the owner's expense).
+- **Answer 4:** Under reg.88(1), Customs incurs no liability for any loss of or damage to goods left on any quay.
+- **Answer 4, watching:** Under reg.88(2), non-sealed-container goods on the quay may be watched by an officer outside normal working days and hours at the owner's expense.
 {% endfloorCase %}
 
 {% streetRule %}
@@ -116,7 +119,8 @@ Officer cannot:
 
 {% limits %}
 - **Sealed-container exclusion:** Under reg.88(2), officer watching of quay goods outside normal working days and hours at the owner's expense does not apply to goods in a container under Customs seal.
-- **Fire and smoking scope:** Under reg.89(1), the fire/naked-light prohibition applies on any quay or covered place occupied by goods under Customs control; under reg.89(2), the smoking prohibition applies in any shed or covered place occupied by goods under Customs control.
+- **Fire scope:** Under reg.89(1), the fire/naked-light prohibition applies on any quay or covered place occupied by goods under Customs control.
+- **Smoking scope:** Under reg.89(2), the smoking prohibition applies in any shed or covered place occupied by goods under Customs control.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

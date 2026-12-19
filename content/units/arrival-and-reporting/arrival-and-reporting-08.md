@@ -17,12 +17,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** A cargo handler stacks transhipment crates mixed together with local Mauritius cargo, while an importer sends a written notice abandoning a consignment of spoiled goods and asks Customs to pay for disposal.
-- **Auction reserve and remittance:** Meanwhile, a contracted auction company removes unclaimed goods under section 61 for a first-time public auction and wants to accept a bid equal to 40% of the goods' value plus duty, excise duty, and taxes without asking the Comptroller, and plans to remit the net proceeds 10 days after the sale.
+- **Auction reserve:** Meanwhile, a contracted auction company removes unclaimed goods under section 61 for a first-time public auction.
+- **Auction bid:** It wants to accept a bid equal to 40% of the goods' value plus duty, excise duty, and taxes without asking the Comptroller.
+- **Remittance:** The company plans to remit the net proceeds 10 days after the sale.
 - **Question:** What rules apply?
 ---answer---
 - **Answer 1:** Under Customs Regulations reg.34(3), transhipment cargo or cargo marked for another port must be stacked separate from any cargo for Mauritius.
-- **Answer 2:** Under reg.35(1)–(2), once the importer informs the Comptroller in writing without delay with full particulars, the goods are deemed abandoned and must be destroyed or disposed of in the presence of an officer at the expense of the owner.
-- **Answer 3:** Under reg.35A(8)(a) and (9), the lowest selling price at a first-time auction cannot be less than 50% of the value of the goods together with duty, excise duty, and taxes (plus administrative charges) unless the Comptroller approves a lower price.
+- **Answer 2:** Under reg.35(1)–(2), once the importer informs the Comptroller in writing without delay with full particulars, the goods are deemed abandoned.
+- **Answer 2, disposal:** Abandoned goods must be destroyed or disposed of in the presence of an officer at the expense of the owner (reg.35(2)).
+- **Answer 3, minimum price:** Under reg.35A(8)(a) and (9), the lowest selling price at a first-time auction cannot be less than 50% of the value of the goods together with duty, excise duty, and taxes (plus administrative charges).
+- **Answer 3, exception:** A lower price needs the Comptroller's approval (reg.35A(9)).
 - **Answer 4:** Under reg.35A(12)(a), the contracted company must pay the net proceeds to the Comptroller not later than 7 days after the sale.
 {% endfloorCase %}
 
@@ -34,7 +38,8 @@ sources:
 {% endstreetRule %}
 
 {% why %}
-- **reg.35A(1), purpose:** Under reg.35A(1), the Comptroller may, "for the purposes of selling any goods under section 61, 77, or 144 of the Act, following public invitation for tenders from companies duly incorporated or registered in Mauritius, award a contract to any such company".
+- **reg.35A(1), purpose:** Under reg.35A(1), the Comptroller may, "for the purposes of selling any goods under section 61, 77, or 144 of the Act".
+- **reg.35A(1) (continued):** The Comptroller may do so "following public invitation for tenders from companies duly incorporated or registered in Mauritius, award a contract to any such company".
 - For regulations 32, 34, 35, and 35B, the Regulations do not state their purpose.
 {% endwhy %}
 

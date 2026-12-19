@@ -22,10 +22,12 @@ sources:
 - **Limitation argument:** It also argues that an older customs debt from six years ago is time-barred by limitation law.
 - **Seized goods appeal:** Separately, a claimant who won a court order for the return of seized goods demands immediate release while Customs appeals.
 ---answer---
-- **Answer 1:** Under Excise Act s.3(4), a general exemption from duty or levy in another enactment for a statutory corporation or any other person shall not be construed as an exemption from excise duty or MID levy under the Excise Act.
+- **Answer 1:** Under Excise Act s.3(4), a general exemption from duty or levy in another enactment shall not be construed as an exemption from excise duty or MID levy under the Excise Act.
+- **Answer 1, who:** This applies to a statutory corporation or any other person (s.3(4)).
 - **Answer 2:** Excise duty is chargeable under s.3(1), MID levy on Part II First Schedule goods for home consumption under s.3A(1), and excise duty on plastic bottles containing goods for home consumption under s.3AA(1) (H.S. Code 3923.30.10).
 - **Answer 3:** Under Customs Act s.148(2), no law relating to the limitation of action bars or affects any action or remedy for recovering duty, excise duty, and taxes under customs laws.
-- **Answer 4:** For the seized goods, under Customs Act s.149(1), execution of the judgment returning the goods is not stayed pending appeal if the claimant furnishes security to the court's satisfaction for restitution of the goods or payment of their full value if reversed on appeal.
+- **Answer 4:** For the seized goods, under Customs Act s.149(1), execution of the judgment returning the goods is not stayed pending appeal if the claimant furnishes security to the court's satisfaction.
+- **Answer 4, security:** The security is for restitution of the goods or payment of their full value if reversed on appeal (s.149(1)).
 {% endfloorCase %}
 
 {% streetRule %}

@@ -20,8 +20,10 @@ sources:
 - **Assessment notice:** After paying under protest, the importer receives a notice of assessment 4 working days later and wants to object.
 - **Earlier entry:** Meanwhile, on an earlier entry cleared 30 months ago, Customs discovers that the importer withheld a side invoice affecting customs value and intends to issue an underpayment notice.
 ---answer---
-- **Answer 1:** Under Customs Act s.15(1) and (1A)(a), the importer pays the demanded sum under protest, Customs clears the goods, and the Director-General must issue a notice of assessment by registered post within 5 working days (which may include up to 50% penalty on the difference).
-- **Answer 2:** Under s.15(2)(a), the importer has 28 days from the notice date to lodge an objection with detailed grounds, and under s.24A(3)(b)(ii) and (ba), must pay 5% of the duty, excise duty, and taxes specified in the notice or 5 million rupees, whichever is lower.
+- **Answer 1:** Under Customs Act s.15(1) and (1A)(a), the importer pays the demanded sum under protest and Customs clears the goods.
+- **Answer 1, notice:** The Director-General must issue a notice of assessment by registered post within 5 working days (which may include up to 50% penalty on the difference) (s.15(1A)(a)).
+- **Answer 2:** Under s.15(2)(a), the importer has 28 days from the notice date to lodge an objection with detailed grounds.
+- **Answer 2, payment:** Under s.24A(3)(b)(ii) and (ba), the importer must pay 5% of the duty, excise duty, and taxes specified in the notice or 5 million rupees, whichever is lower.
 - **Answer 3:** For the earlier cleared entry, s.24A(2) normally bars notices after 2 years, but s.24A(2A) allows a written notice up to 3 years where the owner possessed undisclosed information relevant to the value of the goods.
 {% endfloorCase %}
 
@@ -518,11 +520,18 @@ Officer cannot:
 - Cannot delay issuing a post-agreement or post-decision payment notice beyond the 5-working-day statutory period after notification from the Committee or Tribunal (s.24A(6)(a)).
 
 {% limits %}
+**Notices and refunds**
 - **Administrator notice:** Under s.14D, an administrator, executor, receiver, or liquidator has 15 days from appointment to notify the Director-General.
-- **Assessment limits:** Under s.15(1A)(a)(ii), a notice of assessment following payment under protest must be issued within 5 working days by registered post; post-clearance assessments under s.15(1B) and underpayment notices under s.24A(2)–(2A) are subject to a 2-year limit (3 years for undisclosed valuation information).
+- **Assessment limits:** Under s.15(1A)(a)(ii), a notice of assessment following payment under protest must be issued within 5 working days by registered post.
+- **Post-clearance limits:** Post-clearance assessments under s.15(1B) and underpayment notices under s.24A(2)–(2A) are subject to a 2-year limit (3 years for undisclosed valuation information).
 - **Refund limits:** Under s.23(3) and (3A), refund claims cannot be repaid if made after 3 years from payment or if the amount is less than 250 rupees (or prescribed amount).
+
+**Demands and objections**
 - **Erroneous refund demand:** Under s.24(1), demands for erroneous refunds or reductions must be made within 3 years.
-- **Objection deadlines:** Under s.15, s.23, s.24, and s.24A, objections must be made within 28 days, must be determined by an independent objection directorate within 4 months (or they are considered allowed), and Tribunal appeals must be lodged within 28 days; under s.24A(3)(b)(ii) and (ba), objections under the listed sections require paying 5% of the duty, excise duty, and taxes or 5 million rupees, whichever is lower.
+- **Objection deadlines:** Under s.15, s.23, s.24, and s.24A, objections must be made within 28 days.
+- **Objection decision:** Objections must be determined by an independent objection directorate within 4 months (or they are considered allowed).
+- **Tribunal appeal:** Tribunal appeals must be lodged within 28 days (s.15, s.23, s.24, and s.24A).
+- **Payment on objection:** Under s.24A(3)(b)(ii) and (ba), objections under the listed sections require paying 5% of the duty, excise duty, and taxes or 5 million rupees, whichever is lower.
 {% endlimits %}
 
 {% recall %}

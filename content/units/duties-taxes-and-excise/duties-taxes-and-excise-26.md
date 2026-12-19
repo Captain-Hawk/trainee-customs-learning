@@ -20,7 +20,8 @@ sources:
 - **Residue and shandy:** At the same brewery, the owner wants to dispose of spent grain residue as animal feed without Director-General approval, and asks when excise duty becomes due on a new shandy line.
 - **Officer review:** An officer reviews the brewery's obligations.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.63(1), any person intending to construct or import a still must give prior written notice to the Director-General, and under reg.63(2), must make a declaration in the Director-General's register within 24 hours of construction or importation stating where the still will be kept.
+- **Answer 1:** Under Excise Regulations reg.63(1), any person intending to construct or import a still must give prior written notice to the Director-General.
+- **Answer 1, declaration:** Under reg.63(2), the person must make a declaration in the Director-General's register within 24 hours of construction or importation stating where the still will be kept.
 - **Answer 2:** Under reg.62, beer residue may only be disposed of as animal food, manure, or for another lawful purpose with the Director-General's approval and subject to any conditions determined.
 - **Answer 3:** Under reg.61, excise duty on shandy is due at the time the mixture of beer and soft drink is made.
 {% endfloorCase %}

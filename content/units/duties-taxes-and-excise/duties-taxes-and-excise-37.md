@@ -16,8 +16,10 @@ sources:
 - **Passenger allowance:** At the same time, an arriving adult passenger aged 22 declares 250 grammes of cigarettes, 1 litre of spirits, and 2 litres of wine for personal use under item 10.
 - **Question:** What excise duty applies to each?
 ---answer---
-- **Answer 1:** Under Part IA, Sub-Part A, item 3, the returning citizen pays 15% on the first Rs 1.5 million of the motor vehicle's value and the Part I rate on the remaining Rs 500,000 difference, provided all declaration, residence, and shipment or clearance conditions are satisfied (First Schedule, Part IA, Sub-Part A, item 3).
-- **Answer 2:** Under item 10, the passenger pays 0 per cent excise duty on the declared personal-use allowances because the quantities fall within subparagraph (a) (250 grammes tobacco, 1 litre spirits, and 2 litres wine) (First Schedule, Part IA, Sub-Part A, item 10).
+- **Answer 1:** Under Part IA, Sub-Part A, item 3 of the First Schedule, the returning citizen pays 15% on the first Rs 1.5 million of the motor vehicle's value and the Part I rate on the remaining Rs 500,000 difference.
+- **Answer 1, conditions:** This applies provided all declaration, residence, and shipment or clearance conditions are satisfied (First Schedule, Part IA, Sub-Part A, item 3).
+- **Answer 2:** Under item 10 of the First Schedule, the passenger pays 0 per cent excise duty on the declared personal-use allowances because the quantities fall within subparagraph (a).
+- **Answer 2, basis:** Subparagraph (a) covers 250 grammes tobacco, 1 litre spirits, and 2 litres wine (First Schedule, Part IA, Sub-Part A, item 10).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -48,7 +50,6 @@ DUTY
 | Item No. | Body, organisation or person | Rate of excise duty |
 |---|---|---|
 | 1 | Taxi-owner-driver | 0% |
-| 3 | Any returning citizen of Mauritius who is coming back to settle in Mauritius | 15% on the first Rs 1.5 million of the value of the motor vehicle or motorcycle and the rate specified in Part I of the First Schedule to the Excise Act shall apply on the difference |
 | 6 | Any person | 40 per cent |
 | 7 | Any manufacturer registered with the Director-General | 0 per cent |
 | 8 | Any person holding a ‘B’ carrier’s licence issued by the National Land Transport Authority | — |
@@ -56,23 +57,42 @@ DUTY
 | 10 | Any passenger | 0 per cent |
 | 11 | Government of Mauritius | 0 per cent |
 | 16 | A member of the National Assembly | 0 per cent |
-| 17 | Members of the Rodrigues Regional Assembly – (a) Chief Commissioner; (b) Deputy Chief Commissioner, Commissioner and Chairperson; (c) Minority Leader and Deputy Chairperson; (d) Any other member | 0% |
 | 18 | Any non-citizen serving Mauritius under a bilateral or multilateral agreement with the Government of Mauritius | 0% |
-| 19 | (1) Members of the Public and Disciplined Forces Service Commissions, the Local Government Service Commission, the Assessment Review Committee, the Procurement Policy Office and the Central Procurement Board; (2) The Director-General and Commissioners of the Financial Crimes Commission | 0 per cent |
 | 20 | The Government of Mauritius and any statutory corporation | 0 per cent |
 | 23 | A religious federation | 0% |
 | 24 | A Trade Union Federation | 0% |
 | 25 | A person with disability who is in gainful employment as certified by the Ministry responsible for the subject of social security | 0 per cent |
 | 26 | The Mauritius Wildlife Foundation and the SOS Children Village | 0% |
-| 28 | A Ministry, a Government department, a local authority, a statutory body, the Rodrigues Regional Assembly, a foreign Government or a charitable institution as defined in the Income Tax Act | 0% |
 | 34 | The President and the Vice-President | 0 per cent |
 | 35 | The Central Procurement Board | 0% |
+
+**Item 3**
+- Body, organisation or person: Any returning citizen of Mauritius who is coming back to settle in Mauritius
+- Rate of excise duty: 15% on the first Rs 1.5 million of the value of the motor vehicle or motorcycle
+- Rate on the difference: the rate specified in Part I of the First Schedule to the Excise Act shall apply on the difference
+
+**Item 17**
+- Body, organisation or person: Members of the Rodrigues Regional Assembly
+- Members covered: (a) Chief Commissioner; (b) Deputy Chief Commissioner, Commissioner and Chairperson; (c) Minority Leader and Deputy Chairperson; (d) Any other member
+- Rate of excise duty: 0%
+
+**Item 19**
+- Body, organisation or person (1): Members of the Public and Disciplined Forces Service Commissions, the Local Government Service Commission, the Assessment Review Committee, the Procurement Policy Office and the Central Procurement Board
+- Body, organisation or person (2): The Director-General and Commissioners of the Financial Crimes Commission
+- Rate of excise duty: 0 per cent
+
+**Item 28**
+- Body, organisation or person: A Ministry, a Government department, a local authority, a statutory body
+- Also covered: the Rodrigues Regional Assembly, a foreign Government or a charitable institution as defined in the Income Tax Act
+- Rate of excise duty: 0%
 
 - The MRA copy dated 1 October 2026 marks some entries in red as administrative measures pending gazetting; check the colour of an item in the PDF before relying on it.
 
 Officer can:
-- Apply the 0% or reduced concessional rate in Sub-Part A items 1 to 35 once the claimant proves eligibility and satisfies every condition in Column 3, including any required certification, undertaking, or frequency limit (First Schedule, Part IA, Sub-Part A, items 1–35).
-- Grant a replacement-vehicle concession where the relevant item expressly empowers the Director-General to do so upon being satisfied that the original vehicle was damaged in an accident and is a total loss (e.g., items 1, 3, 16, 17, 18, 19, 23, 24, 25, 26, 34, 35).
+- Apply the 0% or reduced concessional rate in Sub-Part A items 1 to 35 once the claimant proves eligibility (First Schedule, Part IA, Sub-Part A, items 1–35).
+- Require every condition in Column 3 to be satisfied, including any required certification, undertaking, or frequency limit (First Schedule, Part IA, Sub-Part A, items 1–35).
+- Grant a replacement-vehicle concession where the relevant item expressly empowers the Director-General to do so.
+- The Director-General must be satisfied that the original vehicle was damaged in an accident and is a total loss (e.g., items 1, 3, 16, 17, 18, 19, 23, 24, 25, 26, 34, 35).
 
 Officer cannot:
 - Cannot grant a Sub-Part A concession without checking the full description of goods and conditions in Column 3 of `sources/pdf/ExciseAct1994.pdf` (for example, engine capacity caps, age limits, or frequency intervals).

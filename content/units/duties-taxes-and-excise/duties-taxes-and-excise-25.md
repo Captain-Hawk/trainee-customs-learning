@@ -16,13 +16,15 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A tobacco manufacturer wants to dispose of leftover tobacco dust by selling it as garden compost without seeking written authorisation from the Director-General, and also removes leaf tobacco from a tobacco warehouse without attaching a copy of the removal application.
+- **Situation:** A tobacco manufacturer wants to dispose of leftover tobacco dust by selling it as garden compost without seeking written authorisation from the Director-General.
+- **Warehouse removal:** The manufacturer also removes leaf tobacco from a tobacco warehouse without attaching a copy of the removal application.
 - **Craft brewer:** Elsewhere, a craft brewer imports flat uncarbonated beer in bulk, carbonates it, and removes a 30-litre keg from the factory.
 - **Officer review:** An officer checks both operations.
 ---answer---
 - **Answer 1:** Under Excise Regulations reg.55, no person may dispose of tobacco waste or dust left over after manufacture except with the Director-General's written authorisation and subject to any conditions imposed.
 - **Answer 2:** Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco unless authorised by the Director-General, and a copy of the removal application must accompany the leaf tobacco when removed.
-- **Answer 3:** For the brewer, adding carbon dioxide to flat uncarbonated beer imported in bulk is deemed manufacturing beer under reg.57(e), and removing 30 litres violates reg.58, which prohibits removing beer or shandy from a factory in any quantity less than 45 litres.
+- **Answer 3:** For the brewer, adding carbon dioxide to flat uncarbonated beer imported in bulk is deemed manufacturing beer under reg.57(e).
+- **Answer 3, removal:** Removing 30 litres violates reg.58, which prohibits removing beer or shandy from a factory in any quantity less than 45 litres.
 {% endfloorCase %}
 
 {% streetRule %}

@@ -22,7 +22,8 @@ sources:
 - **Question:** What are the consequences of delaying the perfect entry, and how can Customs enforce the overdue security?
 ---answer---
 - **Answer 1:** Under Customs Act s.38(1), the importer normally has 3 months from the passing of the provisional entry (extendable by up to 3 further months) to make a complete entry, failing which the deposit is forfeited.
-- **Answer 2:** However, under s.38(3) and (4), once the importer is in possession of all required particulars, the importer must complete the perfect entry immediately; failing to do so is an offence carrying a fine not exceeding 3 times the duty, excise duty, and taxes involved.
+- **Answer 2:** However, under s.38(3) and (4), once the importer is in possession of all required particulars, the importer must complete the perfect entry immediately.
+- **Answer 2, result:** Failing to do so is an offence carrying a fine not exceeding 3 times the duty, excise duty, and taxes involved (s.38(3) and (4)).
 - **Answer 3:** Under s.40, producing the security on or after its due date—without further proof—entitles the Director-General to judgment for its stated liability against the subscribers unless release or satisfaction is established.
 {% endfloorCase %}
 

@@ -20,9 +20,11 @@ sources:
 - **Boarding search:** During boarding, a proper officer also discovers undeclared cartons of cigarettes worth 4,000 rupees in a crew member's cabin and seals the ship's unconsumed bonded stores.
 - **Question:** The master asks whether the crew can break the seal while still in port.
 ---answer---
-- **Answer 1:** Under Customs Act s.94 and s.95(a), the ship cannot depart without a certificate of clearance granted by the Director of Shipping with the consent of the Director-General, and no clearance may be issued until the master has made due report outwards and delivered any required outward manifest.
+- **Answer 1:** Under Customs Act s.94 and s.95(a), the ship cannot depart without a certificate of clearance granted by the Director of Shipping with the consent of the Director-General.
+- **Answer 1, condition:** No clearance may be issued until the master has made due report outwards and delivered any required outward manifest (s.95(a)).
 - **Answer 2:** Under s.97(2), a seal placed by a proper officer cannot be broken, disturbed, or tampered with while the ship remains in port except with the permission of the Director-General.
-- **Undeclared cigarettes:** Under s.97(3)(b) and (4)(b), the crew member's failure to disclose the dutiable cigarettes worth more than 1,500 rupees is an offence carrying a fine of 3 times the duty, excise duty, and taxes or 200,000 rupees (whichever is higher), and the cigarettes are liable to forfeiture.
+- **Undeclared cigarettes:** Under s.97(3)(b) and (4)(b), the crew member's failure to disclose the dutiable cigarettes worth more than 1,500 rupees is an offence.
+- **Cigarette penalty:** The fine is 3 times the duty, excise duty, and taxes or 200,000 rupees (whichever is higher), and the cigarettes are liable to forfeiture (s.97(3)(b), (4)(b)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -145,7 +147,9 @@ and the goods, the subject matter of the offence, shall be liable to forfeiture.
 - When boarding an aircraft or ship, a proper officer can seal any dutiable unconsumed stores and any dutiable personal property held by the master, crew, or transit passengers bound for a foreign port.
 - Once sealed, the seal must not be broken, disturbed, or tampered with while in port or at the airport without the Director-General's permission.
 - The master and crew must make a full disclosure of dutiable unconsumed stores on boarding.
-- Failing to disclose dutiable goods when required by an officer is an offence carrying a fine (up to 100,000 rupees if value does not exceed 1,500 rupees, or the higher of 3 times duty, excise duty and taxes, or 200,000 rupees if value exceeds 1,500 rupees) and forfeiture of the goods.
+- Failing to disclose dutiable goods when required by an officer is an offence carrying a fine and forfeiture of the goods.
+- The fine is up to 100,000 rupees if the value does not exceed 1,500 rupees.
+- If the value exceeds 1,500 rupees, the fine is the higher of 3 times duty, excise duty and taxes, or 200,000 rupees.
 
 Officer can:
 - Seal up dutiable unconsumed stores and dutiable personal property of the master, crew, or transit passengers on boarding an aircraft or ship (s.97(1)).
@@ -174,8 +178,10 @@ or fraud.
 
 ### What s.97A means
 
-- The Director-General may approve a building or place in writing as a Customs-Approved Storeroom where aircraft supplies can be warehoused and secured without paying duty, excise duty and taxes, for use by passengers and crew or sale to passengers on aircraft departing for a foreign port.
-- The conditions and procedures for moving supplies in and out are prescribed by regulations, and the Director-General may revoke or alter the approval in writing if of the opinion that the owner or occupier committed misconduct, dishonesty, malpractice, or fraud.
+- The Director-General may approve a building or place in writing as a Customs-Approved Storeroom where aircraft supplies can be warehoused and secured without paying duty, excise duty and taxes.
+- The supplies are for use by passengers and crew or sale to passengers on aircraft departing for a foreign port.
+- The conditions and procedures for moving supplies in and out are prescribed by regulations.
+- The Director-General may revoke or alter the approval in writing if of the opinion that the owner or occupier committed misconduct, dishonesty, malpractice, or fraud.
 
 Officer can:
 - Enforce prescribed conditions and procedures for aircraft supplies entering and leaving a Customs-Approved Storeroom (s.97A(3)).

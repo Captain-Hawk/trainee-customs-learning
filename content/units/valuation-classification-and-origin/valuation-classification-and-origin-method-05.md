@@ -21,8 +21,10 @@ sources:
 - **Question:** How do you classify the two items?
 ---answer---
 - **Answer 1:** First check whether they form a set put up for retail sale under GIR 3(b).
-- **Answer 2:** MRA's published case tested three conditions: the items are different articles in different headings (met), they are put together to meet a particular need or carry out a specific activity (not met), and they are packed for sale to users without repacking (met) (General Interpretative Rules 2 and 3 (HS 2022)).
-- **Answer 3:** Because the second condition fails, there is no set, so each item is classified on its own: the blanket under 6301.40.00 and the toy under 9503.00.30, using GIR 1, GIR 3(b) and GIR 6 (MRA case, stuffed toy animal with blanket).
+- **Answer 2:** MRA's published case tested three conditions: the items are different articles in different headings (met), and they are put together to meet a particular need or carry out a specific activity (not met).
+- **Answer 2, third condition:** They are packed for sale to users without repacking (met) (General Interpretative Rules 2 and 3 (HS 2022)).
+- **Answer 3:** Because the second condition fails, there is no set, so each item is classified on its own (GIR 3(b)).
+- **Answer 3, result:** The blanket goes under 6301.40.00 and the toy under 9503.00.30, using GIR 1, GIR 3(b) and GIR 6 (MRA case, stuffed toy animal with blanket).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -52,15 +54,19 @@ When by application of Rule 2 (b) or for any other reason, goods are, prima faci
 |---|---|---|
 | 2(a) incomplete | An unfinished article counts as the finished one if, as presented, it already has the essential character of the finished article | A bicycle without its saddle is still a bicycle (heading 87.12) |
 | 2(a) unassembled | A complete article arriving taken apart counts as the assembled article | A bicycle in a box, in pieces, is still a bicycle (heading 87.12) |
-| 2(b) mixtures | A heading that names a material also covers mixtures and goods made wholly or partly of it; when this makes two headings fit, go to GIR 3 | |
+| 2(b) mixtures | A heading that names a material also covers mixtures and goods made wholly or partly of it | |
+
+When 2(b) makes two headings fit, go to GIR 3.
 
 ### GIR 3 in plain words: three tests, in order
 
 | Test | Ask | If yes |
 |---|---|---|
-| 3(a) Most specific | Does one heading describe the goods more exactly than the others? | Use that heading. But if each heading covers only part of mixed or composite goods, or part of a set, treat them as equally specific and go to 3(b) |
+| 3(a) Most specific | Does one heading describe the goods more exactly than the others? | Use that heading (but see the exception below) |
 | 3(b) Essential character | Which material or component gives the mixture, composite goods or set its essential character? | Classify as if the goods were made only of that |
 | 3(c) Last in number | Still no answer? | Use the heading that comes last in numerical order among those that equally merit consideration |
+
+Exception for 3(a): if each heading covers only part of mixed or composite goods, or part of a set, treat them as equally specific and go to 3(b).
 
 Illustration for 3(a) (labelled for teaching): carpets made to fit a car could look like car accessories (heading 87.08) or like carpets (heading 57.03). Heading 57.03 names carpets exactly, so it is the more specific heading.
 

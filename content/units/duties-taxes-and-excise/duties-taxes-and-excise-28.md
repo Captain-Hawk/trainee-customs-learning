@@ -16,11 +16,13 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A distillery manager wants to remove 150 litres of alcohol from the storeroom in an unmarked drum without written authorisation, and also plans to draw alcohol from a vat for rum manufacture immediately after sending a sample to the Chief Government Analyst, before any certificate on furfuraldehyde content is given.
+- **Situation:** A distillery manager wants to remove 150 litres of alcohol from the storeroom in an unmarked drum without written authorisation.
+- **Vat sample:** The manager also plans to draw alcohol from a vat for rum manufacture immediately after sending a sample to the Chief Government Analyst, before any certificate on furfuraldehyde content is given.
 - **Officer inspection:** An officer inspects the distillery's operations and daily register.
 ---answer---
 - **Answer 1:** Under Excise Regulations reg.71, alcohol cannot be removed from a storeroom except in vessels containing at least 200 litres each, legibly marked with the contents in litres and the manufacturer's name, unless the Director-General gives written authorisation.
-- **Answer 2:** Under reg.73(1) and (3), once a sample is taken from a vat or cask for analysis by the Chief Government Analyst, no person may remove alcohol from or add alcohol to that vat or cask unless a certificate is given by the manufacturer certifying that the alcohol does not contain more than one-tenth of a gramme of furfuraldehyde per hectolitre of absolute alcohol.
+- **Answer 2:** Under reg.73(1) and (3), once a sample is taken from a vat or cask for analysis by the Chief Government Analyst, no person may remove alcohol from or add alcohol to that vat or cask.
+- **Answer 2, certificate:** This applies unless a certificate is given by the manufacturer certifying that the alcohol does not contain more than one-tenth of a gramme of furfuraldehyde per hectolitre of absolute alcohol (reg.73(3)).
 {% endfloorCase %}
 
 {% streetRule %}

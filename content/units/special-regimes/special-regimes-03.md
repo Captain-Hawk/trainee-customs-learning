@@ -24,7 +24,8 @@ sources:
 - **Answer 1:** Specified goods entering Rodrigues from Mauritius are entered free of duty (s.116B), but when brought back into Mauritius they are deemed imported and subject to duty and VAT unless covered by passenger allowances (s.116C(1)).
 - **Answer 2:** On presenting their passport, national identity card, or travel document, the adult has a duty-free allowance of 20,000 rupees (s.116C(3)(b)) and the child under 12 has a duty-free allowance of 10,000 rupees (s.116C(3)(a)).
 - **Answer 3:** The child's 8,000 rupees of goods fall within the allowance, while the adult must pay duty and excise duty on the 10,000-rupee excess plus VAT calculated on that duty and excise duty (s.116C(4)).
-- **Answer 4:** The ship's master was required to submit a report of the ship, its cargo of specified goods, its departure from Mauritius, and its arrival in Rodrigues in the approved form (s.116D), and customs offences and penalties apply as if the goods were exported from or imported into Mauritius (s.116E).
+- **Answer 4:** The ship's master was required to submit a report of the ship, its cargo of specified goods, its departure from Mauritius, and its arrival in Rodrigues in the approved form (s.116D).
+- **Answer 4, offences:** Customs offences and penalties apply as if the goods were exported from or imported into Mauritius (s.116E).
 {% endfloorCase %}
 
 {% streetRule %}

@@ -20,7 +20,8 @@ sources:
 - **Cosmetics site:** At a nearby cosmetics plant, a manufacturer mixes alcohol with fragrance oils without written authorisation from the Director-General.
 - **Inspection:** An officer inspects both sites to check compliance.
 ---answer---
-- **Vinegar mixing:** Under Excise Regulations reg.48(1), mixing alcohol, fruit wine, or wine for spirit vinegar or vinegar on a day other than the day of receipt is prohibited unless the Director-General gives written authorisation (reg.48(1)(a)) and the mixing takes place in vats or casks previously gauged by the Mauritius Standards Bureau or another competent body (reg.48(1)(b)).
+- **Vinegar mixing:** Under Excise Regulations reg.48(1), mixing alcohol, fruit wine, or wine for spirit vinegar or vinegar on a day other than the day of receipt is prohibited unless the Director-General gives written authorisation (reg.48(1)(a)) (reg.48(1)(a)).
+- **Vat gauging:** The mixing must take place in vats or casks previously gauged by the Mauritius Standards Bureau or another competent body (reg.48(1)(b)).
 - **Vinegar records:** Under reg.48(2), the vinegar manufacturer must also keep records and blending reports of alcohol purchased, used, and quantity obtained.
 - **Cosmetics mixing:** At the cosmetics plant, mixing alcohol with other ingredients without the Director-General's written authorisation violates reg.45.
 {% endfloorCase %}

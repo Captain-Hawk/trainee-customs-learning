@@ -19,9 +19,12 @@ sources:
 - **Situation:** An exporter brings cases of rum to the wharf at 16:00 hours for shipment that evening without an excise permit, asking for a delivery permit before the export entry has been passed.
 - **Crew allowance:** Meanwhile, a crew member on a ship berthed in Port Louis asks to take his daily allowance of 150 cc of spirits ashore without paying duty.
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.60(1)–(2), the exporter must pass an export bill of entry on Single Goods Declaration Form No. 36, and no permit for the delivery of goods for export may be given before an export entry has been passed.
-- **Answer 2:** Under reg.61(2)–(3), rum or other spirits for export must be placed on the wharf not later than 15.30 hours for immediate examination and must be accompanied by the relative export entry with the excise permit produced to the proper officer.
-- **Answer 3:** For the crew member, under reg.63(1) and (3), the daily allowance of 150 cc of spirits is only for consumption on board while in Mauritius, and none of those goods may be landed without payment of the appropriate duty, excise duty, and taxes.
+- **Answer 1:** Under Customs Regulations reg.60(1)–(2), the exporter must pass an export bill of entry on Single Goods Declaration Form No. 36.
+- **Answer 1, result:** No permit for the delivery of goods for export may be given before an export entry has been passed (reg.60(1)–(2)).
+- **Answer 2:** Under reg.61(2)–(3), rum or other spirits for export must be placed on the wharf not later than 15.30 hours for immediate examination.
+- **Answer 2, documents:** They must be accompanied by the relative export entry with the excise permit produced to the proper officer (reg.61(2)–(3)).
+- **Answer 3:** For the crew member, under reg.63(1) and (3), the daily allowance of 150 cc of spirits is only for consumption on board while in Mauritius.
+- **Answer 3, result:** None of those goods may be landed without payment of the appropriate duty, excise duty, and taxes (reg.63(1) and (3)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -84,7 +87,8 @@ exporter.
 
 ### What reg.61 means
 
-- Exporters of rum or other spirits must give sufficient notice for officer attendance, place the goods at the wharf or airport by 15.30 hours on the day of shipment for immediate examination, and produce both the export entry and the excise permit.
+- Exporters of rum or other spirits must give sufficient notice for officer attendance.
+- They must place the goods at the wharf or airport by 15.30 hours on the day of shipment for immediate examination, and produce both the export entry and the excise permit.
 - After examination, a proper officer accompanies the spirits to the aircraft or ship at the exporter's expense, and after loading the spirits may be sealed on board or watched on board at the exporter's expense until departure.
 - If the spirits cannot be shipped that day, they must be placed in a Customs Warehouse or another specified place (where an officer may watch them outside at the exporter's expense).
 
@@ -113,7 +117,8 @@ in Mauritius for a period during which officers are on duty at the airport.
 
 ### What reg.62 means
 
-- The master and every crew member making a stores disclosure under s.97(3) of the Act must use Form No. 24A or IMO FAL Forms 3, 4, 5, and 6 (Forms Nos. 40–43 of the First Schedule), submitted electronically or in another manner acceptable to the Director-General.
+- The master and every crew member making a stores disclosure under s.97(3) of the Act must use Form No. 24A or IMO FAL Forms 3, 4, 5, and 6 (Forms Nos. 40–43 of the First Schedule).
+- They must submit it electronically or in another manner acceptable to the Director-General.
 - No disclosure under paragraph (1) is required if an aircraft only stays in Mauritius during a period when officers are on duty at the airport.
 
 Officer can:
@@ -142,7 +147,8 @@ member of the crew without payment of the appropriate duty, excise duty and taxe
 
 ### What reg.63 means
 
-- While an aircraft or ship is in Mauritius, the master and each crew member who is victualled and stays on board may retain fixed daily quantities from stores already on board for their own consumption on board: 30 gms of tobacco/cigars/cigarettes, 150 cc of spirits, 300 cc of wine, and 500 cc of ale or beer.
+- While an aircraft or ship is in Mauritius, the master and each crew member who is victualled and stays on board may retain fixed daily quantities from stores already on board for their own consumption on board.
+- The daily quantities are: 30 gms of tobacco/cigars/cigarettes, 150 cc of spirits, 300 cc of wine, and 500 cc of ale or beer.
 - None of these goods may be landed without paying the appropriate duty, excise duty, and taxes.
 
 Officer can:

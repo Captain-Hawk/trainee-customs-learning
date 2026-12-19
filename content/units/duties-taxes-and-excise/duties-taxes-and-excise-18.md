@@ -16,12 +16,15 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** During a factory inspection, an officer finds that a bottler has stored water in tanks inside the factory without written authorisation, is using a newly installed vat that has not been gauged and marked by the Mauritius Standards Bureau, and is loading bottled spirits for removal onto a truck without having forwarded a sample of the product label to the Director-General.
+- **Situation:** During a factory inspection, an officer finds that a bottler has stored water in tanks inside the factory without written authorisation.
+- **Vat and label:** The bottler is using a newly installed vat that has not been gauged and marked by the Mauritius Standards Bureau.
+- **Removal:** The bottler is loading bottled spirits for removal onto a truck without having forwarded a sample of the product label to the Director-General.
 - **Bank guarantee:** The manufacturer also asks to post a bank guarantee instead of paying officer fees in advance.
 ---answer---
 - **Answer 1:** Storing water in a factory without the Director-General's written authorisation violates Excise Regulations reg.22.
 - **Answer 2:** Using a vat or cask that has not been gauged and marked by the Mauritius Standards Bureau (or another competent body) with a certificate received violates reg.21(1)(b).
-- **Answer 3:** Removing excisable goods from a factory without forwarding a sample of the label to the Director-General before removal violates reg.24(b) (and the label must show the specific name, quantity or weight, and where appropriate alcoholic strength under reg.24(a)).
+- **Answer 3:** Removing excisable goods from a factory without forwarding a sample of the label to the Director-General before removal violates reg.24(b).
+- **Answer 3, label:** The label must show the specific name, quantity or weight, and where appropriate alcoholic strength under reg.24(a).
 - **Answer 4:** For advance fees, reg.20(1) requires advance payment, but reg.20(2) allows the Director-General to accept an adequate deposit, bank guarantee, or other guarantee in lieu of advance payment.
 {% endfloorCase %}
 
@@ -33,7 +36,8 @@ sources:
 {% endstreetRule %}
 
 {% why %}
-- The Regulations do not state their purpose for these provisions; their direct effect is to secure advance payment of fees, ensure accurate measurement and non-misleading packaging in factories, prevent unauthorised water dilution, document raw-material and alcohol deliveries, and enforce container labelling before removal or sale.
+- The Regulations do not state their purpose for these provisions; their direct effect is to secure advance payment of fees, and ensure accurate measurement and non-misleading packaging in factories.
+- Their direct effect also is to prevent unauthorised water dilution, document raw-material and alcohol deliveries, and enforce container labelling before removal or sale.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.20", "excise-regulations.txt" %}
@@ -68,7 +72,8 @@ placed on a graduated scale the figures of which shall be marked in a legible ma
 
 ### What reg.21 means
 
-- No one may pack their manufactured excisable goods into a container marked or branded with another manufacturer's name, nor use any vat or cask unless it has been gauged and marked by the Mauritius Standards Bureau (or another competent body) and a certificate received.
+- No one may pack their manufactured excisable goods into a container marked or branded with another manufacturer's name.
+- No one may use any vat or cask unless it has been gauged and marked by the Mauritius Standards Bureau (or another competent body) and a certificate received.
 - Every manufacturer must position each vat as directed by the Director-General and fit it with glass tubes with cocks mounted on a legibly marked graduated scale.
 
 Officer can:
@@ -125,11 +130,13 @@ to the removal.
 
 ### What reg.24 means
 
-- Excisable goods cannot be removed from a factory, sold, stored, exposed, or offered for sale except in a container bearing a label that states the specific name of the goods, the quantity or weight, and (where appropriate) the alcoholic strength.
+- Excisable goods cannot be removed from a factory, sold, stored, exposed, or offered for sale except in a container bearing a label.
+- The label must state the specific name of the goods, the quantity or weight, and (where appropriate) the alcoholic strength.
 - A sample of the label must also be forwarded to the Director-General before removal.
 
 Officer can:
-- Verify that excisable goods removed from a factory, sold, stored, or offered for sale are in containers labelled with specific name, quantity/weight, and (where appropriate) alcoholic strength, and that a label sample was forwarded to the Director-General before removal (reg.24).
+- Verify that excisable goods removed from a factory, sold, stored, or offered for sale are in containers labelled with specific name, quantity/weight, and (where appropriate) alcoholic strength.
+- Verify that a label sample was forwarded to the Director-General before removal (reg.24).
 
 Officer cannot:
 - Cannot permit removal of excisable goods from a factory except in a compliant labelled container with a sample of the label forwarded to the Director-General beforehand (reg.24).

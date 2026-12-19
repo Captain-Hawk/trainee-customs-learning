@@ -16,7 +16,8 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A distiller-bottler wants to export a consignment of matured local rum in unsealed cardboard boxes without wiring, and also applies for a certificate of age for imported matured rum that has been further matured in Mauritius for only 8 months.
+- **Situation:** A distiller-bottler wants to export a consignment of matured local rum in unsealed cardboard boxes without wiring.
+- **Certificate of age:** The distiller-bottler also applies for a certificate of age for imported matured rum that has been further matured in Mauritius for only 8 months.
 - **Denaturing batch:** Separately, the same distiller-bottler asks to denature 80 litres of alcohol at a time.
 - **Officer review:** An officer reviews all three requests.
 ---answer---

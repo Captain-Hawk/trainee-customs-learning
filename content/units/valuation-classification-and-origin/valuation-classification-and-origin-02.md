@@ -16,13 +16,17 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** During clearance of a shipment of specialised machinery, the Director-General finds it necessary to delay the final determination of value under section 19, and authorises written delivery after the importer pays declared duties, furnishes a bank guarantee for the difference, and provides samples.
+- **Situation:** During clearance of a shipment of specialised machinery, the Director-General finds it necessary to delay the final determination of value under section 19.
+- **Delivery:** The Director-General authorises written delivery after the importer pays declared duties, furnishes a bank guarantee for the difference, and provides samples.
 - **Timing:** The importer fails to submit the requested sales contracts and bank transfers within 28 days.
-- **Disclosure and ruling:** Separately, a trade association asks an officer to disclose the valuation details of that shipment, and the importer applies for a written classification ruling on a different product that is already the subject of an appeal before the Tribunal.
+- **Disclosure:** Separately, a trade association asks an officer to disclose the valuation details of that shipment.
+- **Ruling:** The importer applies for a written classification ruling on a different product that is already the subject of an appeal before the Tribunal.
 ---answer---
-- **Answer 1:** Because the importer failed to submit the required documents within 28 days of authorisation under Customs Act s.19(2B), the value on which the difference was computed is deemed to be the final determination, the bank guarantee is realised, and the Director-General must notify the importer in writing (s.19(2F)(a)–(c)).
+- **Answer 1:** Because the importer failed to submit the required documents within 28 days of authorisation under Customs Act s.19(2B), the value on which the difference was computed is deemed to be the final determination.
+- **Answer 1, result:** The bank guarantee is realised, and the Director-General must notify the importer in writing (s.19(2F)(a)–(c)).
 - **Answer 2:** The officer cannot disclose the valuation matter to the trade association because s.19A(1) prohibits communicating any matter relating to valuation except for administering customs or Revenue Laws, judicial proceedings, or Minister-authorised government functions.
-- **Answer 3:** The Director-General must refuse to give a ruling on the product under Tribunal appeal because s.19B(3A) bars giving a ruling on an issue that is the subject of an objection, Assessment Review Committee representations, or a Tribunal, Supreme Court, or Privy Council appeal.
+- **Answer 3:** The Director-General must refuse to give a ruling on the product under Tribunal appeal (s.19B(3A)).
+- **Answer 3, basis:** s.19B(3A) bars giving a ruling on an issue that is the subject of an objection, Assessment Review Committee representations, or a Tribunal, Supreme Court, or Privy Council appeal.
 {% endfloorCase %}
 
 {% streetRule %}
@@ -35,7 +39,8 @@ sources:
 {% why %}
 - **s.19(1):** The importer shall "pay duty, excise duty and taxes, if any, on the values so determined".
 - **s.19A:** The Act does not state its purpose.
-- **s.19B(8):** The Director-General shall "post a notice on the website of the Authority to the effect that a ruling which he has previously published shall cease to be binding with effect from a date which shall not be earlier than the date of the notice".
+- **s.19B(8):** The Director-General shall "post a notice on the website of the Authority to the effect that a ruling which he has previously published".
+- **s.19B(8) (continued):** The notice is that the ruling "shall cease to be binding with effect from a date which shall not be earlier than the date of the notice".
 - For sections 18E and 18F, the Act does not state their purpose.
 {% endwhy %}
 
@@ -96,7 +101,8 @@ Officer can:
 - Determine value by applying the methods in s.18A to s.18E in a reasonable manner and adjusting them as necessary, where value cannot be determined under s.18E (s.18F(1)–(2)).
 
 Officer cannot:
-- Cannot base fall back valuation on Mauritian selling prices of locally produced goods, the higher of 2 alternative values, the domestic market price in the country of export, production costs outside s.18E, export prices to a country other than Mauritius, or minimum, arbitrary, or fictitious values (s.18F(3)(a)–(f)).
+- Cannot base fall back valuation on Mauritian selling prices of locally produced goods, the higher of 2 alternative values, or the domestic market price in the country of export.
+- Cannot base fall back valuation on production costs outside s.18E, export prices to a country other than Mauritius, or minimum, arbitrary, or fictitious values (s.18F(3)(a)–(f)).
 
 {% law "Customs Act", "s.19", "customs-act.txt" %}
 19. Under or over valuation of goods
@@ -175,7 +181,8 @@ determination.
 Officer can:
 - Determine the value of goods declared at a value different from their true value using information provided by the importer and other available information (s.19(1)).
 - Authorise delivery in writing during a delayed valuation once declared duty, excise duty, and taxes are paid, a deposit or bank guarantee is provided for the computed difference, and required samples are produced (s.19(2A)).
-- Require documents such as sales contracts, bank transfers, orders, letters of credit, and pro forma invoices in writing within 28 days of authorisation, and treat the computed value as final and forfeit or realise the deposit or guarantee if the importer fails to submit them on time (s.19(2B), s.19(2F)).
+- Require documents such as sales contracts, bank transfers, orders, letters of credit, and pro forma invoices in writing within 28 days of authorisation (s.19(2B)).
+- Treat the computed value as final and forfeit or realise the deposit or guarantee if the importer fails to submit them on time (s.19(2F)).
 
 Officer cannot:
 - Cannot authorise delivery under s.19(2A) without payment of the declared duty, excise duty, and taxes, a deposit or bank guarantee for the computed difference, and production of required samples (s.19(2A)(a)–(c)).
@@ -290,10 +297,14 @@ Officer cannot:
 - Cannot make a website revocation notice take effect earlier than the date of the notice (s.19B(8)).
 
 {% limits %}
-- **Boundary:** Under s.18F(3), fall back valuation must never use Mauritian domestic prices of locally produced goods, the higher of two alternative values, domestic market prices in the export country, non-s.18E production costs, export prices to third countries, or minimum, arbitrary, or fictitious values.
-- **Authority required:** Under s.19(2B)–(2E), strict statutory deadlines apply to delayed valuation releases: 28 days for the importer's documents, 14 days for the Director-General's final determination, 7 days for the importer's amendment entry and payment, and 14 days for refunding the deposit or releasing the bank guarantee.
+- **Boundary:** Under s.18F(3), fall back valuation must never use Mauritian domestic prices of locally produced goods, the higher of two alternative values, or domestic market prices in the export country.
+- **Banned bases:** Under s.18F(3), it must also never use non-s.18E production costs, export prices to third countries, or minimum, arbitrary, or fictitious values.
+- **Authority required:** Under s.19(2B)–(2E), strict statutory deadlines apply to delayed valuation releases.
+- **Importer deadlines:** 28 days for the importer's documents, and 7 days for the importer's amendment entry and payment.
+- **Director-General deadlines:** 14 days for the final determination, and 14 days for refunding the deposit or releasing the bank guarantee.
 - **Time limit:** Under s.19A(1)–(2), communicating valuation matters outside the three listed exceptions is an offence punishable by a fine up to 5,000 rupees and up to 2 years' imprisonment.
-- **Time limit:** Under s.19B(3), (3A), (7A), and (8), rulings must be given within 45 days (classification) or 150 days (origin), cannot be given on issues under active objection or appeal, are valid for 3 years, and cannot be revoked retroactively before the website notice date.
+- **Time limit:** Under s.19B(3), (3A), (7A), and (8), rulings must be given within 45 days (classification) or 150 days (origin).
+- **Ruling limits:** Rulings cannot be given on issues under active objection or appeal, are valid for 3 years, and cannot be revoked retroactively before the website notice date.
 {% endlimits %}
 
 {% recall %}

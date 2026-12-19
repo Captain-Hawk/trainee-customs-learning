@@ -36,6 +36,20 @@ function renderInlineBold(str) {
   return String(str || "").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
 }
 
+// A bullet list; more than 6 items are grouped under small subheadings of up to 6 (docs/ux-rules.md)
+function bulletList(items) {
+  const li = (s) => `<li>${renderInlineBold(s)}</li>`;
+  if (items.length <= 6) return `<ul class="govuk-list govuk-list--bullet">\n${items.map(li).join("\n")}\n</ul>`;
+  const n = Math.ceil(items.length / 6);
+  const size = Math.ceil(items.length / n);
+  const out = [];
+  for (let i = 0; i < items.length; i += size) {
+    const part = items.slice(i, i + size);
+    out.push(`<p class="govuk-body govuk-!-font-weight-bold govuk-!-margin-bottom-1 alc-list-group">Points ${i + 1} to ${i + part.length}</p>\n<ul class="govuk-list govuk-list--bullet">\n${part.map(li).join("\n")}\n</ul>`);
+  }
+  return out.join("\n");
+}
+
 function paragraphs(text) {
   const chunks = String(text || "")
     .trim()
@@ -48,17 +62,14 @@ function paragraphs(text) {
       const lines = chunk.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
       const allBullets = lines.length > 0 && lines.every((l) => /^-\s+/.test(l));
       if (allBullets) {
-        const items = lines
-          .map((l) => `<li>${renderInlineBold(l.replace(/^-\s+/, ""))}</li>`)
-          .join("\n");
-        return `<ul class="govuk-list govuk-list--bullet">\n${items}\n</ul>`;
+        return bulletList(lines.map((l) => l.replace(/^-\s+/, "")));
       }
       // Handle mixed paragraph + bullet lines within one chunk
       const out = [];
       let curBullets = [];
       const flushBullets = () => {
         if (curBullets.length) {
-          out.push(`<ul class="govuk-list govuk-list--bullet">\n${curBullets.map((b) => `<li>${renderInlineBold(b)}</li>`).join("\n")}\n</ul>`);
+          out.push(bulletList(curBullets));
           curBullets = [];
         }
       };
@@ -425,8 +436,7 @@ module.exports = function (eleventyConfig) {
     "node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.js": "assets/govuk-frontend.min.js"
   });
   eleventyConfig.addPassthroughCopy({
-    "node_modules/@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2": "assets/fonts/public-sans-latin-wght-normal.woff2",
-    "node_modules/@fontsource-variable/public-sans/files/public-sans-latin-wght-italic.woff2": "assets/fonts/public-sans-latin-wght-italic.woff2"
+    "node_modules/@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2": "assets/fonts/public-sans-latin-wght-normal.woff2"
   });
 
   eleventyConfig.addFilter("formatDate", formatDate);
@@ -466,6 +476,60 @@ module.exports = function (eleventyConfig) {
     return idx > 0 ? orderedUnits[idx - 1] : null;
   });
 
+  // Splits a long rule into 1 to 3 short points at "; " and sentence ends. Nothing is added or dropped.
+  eleventyConfig.addFilter("rulePoints", function (rule, cap) {
+    const max = cap || 3;
+    let parts = String(rule || "").split(/;\s+|\.\s+(?=[A-Z])/).map((s) => s.trim().replace(/\.$/, "")).filter(Boolean);
+    if (!cap && parts.length > 3) parts = [parts[0], parts[1], parts.slice(2).join("; ")];
+    if (parts.length > max) parts = parts.slice(0, max - 1).concat(parts.slice(max - 1).join("; "));
+    // any point still over 30 words: split at a comma near the middle (punctuation kept, no words changed)
+    const out = [];
+    for (const p of parts) {
+      let rest = p;
+      while (rest.split(/\s+/).length > 30) {
+        const w = rest.split(/\s+/);
+        let cut = -1;
+        for (let i = Math.floor(w.length / 2); i < w.length - 4; i++) if (/,$/.test(w[i])) { cut = i; break; }
+        if (cut < 0) for (let i = Math.floor(w.length / 2); i > 4; i--) if (/,$/.test(w[i])) { cut = i; break; }
+        if (cut < 0) break;
+        out.push(w.slice(0, cut + 1).join(" ").replace(/,$/, ""));
+        rest = w.slice(cut + 1).join(" ");
+      }
+      out.push(rest);
+    }
+    return out;
+  });
+  // Groups of 3 to 6 points, named by the sections they cover, for topics with more than 6 points.
+  eleventyConfig.addFilter("chunkPoints", function (points) {
+    const list = points || [];
+    if (list.length <= 6) return [{ label: "", points: list }];
+    const n = Math.ceil(list.length / 6);
+    const size = Math.ceil(list.length / n);
+    const out = [];
+    for (let i = 0; i < list.length; i += size) {
+      const pts = list.slice(i, i + size);
+      const a = pts[0].ref.split("; ")[0];
+      const b = pts[pts.length - 1].ref.split("; ").slice(-1)[0];
+      out.push({ label: a === b ? `Law: ${a}` : `Law: ${a} to ${b}`, points: pts });
+    }
+    return out;
+  });
+  // Groups a list of strings into chunks of up to 6 with a "Points a to b" label when there are more than 6.
+  eleventyConfig.addFilter("groupPoints", function (items) {
+    const list = items || [];
+    if (list.length <= 6) return [{ label: "", items: list }];
+    const n = Math.ceil(list.length / 6);
+    const size = Math.ceil(list.length / n);
+    const out = [];
+    for (let i = 0; i < list.length; i += size) {
+      const part = list.slice(i, i + size);
+      out.push({ label: `Points ${i + 1} to ${i + part.length}`, items: part });
+    }
+    return out;
+  });
+  eleventyConfig.addFilter("unitIndex", function (list, currentId) {
+    return (list || []).findIndex((u) => u.data && u.data.id === currentId) + 1;
+  });
   eleventyConfig.addFilter("nextUnit", function (orderedUnits, currentId) {
     const idx = (orderedUnits || []).findIndex((u) => u.data && u.data.id === currentId);
     return idx >= 0 && idx + 1 < orderedUnits.length ? orderedUnits[idx + 1] : null;
@@ -491,13 +555,13 @@ module.exports = function (eleventyConfig) {
     <p class="govuk-body govuk-!-font-weight-bold">What would you do?</p>
   </div>
   <div class="alc-no-print">
-    <button type="button" class="govuk-button govuk-button--secondary" data-reveal-toggle aria-expanded="false" aria-controls="${escapeHtml(panelId)}">
-      Show answer
-    </button>
-    <div id="${escapeHtml(panelId)}" class="alc-reveal-panel" hidden>
-      <h3 class="govuk-heading-s">Suggested response</h3>
-      ${paragraphs(answer)}
-    </div>
+    <details class="govuk-details alc-answer-details" id="${escapeHtml(panelId)}">
+      <summary class="govuk-details__summary"><span class="govuk-details__summary-text">Show the answer</span></summary>
+      <div class="govuk-details__text">
+        <h3 class="govuk-heading-s">Suggested response</h3>
+        ${paragraphs(answer)}
+      </div>
+    </details>
   </div>
   <div class="alc-print-only alc-floor-answer-print">
     <h3 class="govuk-heading-s">Worked example — Suggested response</h3>
@@ -551,11 +615,13 @@ module.exports = function (eleventyConfig) {
     const badge = status === "verified"
       ? " " + renderVerifiedBadge(isCheckPassed("verify-law-quotes"), `Checked against ${act}, ${section}, MRA copy dated 1 October 2026`, false)
       : "";
+    const subCount = (innerHtml.match(/alc-law-row__marker">\(\d+[A-Za-z]*\)</g) || []).length;
+    const lawSummary = `Read the law as it is: ${section}${subCount ? ` (${subCount} subsection${subCount === 1 ? "" : "s"})` : ""}`;
     return `
 <section class="alc-block alc-block--law" id="law-${escapeHtml(secSlug)}" aria-labelledby="heading-law-${escapeHtml(secSlug)}">
   <h2 id="heading-law-${escapeHtml(secSlug)}" class="govuk-heading-m alc-block__heading">Exact legal text: ${escapeHtml(section)}${badge}</h2>
   <details class="govuk-details alc-law-details">
-    <summary class="govuk-details__summary"><span class="govuk-details__summary-text">Read the law as it is</span></summary>
+    <summary class="govuk-details__summary"><span class="govuk-details__summary-text">${escapeHtml(lawSummary)}</span></summary>
     <div class="govuk-details__text">
       ${azHtml}
       <div class="alc-law-box" data-act="${escapeHtml(act)}" data-section="${escapeHtml(section)}" data-source-file="${escapeHtml(sourceFile)}">
@@ -694,12 +760,10 @@ module.exports = function (eleventyConfig) {
   <div class="alc-recall-item" data-recall-item="${idx + 1}">
     <p class="govuk-body alc-recall-item__q">Question ${idx + 1}: ${escapeHtml(q)}</p>
     <div class="alc-no-print">
-      <button type="button" class="govuk-button govuk-button--secondary" data-reveal-toggle data-recall-unit="${escapeHtml(unitId)}" data-recall-index="${idx + 1}" aria-expanded="false" aria-controls="${escapeHtml(ansId)}">
-        Show answer
-      </button>
-      <div id="${escapeHtml(ansId)}" class="alc-reveal-panel" hidden>
-        ${paragraphs(a)}
-      </div>
+      <details class="govuk-details alc-answer-details" id="${escapeHtml(ansId)}" data-recall-unit="${escapeHtml(unitId)}" data-recall-index="${idx + 1}">
+        <summary class="govuk-details__summary"><span class="govuk-details__summary-text">Show the answer</span></summary>
+        <div class="govuk-details__text">${paragraphs(a)}</div>
+      </details>
     </div>
   </div>`;
       })
@@ -708,7 +772,7 @@ module.exports = function (eleventyConfig) {
     return `
 <section class="alc-block alc-block--recall" id="quick-recall" aria-labelledby="heading-recall">
   <h2 id="heading-recall" class="govuk-heading-m alc-block__heading">Quick recall</h2>
-  <p class="govuk-body alc-no-print">Test your understanding. Tap "Show answer" to check each response.</p>
+  <p class="govuk-body alc-no-print">Test your understanding. Open "Show the answer" to check each response.</p>
   ${rendered}
 </section>`;
   });
@@ -819,6 +883,13 @@ module.exports = function (eleventyConfig) {
     });
 
     return out;
+  });
+
+  // Transform: put unit blocks in reading order (section groups, limits, example, why, recall)
+  eleventyConfig.addTransform("unitReadingOrder", function (content) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
+    if (!/[\\/]units[\\/]/.test(this.page.outputPath)) return content;
+    return require("./scripts/lib/unit-layout").reorderUnit(content);
   });
 
   // Transform: link first use of each defined term in teaching paragraphs (never inside law boxes, headings, or links)

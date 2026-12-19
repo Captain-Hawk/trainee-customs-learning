@@ -19,8 +19,10 @@ sources:
 - **Situation:** A port operator books an officer for 2 hours of overtime on a Sunday morning and also books after-hours attendance for a weekday night, which the operator cancels by email at 01.00 hours.
 - **Operator dispute:** The operator disputes paying more than 2 hours for the Sunday work and argues that no charge should apply after 01.00 hours on the cancelled weekday booking.
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.7(2), overtime fees for work performed on any Sunday or public holiday are payable at a minimum rate equivalent to the charge for four hours, so the 2-hour Sunday shift must be charged at the 4-hour minimum.
-- **Answer 2:** Under reg.6, where an after-hours application is cancelled, the charge is made up to the time of receipt of the cancellation notice only if received before midnight; because the notice arrived after midnight (01.00 hours), the charge runs up to 07.00 hours.
+- **Answer 1:** Under Customs Regulations reg.7(2), overtime fees for work performed on any Sunday or public holiday are payable at a minimum rate equivalent to the charge for four hours.
+- **Answer 1, result:** So the 2-hour Sunday shift must be charged at the 4-hour minimum (reg.7(2)).
+- **Answer 2:** Under reg.6, where an after-hours application is cancelled, the charge is made up to the time of receipt of the cancellation notice only if received before midnight.
+- **Answer 2, result:** Because the notice arrived after midnight (01.00 hours), the charge runs up to 07.00 hours (reg.6).
 {% endfloorCase %}
 
 {% streetRule %}

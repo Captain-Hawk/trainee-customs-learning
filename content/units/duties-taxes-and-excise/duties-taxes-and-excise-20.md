@@ -22,7 +22,8 @@ sources:
 ---answer---
 - **Answer:** Under Excise Regulations reg.31, alcohol in the factory storeroom may only be removed for the manufacture of medicinal tinctures or drugs.
 - **Pharmacist and approval:** Under reg.32(a) and (b), manufacture is prohibited unless it takes place under the direct supervision of a pharmacist and has been previously approved by the Permanent Secretary.
-- **Sealing and certificate:** Furthermore, under reg.33(1), removal requires sealed vessels labelled with the manufacturer's name and the supervising pharmacist's name and signature, and under reg.33(2), the Director-General cannot allow delivery without a certificate from the Chief Government Analyst confirming the product cannot be used as a substitute for rum or local rum.
+- **Sealing and certificate:** Furthermore, under reg.33(1), removal requires sealed vessels labelled with the manufacturer's name and the supervising pharmacist's name and signature.
+- **Certificate required:** Under reg.33(2), the Director-General cannot allow delivery without a certificate from the Chief Government Analyst confirming the product cannot be used as a substitute for rum or local rum.
 {% endfloorCase %}
 
 {% streetRule %}

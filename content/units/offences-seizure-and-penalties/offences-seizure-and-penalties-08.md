@@ -21,7 +21,9 @@ sources:
 - **Question:** What Excise Act offences apply?
 ---answer---
 - **Answer 1:** Because access to s.29 premises was not granted within a reasonable time of the request, every person found on the premises is deemed to have obstructed the officers (Excise Act s.44(2), s.44(1)).
-- **Answer 2:** Tampering with a flowmeter used or approved by the Director-General without lawful authority and possessing spirits of more than 50% alcohol by volume without written authorisation are both offences under s.40(1)(h) and (k), carrying a fine up to 100,000 rupees and imprisonment for not less than 18 months and not more than 3 years (s.40(1)).
+- **Answer 2:** Tampering with a flowmeter used or approved by the Director-General without lawful authority is an offence under s.40(1)(h) and (k).
+- **Answer 2, spirits:** Possessing spirits of more than 50% alcohol by volume without written authorisation is also an offence under s.40(1)(h) and (k).
+- **Answer 2, penalty:** Both carry a fine up to 100,000 rupees and imprisonment for not less than 18 months and not more than 3 years (s.40(1)).
 - **Answer 3:** Selling excisable goods received for a specific purpose to persons for whom they were not destined is an offence under s.42.
 {% endfloorCase %}
 

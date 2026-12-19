@@ -17,9 +17,11 @@ sources:
 
 {% floorCase %}
 - **Situation:** Intelligence indicates that an imported consignment of excisable goods is linked to an excise offence, so the Director-General authorises seizing the goods and replacing them with dummy goods for entry and clearance to identify the recipients.
-- **Security claim:** After a separate seizure of an illicit still and wash, the claimant files a court action asking for release of the goods on security equal to their value, while the accused argues that replacing goods in a controlled delivery is a defence to prosecution.
+- **Security claim:** After a separate seizure of an illicit still and wash, the claimant files a court action asking for release of the goods on security equal to their value.
+- **Accused's argument:** The accused argues that replacing goods in a controlled delivery is a defence to prosecution.
 ---answer---
-- **Answer 1:** Under Excise Act s.34A(1)(b), the Director-General may authorise seizing the goods and replacing them with other goods for entry and clearance to identify the persons involved, and under s.34A(2) that exercise of power is not a defence to any person charged with an offence under customs laws.
+- **Answer 1:** Under Excise Act s.34A(1)(b), the Director-General may authorise seizing the goods and replacing them with other goods for entry and clearance to identify the persons involved.
+- **Answer 1, defence:** Under s.34A(2) that exercise of power is not a defence to any person charged with an offence under customs laws.
 - **Answer 2:** For the claimant seeking release of seized goods pending court action, s.35 requires security furnished to the Director-General for 2 times the value of the goods inclusive of any excise duty payable—not merely their single value.
 - **Answer 3:** Upon conviction, s.36(1) makes forfeiture mandatory for any still, molasses, sugar cane juice, wash, or residue of wash produced to the Court, while other seized items may be forfeited under s.36(2).
 {% endfloorCase %}
@@ -32,7 +34,8 @@ sources:
 {% endstreetRule %}
 
 {% why %}
-- **s.34A(1), purpose:** It applies "for the purpose of identifying the persons involved in the commission of the offence, authorise the – (a) entry and clearance of the goods in the same state; or (b) seizure of the goods and their replacement by other goods for the purpose of entry and clearance".
+- **s.34A(1), purpose:** It applies "for the purpose of identifying the persons involved in the commission of the offence, authorise the"
+- **s.34A(1) (continued):** It authorises "(a) entry and clearance of the goods in the same state; or (b) seizure of the goods and their replacement by other goods for the purpose of entry and clearance".
 - **s.37A:** The Act does not state its purpose.
 - **s.35 to s.37:** The Act does not state their purpose.
 {% endwhy %}

@@ -17,12 +17,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** A vessel berths at Port Louis wharf on Monday with a consignment of dutiable goods.
-- **Late filing and payment:** The importer submits the bill of entry 8 working days later and then fails to pay the duty, excise duty, and taxes within 14 working days after the bill of entry number is allotted and inscribed at Customs.
+- **Late filing:** The importer submits the bill of entry 8 working days later.
+- **Late payment:** The importer then fails to pay the duty, excise duty, and taxes within 14 working days after the bill of entry number is allotted and inscribed at Customs.
 - **Tariff change:** Meanwhile, a new tariff rate takes effect 3 days after validation.
 - **Importer's question:** The importer asks which duty rate applies, whether a penalty is due for the late submission, and what happens to the unpaid bill of entry.
 ---answer---
-- **Answer 1:** Under Customs Act s.9(1) and (2), the applicable duty, excise duty, and tax rate is the rate in force when the bill of entry is validated—that is, when a bill of entry number is allotted at Customs and inscribed on it—so the later tariff change does not apply.
-- **Answer 2:** Under s.9A(1) and (4), because the importer submitted the bill of entry more than 5 working days after the vessel berthed, the importer is liable to a penalty of 500 rupees per day of non-compliance up to a maximum of 5,000 rupees, claimed by written notice under s.9A(5).
+- **Answer 1:** Under Customs Act s.9(1) and (2), the applicable duty, excise duty, and tax rate is the rate in force when the bill of entry is validated.
+- **Answer 1, validation:** Validation means when a bill of entry number is allotted at Customs and inscribed on it, so the later tariff change does not apply (s.9(1)–(2)).
+- **Answer 2:** Under s.9A(1) and (4), because the importer submitted the bill of entry more than 5 working days after the vessel berthed, a penalty applies.
+- **Answer 2, penalty:** The importer is liable to a penalty of 500 rupees per day of non-compliance up to a maximum of 5,000 rupees (s.9A(4)).
+- **Answer 2, notice:** The penalty is claimed by written notice under s.9A(5).
 - **Answer 3:** Under s.9A(2)(a) and (7), because the importer failed to pay within 14 working days of validation (and does not fall under the SME/VAT deferred payment rule in s.9A(3)), the Director-General must cancel the bill of entry.
 {% endfloorCase %}
 
@@ -34,7 +38,8 @@ sources:
 {% endstreetRule %}
 
 {% why %}
-- **s.9A(1):** Under s.9A(1), importers, not exporters, must "submit his bill of entry from the time the partial or the full and complete inward manifest is submitted under section 49 and not later than 5 working days after the time the vessel is berthed at the wharf or the aircraft has landed, as the case may be".
+- **s.9A(1):** Under s.9A(1), importers, not exporters, must "submit his bill of entry from the time the partial or the full and complete inward manifest is submitted under section 49"
+- **s.9A(1) (continued):** The same provision adds "and not later than 5 working days after the time the vessel is berthed at the wharf or the aircraft has landed, as the case may be".
 - **s.9C(1):** Under s.9C(1), an exporter must "submit his bill of entry before a full and complete outward manifest is submitted under regulation 20A(i) of the Customs Regulations 1989".
 - For sections s.8, s.9 and s.10, the Act does not state their purpose.
 {% endwhy %}

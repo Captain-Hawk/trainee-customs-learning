@@ -47,8 +47,10 @@ In addition to the foregoing provisions, the following Rules shall apply in resp
 
 | Rule | Goes with the goods when | Does not go with the goods when |
 |---|---|---|
-| 5(a) Cases | Specially shaped or fitted for a specific article, suitable for long-term use, presented with the article, and of a kind normally sold with it (for example camera, musical instrument, gun, drawing instrument and necklace cases) | The container gives the whole its essential character |
+| 5(a) Cases | Specially shaped or fitted for a specific article, suitable for long-term use, presented with the article, and of a kind normally sold with it | The container gives the whole its essential character |
 | 5(b) Packing | Packing materials and containers of a kind normally used for packing such goods, presented with them | The packing is clearly suitable for repetitive use |
+
+Examples of 5(a) cases: camera, musical instrument, gun, drawing instrument and necklace cases.
 
 ### GIR 4 in plain words
 

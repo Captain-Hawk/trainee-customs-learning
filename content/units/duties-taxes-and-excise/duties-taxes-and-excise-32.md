@@ -20,7 +20,9 @@ sources:
 - **Unsigned return:** One bottler also submits a completed bottling return signed only by the bottler, without an officer's countersignature.
 - **Officer inspection:** An officer inspects the liquor depot.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.92(a)–(c), two or more bottlers of liquor may use the same liquor depot only if separate licences are issued to them, the depot is used by only one bottler at any one time, and they comply with conditions determined by the Director-General—so operating side by side at the same time is prohibited.
+- **Answer 1:** Under Excise Regulations reg.92(a)–(c), two or more bottlers of liquor may use the same liquor depot only if separate licences are issued to them.
+- **Answer 1, conditions:** The depot must be used by only one bottler at any one time, and they must comply with conditions determined by the Director-General (reg.92(a)–(c)).
+- **Answer 1, result:** Operating side by side at the same time is prohibited (reg.92).
 - **Answer 2:** Under reg.91, the bottling return submitted to the Director-General upon completing a consignment or type of liquor must be signed by the bottler and countersigned by an officer.
 {% endfloorCase %}
 

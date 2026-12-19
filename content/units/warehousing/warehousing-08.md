@@ -19,7 +19,10 @@ sources:
 - **Situation:** A bonded warehouse proprietor fails to submit an auditor-certified annual stocktaking statement on time, leaves duty-paid goods inside the bonded warehouse, and allows an importer to open packages to inspect goods without an officer present.
 - **Question:** What rules have been breached, and what penalty applies to the late stocktaking statement?
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.45(2)(a)–(b), the proprietor must carry out a physical stocktaking within 3 months after every 12-month period and submit an auditor-certified statement within 1 month after the end of the month in which stocktaking occurred; failing to submit the statement carries a penalty of 5,000 rupees per day up to 50,000 rupees under reg.45(2)(d)(i) (and paying that penalty for 2 consecutive years allows revocation under reg.45(2)(e)).
+- **Answer 1:** Under Customs Regulations reg.45(2)(a)–(b), the proprietor must carry out a physical stocktaking within 3 months after every 12-month period.
+- **Answer 1, statement:** The proprietor must submit an auditor-certified statement within 1 month after the end of the month in which stocktaking occurred (reg.45(2)(a)–(b)).
+- **Answer 1, penalty:** Failing to submit the statement carries a penalty of 5,000 rupees per day up to 50,000 rupees under reg.45(2)(d)(i).
+- **Answer 1, revocation:** Paying that penalty for 2 consecutive years allows revocation under reg.45(2)(e).
 - **Answer 2:** Under reg.46(1), no duty-paid goods may remain in a bonded warehouse.
 - **Answer 3:** Under reg.47(1), it is unlawful to open any package or examine any goods in a bonded warehouse except with the Comptroller's authorisation and in the presence of an officer.
 {% endfloorCase %}

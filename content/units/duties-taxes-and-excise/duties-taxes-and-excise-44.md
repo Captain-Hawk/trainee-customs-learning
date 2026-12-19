@@ -15,11 +15,14 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** During a Sunday inspection, an officer finds a Retailer of liquor and alcoholic products (off) still selling at 7 p.m., while on the same public holiday another officer spends 2 hours supervising excisable goods at a factory and accompanies excisable goods.
+- **Situation:** During a Sunday inspection, an officer finds a Retailer of liquor and alcoholic products (off) still selling at 7 p.m.
+- **Second officer:** On the same public holiday another officer spends 2 hours supervising excisable goods at a factory and accompanies excisable goods.
 - **Question:** What trading hours apply to the off-licence retailer, and what overtime and attendance rates apply to the officer?
 ---answer---
-- **Sunday trading:** Under the Second Schedule (item 1(c)), a Retailer of liquor and alcoholic products – off may trade on Sundays and public holidays only between 8 a.m. and 6 p.m., so selling at 7 p.m. is outside prescribed hours (SECOND SCHEDULE).
-- **Officer rates:** Under the Eighth Schedule (item 1(a) and item 2), attendance on a public holiday is Rs 550.00 per hour or part thereof (so Rs 1,100.00 for 2 hours), and accompanying excisable goods or supervising manufacture is Rs 450.00 per day or part thereof.
+- **Sunday trading:** Under the Second Schedule (item 1(c)), a Retailer of liquor and alcoholic products – off may trade on Sundays and public holidays only between 8 a.m. and 6 p.m.
+- **Sunday trading, result:** Selling at 7 p.m. is outside prescribed hours (SECOND SCHEDULE).
+- **Officer rates:** Under the Eighth Schedule (item 1(a) and item 2), attendance on a public holiday is Rs 550.00 per hour or part thereof (so Rs 1,100.00 for 2 hours).
+- **Officer rates, accompanying:** Accompanying excisable goods or supervising manufacture is Rs 450.00 per day or part thereof (Eighth Schedule, item 1(a) and item 2).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -30,7 +33,8 @@ sources:
 {% endstreetRule %}
 
 {% why %}
-- **Four Schedules:** These four Schedules operationalise regulations 2, 3, 18, 19, 27, 28, and 99E of the Excise Regulations by naming recognised testing institutions, setting enforceable retail/wholesale liquor trading hours, listing licences covered by regulation 3, and fixing officer overtime and travel charges.
+- **Four Schedules:** These four Schedules operationalise regulations 2, 3, 18, 19, 27, 28, and 99E of the Excise Regulations by naming recognised testing institutions and setting enforceable retail/wholesale liquor trading hours.
+- **Four Schedules, continued:** They also list licences covered by regulation 3 and fix officer overtime and travel charges.
 {% endwhy %}
 
 {% law "Excise Regulations", "FIRST SCHEDULE", "excise-regulations.txt" %}
@@ -120,7 +124,9 @@ _______________
 
 | Item | Licence | Days and hours |
 | --- | --- | --- |
-| 1 | Retailer of liquor and alcoholic products – off | (a) Mon–Fri (non-public holidays): 8 a.m. – 9 p.m.; (b) Sat (non-public holidays): 8 a.m. – 10 p.m.; (c) Sun & public holidays: 8 a.m. – 6 p.m. |
+| 1(a) | Retailer of liquor and alcoholic products – off | Mon–Fri (non-public holidays): 8 a.m. – 9 p.m. |
+| 1(b) | Retailer of liquor and alcoholic products – off | Sat (non-public holidays): 8 a.m. – 10 p.m. |
+| 1(c) | Retailer of liquor and alcoholic products – off | Sun & public holidays: 8 a.m. – 6 p.m. |
 | 2 | (1) Retailer of liquor and alcoholic products – on and off; (2) Retailer of beer and alcoholic beverages | (a) Mon–Sat (non-public holidays): 4 p.m. – 7 p.m.; (b) Sun & public holidays: 10 a.m. – noon |
 | 3 | Retailer of liquor and alcoholic products – Restaurant | Everyday: midnight – 2 a.m. and 8 a.m. – midnight |
 | 4 | Retailer of liquor – Private club | (a) Mon–Fri (non-public holidays): 4 p.m. – 10 p.m.; (b) Sat, Sun & public holidays: 10 a.m. – 10 p.m. |
@@ -216,7 +222,8 @@ _______________
 - Hourly charges are Rs 550.00 on a public holiday and Rs 450.00 on any other day (charged per hour or part thereof), while accompanying or supervising manufacture is Rs 450.00 per day or part thereof.
 
 Officer can:
-- Assess or verify attendance fees at Rs 550.00 per hour (or part thereof) on a public holiday, Rs 450.00 per hour (or part thereof) on any other day, Rs 450.00 per day (or part thereof) for accompanying or supervising manufacture, plus applicable mileage allowance or travel grant (EIGHTH SCHEDULE, items 1–4).
+- Assess or verify attendance fees at Rs 550.00 per hour (or part thereof) on a public holiday and Rs 450.00 per hour (or part thereof) on any other day (EIGHTH SCHEDULE, items 1–4).
+- Assess Rs 450.00 per day (or part thereof) for accompanying or supervising manufacture, plus applicable mileage allowance or travel grant (EIGHTH SCHEDULE, items 1–4).
 
 Officer cannot:
 - Cannot charge a pro-rata fraction of an hour or day where the Schedule specifies "per hour or part thereof" or "per day or part thereof" (EIGHTH SCHEDULE, items 1–2).

@@ -17,7 +17,8 @@ sources:
 
 {% floorCase %}
 - **Situation:** A distiller receives a transferred still and makes the required declaration under regulation 63(3)(b), but no seals have been affixed to the still yet.
-- **Stamping and wash residue:** Two weeks after receiving a licence to possess another still, the distiller still has not stamped it as directed by the Director-General, and a farmer arrives to remove wash residue from the distillery's wash vats for manure without giving prior written notice.
+- **Still stamping:** Two weeks after receiving a licence to possess another still, the distiller still has not stamped it as directed by the Director-General.
+- **Wash residue:** A farmer arrives to remove wash residue from the distillery's wash vats for manure without giving prior written notice.
 - **Officer review:** An officer inspects the distillery.
 ---answer---
 - **Answer 1:** Under Excise Regulations reg.64(1) and reg.65(1), the Director-General cannot register a person in possession of a still unless seals have been affixed to the still.

@@ -22,7 +22,8 @@ sources:
 ---answer---
 - **Answer 1:** Under Excise Regulations reg.51, alcohol used to manufacture spirit vinegar must not be of an alcoholic strength of less than 92 per cent alcohol by volume, so 88 per cent alcohol is prohibited.
 - **Answer 2:** Under reg.49(1)(a) and (2), caramel colouring and sulphur dioxide up to 70 parts per million are permitted in spirit vinegar.
-- **Answer 3:** For the cigarettes, reg.53(1) allows return to a factory for reconditioning only with the Director-General's written authorisation, and reg.53(2) prohibits returning tobacco products unless they are in the original and immediate containers in which they are sold by retail, so loose bulk cartons cannot be returned.
+- **Answer 3, authorisation:** For the cigarettes, reg.53(1) allows return to a factory for reconditioning only with the Director-General's written authorisation.
+- **Answer 3, containers:** Reg.53(2) prohibits returning tobacco products unless they are in the original and immediate containers in which they are sold by retail, so loose bulk cartons cannot be returned.
 {% endfloorCase %}
 
 {% streetRule %}

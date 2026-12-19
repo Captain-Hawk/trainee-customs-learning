@@ -16,11 +16,14 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** Suspecting unrecorded production at a licensed bottling factory, the Director-General wants to enter the factory immediately without a warrant, inspect the flowmeter and CCTV recordings from the past 2 years, and order the manufacturer to produce accounting records and goods for examination.
+- **Situation:** Suspecting unrecorded production at a licensed bottling factory, the Director-General wants to enter the factory immediately without a warrant.
+- **Inspection:** The Director-General wants to inspect the flowmeter and CCTV recordings from the past 2 years, and order the manufacturer to produce accounting records and goods for examination.
 - **Manufacturer's claims:** The manufacturer claims it does not have to pay for moving the goods to the examination site and demands a remission of excise duty for stock it destroyed on its own without an officer present.
 ---answer---
-- **Answer 1:** Under Excise Act s.29, for the purpose of detecting a suspected offence under the Act, the Director-General has a right of access at any time and without warrant to a factory or licensed premises and may use necessary force to obtain access.
-- **Answer 2:** Under s.28(1)(a)–(c), the Director-General may order the manufacturer to produce goods, any apparatus, flowmeter, or CCTV system, and CCTV recordings for any period not exceeding 3 years immediately preceding examination; under s.28(2), conveying, measuring, weighing, counting, unpacking, and repacking are performed by and at the expense and risk of the manufacturer.
+- **Answer 1:** Under Excise Act s.29, for the purpose of detecting a suspected offence under the Act, the Director-General has a right of access at any time and without warrant to a factory or licensed premises.
+- **Answer 1, force:** The Director-General may use necessary force to obtain access (s.29).
+- **Answer 2:** Under s.28(1)(a)–(c), the Director-General may order the manufacturer to produce goods, any apparatus, flowmeter, or CCTV system, and CCTV recordings for any period not exceeding 3 years immediately preceding examination.
+- **Answer 2, cost:** Under s.28(2), conveying, measuring, weighing, counting, unpacking, and repacking are performed by and at the expense and risk of the manufacturer.
 - **Answer 3:** Under s.27(1)–(2), the Director-General may order production and retention of records (and Customs Act ss.127A–127B apply).
 - **Answer 4:** For the destroyed stock, s.25(3)(a) allows remission of excise duty only if the goods under customs control were destroyed with the Director-General's written authorisation and under an officer's supervision (unless accidentally destroyed in the circumstances of s.25(3)(b)).
 {% endfloorCase %}

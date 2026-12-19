@@ -16,11 +16,14 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A freight forwarding agent authorised in 2018 removes an imported consolidated container from the port to their warehouse without TradeNet authorisation, submits the house manifest 18 hours after the inward manifest was lodged, and leaves several packages in the warehouse for 3 months.
+- **Situation:** A freight forwarding agent authorised in 2018 removes an imported consolidated container from the port to their warehouse without TradeNet authorisation.
+- **House manifest:** The agent submits the house manifest 18 hours after the inward manifest was lodged.
+- **Warehouse stock:** The agent leaves several packages in the warehouse for 3 months.
 - **Overtime support:** The agent also asks an officer working until 19.00 hours on overtime to arrange their own transport and dinner.
 ---answer---
 - **Answer 1:** Under Customs Regulations reg.19(1), no freight forwarding agent may remove consolidated cargo from its landing place without the Director-General's authorisation through TradeNet.
-- **Answer 2:** Under reg.19(2)(c)(ii)(B), since 15 May 2020 the full and complete house manifest must be submitted within 12 hours of the inward manifest, and under reg.19(3), consolidated cargo transferred to the agent's premises must be removed within 2 months of container landing.
+- **Answer 2, manifest:** Under reg.19(2)(c)(ii)(B), since 15 May 2020 the full and complete house manifest must be submitted within 12 hours of the inward manifest.
+- **Answer 2, removal:** Under reg.19(3), consolidated cargo transferred to the agent's premises must be removed within 2 months of container landing.
 - **Answer 3:** Finally, under reg.8C and reg.8D, the person requesting attendance under reg.5(2) must provide transport facilities (Thirteenth Schedule) and a meal or meal allowance (Fourteenth Schedule) for continued presence up to 6 p.m. or after.
 {% endfloorCase %}
 

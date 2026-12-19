@@ -21,8 +21,11 @@ sources:
 - **Omitted commission:** Separately, the importer's TradeNet bill of entry omits a buying commission paid to an overseas agent.
 - **Question:** What can the officer do with the canned food, what conditions apply to the defective-goods refund, and was the commission required on the bill of entry?
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.18(1), any officer may refuse to allow the removal of food items under Customs control on the ground that they are unfit for consumption pending inspection by an officer of the Ministry of Health, who may order their destruction or seizure.
-- **Answer 2:** Under reg.17A, a refund for goods not according to specifications requires the importer to notify the Director-General in writing within 5 working days of clearance (reg.17A(a)), obtain the seller's agreement to return the goods (reg.17A(b)), and return the goods to the seller within 6 months of that notification (reg.17A(c)).
+- **Answer 1:** Under Customs Regulations reg.18(1), any officer may refuse to allow the removal of food items under Customs control on the ground that they are unfit for consumption.
+- **Answer 1, inspection:** The refusal lasts pending inspection by an officer of the Ministry of Health, who may order their destruction or seizure (reg.18(1)).
+- **Answer 2:** Under reg.17A, a refund for goods not according to specifications requires the importer to notify the Director-General in writing within 5 working days of clearance (reg.17A(a)).
+- **Answer 2, seller:** The importer must obtain the seller's agreement to return the goods (reg.17A(b)).
+- **Answer 2, return:** The importer must return the goods to the seller within 6 months of that notification (reg.17A(c)).
 - **Answer 3:** Under reg.27(2), any person entering goods must show on the bill of entry any commission paid or payable to any person in or outside Mauritius, the beneficiary's name, and the place and mode of payment.
 {% endfloorCase %}
 

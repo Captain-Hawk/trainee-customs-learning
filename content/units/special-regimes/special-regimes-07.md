@@ -20,9 +20,12 @@ sources:
 - **Certificate transfer:** Another company that already holds a freeport certificate transfers its certificate to a sister company without approval and carries out an unauthorised activity.
 - **Question:** What rules apply to both companies?
 ---answer---
-- **Answer 1:** Except for a Global Business Corporation, no person may apply for a freeport certificate unless it is a company or cooperative society and is not engaged in any business activity outside the freeport zone (s.9(3)), so the first company is ineligible while running a retail shop outside the zone.
+- **Answer 1:** Except for a Global Business Corporation, no person may apply for a freeport certificate unless it is a company or cooperative society and is not engaged in any business activity outside the freeport zone (s.9(3)).
+- **Answer 1, result:** So the first company is ineligible while running a retail shop outside the zone (s.9(3)).
 - **Answer 2:** For the second company, no person may carry out any freeport activity without an appropriate freeport certificate (s.8(1)), and no freeport certificate is transferable except with the approval of the Economic Development Board (s.10(2)).
-- **Answer 3:** Carrying out an unauthorised activity or contravening the Act is grounds for a written notice requiring the holder to show cause within 30 days why the certificate should not be suspended or revoked, after which the licence may be suspended or revoked after consultation with the Director-General, requiring immediate cessation of freeport activities from the effective date (s.12(1)–(2)).
+- **Answer 3:** Carrying out an unauthorised activity or contravening the Act is grounds for a written notice requiring the holder to show cause within 30 days why the certificate should not be suspended or revoked (s.12(1)–(2)).
+- **Answer 3, outcome:** After that, the licence may be suspended or revoked after consultation with the Director-General (s.12(1)–(2)).
+- **Answer 3, cessation:** Freeport activities must cease immediately from the effective date (s.12(1)–(2)).
 {% endfloorCase %}
 
 {% streetRule %}

@@ -24,7 +24,8 @@ sources:
 - **Question:** How do you decide?
 ---answer---
 - **Answer 1:** Apply GIR 1: classify by the terms of the headings and the Section and Chapter Notes, not by titles.
-- **Answer 2:** MRA's published case on this tent found that Note 1(h) to Section XI excludes fabric coated with plastics on both sides, and Note 1 to Chapter 63 limits sub-Chapter I to made up articles of textile fabric, so heading 63.06 cannot apply (General Interpretative Rules 1 and 6 (HS 2022)).
+- **Answer 2:** MRA's published case on this tent found that Note 1(h) to Section XI excludes fabric coated with plastics on both sides.
+- **Answer 2, Chapter 63:** Note 1 to Chapter 63 limits sub-Chapter I to made up articles of textile fabric, so heading 63.06 cannot apply (General Interpretative Rules 1 and 6 (HS 2022)).
 - **Answer 3:** Then apply GIR 6 to reach the subheading.
 - **Answer 4:** MRA classified it under 3926.90.90 using GIRs 1 and 6 (MRA case, disassembled tent).
 - **Answer 5:** In the MRA Integrated Tariff of 1 October 2026 that line is split, and the tent falls under 3926.90.99 (Other).

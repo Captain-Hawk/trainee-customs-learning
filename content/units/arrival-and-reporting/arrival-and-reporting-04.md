@@ -33,7 +33,8 @@ sources:
 {% endstreetRule %}
 
 {% why %}
-- **s.55(2), purpose:** "for the purpose of ensuring compliance with this Act, by written direction to the master of a ship or aircraft, prohibit the loading and unloading or delivery of goods to or from the ship or aircraft, as the case may be".
+- **s.55(2), purpose:** "for the purpose of ensuring compliance with this Act, by written direction to the master of a ship or aircraft,"
+- **s.55(2) (continued):** "prohibit the loading and unloading or delivery of goods to or from the ship or aircraft, as the case may be".
 - For sections 53, 54, 56, and 57, the Act does not state their purpose.
 {% endwhy %}
 

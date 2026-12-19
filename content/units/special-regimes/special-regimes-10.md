@@ -16,13 +16,16 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A freeport company that received a freeport certificate in 2016 for manufacturing activities asks whether its certificate remains valid after the deletion of item 3(12) of the Second Schedule, and whether it can apply to build and manage its own infrastructural facilities as a private freeport developer.
+- **Situation:** A freeport company that received a freeport certificate in 2016 for manufacturing activities asks whether its certificate remains valid after the deletion of item 3(12) of the Second Schedule.
+- **Infrastructure:** The company also asks whether it can apply to build and manage its own infrastructural facilities as a private freeport developer.
 - **Magistrate's jurisdiction:** Separately, a defence lawyer argues that a Magistrate lacks jurisdiction to impose the full 500,000-rupee fine under the Freeport Act.
 - **Question:** What do sections 23 to 26 provide?
 ---answer---
-- **Answer 1:** For the manufacturing company, a freeport certificate issued before 14 June 2018 for a manufacturing activity remains valid provided the company continues to carry out the same manufacturing activity, pays the appropriate Third Schedule annual fee, and complies with Economic Development Board terms and conditions (s.24A(1)(b)).
+- **Answer 1:** For the manufacturing company, a freeport certificate issued before 14 June 2018 for a manufacturing activity remains valid provided the company continues to carry out the same manufacturing activity (s.24A(1)(b)).
+- **Answer 1, conditions:** The company must also pay the appropriate Third Schedule annual fee and comply with Economic Development Board terms and conditions (s.24A(1)(b)).
 - **Answer 2:** Furthermore, that company may, on application to the Economic Development Board, be authorised to build, develop, and manage its own infrastructural facilities as a private freeport developer while continuing the same manufacturing activity (s.24A(1A)).
-- **Answer 3:** As for the Magistrate's jurisdiction, notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try any offence under the Freeport Act or its regulations and may impose any penalty provided by the Act (s.23(1)).
+- **Answer 3:** Notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction (s.23(1)).
+- **Answer 3, scope:** The Magistrate may try any offence under the Freeport Act or its regulations and may impose any penalty provided by the Act (s.23(1)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -57,10 +60,12 @@ sitting without a jury, the Intermediate Court or a District Court.
 - Sections 25–26 handle consequential amendments and the transition from the repealed Mauritius Freeport Authority (s.25, s.26).
 - Section 23 overrides ordinary jurisdictional limits in the Courts Act and District.
 - Intermediate Courts (Criminal Jurisdiction) Act so that a Magistrate can try any offence under the Freeport Act or its regulations and impose any penalty provided by the Act.
-- For offences under sections listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether prosecution takes place before a Judge sitting without a jury, the Intermediate Court, or a District Court.
+- For offences under sections listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether prosecution takes place.
+- The prosecution may be before a Judge sitting without a jury, the Intermediate Court, or a District Court.
 
 Officer can:
-- Note that Freeport Act offences may be tried by a Magistrate with full penalty power under the Act, or before a Judge without a jury, Intermediate Court, or District Court at the DPP's discretion for MRA Act Fourth Schedule offences (s.23(1)–(2)).
+- Freeport Act offences may be tried by a Magistrate with full penalty power under the Act (s.23(1)).
+- For MRA Act Fourth Schedule offences, trial may instead be before a Judge without a jury, Intermediate Court, or District Court at the DPP's discretion (s.23(1)–(2)).
 
 Officer cannot:
 - This section states no express limit.
@@ -275,7 +280,8 @@ Officer cannot:
 
 {% limits %}
 - **Boundary:** Under s.23(2), the choice of court for MRA Act Fourth Schedule offences belongs to the Director of Public Prosecutions.
-- **Boundary:** Under s.24A(1)(b), a pre-14 June 2018 manufacturing freeport certificate remains valid only so long as the company continues to carry out the same manufacturing activity, pays the Third Schedule annual fee, and complies with Board terms and conditions.
+- **Boundary:** Under s.24A(1)(b), a pre-14 June 2018 manufacturing freeport certificate remains valid only so long as the company continues to carry out the same manufacturing activity.
+- **Boundary, conditions:** The company must also pay the Third Schedule annual fee and comply with Board terms and conditions.
 - **Time limit:** Under s.26(11), legacy records under section 31 of the Freeport Act 2001 must be kept for at least 5 years after transaction completion.
 {% endlimits %}
 

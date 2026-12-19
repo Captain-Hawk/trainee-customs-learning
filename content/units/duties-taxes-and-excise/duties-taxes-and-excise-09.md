@@ -16,10 +16,13 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** Following a risk-based stocktaking at a local excise factory, the Director-General finds a deficit between raw material inputs, excise seals issued, and duty paid, and issues a written notice claiming unpaid excise duty plus 40% penalty and 0.5% monthly interest payable within 28 days.
+- **Situation:** Following a risk-based stocktaking at a local excise factory, the Director-General finds a deficit between raw material inputs, excise seals issued, and duty paid.
+- **Notice:** The Director-General issues a written notice claiming unpaid excise duty plus 40% penalty and 0.5% monthly interest payable within 28 days.
 - **Records and bond:** The manufacturer also admits it discarded business records from 4 years ago and has not furnished a security bond with a surety.
 ---answer---
-- **Answer 1:** Under Excise Act s.21A(1)–(2), the Director-General uses risk management to control excisable goods at the border and in Mauritius, and under s.22(1) and (3) may conduct a stocktaking at any time and issue a written notice claiming unpaid excise duty based on inputs, measurement, excise seals, or other circumstances, with up to 50% penalty and 0.5% monthly interest payable within 28 days (the manufacturer has 28 days to object under s.22(5)(a)).
+- **Answer 1:** Under Excise Act s.21A(1)–(2), the Director-General uses risk management to control excisable goods at the border and in Mauritius.
+- **Answer 1, stocktaking:** Under s.22(1) and (3), the Director-General may conduct a stocktaking at any time and issue a written notice claiming unpaid excise duty based on inputs, measurement, excise seals, or other circumstances.
+- **Answer 1, penalty:** The notice may carry up to 50% penalty and 0.5% monthly interest payable within 28 days, and the manufacturer has 28 days to object under s.22(5)(a).
 - **Answer 2:** Discarding records after 4 years breaches s.24(2), which requires keeping all records and business documents for 5 years after completion of the transaction.
 - **Answer 3:** Failing to furnish a security bond with one sufficient surety breaches s.23(1) and is an offence under s.23(4).
 {% endfloorCase %}

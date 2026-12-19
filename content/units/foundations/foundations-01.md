@@ -20,7 +20,8 @@ sources:
 - **Traveller dispute:** During the shift, a traveller disputes whether an unaccompanied parcel counts as "cargo" and whether the officer can administer an oath on a customs declaration.
 ---answer---
 - **Answer 1:** Under Customs Act s.4A, every proper officer must wear the prescribed uniform whilst on duty unless otherwise authorised by the Director-General, so wearing plain clothes without authorisation is not permitted.
-- **Answer 2:** Under s.2, "cargo" includes all goods imported or exported in any aircraft or ship other than required stores and bona fide personal accompanied baggage, so an unaccompanied parcel falls within cargo, and under the definition of "owner" paragraph (a) in s.2, the importer or consignee counts as owner of those goods.
+- **Answer 2:** Under s.2, "cargo" includes all goods imported or exported in any aircraft or ship other than required stores and bona fide personal accompanied baggage, so an unaccompanied parcel falls within cargo.
+- **Answer 2, owner:** Under the definition of "owner" paragraph (a) in s.2, the importer or consignee counts as owner of those goods.
 - **Answer 3:** Under s.4, it is the Director-General who is entitled to administer any oath required by law in any matter relating to Customs.
 {% endfloorCase %}
 

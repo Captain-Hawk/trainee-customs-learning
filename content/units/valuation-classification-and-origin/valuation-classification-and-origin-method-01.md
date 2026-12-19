@@ -23,12 +23,14 @@ sources:
 {% floorCase %}
 - **Situation:** A trader imports 500 pairs of shoes from an unrelated supplier abroad.
 - **Amounts involved:** The invoice price is Rs 100,000.
-- **Amounts involved:** The trader also paid Rs 3,000 commission to the seller's sales agent, Rs 2,000 commission to the trader's own buying agent, Rs 1,000 for cartons not included in the price, Rs 8,000 freight to Port Louis, Rs 1,000 insurance, and Rs 5,000 royalty for the trademark on the shoes.
+- **Amounts involved:** The trader also paid Rs 3,000 commission to the seller's sales agent, Rs 2,000 commission to the trader's own buying agent, and Rs 1,000 for cartons not included in the price.
+- **More amounts:** The trader paid Rs 8,000 freight to Port Louis, Rs 1,000 insurance, and Rs 5,000 royalty for the trademark on the shoes.
 - **Key facts:** The figures are made up for practice.
 - **Question:** What is the customs value?
 ---answer---
 - **Answer 1:** Method 1 (transaction value) applies, because the sale is between unrelated persons and every addition can be worked out (s.18(1), reg.10A(2), reg.10A(4)).
-- **Answer 2:** Start from the price paid, Rs 100,000, and add the selling commission Rs 3,000 (reg.10A(1)(a)(i)), the cartons Rs 1,000 (reg.10A(1)(a)(i)), the freight Rs 8,000 (reg.10A(1)(a)(iv)), the insurance Rs 1,000 (reg.10A(1)(a)(i)) and the royalty Rs 5,000 (reg.10A(1)(a)(iii)).
+- **Answer 2:** Start from the price paid, Rs 100,000, and add the selling commission Rs 3,000 (reg.10A(1)(a)(i)), the cartons Rs 1,000 (reg.10A(1)(a)(i)), and the freight Rs 8,000 (reg.10A(1)(a)(iv)).
+- **Answer 2, further additions:** Add the insurance Rs 1,000 (reg.10A(1)(a)(i)) and the royalty Rs 5,000 (reg.10A(1)(a)(iii)).
 - **Answer 3:** Do not add the buying commission, because reg.10A(1)(a)(i) excludes buying commissions.
 - **Answer 4:** Customs value: Rs 118,000 (reg.10).
 {% endfloorCase %}
@@ -74,7 +76,11 @@ What is out, under the same note (Annex I, Note to Article 1, paras 2 to 4):
 - Post-import construction, assembly, maintenance or technical help, transport after importation, and Mauritius duties and taxes, if shown separately from the price.
 - Payments from buyer to seller that are not for the imported goods, such as dividends.
 
-Worked example (made-up figures): the invoice is Rs 100,000. The buyer paid a Rs 40,000 deposit and owes Rs 60,000 on delivery. The buyer also paid Rs 10,000 that the seller owed to a third party, as part of the deal for these goods. Price actually paid or payable: 40,000 paid + 60,000 payable + 10,000 indirect = Rs 110,000. The buyer's own Rs 5,000 radio advertising in Mauritius is not added.
+**Worked example (made-up figures)**
+- The invoice is Rs 100,000. The buyer paid a Rs 40,000 deposit and owes Rs 60,000 on delivery.
+- The buyer also paid Rs 10,000 that the seller owed to a third party, as part of the deal for these goods.
+- Price actually paid or payable: 40,000 paid + 60,000 payable + 10,000 indirect = Rs 110,000.
+- The buyer's own Rs 5,000 radio advertising in Mauritius is not added.
 
 ### The valuation ladder: which method applies
 
@@ -98,8 +104,15 @@ Only one change to the order is allowed: the importer may ask in writing to use 
 ### Method 1 step by step
 
 1. Find the price paid or payable for the goods sold for export to Mauritius (s.18A).
-2. Check the three conditions. The sale is at arm's length, as if between persons who are not related (reg.10A(2)(a)). The price is not subject to some other condition or consideration that affects the value (reg.10A(2)(b)). You have enough information to work out every addition (reg.10A(4)). If any condition fails, go to Method 2.
-3. Add what is not already in the price (reg.10A(1)(a)): commissions except buying commissions, brokerage, packing, insurance and charges paid by the importer; goods or services the importer supplied free or cheaply for producing the goods; royalties and licence fees for patents, trademarks and copyrights; transport to Mauritius with loading, unloading and handling.
+2. Check the three conditions. If any condition fails, go to Method 2.
+   - The sale is at arm's length, as if between persons who are not related (reg.10A(2)(a)).
+   - The price is not subject to some other condition or consideration that affects the value (reg.10A(2)(b)).
+   - You have enough information to work out every addition (reg.10A(4)).
+3. Add what is not already in the price (reg.10A(1)(a)):
+   - Commissions except buying commissions, brokerage, packing, insurance and charges paid by the importer.
+   - Goods or services the importer supplied free or cheaply for producing the goods.
+   - Royalties and licence fees for patents, trademarks and copyrights.
+   - Transport to Mauritius with loading, unloading and handling.
 4. Take out what the law allows, if shown separately from the price (reg.10A(1)(b)): building, putting up, assembling, maintaining or giving technical help with goods such as plant or machinery after they arrive.
 5. Leave out interest on a written financing deal, if the four conditions in reg.10G are met.
 6. The result is the customs value.

@@ -20,8 +20,10 @@ sources:
 - **Officer stationing:** The Director-General has also stationed two officers at the factory and requires alcohol mixing to be done in their presence.
 - **Travelling fee:** The manufacturer asks whether it can provide transport for the officers instead of paying the Eighth Schedule travelling fee.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.17(1)–(2), standard weekday operating hours are 8 a.m. to 4 p.m. (and 8 a.m. to 1 p.m. on Saturdays), and operating outside those hours requires written notification to the Director-General not less than 2 days before the day—so giving notice the afternoon before is too late (reg.17).
-- **Answer 2:** Under reg.18(1)–(2), the Director-General may station officers at a factory and require alcohol mixing in their presence, and the licensee must pay the Eighth Schedule fee for each officer required for mixing or stationed outside reg.17(1) hours (or on public holidays or during meal breaks).
+- **Answer 1:** Under Excise Regulations reg.17(1)–(2), standard weekday operating hours are 8 a.m. to 4 p.m. (and 8 a.m. to 1 p.m. on Saturdays).
+- **Answer 1, notice:** Operating outside those hours requires written notification to the Director-General not less than 2 days before the day, so giving notice the afternoon before is too late (reg.17).
+- **Answer 2:** Under reg.18(1)–(2), the Director-General may station officers at a factory and require alcohol mixing in their presence.
+- **Answer 2, fee:** The licensee must pay the Eighth Schedule fee for each officer required for mixing or stationed outside reg.17(1) hours (or on public holidays or during meal breaks).
 - **Answer 3:** For travelling expenses, reg.19(1)–(2) requires paying the Eighth Schedule fee, but the Director-General may authorise the manufacturer to provide transport at its own expense and exempt it from that fee.
 {% endfloorCase %}
 
@@ -92,7 +94,8 @@ Schedule.
 
 ### What reg.18 means
 
-- To exercise control over excisable goods, the Director-General may station officers at a factory, require alcohol mixing to be performed in the presence of officers, or require an officer to accompany alcohol removed from a distillery to another place in Mauritius.
+- To exercise control over excisable goods, the Director-General may station officers at a factory and require alcohol mixing to be performed in the presence of officers.
+- The Director-General may also require an officer to accompany alcohol removed from a distillery to another place in Mauritius.
 - The licensee must pay the Eighth Schedule fee for every officer required for mixing or escorting, or stationed at a factory authorised to remain open on a public holiday, outside reg.17(1) hours, or during the meal-break hour.
 
 Officer can:

@@ -18,7 +18,8 @@ sources:
 - **Question:** What is `AQ` and what are the total processing fees?
 ---answer---
 - **Allowable quantity:** Under the Eighth Schedule [Section 3F], Part I covers cigarettes of HS Codes 2402.20.00 and 2402.90.90, and Part II sets `AQ = (TQ ÷ 9) x 2.5`, so `(900,000 ÷ 9) x 2.5 = 250,000` units.
-- **Processing fees:** Under the Ninth Schedule [Section 4(1A)], the processing fees are Rs 140 for the entry for excisable goods (item 1), Rs 70 for the export entry (item 2), and Rs 50 each for the two amended entries (item 3), totalling Rs 310.
+- **Processing fees:** Under the Ninth Schedule [Section 4(1A)], the processing fees are Rs 140 for the entry for excisable goods (item 1) and Rs 70 for the export entry (item 2).
+- **Processing fees, amended entries:** The fee is Rs 50 each for the two amended entries (item 3), totalling Rs 310 (Ninth Schedule [Section 4(1A)]).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -52,7 +53,8 @@ _______________
 - The formula divides `TQ`—the total units entered for home consumption from 1 July of that financial year up to the day before the controlled period starts—by 9 and multiplies the result by 2.5.
 
 Officer can:
-- Calculate the allowable quantity `AQ` in units for cigarettes of HS Codes 2402.20.00 and 2402.90.90 using `AQ = (TQ ÷ 9) x 2.5` based on home-consumption entries from 1 July up to the day prior to the controlled period (EIGHTH SCHEDULE, Parts I–II).
+- Calculate the allowable quantity `AQ` in units for cigarettes of HS Codes 2402.20.00 and 2402.90.90 using `AQ = (TQ ÷ 9) x 2.5` (EIGHTH SCHEDULE, Parts I–II).
+- Base the calculation on home-consumption entries from 1 July up to the day prior to the controlled period (EIGHTH SCHEDULE, Parts I–II).
 
 Officer cannot:
 - Cannot include entries made on or after the start of the controlled period in `TQ`, or apply this formula to goods outside HS Codes 2402.20.00 and 2402.90.90 (EIGHTH SCHEDULE, Parts I–II).

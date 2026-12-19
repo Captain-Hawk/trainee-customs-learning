@@ -21,7 +21,8 @@ sources:
 ---answer---
 - **Answer 1:** Under Customs Act s.83(1), the Director-General may cause warehoused goods not worth the duty, excise duty, and taxes to be destroyed after giving the owner one month's written notice, and may remit the duty, excise duty, and taxes.
 - **Answer 2:** However, under s.83(2), destruction does not affect the owner's liability to pay any rent or other charges due on the goods.
-- **Answer 3:** Under s.86, a customs warehouse holds abandoned goods (other than those under Mauritius Ports Authority control), seized goods pending investigation or decision, forfeited goods until disposal, passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General.
+- **Answer 3, held goods:** Under s.86, a customs warehouse holds abandoned goods (other than those under Mauritius Ports Authority control), seized goods pending investigation or decision, forfeited goods until disposal.
+- **Answer 3, other goods:** It also holds passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General (s.86).
 {% endfloorCase %}
 
 {% streetRule %}

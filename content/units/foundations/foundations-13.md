@@ -19,8 +19,12 @@ sources:
 - **Situation:** A defendant charged with an offence under the Excise Regulations argues before a District Magistrate that the Magistrate lacks jurisdiction to impose the full statutory penalty.
 - **Vehicle clearance:** In a separate matter, an importer clears a vehicle on 25 June 2025 that had been shipped on 1 June 2025 and asks whether the pre-6 June 2025 excise duty rates still apply.
 ---answer---
-- **Answer 1:** Under Excise Act s.55(1), notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try an offence under the Excise Act or any regulations made under it and may impose any penalty provided by the Act.
-- **Answer 2:** Under s.57A(3B), the pre-6 June 2025 rates in Part I of the First Schedule continue to apply to specified vehicles if shipped before 6 June 2025 (s.57A(3B)(b)) and cleared from Customs on or before 30 June 2025 (s.57A(3B)(d)), so the pre-6 June 2025 rate applies.
+- **Answer 1:** Under Excise Act s.55(1), a Magistrate has jurisdiction to try an offence under the Excise Act or any regulations made under it.
+- **Answer 1, notwithstanding:** This applies notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act (s.55(1)).
+- **Answer 1, penalty:** The Magistrate may impose any penalty provided by the Act (s.55(1)).
+- **Answer 2:** Under s.57A(3B), the pre-6 June 2025 rates in Part I of the First Schedule continue to apply to specified vehicles.
+- **Answer 2, basis:** The vehicles must be shipped before 6 June 2025 (s.57A(3B)(b)) and cleared from Customs on or before 30 June 2025 (s.57A(3B)(d)).
+- **Answer 2, result:** The pre-6 June 2025 rate applies (s.57A(3B)).
 {% endfloorCase %}
 
 {% streetRule %}

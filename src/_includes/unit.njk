@@ -21,6 +21,7 @@
 {% endblock %}
 
 {% block main %}
+<div class="alc-reading-progress alc-no-print" aria-hidden="true"><div class="alc-reading-progress__bar" data-reading-progress></div></div>
 <article id="top" class="alc-unit{% if groupObj %} alc-chapter--{{ groupObj.letter }}{% endif %}" data-unit-page="{{ id }}" data-unit-group="{{ group }}" data-unit-status="{{ status }}">
   {% if groupObj and groupObj.letter != "m" %}
   <div class="alc-unit-chapter-band alc-unit-chapter-band--{{ groupObj.letter }}">
@@ -46,6 +47,9 @@
   <div class="alc-unit-top-bar">
     <div>
       <h1 class="govuk-heading-xl alc-unit-heading govuk-!-margin-bottom-2">{{ title }}{% if status == "verified" %} {{ verifyResults.checks["verify-law-quotes"].passed | verifiedBadge("Checked against the law text and MRA copy dated 1 October 2026", false) | safe }}{% elif status == "under-review" %} {{ false | verifiedBadge("The law in this unit has changed and is under review.", true) | safe }}{% endif %}</h1>
+      {% if chapterUnits.length %}
+      <p class="govuk-body-s govuk-!-margin-bottom-1">Unit {{ chapterUnits | unitIndex(id) }} of {{ chapterUnits.length }} in this chapter</p>
+      {% endif %}
       {% if sections and sections.length %}
       <p class="govuk-body-s govuk-!-margin-bottom-1">
         <strong>Sections covered:</strong> {{ sections | join(", ") }}

@@ -16,7 +16,8 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A cargo vessel arriving from abroad enters Mauritian territorial waters and is signalled by a Customs vessel flying the proper ensign, but the master continues toward a coastal bay outside a designated port without stress of weather or any other reasonable cause.
+- **Situation:** A cargo vessel arriving from abroad enters Mauritian territorial waters and is signalled by a Customs vessel flying the proper ensign.
+- **Master's conduct:** The master continues toward a coastal bay outside a designated port without stress of weather or any other reasonable cause.
 - **Boarding attempt:** Once the vessel is redirected to the port's boarding station, a shipping agent attempts to climb aboard ahead of the proper officer, alongside the Port Pilot and a health officer.
 ---answer---
 - **Answer 1:** Under Customs Act s.45, the master had to bring the ship to for boarding when signalled by a Customs vessel flying the proper ensign.

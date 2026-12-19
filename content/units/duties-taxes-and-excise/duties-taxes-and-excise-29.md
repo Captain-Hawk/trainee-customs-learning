@@ -17,10 +17,14 @@ sources:
 
 {% floorCase %}
 - **Situation:** An officer takes a sample of compounded spirits from a premises outside the regulation 73 procedure, seals it into a single bottle without issuing a receipt, and sends it to the Chief Government Analyst.
-- **Furfuraldehyde report:** Separately, a distillery receives a report showing a vat of alcohol contains 0.15 grammes of furfuraldehyde per hectolitre of absolute alcohol, and the distiller asks if the officer can still authorise its use for local rum.
+- **Furfuraldehyde report:** Separately, a distillery receives a report showing a vat of alcohol contains 0.15 grammes of furfuraldehyde per hectolitre of absolute alcohol.
+- **Distiller's question:** The distiller asks if the officer can still authorise its use for local rum.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.74(a)–(c), when taking a sample otherwise than under reg.73, the officer must issue a receipt showing the approximate amount, divide the sample into three parts (unless the quantity secured is insufficient) placed in clean, dry, dated, and officer-signed bottles, and seal all three—forwarding one to the Chief Government Analyst, delivering one to the person sampled, and keeping one.
-- **Answer 2:** For the vat report, under reg.75, where the Chief Government Analyst reports furfuraldehyde higher than one-tenth of a gramme per hectolitre of absolute alcohol, the officer must not authorise any alcohol in that vat or cask to be used in manufacturing rum, local rum, or compounded spirits.
+- **Answer 1:** Under Excise Regulations reg.74(a)–(c), when taking a sample otherwise than under reg.73, the officer must issue a receipt showing the approximate amount.
+- **Answer 1, bottles:** The officer divides the sample into three parts (unless the quantity secured is insufficient) placed in clean, dry, dated, and officer-signed bottles, and seals all three (reg.74(a)–(c)).
+- **Answer 1, distribution:** The officer forwards one to the Chief Government Analyst, delivers one to the person sampled, and keeps one (reg.74(a)–(c)).
+- **Answer 2:** For the vat report, under reg.75, the Chief Government Analyst reports furfuraldehyde higher than one-tenth of a gramme per hectolitre of absolute alcohol.
+- **Answer 2, result:** The officer must not authorise any alcohol in that vat or cask to be used in manufacturing rum, local rum, or compounded spirits (reg.75).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -57,7 +61,8 @@ whom the sample was taken, and one shall be kept by the officer.
 - All three bottles must be sealed: one goes to the Chief Government Analyst, one to the person from whom it was taken, and one stays with the officer.
 
 Officer can:
-- Take samples of alcohol, rum, local rum, or compounded spirits outside reg.73 by issuing a receipt, dividing into three labelled sealed bottles (where quantity is sufficient), and distributing one each to the Chief Government Analyst, the sampled person, and the officer (reg.74(a)–(c)).
+- Take samples of alcohol, rum, local rum, or compounded spirits outside reg.73 by issuing a receipt (reg.74(a)–(c)).
+- Divide the sample into three labelled sealed bottles (where quantity is sufficient) and distribute one each to the Chief Government Analyst, the sampled person, and the officer (reg.74(a)–(c)).
 
 Officer cannot:
 - Cannot omit the receipt or fail to divide, label, and seal the sample into three bottles unless the quantity secured is insufficient (reg.74(a)–(c)).
@@ -79,7 +84,8 @@ Officer can:
 - Refuse authorisation to use alcohol from a vat or cask for rum, local rum, or compounded spirits when the Chief Government Analyst's report shows furfuraldehyde above one-tenth of a gramme per hectolitre of absolute alcohol (reg.75).
 
 Officer cannot:
-- Cannot authorise any alcohol in a vat or cask to be used in manufacturing rum, local rum, or compounded spirits when the Chief Government Analyst's report shows furfuraldehyde higher than one-tenth of a gramme per hectolitre of absolute alcohol (reg.75).
+- Cannot authorise any alcohol in a vat or cask to be used in manufacturing rum, local rum, or compounded spirits (reg.75).
+- Cannot authorise that use when the Chief Government Analyst's report shows furfuraldehyde higher than one-tenth of a gramme per hectolitre of absolute alcohol (reg.75).
 
 {% law "Excise Regulations", "reg.76", "excise-regulations.txt" %}
 76. (1) Where the report from the Chief Government Analyst shows that any sample taken

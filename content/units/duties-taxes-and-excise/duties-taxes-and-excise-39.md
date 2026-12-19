@@ -12,11 +12,15 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A civil service officer holding a substantive appointment in a grade listed in Annex II of Volume 1 of the PRB Report 2026—who has not opted for the monthly car allowance—applies for a first-time concession on a 2-year-old 1,350 c.c. motor car under Part IA Sub-Part B item 5(a)(1)(a).
+- **Situation:** A civil service officer holding a substantive appointment in a grade listed in Annex II of Volume 1 of the PRB Report 2026—who has not opted for the monthly car allowance—applies for a first-time concession.
+- **Car:** a 2-year-old 1,350 c.c. motor car under Part IA Sub-Part B item 5(a)(1)(a).
 - **Question:** What amount of concession applies, and how often may it be granted?
 ---answer---
-- **Answer 1:** Under Part IA, Sub-Part B, item 5(a)(1)(a), the officer qualifies for a concession of 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher, on a motor car not more than 4 years old with an engine capacity not exceeding 1,400 c.c. or 150 kW (First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a)).
-- **Answer 2:** This concession is granted not more than once in every 7 years, with replacement permitted where the Director-General is satisfied that the car is damaged in an accident and is a total loss (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
+- **Answer 1, basis:** Under Part IA, Sub-Part B, item 5(a)(1)(a), the officer qualifies for a concession of 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher (First Schedule).
+- **Answer 1, source:** First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a).
+- **Answer 1, car limits:** The motor car must be not more than 4 years old with an engine capacity not exceeding 1,400 c.c. or 150 kW (First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a)).
+- **Answer 2, interval:** This concession is granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
+- **Answer 2, replacement:** Replacement is permitted where the Director-General is satisfied that the car is damaged in an accident and is a total loss (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -47,27 +51,102 @@ Note: All information in red is being implemented as administrative measures pen
 | 2 | (i) Any person | 30% of the excise duty payable on the vehicle or Rs 125,000, whichever is lesser. |
 | 3 | (i) Any person | 55% of the excise duty payable on the motor car. |
 | 4 | (i) Any person | 45% of the excise duty payable on the vehicle. |
-| 5 | Employees of the civil service, parastatal and other statutory bodies, local authorities, Rodrigues Regional Assembly and the private secondary schools, who have opted for the salary and conditions of service specified in the PRB Report 2026 | 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher; or Up to 250,000 rupees of the excise duty payable on the motor car; or 85 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher; or 100 per cent of the excise duty payable on the motor car; or Up to 175,000 rupees of the excise duty payable on the motor car (by sub-item (a)–(f)). |
-| 6 | Employees (including those employed on contract) of the civil service, parastatal and other statutory bodies, local authorities, Rodrigues Regional Assembly and the private secondary schools, who have opted for the salary and conditions of service prescribed in the PRB Report 2026 | 100 per cent of the excise duty payable on the motor car. |
-| 7 | Government of Mauritius, a parastatal body, a statutory body or a local authority which is covered by the PRB Report 2026. | 100 per cent of the excise duty payable on the motor car. |
-| 8 | (a) Officers drawing a monthly basic salary of 150,000 rupees or more (excluding officers at the level of Judge and above); (b) Judges and officers at this level and above drawing a monthly salary of 150,000 rupees and above; (c) Accounting and/or Responsible Officers drawing a monthly basic salary of 138,000 rupees but less than 150,000 rupees, who qualify for a Government official car under the PRB Report 2026 but opt not to avail of such facilities | 100 per cent of the excise duty payable on the motor car. |
-| 9 | Judges and officers at this level and above, who qualify for a chauffeur-driven car for their official and private use under the PRB Report 2026 and who are approved by the High-Powered Committee to be eligible to purchase another car for private use over and above their entitlement. | 100 per cent of the excise duty payable on the motor car. |
-| 10 | Officers at the level of Permanent Secretary and above (other than those at item 9) who qualify for a chauffeur-driven car for their official and private use under the PRB Report 2026 and who are approved by the High-Powered Committee to be eligible to purchase another car for private use over and above their entitlement. | 100 per cent of the excise duty payable on the motor car. |
-| 11 | Officers, referred to in paragraph 16.2.157 of Volume 1 of the PRB Report 2026, who qualify for a car for their official and private use under the PRB Report 2026 who retire at the age of 55 years and above and who do not purchase the car allocated to them. | 100 per cent of the excise duty payable on the motor car. |
-| 12 | Officers in grades requiring a university degree and who have never benefitted from duty exemption on a car and who are drawing a monthly basic salary in a salary scale the maximum of which is not less than 77,750 rupees under the PRB Report 2026 and subject to the approval of the Ministry of Public Service and Administrative Reforms (MPSAR). | 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher; or Up to 250,000 rupees of the excise duty payable on the motor car. |
-| 13 | Officers who would have drawn a monthly basic salary of 75,600 rupees and up to 81,000 rupees and those who would have drawn a monthly basic salary in a scale the maximum of which was not less than 75,600 rupees with effect from 1 January 2013, 1 January 2014 or 1 January 2015 with the PRB Report 2013 and who have not opted for the monthly car allowance in lieu of duty exemption as per recommendations specified in the PRB Report 2026. | 100 per cent of the excise duty payable on the motor car. |
-| 14 | Officers who would have drawn a monthly salary of 50,100 rupees or more with effect from 1 January 2013, 1 January 2014 and 1 January 2015 with the PRB Report 2013 as per Recommendations specified in the PRB Report 2026 and who have not opted for the monthly car allowance in lieu of duty exemption. | 100 per cent of the excise duty payable on the motor car. |
-| 15 | Officers, though less than 50 years, who have never benefitted from duty exemption on a car but drawing a monthly salary of 48,600 rupees (PRB Report 2013) with effect from 01 January 2015 and those drawing a monthly salary of 36,600 rupees or more in a scale the maximum of which is not less than 54,600 rupees (PRB Report 2013) with effect from 01 January 2015 as per recommendations specified in the PRB Report 2026 and who have not opted for the monthly car allowance in lieu of duty exemption. | 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher; or Up to 250,000 rupees of the excise duty payable on the motor car. |
+
+**Item 5**
+
+- **Who:** Employees of the civil service, parastatal and other statutory bodies, local authorities, Rodrigues Regional Assembly and the private secondary schools, who have opted for the salary and conditions of service specified in the PRB Report 2026.
+- **Rate (sub-items (a)–(f)):** 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher (First Schedule).
+- **Rate, or:** Up to 250,000 rupees of the excise duty payable on the motor car.
+- **Rate, or:** 85 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher (First Schedule).
+- **Rate, or:** 100 per cent of the excise duty payable on the motor car.
+- **Rate, or:** Up to 175,000 rupees of the excise duty payable on the motor car.
+
+**Item 6**
+
+- **Who:** Employees (including those employed on contract) of the civil service, parastatal and other statutory bodies, local authorities, Rodrigues Regional Assembly and the private secondary schools.
+- **Who, option:** They must have opted for the salary and conditions of service prescribed in the PRB Report 2026.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 7**
+
+- **Who:** Government of Mauritius, a parastatal body, a statutory body or a local authority which is covered by the PRB Report 2026.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 8**
+
+- **Who (a):** Officers drawing a monthly basic salary of 150,000 rupees or more (excluding officers at the level of Judge and above).
+- **Who (b):** Judges and officers at this level and above drawing a monthly salary of 150,000 rupees and above.
+- **Who (c):** Accounting and/or Responsible Officers drawing a monthly basic salary of 138,000 rupees but less than 150,000 rupees, who qualify for a Government official car under the PRB Report 2026 but opt not to avail of such facilities.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 9**
+
+- **Who:** Judges and officers at this level and above, who qualify for a chauffeur-driven car for their official and private use under the PRB Report 2026.
+- **Approval:** They must be approved by the High-Powered Committee to be eligible to purchase another car for private use over and above their entitlement.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 10**
+
+- **Who:** Officers at the level of Permanent Secretary and above (other than those at item 9) who qualify for a chauffeur-driven car for their official and private use under the PRB Report 2026.
+- **Approval:** They must be approved by the High-Powered Committee to be eligible to purchase another car for private use over and above their entitlement.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 11**
+
+- **Who:** Officers, referred to in paragraph 16.2.157 of Volume 1 of the PRB Report 2026, who qualify for a car for their official and private use under the PRB Report 2026.
+- **Retirement condition:** They retire at the age of 55 years and above and do not purchase the car allocated to them.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 12**
+
+- **Who:** Officers in grades requiring a university degree and who have never benefitted from duty exemption on a car.
+- **Salary:** They draw a monthly basic salary in a salary scale the maximum of which is not less than 77,750 rupees under the PRB Report 2026.
+- **Approval:** This is subject to the approval of the Ministry of Public Service and Administrative Reforms (MPSAR).
+- **Rate:** 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher.
+- **Rate, or:** Up to 250,000 rupees of the excise duty payable on the motor car.
+
+**Item 13**
+
+- **Who:** Officers who would have drawn a monthly basic salary of 75,600 rupees and up to 81,000 rupees.
+- **Who, also:** Those who would have drawn a monthly basic salary in a scale the maximum of which was not less than 75,600 rupees.
+- **Who, from when:** This applies with effect from 1 January 2013, 1 January 2014 or 1 January 2015 with the PRB Report 2013.
+- **Condition:** They have not opted for the monthly car allowance in lieu of duty exemption as per recommendations specified in the PRB Report 2026.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 14**
+
+- **Who:** Officers who would have drawn a monthly salary of 50,100 rupees or more with effect from 1 January 2013, 1 January 2014 and 1 January 2015 with the PRB Report 2013.
+- **Basis:** This is as per Recommendations specified in the PRB Report 2026.
+- **Condition:** They have not opted for the monthly car allowance in lieu of duty exemption.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 15**
+
+**Who and salary**
+
+- **Who:** Officers, though less than 50 years, who have never benefitted from duty exemption on a car.
+- **Salary (first group):** Those drawing a monthly salary of 48,600 rupees (PRB Report 2013) with effect from 01 January 2015.
+- **Salary (second group):** Those drawing a monthly salary of 36,600 rupees or more in a scale the maximum of which is not less than 54,600 rupees (PRB Report 2013) with effect from 01 January 2015.
+- **Basis (second group):** This is as per recommendations specified in the PRB Report 2026.
+
+**Condition and rate**
+
+- **Condition:** They have not opted for the monthly car allowance in lieu of duty exemption.
+- **Rate:** 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher.
+- **Rate, or:** Up to 250,000 rupees of the excise duty payable on the motor car.
 
 - The MRA copy dated 1 October 2026 marks some entries in red as administrative measures pending gazetting; check the colour of an item in the PDF before relying on it.
 
 Officer can:
-- Apply the tiered renewal concessions (such as 85% once every 8 years or 100% once every 9 years under item 5(a), or higher engine caps on renewal under items 6, 13, and 14) only when the claimant is renewing a motor car previously purchased with the initial paragraph (1) concession or exemption (First Schedule, Part IA, Sub-Part B, items 5, 6, 13, 14).
-- Collect proportionate excise duty and value added tax where an eligible person who purchased an official-and-private-use car upon retirement under item 7 sells, pledges, or disposes of it within 4 years from the date of the initial exemption (First Schedule, Part IA, Sub-Part B, item 7).
+- Apply the tiered renewal concessions (such as 85% once every 8 years or 100% once every 9 years under item 5(a), or higher engine caps on renewal under items 6, 13, and 14) only on renewal.
+- Treat a claim as a renewal only when the claimant is renewing a motor car previously purchased with the initial paragraph (1) concession or exemption (First Schedule, Part IA, Sub-Part B, items 5, 6, 13, 14).
+- Collect proportionate excise duty and value added tax where an eligible person who purchased an official-and-private-use car upon retirement under item 7 sells, pledges, or disposes of it.
+- Apply this where the sale, pledge or disposal is within 4 years from the date of the initial exemption (First Schedule, Part IA, Sub-Part B, item 7).
 
 Officer cannot:
 - Cannot stack items 1 to 4 with another concession granted under Part IA of the First Schedule or any other enactment (First Schedule, Part IA, Sub-Part B, items 1–4).
-- Cannot grant a PRB Report 2026 car concession under items 5, 6, 13, 14, or 15 to an officer who has opted for the monthly car allowance in lieu of duty concession or exemption (First Schedule, Part IA, Sub-Part B, items 5, 6, 13–15).
+- Cannot grant a PRB Report 2026 car concession under items 5, 6, 13, 14, or 15 to an officer who has opted for the monthly car allowance.
+- The allowance is in lieu of the duty concession or exemption (First Schedule, Part IA, Sub-Part B, items 5, 6, 13–15).
 
 {% limits %}
 - **Boundary:** Items 1 to 4 were tied to historical clearance windows (before 30 June 2021 for items 1–2; 1 July 2023 to 30 June 2024 for items 3–4) and cannot be applied outside those dates.

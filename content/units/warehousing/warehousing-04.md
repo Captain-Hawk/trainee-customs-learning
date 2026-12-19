@@ -16,7 +16,8 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** An importer with ad valorem warehoused goods and bottled spirits in a bonded warehouse asks for a re-examination and revaluation after water damage from a roof leak, and also requests an allowance for a shortage of 12 bottles of spirits.
+- **Situation:** An importer with ad valorem warehoused goods and bottled spirits in a bonded warehouse asks for a re-examination and revaluation after water damage from a roof leak.
+- **Shortage:** The importer also requests an allowance for a shortage of 12 bottles of spirits.
 - **Question:** Who pays for the re-examination and revaluation, can the damaged goods be revalued, and can an allowance be granted for the missing bottled spirits?
 ---answer---
 - **Answer 1:** Under Customs Act s.80(1) and s.81, both the re-examination (at the owner's request) and the revaluation are at the expense of the owner.

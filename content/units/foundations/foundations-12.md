@@ -17,9 +17,13 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed rum manufacturer ceases to hold a licence on 1 March and still has bottled rum in its factory 14 days later without having paid excise duty or obtained approval to transfer the stock.
-- **Erroneous claim audit:** Separately, an audit discovers that a recycler received an erroneous waste-plastic claim under s.52A two years ago, and the officer asks how long the Director-General has to demand repayment and how long the recipient has to pay once ordered.
+- **Erroneous claim audit:** Separately, an audit discovers that a recycler received an erroneous waste-plastic claim under s.52A two years ago.
+- **Audit question:** The officer asks how long the Director-General has to demand repayment and how long the recipient has to pay once ordered.
 ---answer---
-- **Answer 1:** Under Excise Act s.51(2)(a) and (b), a manufacturer who ceases to hold a licence must, not later than 10 days after ceasing to hold the licence, submit all entries and pay the excise duty due on all excisable goods remaining in the factory, or transfer them to another factory with the Director-General's approval; after 6 months, no excisable goods labelled by that manufacturer may be sold, stored, exposed, or offered for sale without written authorisation under s.51(4).
+- **Answer 1:** Under Excise Act s.51(2)(a) and (b), a manufacturer who ceases to hold a licence must, not later than 10 days after ceasing, submit all entries.
+- **Answer 1, duty:** It must also pay the excise duty due on all excisable goods remaining in the factory (s.51(2)(a) and (b)).
+- **Answer 1, alternative:** The manufacturer may instead transfer those goods to another factory with the Director-General's approval (s.51(2)(a) and (b)).
+- **Answer 1, after 6 months:** No excisable goods labelled by that manufacturer may be sold, stored, exposed, or offered for sale without written authorisation under s.51(4).
 - **Answer 2:** Under s.54(1) and (2), the Director-General may demand repayment of an erroneous claim under s.52A within 3 years from the date it was erroneously paid, and by written notice order payment within 28 days of the notice.
 {% endfloorCase %}
 

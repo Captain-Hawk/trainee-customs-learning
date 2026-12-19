@@ -18,12 +18,16 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A recycler exports 1,500 kg of shredded waste tyres in a quarter and files a claim 10 days after quarter-end, while a separate applicant applies via the National Electronic Licensing System for a Part I excise licence that requires a site visit.
+- **Situation:** A recycler exports 1,500 kg of shredded waste tyres in a quarter and files a claim 10 days after quarter-end.
+- **Part I licence:** A separate applicant applies via the National Electronic Licensing System for a Part I excise licence that requires a site visit.
 - **Part II transfer:** Meanwhile, an existing Part II licensee wants to transfer its licence to premises in a different village without publishing a Gazette notice.
 ---answer---
-- **Answer 1:** For the shredded waste tyres, Excise Act s.52B(1)–(5) allows a quarterly claim (filed not later than 15 days after quarter-end) once exported or recycled weight exceeds 1,000 kg in the calendar year, and the Director-General must pay within 15 days of receipt if satisfied.
-- **Answer 2:** For the Part I licence requiring a site visit, Excise Regulations reg.3(1)(d)–(e) requires the officer to grant or refuse the licence within 2 working days after completion of the site visit and notify the decision through the National Electronic Licensing System.
-- **Answer 3:** For the Part II transfer, reg.4(1)(b) prohibits transferring a Part II licence to premises in a different district, town, or village, and reg.4(1)(d) requires publishing notice in the Gazette and 2 daily newspapers and posting it conspicuously at the premises within 7 days of application.
+- **Answer 1, claim:** For the shredded waste tyres, Excise Act s.52B(1)–(5) allows a quarterly claim (filed not later than 15 days after quarter-end) once exported or recycled weight exceeds 1,000 kg in the calendar year.
+- **Answer 1, result:** The Director-General must pay within 15 days of receipt if satisfied (s.52B(5)).
+- **Answer 2, deadline:** For the Part I licence requiring a site visit, Excise Regulations reg.3(1)(d)–(e) requires the officer to grant or refuse the licence within 2 working days after completion of the site visit (reg.3(1)(d)–(e)).
+- **Answer 2, notice:** The officer must notify the decision through the National Electronic Licensing System (reg.3(1)(e)).
+- **Answer 3, transfer:** For the Part II transfer, reg.4(1)(b) prohibits transferring a Part II licence to premises in a different district, town, or village.
+- **Answer 3, notice:** Reg.4(1)(d) requires publishing notice in the Gazette and 2 daily newspapers and posting it conspicuously at the premises within 7 days of application.
 {% endfloorCase %}
 
 {% streetRule %}
@@ -339,7 +343,8 @@ Officer cannot:
 - **Waste claims:** Under Excise Act s.52A(2)–(5) and s.52B(2)–(5), waste plastic and waste tyre claims require exceeding 1,000 kg in the calendar year, filing within 15 days of quarter-end, and payment within 15 days of receipt.
 - **Electric vehicle claims:** Under Excise Act s.52C(2)–(3), electric vehicle claims must be filed within 30 days of purchase (unless late filing is allowed for just or reasonable cause) and paid within 15 days of receipt.
 - **Part I decisions:** Under Excise Regulations reg.3(1)(c)–(d), Part I licence decisions must be made within 2 working days of effective receipt or 2 working days after a required site visit.
-- **Part II licences:** Under Excise Regulations reg.4(1)(b) and (3)(b), Part II licences cannot be transferred to a different district, town, or village, and objections must be received within 21 days of Gazette publication (issue/transfer) or at least 21 days before expiry (renewal).
+- **Part II licences:** Under Excise Regulations reg.4(1)(b) and (3)(b), Part II licences cannot be transferred to a different district, town, or village.
+- **Part II objections:** Under Excise Regulations reg.4(1)(b) and (3)(b), objections must be received within 21 days of Gazette publication (issue/transfer) or at least 21 days before expiry (renewal).
 {% endlimits %}
 
 {% recall %}

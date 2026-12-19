@@ -17,7 +17,8 @@ sources:
 - **Situation:** A licensed freeport operator wants to run a "Fullfillment Centre" that includes light manufacturing, and asks what annual fee applies if it pays its freeport operator certificate fee after the due date.
 - **Question:** Can the operator include manufacturing in a Fullfillment Centre under the Second Schedule, and what late annual fee applies under the Third Schedule?
 ---answer---
-- **Answer 1:** No. Under Freeport Act SECOND SCHEDULE item 3(18)(i), a Fullfillment Centre is permitted only provided that it does not include any manufacturing activity (or international buying and selling of tradable commodities in its own name without physically landing them in Mauritius under item 3(18)(ii)).
+- **Answer 1:** No. Under Freeport Act SECOND SCHEDULE item 3(18)(i), a Fullfillment Centre is permitted only provided that it does not include any manufacturing activity.
+- **Answer 1, also:** It must not include international buying and selling of tradable commodities in its own name without physically landing them in Mauritius under item 3(18)(ii) [SECOND SCHEDULE].
 - **Answer 2:** Under Freeport Act THIRD SCHEDULE item 3, the annual fee for a freeport certificate as a freeport operator is Rs 20,000 within the due date and Rs 30,000 after the due date.
 {% endfloorCase %}
 
@@ -199,15 +200,47 @@ section 7(3)(a)(vi)
 - Developer certificates cost Rs 200,000 on time (Rs 300,000 late), operator certificates cost Rs 20,000 on time (Rs 30,000 late), per-enterprise warehousing or space-rental authorisations cost Rs 3,000 on time (Rs 4,500 late).
 - Exhibition or trade-fair authorisations are charged per event day.
 
-| Item | Certificate / Authorisation | Scope | Within the due date (Rs) | After the due date (Rs) |
-| --- | --- | --- | --- | --- |
-| 1 | Freeport certificate as a private freeport developer | With the right to carry out the freeport activities specified in item 1 of the Second Schedule | 200,000 | 300,000 |
-| 2 | Freeport certificate as a third party Freeport developer | With the right to carry out the freeport activities specified in item 2 of the Second Schedule | 200,000 | 300,000 |
-| 3 | Freeport certificate as a freeport operator | With the right to carry out one or more of the freeport activities specified in item 3 of the Second Schedule | 20,000 | 30,000 |
-| 4 | Authorisation to a third party freeport developer to provide warehousing facilities under section 7(3)(a)(i) | With the right to provide warehousing facilities for storage of goods to enterprises outside the freeport zones | 3,000 per enterprise | 4,500 per enterprise |
-| 5 | Authorisation to a third party freeport developer for the purposes of holding exhibitions, trade fairs and other events under section 7(3)(a)(iv) | With the right to hold exhibitions, trade fairs and other events | 20,000 rupees for one-day event or 15,000 rupees per day for more than one-day event | 20,000 rupees for one-day event or 15,000 rupees per day for more than one-day event |
-| 6 | Authorisation to a private freeport developer to provide warehousing facilities for Storage of goods to any person under section 7(3)(a)(v) | Warehousing facilities for storage of goods to any person | 3,000 per enterprise | 4,500 per enterprise |
-| 7 | Authorisation to a third party freeport developer to rent space to an enterprise outside the freeport zone for the manufacturing and storage of goods under section 7(3)(a)(vi) | With the right to rent space to an enterprise outside the freeport zone for manufacturing and storage of goods | 3,000 per enterprise | 4,500 per enterprise |
+**Item 1: Freeport certificate as a private freeport developer**
+
+- Scope: With the right to carry out the freeport activities specified in item 1 of the Second Schedule
+- Within the due date (Rs): 200,000
+- After the due date (Rs): 300,000
+
+**Item 2: Freeport certificate as a third party Freeport developer**
+
+- Scope: With the right to carry out the freeport activities specified in item 2 of the Second Schedule
+- Within the due date (Rs): 200,000
+- After the due date (Rs): 300,000
+
+**Item 3: Freeport certificate as a freeport operator**
+
+- Scope: With the right to carry out one or more of the freeport activities specified in item 3 of the Second Schedule
+- Within the due date (Rs): 20,000
+- After the due date (Rs): 30,000
+
+**Item 4: Authorisation to a third party freeport developer to provide warehousing facilities under section 7(3)(a)(i)**
+
+- Scope: With the right to provide warehousing facilities for storage of goods to enterprises outside the freeport zones
+- Within the due date (Rs): 3,000 per enterprise
+- After the due date (Rs): 4,500 per enterprise
+
+**Item 5: Authorisation to a third party freeport developer for the purposes of holding exhibitions, trade fairs and other events under section 7(3)(a)(iv)**
+
+- Scope: With the right to hold exhibitions, trade fairs and other events
+- Within the due date (Rs): 20,000 rupees for one-day event or 15,000 rupees per day for more than one-day event
+- After the due date (Rs): 20,000 rupees for one-day event or 15,000 rupees per day for more than one-day event
+
+**Item 6: Authorisation to a private freeport developer to provide warehousing facilities for Storage of goods to any person under section 7(3)(a)(v)**
+
+- Scope: Warehousing facilities for storage of goods to any person
+- Within the due date (Rs): 3,000 per enterprise
+- After the due date (Rs): 4,500 per enterprise
+
+**Item 7: Authorisation to a third party freeport developer to rent space to an enterprise outside the freeport zone for the manufacturing and storage of goods under section 7(3)(a)(vi)**
+
+- Scope: With the right to rent space to an enterprise outside the freeport zone for manufacturing and storage of goods
+- Within the due date (Rs): 3,000 per enterprise
+- After the due date (Rs): 4,500 per enterprise
 
 Officer can:
 - Verify the applicable annual freeport certificate or authorisation fee within the due date or after the due date under sections 11 and 24 (Freeport Act THIRD SCHEDULE items 1–7).

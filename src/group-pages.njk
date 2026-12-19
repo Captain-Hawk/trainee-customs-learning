@@ -20,12 +20,13 @@ permalink: "/groups/{{ group.slug }}/index.html"
     <h2 class="govuk-heading-m govuk-!-margin-bottom-1">
       <a class="govuk-link" href="{{ unit.url }}">{{ unit.data.title }}</a>
     </h2>
-    <p class="govuk-body-s govuk-!-margin-bottom-1">
-      <strong>Unit ID:</strong> {{ unit.data.id }}
-      {% if unit.data.sections and unit.data.sections.length %}
-        &middot; <strong>Sections:</strong> {{ unit.data.sections | join(", ") }}
-      {% endif %}
-    </p>
+    <p class="govuk-body-s govuk-!-margin-bottom-1"><strong>Unit ID:</strong> {{ unit.data.id }}</p>
+    {% if unit.data.sections and unit.data.sections.length %}
+    <details class="govuk-details alc-sections-details govuk-!-margin-bottom-1">
+      <summary class="govuk-details__summary"><span class="govuk-details__summary-text">Sections covered ({{ unit.data.sections.length }})</span></summary>
+      <div class="govuk-details__text">{{ unit.data.sections | join(", ") }}</div>
+    </details>
+    {% endif %}
     <p class="govuk-body-s govuk-!-margin-bottom-0">
       {% if unit.data.status == "verified" %}
         <strong class="govuk-tag govuk-tag--green">Verified</strong>

@@ -17,8 +17,12 @@ sources:
 - **Situation:** A bonded warehouse enters casks of imported spirits for home consumption showing a 1.5% diminution since first warehousing, and an airline caterer wants to operate a Customs-Approved Storeroom to hold goods pending transfer to aircraft.
 - **Question:** What maximum natural loss allowance applies to the casks of spirits, and what registration, bond, and monthly return obligations apply to the caterer?
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.55(1) and (2), the natural loss allowance on spirits in casks or drums entered for home consumption cannot exceed the actual diminution or 1%, whichever is less, calculated on the proof quantity from the day the goods were first warehoused—so the allowance is capped at 1%.
-- **Answer 2:** For the caterer, under reg.61A(1) and (2), it must be registered with the Director-General and have an agreement with the aircraft company; under reg.61A(4)(b) and (d), it must subscribe a security by bond with at least one adequate surety and submit a monthly return not later than 20 days after the end of every month specifying receipts, deliveries, and month-end balances.
+- **Answer 1:** Under Customs Regulations reg.55(1) and (2), the natural loss allowance on spirits in casks or drums entered for home consumption cannot exceed the actual diminution or 1%, whichever is less.
+- **Answer 1, basis:** It is calculated on the proof quantity from the day the goods were first warehoused (reg.55(1) and (2)).
+- **Answer 1, result:** The allowance is capped at 1% (reg.55(1) and (2)).
+- **Answer 2:** For the caterer, under reg.61A(1) and (2), it must be registered with the Director-General and have an agreement with the aircraft company.
+- **Answer 2, security:** Under reg.61A(4)(b) and (d), it must subscribe a security by bond with at least one adequate surety.
+- **Answer 2, return:** It must also submit a monthly return not later than 20 days after the end of every month specifying receipts, deliveries, and month-end balances (reg.61A(4)(b) and (d)).
 {% endfloorCase %}
 
 {% streetRule %}

@@ -20,8 +20,11 @@ sources:
 - **Onboard sales:** A crew member also sells goods on board the ship in port without written authorisation from the Director-General.
 - **Question:** Which offences apply to the ship owner, the broker, and the crew member?
 ---answer---
-- **Answer 1:** The ship owner commits an offence under s.154(1)(f) (secret or disguised place adapted for concealing goods), carrying a fine up to 2 million rupees, and the ship may be detained until the penalty is paid or Court-approved security is given (s.154(1)).
-- **Answer 2:** The broker—explicitly included in "Every person" under s.158(5)(a)—commits offences under s.158(1)(a) (evading duty) and s.158(3)(a)–(c) (presenting a non-genuine invoice or false entry/document, including computer-produced statements under s.158(4)), and on conviction under s.158(3) is liable to a fine up to 200,000 rupees (s.158(5)(b)).
+- **Answer 1:** The ship owner commits an offence under s.154(1)(f) (secret or disguised place adapted for concealing goods), carrying a fine up to 2 million rupees.
+- **Answer 1, detention:** The ship may be detained until the penalty is paid or Court-approved security is given (s.154(1)).
+- **Answer 2:** The broker—explicitly included in "Every person" under s.158(5)(a)—commits offences under s.158(1)(a) (evading duty).
+- **Answer 2, further offence:** The broker also commits offences under s.158(3)(a)–(c) (presenting a non-genuine invoice or false entry/document, including computer-produced statements under s.158(4)).
+- **Answer 2, penalty:** On conviction under s.158(3) the broker is liable to a fine up to 200,000 rupees (s.158(5)(b)).
 - **Answer 3:** The crew member commits an offence under s.158(2) by selling goods on board a ship in port without the Director-General's prior written authorisation.
 {% endfloorCase %}
 

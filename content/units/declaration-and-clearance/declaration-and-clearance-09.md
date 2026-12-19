@@ -16,8 +16,11 @@ sources:
 - **Situation:** A customs broker submits an import bill of entry for air-freighted electronics and later lodges an amendment to correct the consignment details, while also submitting a separate export bill of entry on the same day.
 - **Question:** Which documents relating to entry of goods are listed in the Third Schedule, and what processing fees apply to the import bill of entry, the export bill of entry, and the amended bill of entry under the Fifth Schedule?
 ---answer---
-- **Answer 1:** Under the Customs Act THIRD SCHEDULE (serving s.16(2)(b) and s.16B(4)), the listed documents relating to entry of any goods are the bill of lading, seaway bill or airway bill, as the case may be [THIRD SCHEDULE], and the invoice [THIRD SCHEDULE].
-- **Answer 2:** Under the Customs Act FIFTH SCHEDULE (serving s.35(3)), the processing fee per bill of entry is Rs 140 for an import bill of entry [FIFTH SCHEDULE, item 1], Rs 70 for an export bill of entry [FIFTH SCHEDULE, item 2], and Rs 50 for every amended bill of entry [FIFTH SCHEDULE, item 3].
+- **Answer 1:** Under the Customs Act THIRD SCHEDULE (serving s.16(2)(b) and s.16B(4)), the listed documents relating to entry of any goods are the bill of lading, seaway bill or airway bill, as the case may be [THIRD SCHEDULE].
+- **Answer 1, invoice:** The list also includes the invoice [THIRD SCHEDULE].
+- **Answer 2:** Under the Customs Act FIFTH SCHEDULE (serving s.35(3)), the processing fee per bill of entry is Rs 140 for an import bill of entry [FIFTH SCHEDULE, item 1].
+- **Answer 2, export:** The fee is Rs 70 for an export bill of entry [FIFTH SCHEDULE, item 2].
+- **Answer 2, amended:** The fee is Rs 50 for every amended bill of entry [FIFTH SCHEDULE, item 3].
 {% endfloorCase %}
 
 {% streetRule %}

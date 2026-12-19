@@ -17,12 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer brings specialized filming equipment into Mauritius under temporary admission for 6 months after furnishing security, and later asks to keep the equipment permanently in Mauritius instead of re-exporting it.
-- **Transhipment and coasting:** At the same port, a freight forwarder attempts to move transhipment cargo out of the customs area without prior authorisation from the Director-General, and a coasting ship arrives after deviating to a foreign port without declaring the deviation in writing.
+- **Transhipment:** At the same port, a freight forwarder attempts to move transhipment cargo out of the customs area without prior authorisation from the Director-General.
+- **Coasting:** A coasting ship arrives after deviating to a foreign port without declaring the deviation in writing.
 - **Question:** What rules apply to each situation?
 ---answer---
-- **Answer 1:** For the filming equipment, the Director-General may allow temporarily admitted goods to remain in Mauritius on payment of duty, excise duty, taxes, and interest at 0.5 per cent per month or part of the month for the deferred period (s.21(4)); without that approval, failing to re-export or selling the goods is an offence carrying a fine of at least 3 times the underpaid duty, excise duty, and taxes plus seizure and forfeiture (s.21(8)).
+- **Answer 1, deferral:** For the filming equipment, the Director-General may allow temporarily admitted goods to remain in Mauritius on payment of duty, excise duty, and taxes (s.21(4)).
+- **Answer 1, interest:** Interest is payable at 0.5 per cent per month or part of the month for the deferred period (s.21(4)).
+- **Answer 1, offence:** Without that approval, failing to re-export or selling the goods is an offence (s.21(8)).
+- **Answer 1, penalty:** The offence carries a fine of at least 3 times the underpaid duty, excise duty, and taxes plus seizure and forfeiture (s.21(8)).
 - **Answer 2:** For the transhipment cargo, attempting to take goods entered for transit or transhipment out of Customs control without prior authorisation is an offence and the goods are liable to forfeiture (s.110(4)(b)).
-- **Answer 3:** For the coasting ship, the master or agent commits an offence by failing to declare the foreign port call or deviation in writing on arrival and is liable on conviction to a fine not exceeding 2 million rupees (s.111(2)).
+- **Answer 3, offence:** For the coasting ship, the master or agent commits an offence by failing to declare the foreign port call or deviation in writing on arrival (s.111(2)).
+- **Answer 3, penalty:** The master or agent is liable on conviction to a fine not exceeding 2 million rupees (s.111(2)).
 {% endfloorCase %}
 
 {% streetRule %}

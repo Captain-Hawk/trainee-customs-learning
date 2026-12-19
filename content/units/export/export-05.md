@@ -19,10 +19,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** An exporter brings packages entered for export under drawback to the quay, but on examination a proper officer discovers the contents do not match the description on the bill of entry.
-- **Manifest and stores:** On the same day, the shipping agent fails to deliver the electronic outward manifest for the departing ship 24 hours before departure and asks whether bonded ship's stores delivered from a warehouse can wait on the quay until the next morning.
+- **Manifest:** On the same day, the shipping agent fails to deliver the electronic outward manifest for the departing ship 24 hours before departure.
+- **Stores:** The agent asks whether bonded ship's stores delivered from a warehouse can wait on the quay until the next morning.
 ---answer---
-- **Answer 1:** Under Customs Act s.108, because the goods entered for export under drawback do not match the description on the bill of entry upon examination, all such goods and their packages with all other contents are liable to forfeiture, and the person entering the goods and claiming drawback commits an offence liable on conviction to a fine up to 100,000 rupees (if value does not exceed 1,500 rupees) or the higher of 3 times the duty, excise duty, and taxes claimed as drawback or 200,000 rupees (if value exceeds 1,500 rupees).
-- **Answer 2:** Under Customs Regulations reg.20A(1)(b) and (4), failing to deliver the electronic outward manifest for a ship not later than 24 hours before departure attracts a penalty of 500 rupees per day of non-compliance up to a maximum of 5,000 rupees.
+- **Answer 1, forfeiture:** Under Customs Act s.108, the goods entered for export under drawback do not match the description on the bill of entry upon examination.
+- **Answer 1, result:** So all such goods and their packages with all other contents are liable to forfeiture (s.108).
+- **Answer 1, offence:** The person entering the goods and claiming drawback commits an offence liable on conviction to a fine (s.108).
+- **Answer 1, fine up to 1,500 rupees:** Up to 100,000 rupees, if the value does not exceed 1,500 rupees (s.108(a)).
+- **Answer 1, fine over 1,500 rupees:** The higher of 3 times the duty, excise duty, and taxes claimed as drawback or 200,000 rupees, if the value exceeds 1,500 rupees (s.108(b)).
+- **Answer 2, basis:** Under Customs Regulations reg.20A(1)(b), the electronic outward manifest for a ship must be delivered not later than 24 hours before departure.
+- **Answer 2, result:** Under reg.20A(4), failing to do so attracts a penalty of 500 rupees per day of non-compliance up to a maximum of 5,000 rupees.
 - **Answer 3:** Under reg.51(1), ship's stores delivered from a bonded warehouse must be placed on board on the same day of delivery from the warehouse.
 {% endfloorCase %}
 
@@ -77,8 +83,12 @@ or 200,000 rupees, whichever is the higher.
 
 ### What s.108 means
 
-- If goods entered for export under drawback are examined at a quay, wharf, or other shipping place and do not match the description on the bill of entry or drawback documents, or goods on which drawback was claimed or allowed are later found not to have been shipped, the goods and the packages containing them (with all other contents) are liable to forfeiture.
-- In every such case, the person who entered the goods and claimed drawback commits an offence carrying a fine of up to 100,000 rupees (if value does not exceed 1,500 rupees) or the higher of 3 times the duty, excise duty and taxes claimed as drawback or 200,000 rupees (if value exceeds 1,500 rupees).
+- Goods entered for export under drawback may be examined at a quay, wharf, or other shipping place.
+- If they do not match the description on the bill of entry or drawback documents, the goods and the packages containing them (with all other contents) are liable to forfeiture.
+- The same applies where goods on which drawback was claimed or allowed are later found not to have been shipped.
+- In every such case, the person who entered the goods and claimed drawback commits an offence.
+- The fine is up to 100,000 rupees if the value does not exceed 1,500 rupees.
+- If the value exceeds 1,500 rupees, the fine is the higher of 3 times the duty, excise duty and taxes claimed as drawback or 200,000 rupees.
 
 Officer can:
 - Examine goods entered for export under drawback at the quay, wharf, or other place of shipment and treat misdescribed or unshipped goods—together with their packages and all other contents—as liable to forfeiture (s.108).
@@ -144,7 +154,9 @@ Revenue Authority Act.
 
 ### What reg.20A means
 
-- The master, owner, or authorised agent of a departing aircraft or ship bound abroad must deliver a full electronic outward manifest (via SITA or another acceptable electronic system) at least 4 hours before aircraft departure or 24 hours before ship departure, showing specified goods separately for Rodrigues cargo.
+- The master, owner, or authorised agent of a departing aircraft or ship bound abroad must deliver a full electronic outward manifest (via SITA or another acceptable electronic system).
+- It is due at least 4 hours before aircraft departure or 24 hours before ship departure.
+- Specified goods must be shown separately for Rodrigues cargo.
 - Obvious errors may be amended with the Director-General's authorisation for a fee of 300 rupees per consignment.
 - Late or missing reports attract a written penalty notice of 500 rupees per day up to 5,000 rupees, with a right to object under s.24A(3) of the Act and then make written representations to the Assessment Review Committee.
 
@@ -178,10 +190,16 @@ Officer cannot:
 - Cannot permit bonded stores delivered for a ship or aircraft to remain unshipped past the day of delivery from the warehouse (reg.51(1)).
 
 {% limits %}
+**Drawback and manifests**
+
 - **Drawback applicant:** Under s.107, only actual exporters may apply for drawback on duly exported goods.
 - **Manifest deadline:** Under reg.20A(1), outward manifests must be delivered electronically not later than 4 hours before aircraft departure or 24 hours before ship departure.
 - **Manifest amendment:** Under reg.20A(3), amendments to an outward report are limited to obvious errors authorised by the Director-General upon payment of 300 rupees per consignment.
-- **Late-report penalty:** Under reg.20A(4), the penalty for non-compliance is 500 rupees per day and must not exceed 5,000 rupees in total; under reg.20A(6), the recipient may object under s.24A(3) of the Act and lodge written representations with the Assessment Review Committee.
+- **Late-report penalty:** Under reg.20A(4), the penalty for non-compliance is 500 rupees per day and must not exceed 5,000 rupees in total.
+- **Penalty objection:** Under reg.20A(6), the recipient may object under s.24A(3) of the Act and lodge written representations with the Assessment Review Committee.
+
+**Bonded stores and other law**
+
 - **Bonded stores deadline:** Under reg.51(1), bonded stores must be placed on board on the same day of delivery from the warehouse.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}

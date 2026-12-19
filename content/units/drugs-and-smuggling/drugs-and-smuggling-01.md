@@ -19,7 +19,9 @@ sources:
 ---answer---
 - **Answer:** Under Customs Act s.142A(1)(b), the Director-General may authorise the seizure of suspected dutiable goods and their replacement by other goods for entry and clearance in order to identify the persons involved in the commission of the offence.
 - **No defence:** Under s.142A(2), the exercise of this power under subsection (1)(b) is not a defence to any person charged with an offence under customs laws.
-- **Smuggling penalty:** Under s.156(1)(a) and (2)(a)(ii) and (b), smuggling goods valued at more than 1,500 rupees is an offence carrying a fine of 3 times the duty, excise duty and taxes on those goods or 200,000 rupees, whichever is higher, imprisonment for up to 8 years, and liability of the goods to forfeiture.
+- **Smuggling penalty:** Under s.156(1)(a) and (2)(a)(ii) and (b), smuggling goods valued at more than 1,500 rupees is an offence.
+- **Smuggling fine:** Under s.156(2)(a)(ii) and (b), the fine is 3 times the duty, excise duty and taxes on those goods or 200,000 rupees, whichever is higher.
+- **Smuggling term:** Under s.156(1)(a), imprisonment is for up to 8 years, and the goods are liable to forfeiture.
 {% endfloorCase %}
 
 {% streetRule %}
@@ -106,8 +108,11 @@ Officer cannot:
 - Cannot impose the fines, imprisonment, or forfeiture directly; those penalties apply only on conviction (s.156(2)).
 
 {% limits %}
-- **Authority required:** Under s.142A(1), controlled delivery may only be authorised by the Director-General, only where the Director-General suspects that dutiable goods being imported into Mauritius or put for home consumption may result in an offence under customs laws, and only for the purpose of identifying the persons involved.
-- **Boundary:** Under s.156(2)(a), the fine on conviction is capped at 100,000 rupees where the value of the goods does not exceed 1,500 rupees, and is fixed at 3 times the duty, excise duty and taxes or 200,000 rupees (whichever is higher) where the value exceeds 1,500 rupees.
+- **Authority required:** Under s.142A(1), controlled delivery may only be authorised by the Director-General.
+- **Suspicion required:** Under s.142A(1), the Director-General must suspect that dutiable goods being imported into Mauritius or put for home consumption may result in an offence under customs laws.
+- **Purpose limit:** Under s.142A(1), controlled delivery may be used only for the purpose of identifying the persons involved.
+- **Boundary:** Under s.156(2)(a), the fine on conviction is capped at 100,000 rupees where the value of the goods does not exceed 1,500 rupees.
+- **Boundary:** Under s.156(2)(b), the fine is fixed at 3 times the duty, excise duty and taxes or 200,000 rupees (whichever is higher) where the value exceeds 1,500 rupees.
 - **Time limit:** Under s.156(2)(b), imprisonment on conviction must not exceed 8 years.
 - **Other law that applies:** Dangerous Drugs Act. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA). Where the Customs Act is silent, apply the Dangerous Drugs Act.
 {% endlimits %}

@@ -16,11 +16,14 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A company wishes to register as a holder of a still under section 19 of the Excise Act and also plans to transfer a consignment of excisable goods from one facility to another where no customs declaration has been lodged.
+- **Situation:** A company wishes to register as a holder of a still under section 19 of the Excise Act.
+- **Transfer:** The company also plans to transfer a consignment of excisable goods from one facility to another where no customs declaration has been lodged.
 - **Road check:** During a road check, an officer stops the delivery vehicle and asks what paperwork must accompany the transfer and whether security can be required for possessing and using the still.
 ---answer---
-- **Answer 1:** Under Excise Regulations reg.10, for the purpose of Excise Act s.19(1), registration of a holder of a still or transfer of excisable goods must follow the procedures and conditions determined by the Director-General, which expressly include furnishing a security for the possession and use of a still.
-- **Answer 2:** Under reg.11 (implementing s.19(2)), every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration, or—where there is no customs declaration—by a form approved by the Director-General and duly filled in by both the transferor and the transferee.
+- **Answer 1, procedure:** Under Excise Regulations reg.10, for the purpose of Excise Act s.19(1), registration of a holder of a still or transfer of excisable goods must follow the procedures and conditions determined by the Director-General (reg.10).
+- **Answer 1, security:** These procedures and conditions expressly include furnishing a security for the possession and use of a still (reg.10).
+- **Answer 2, declaration:** Under reg.11 (implementing s.19(2)), every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration.
+- **Answer 2, no declaration:** Where there is no customs declaration, the transfer must be accompanied by a form approved by the Director-General and duly filled in by both the transferor and the transferee (reg.11).
 {% endfloorCase %}
 
 {% streetRule %}

@@ -19,7 +19,9 @@ sources:
 - **Situation:** A naval vessel holding a commission from a foreign State arrives at Port Louis carrying commercial cargo laden overseas in addition to its ship's stores.
 - **Commander refusal:** The commanding officer claims diplomatic immunity from Customs inspection and refuses to submit a written account of the cargo or allow a proper officer to board and search the vessel.
 ---answer---
-- **Answer 1:** Under Customs Act s.165(1), the person in command of any aircraft or ship holding a commission from a foreign State that has on board goods other than aircraft or ship's stores laden in parts beyond the seas must deliver a written account of the quantity, marks, numbers, shippers, and consignees, declare to its truth, and answer questions about those goods.
+- **Answer 1, who:** Under Customs Act s.165(1), the person in command of any aircraft or ship holding a commission from a foreign State has the duty below (s.165(1)).
+- **Answer 1, goods covered:** The duty applies to goods on board other than aircraft or ship's stores laden in parts beyond the seas (s.165(1)).
+- **Answer 1, duty:** The person in command must deliver a written account of the quantity, marks, numbers, shippers, and consignees, declare to its truth, and answer questions about those goods (s.165(1)).
 - **Answer 2:** Under s.165(2), any proper officer may board and search the vessel in the same manner as other ships and bring such goods ashore to place them in a customs warehouse.
 {% endfloorCase %}
 

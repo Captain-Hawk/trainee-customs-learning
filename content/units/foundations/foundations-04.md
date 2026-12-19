@@ -20,7 +20,8 @@ sources:
 - **Unregistered clerk:** Meanwhile, a new employee of the broker tries to transact clearance business at Customs before being registered as a customs clerk.
 ---answer---
 - **Answer 1:** Under Customs Act s.120(3), no person may act as a customs clerk unless registered with the Director-General, so the unregistered employee cannot transact clearance business.
-- **Answer 2:** Under s.124(1), unless established otherwise to the Director-General's satisfaction, the owner is liable for the acts and declarations of a duly authorised agent and may be prosecuted as if the owner committed the offence; however, under s.124(2), the owner cannot be sentenced to imprisonment unless the owner actually consented to the commission of the offence.
+- **Answer 2:** Under s.124(1), unless established otherwise to the Director-General's satisfaction, the owner is liable for the acts and declarations of a duly authorised agent and may be prosecuted as if the owner committed the offence.
+- **Answer 2, limit:** Under s.124(2), the owner cannot be sentenced to imprisonment unless the owner actually consented to the commission of the offence.
 - **Answer 3:** Under s.124(3), the agent remains liable to prosecution too.
 {% endfloorCase %}
 
@@ -60,7 +61,8 @@ subsection (4) is given.
 ### What s.120 means
 
 - An agent, broker, importer, or exporter must apply in the approved form to register any designated assistant as a customs clerk, and no one may act as a customs clerk without registration.
-- If the Director-General considers that a clerk committed misconduct, dishonesty, or fraud in the discharge of duties, the Director-General must suspend or cancel the registration by written notice, but only after giving the clerk an opportunity to answer the charge in writing.
+- If the Director-General considers that a clerk committed misconduct, dishonesty, or fraud in the discharge of duties, the Director-General must suspend or cancel the registration by written notice.
+- This applies only after giving the clerk an opportunity to answer the charge in writing.
 
 Officer can:
 - Refuse to transact Customs business with a person acting as a customs clerk who is not registered with the Director-General (s.120(3)).
@@ -139,7 +141,8 @@ such liability.
 
 ### What s.123 means
 
-- An agent, broker, or other person acting on behalf of a goods owner is deemed to be the owner for the purposes of the Act and is personally liable for all duties, excise duty and taxes, and for the statutory acts required of the owner.
+- An agent, broker, or other person acting on behalf of a goods owner is deemed to be the owner for the purposes of the Act.
+- That person is personally liable for all duties, excise duty and taxes, and for the statutory acts required of the owner.
 - That personal liability stops for duties or acts falling due after the person ceases to be the owner's agent unless they undertook personal liability, and the actual owner is never relieved of liability.
 
 Officer can:

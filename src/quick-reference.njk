@@ -19,6 +19,7 @@ permalink: "/quick-reference/index.html"
 
   <div class="alc-qr-actions alc-no-print govuk-!-margin-top-4 govuk-!-margin-bottom-6">
     <button type="button" class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0 govuk-!-margin-right-3" onclick="window.print()">Print or save this page as PDF</button>
+    <button type="button" class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0 govuk-!-margin-right-3" data-page-toggle-all>Open all</button>
     <a class="govuk-link govuk-!-font-weight-bold" href="/print/quick-reference.pdf">Download the quick reference (PDF)</a>
   </div>
 
@@ -56,33 +57,25 @@ permalink: "/quick-reference/index.html"
     <p class="govuk-!-margin-bottom-2"><strong class="govuk-tag govuk-tag--red">The main offence section Customs uses</strong></p>
     <h2 id="heading-s156" class="govuk-heading-l govuk-!-margin-bottom-3">{{ quickReference.s156.title }}</h2>
     <p class="govuk-body govuk-!-font-weight-bold">{{ quickReference.s156.offence_intro }}</p>
+    {% for chunk in quickReference.s156.limbs | chunkPoints %}
+    {% if chunk.label %}<h4 class="govuk-heading-s">{{ chunk.label }}</h4>{% endif %}
     <ul class="govuk-list govuk-list--bullet">
-      {% for limb in quickReference.s156.limbs %}
-      <li>{{ limb.text }} ({{ limb.ref }})</li>
+      {% for limb in chunk.points %}
+      <li><ul class="govuk-list">{% for pt in limb.text | rulePoints(4) %}<li>{{ pt }}</li>{% endfor %}</ul>({{ limb.ref }})</li>
       {% endfor %}
     </ul>
+    {% endfor %}
     <p class="govuk-body govuk-!-font-weight-bold">shall commit an offence.</p>
 
     <h3 class="govuk-heading-m govuk-!-margin-top-5">Penalty on conviction</h3>
-    <div class="alc-table-wrap">
-      <table class="govuk-table">
-        <thead class="govuk-table__head">
-          <tr class="govuk-table__row">
-            <th scope="col" class="govuk-table__header">When</th>
-            <th scope="col" class="govuk-table__header">Penalty</th>
-            <th scope="col" class="govuk-table__header">Law</th>
-          </tr>
-        </thead>
-        <tbody class="govuk-table__body">
-          {% for pen in quickReference.s156.penalties %}
-          <tr class="govuk-table__row">
-            <td class="govuk-table__cell">{{ pen.when }}</td>
-            <td class="govuk-table__cell">{{ pen.penalty }}</td>
-            <td class="govuk-table__cell">{{ pen.ref }}</td>
-          </tr>
-          {% endfor %}
-        </tbody>
-      </table>
+    <div class="alc-qr-cards">
+      {% for pen in quickReference.s156.penalties %}
+      <div class="alc-qr-card">
+        <p class="alc-qr-card__figure">{{ pen.penalty }}</p>
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-2"><li>When: {{ pen.when }}</li></ul>
+        <p class="alc-rule-item__law">Law: {{ pen.ref }}</p>
+      </div>
+      {% endfor %}
     </div>
 
     <div class="govuk-inset-text alc-s156-change">
@@ -91,11 +84,14 @@ permalink: "/quick-reference/index.html"
     </div>
 
     <h3 class="govuk-heading-m govuk-!-margin-top-5">Read with</h3>
+    {% for chunk in quickReference.s156.read_with | chunkPoints %}
+    {% if chunk.label %}<h4 class="govuk-heading-s">{{ chunk.label }}</h4>{% endif %}
     <ul class="govuk-list govuk-list--bullet">
-      {% for rw in quickReference.s156.read_with %}
-      <li>{{ rw.text }} <strong>({{ rw.ref }})</strong></li>
+      {% for rw in chunk.points %}
+      <li><ul class="govuk-list">{% for pt in rw.text | rulePoints(4) %}<li>{{ pt }}</li>{% endfor %}</ul><strong>({{ rw.ref }})</strong></li>
       {% endfor %}
     </ul>
+    {% endfor %}
 
     {% if quickReference.s156.unit %}
     <p class="govuk-body govuk-!-margin-bottom-0 alc-no-print">
@@ -121,141 +117,80 @@ permalink: "/quick-reference/index.html"
 
   <section class="alc-qr-group" id="time-limits" data-qr-group="time-limits" hidden>
     <h2 class="govuk-heading-l" data-qr-group-heading="Time limits">Time limits ({{ quickReference.timeLimits.length }}) {{ verifyResults.checks["verify-quick-reference"].passed | verifiedBadge("Checked against " + quickReference.checkedAgainst, false) | safe }}</h2>
-    <div class="alc-table-wrap">
-      <table class="govuk-table">
-        <thead class="govuk-table__head">
-          <tr class="govuk-table__row">
-            <th scope="col" class="govuk-table__header">Time limit</th>
-            <th scope="col" class="govuk-table__header">Rule</th>
-            <th scope="col" class="govuk-table__header">Law</th>
-            <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
-          </tr>
-        </thead>
-        <tbody class="govuk-table__body">
-          {% for row in quickReference.timeLimits %}
-          <tr class="govuk-table__row" data-qr-row data-qr-ref="{{ row.ref }}">
-            <td class="govuk-table__cell govuk-!-font-weight-bold" data-qr-mark>{{ row.figure }}</td>
-            <td class="govuk-table__cell" data-qr-mark>{{ row.rule }}</td>
-            <td class="govuk-table__cell">
-              <span data-qr-mark>{{ row.ref }}</span>
-              {% if row.change %}
-              <div class="alc-qr-change">
-                <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
-                <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
-              </div>
-              {% endif %}
-            </td>
-            <td class="govuk-table__cell alc-no-print">
-              {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
-            </td>
-          </tr>
-          {% endfor %}
-        </tbody>
-      </table>
+    <div class="alc-qr-cards">
+      {% for row in quickReference.timeLimits %}
+      <div class="alc-qr-card" data-qr-row data-qr-ref="{{ row.ref }}">
+          <p class="alc-qr-card__figure" data-qr-mark>{{ row.figure }}</p>
+          {% for g in row.rule | rulePoints(14) | groupPoints %}{% if g.label %}<p class="govuk-body-s govuk-!-font-weight-bold govuk-!-margin-bottom-1">{{ g.label }}</p>{% endif %}<ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-2">{% for pt in g.items %}<li data-qr-mark>{{ pt }}</li>{% endfor %}</ul>{% endfor %}
+          <p class="alc-rule-item__law">Law: <span data-qr-mark>{{ row.ref }}</span></p>
+          {% if row.change %}
+          <div class="alc-qr-change">
+            <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
+            <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
+          </div>
+          {% endif %}
+          {% if row.unit %}<p class="govuk-body-s govuk-!-margin-bottom-0 alc-no-print"><a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a></p>{% endif %}
+      </li>
+      {% endfor %}
     </div>
   </section>
 
   <section class="alc-qr-group" id="penalties" data-qr-group="penalties" hidden>
     <h2 class="govuk-heading-l" data-qr-group-heading="Fines, penalties and interest">Fines, penalties and interest ({{ quickReference.penalties.length }}) {{ verifyResults.checks["verify-quick-reference"].passed | verifiedBadge("Checked against " + quickReference.checkedAgainst, false) | safe }}</h2>
-    <div class="alc-table-wrap">
-      <table class="govuk-table">
-        <thead class="govuk-table__head">
-          <tr class="govuk-table__row">
-            <th scope="col" class="govuk-table__header">Offence or failure</th>
-            <th scope="col" class="govuk-table__header">Fine, penalty or interest</th>
-            <th scope="col" class="govuk-table__header">Law</th>
-            <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
-          </tr>
-        </thead>
-        <tbody class="govuk-table__body">
-          {% for row in quickReference.penalties %}
-          <tr class="govuk-table__row" data-qr-row data-qr-ref="{{ row.ref }}">
-            <td class="govuk-table__cell" data-qr-mark>{{ row.offence }}</td>
-            <td class="govuk-table__cell" data-qr-mark>{{ row.penalty }}</td>
-            <td class="govuk-table__cell">
-              <span data-qr-mark>{{ row.ref }}</span>
-              {% if row.change %}
-              <div class="alc-qr-change">
-                <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
-                <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
-              </div>
-              {% endif %}
-            </td>
-            <td class="govuk-table__cell alc-no-print">
-              {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
-            </td>
-          </tr>
-          {% endfor %}
-        </tbody>
-      </table>
+    <div class="alc-qr-cards">
+      {% for row in quickReference.penalties %}
+      <div class="alc-qr-card" data-qr-row data-qr-ref="{{ row.ref }}">
+          <p class="alc-qr-card__figure" data-qr-mark>{{ row.penalty }}</p>
+          {% for g in row.offence | rulePoints(14) | groupPoints %}{% if g.label %}<p class="govuk-body-s govuk-!-font-weight-bold govuk-!-margin-bottom-1">{{ g.label }}</p>{% endif %}<ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-2">{% for pt in g.items %}<li data-qr-mark>{{ pt }}</li>{% endfor %}</ul>{% endfor %}
+          <p class="alc-rule-item__law">Law: <span data-qr-mark>{{ row.ref }}</span></p>
+          {% if row.change %}
+          <div class="alc-qr-change">
+            <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
+            <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
+          </div>
+          {% endif %}
+          {% if row.unit %}<p class="govuk-body-s govuk-!-margin-bottom-0 alc-no-print"><a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a></p>{% endif %}
+      </li>
+      {% endfor %}
     </div>
   </section>
 
   <section class="alc-qr-group" id="seizures" data-qr-group="seizures" hidden>
     <h2 class="govuk-heading-l" data-qr-group-heading="Seizure and forfeiture">Seizure and forfeiture ({{ quickReference.seizures.length }}) {{ verifyResults.checks["verify-quick-reference"].passed | verifiedBadge("Checked against " + quickReference.checkedAgainst, false) | safe }}</h2>
-    <div class="alc-table-wrap">
-      <table class="govuk-table">
-        <thead class="govuk-table__head">
-          <tr class="govuk-table__row">
-            <th scope="col" class="govuk-table__header">Who acts</th>
-            <th scope="col" class="govuk-table__header">What</th>
-            <th scope="col" class="govuk-table__header">When</th>
-            <th scope="col" class="govuk-table__header">What happens next</th>
-            <th scope="col" class="govuk-table__header">Law</th>
-            <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
-          </tr>
-        </thead>
-        <tbody class="govuk-table__body">
-          {% for row in quickReference.seizures %}
-          <tr class="govuk-table__row" data-qr-row data-qr-ref="{{ row.ref }}">
-            <td class="govuk-table__cell" data-qr-mark>{{ row.who }}</td>
-            <td class="govuk-table__cell" data-qr-mark>{{ row.what }}</td>
-            <td class="govuk-table__cell" data-qr-mark>{{ row.when }}</td>
-            <td class="govuk-table__cell" data-qr-mark>{{ row.next }}</td>
-            <td class="govuk-table__cell">
-              <span data-qr-mark>{{ row.ref }}</span>
-              {% if row.change %}
-              <div class="alc-qr-change">
-                <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
-                <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
-              </div>
-              {% endif %}
-            </td>
-            <td class="govuk-table__cell alc-no-print">
-              {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
-            </td>
-          </tr>
-          {% endfor %}
-        </tbody>
-      </table>
+    <div class="alc-qr-cards">
+      {% for row in quickReference.seizures %}
+      <div class="alc-qr-card" data-qr-row data-qr-ref="{{ row.ref }}">
+          <p class="alc-qr-card__figure">{{ row.ref }}</p>
+          <ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-2">
+            <li><strong>Who acts:</strong><ul class="govuk-list">{% for pt in row.who | rulePoints(5) %}<li data-qr-mark>{{ pt }}</li>{% endfor %}</ul></li>
+            <li><strong>What:</strong>{% for g in row.what | rulePoints(14) | groupPoints %}{% if g.label %}<p class="govuk-body-s govuk-!-font-weight-bold govuk-!-margin-bottom-1">{{ g.label }}</p>{% endif %}<ul class="govuk-list govuk-list--bullet">{% for pt in g.items %}<li data-qr-mark>{{ pt }}</li>{% endfor %}</ul>{% endfor %}</li>
+            <li><strong>When:</strong><ul class="govuk-list">{% for pt in row.when | rulePoints(5) %}<li data-qr-mark>{{ pt }}</li>{% endfor %}</ul></li>
+            <li><strong>What happens next:</strong><ul class="govuk-list">{% for pt in row.next | rulePoints(5) %}<li data-qr-mark>{{ pt }}</li>{% endfor %}</ul></li>
+          </ul>
+          <p class="alc-rule-item__law">Law: <span data-qr-mark>{{ row.ref }}</span></p>
+          {% if row.change %}
+          <div class="alc-qr-change">
+            <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
+            <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
+          </div>
+          {% endif %}
+          {% if row.unit %}<p class="govuk-body-s govuk-!-margin-bottom-0 alc-no-print"><a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a></p>{% endif %}
+      </li>
+      {% endfor %}
     </div>
   </section>
 
   <section class="alc-qr-group" id="allowances" data-qr-group="allowances" hidden>
     <h2 class="govuk-heading-l" data-qr-group-heading="Passenger and crew allowances">Passenger and crew allowances ({{ allowances.rows.length }}) {{ verifyResults.checks["verify-passenger-guide"].passed | verifiedBadge("Checked against Customs Tariff Act / Customs Act, MRA copy dated 1 October 2026", false) | safe }}</h2>
-    <div class="alc-table-wrap">
-      <table class="govuk-table">
-        <thead class="govuk-table__head">
-          <tr class="govuk-table__row">
-            <th scope="col" class="govuk-table__header">Allowance</th>
-            <th scope="col" class="govuk-table__header">Rule</th>
-            <th scope="col" class="govuk-table__header">Law</th>
-            <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
-          </tr>
-        </thead>
-        <tbody class="govuk-table__body">
-          {% for row in allowances.rows %}
-          <tr class="govuk-table__row" data-qr-row data-qr-id="{{ row.id }}" data-qr-ref="{{ row.ref }}">
-            <td class="govuk-table__cell govuk-!-font-weight-bold" data-qr-mark>{{ row.figure }}</td>
-            <td class="govuk-table__cell" data-qr-mark>{{ row.rule }}</td>
-            <td class="govuk-table__cell"><span data-qr-mark>{{ row.ref }}</span></td>
-            <td class="govuk-table__cell alc-no-print">
-              {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
-            </td>
-          </tr>
-          {% endfor %}
-        </tbody>
-      </table>
+    <div class="alc-qr-cards">
+      {% for row in allowances.rows %}
+      <div class="alc-qr-card" data-qr-row data-qr-id="{{ row.id }}" data-qr-ref="{{ row.ref }}">
+          <p class="alc-qr-card__figure" data-qr-mark>{{ row.figure }}</p>
+          {% for g in row.rule | rulePoints(14) | groupPoints %}{% if g.label %}<p class="govuk-body-s govuk-!-font-weight-bold govuk-!-margin-bottom-1">{{ g.label }}</p>{% endif %}<ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-2">{% for pt in g.items %}<li data-qr-mark>{{ pt }}</li>{% endfor %}</ul>{% endfor %}
+          <p class="alc-rule-item__law">Law: <span data-qr-mark>{{ row.ref }}</span></p>
+          {% if row.unit %}<p class="govuk-body-s govuk-!-margin-bottom-0 alc-no-print"><a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a></p>{% endif %}
+      </li>
+      {% endfor %}
     </div>
   </section>
 </div>

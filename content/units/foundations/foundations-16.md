@@ -155,11 +155,17 @@ embroidered thereon embroidered thereon
 | 1 | White shirt | White blouse |
 | 2 | Dark blue trousers | Dark blue trousers or skirt |
 | 3 | Black shoes | Black shoes |
-| 4 | Dark blue straps with the word “Customs” embroidered thereon: (a) Customs Officer I below 5 years — 1 gold coloured stripe; (b) Customs Officer I above 5 years — 2 gold coloured stripes; (c) Customs Officer II — 3 gold coloured stripes; (d) Technical Officer — 4 gold coloured stripes; (e) Team Leader — 4 gold coloured stripes and 1 star | Dark blue straps with the word “Customs” embroidered thereon: (a) Customs Officer I below 5 years — 1 gold coloured stripe; (b) Customs Officer I above 5 years — 2 gold coloured stripes; (c) Customs Officer II — 3 gold coloured stripes; (d) Technical Officer — 4 gold coloured stripes; (e) Team Leader — 4 gold coloured stripes and 1 star |
 | 5 | Dark blue tie with the logo of the Mauritius Revenue Authority printed thereon | Scarf with stripes (dark blue, light blue and white) and the logo of the Mauritius Revenue Authority printed thereon |
 | 6 | Black belt with the logo of the Mauritius Revenue Authority thereon | Black belt with the logo of the Mauritius Revenue Authority thereon |
 | 7 | Dark blue tunic with proper stripes embroidered thereon | Dark blue tunic with proper stripes embroidered thereon |
 | 8 | Cap as approved by the Director-General | Cap as approved by the Director-General |
+
+**SN 4, male and female: dark blue straps with the word “Customs” embroidered thereon**
+- Customs Officer I below 5 years: 1 gold coloured stripe
+- Customs Officer I above 5 years: 2 gold coloured stripes
+- Customs Officer II: 3 gold coloured stripes
+- Technical Officer: 4 gold coloured stripes
+- Team Leader: 4 gold coloured stripes and 1 star
 
 Officer can:
 - Wear the prescribed uniform items for Male or Female Customs Officers, including the rank stripes corresponding to their grade and a cap approved by the Director-General under regulation 3B (TENTH SCHEDULE items 1–8).

@@ -19,7 +19,9 @@ sources:
 - **Situation:** In August 2026, a ship's agent discovers an error in the inward manifest 8 working days after the ship berthed at Port Louis and files an amendment.
 - **Proposed fine:** A trainee officer proposes fining the agent under reg.94's general penalty provision because the amendment was made past the 5-working-day window.
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.94A, the master or agent of an aircraft or ship who does not make all necessary amendments to ensure manifest accuracy within 5 working days after landing or berthing is not liable to pay any penalty to the Director-General for the period starting on 2 February 2022 and ending on 30 June 2028.
+- **Answer 1:** Under Customs Regulations reg.94A, the master or agent of an aircraft or ship who does not make all necessary amendments to ensure manifest accuracy within 5 working days after landing or berthing.
+- **Answer 1, result:** That master or agent is not liable to pay any penalty (reg.94A).
+- **Answer 1, period:** The relief covers penalties payable to the Director-General for the period starting on 2 February 2022 and ending on 30 June 2028 (reg.94A).
 - **Answer 2:** Therefore, no penalty applies in August 2026, and reg.94(2)'s general fine of up to 100,000 rupees does not override that transitional exemption.
 {% endfloorCase %}
 
@@ -30,7 +32,8 @@ sources:
 {% endstreetRule %}
 
 {% why %}
-- **reg.94A, purpose:** The relief applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be, shall not be liable, for the period starting on 2 February 2022 and ending on 30 June 2028, to pay any penalty to the Director-General".
+- **reg.94A, purpose:** The relief applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be,"
+- **reg.94A (continued):** The person "shall not be liable, for the period starting on 2 February 2022 and ending on 30 June 2028, to pay any penalty to the Director-General".
 - For reg.93, reg.93A and reg.94, the Regulations do not state their purpose.
 {% endwhy %}
 

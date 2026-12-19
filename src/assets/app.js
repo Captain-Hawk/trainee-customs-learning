@@ -54,6 +54,16 @@
   }
 
   function initRevealButtons() {
+    document.querySelectorAll("details.alc-answer-details[data-recall-unit]").forEach((d) => {
+      d.addEventListener("toggle", () => {
+        if (!d.open) return;
+        const progress = loadProgress();
+        const u = d.getAttribute("data-recall-unit");
+        if (!progress.recall[u]) progress.recall[u] = {};
+        progress.recall[u][d.getAttribute("data-recall-index")] = true;
+        saveProgress(progress);
+      });
+    });
     document.querySelectorAll("[data-reveal-toggle]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const targetId = btn.getAttribute("aria-controls");
@@ -253,8 +263,10 @@
           live.textContent = items.length ? `${items.length} suggestions. Use up and down arrows, Enter to choose.` : "";
         });
       }
+      let idle = null;
       input.addEventListener("input", () => {
         suggest();
+        if (isPage) { clearTimeout(idle); idle = setTimeout(close, 1500); }
         if (isPage && resultsEl) runPage(input.value.trim(), true);
       });
       input.addEventListener("keydown", (ev) => {
@@ -347,6 +359,17 @@
     }
   }
 
+  function initReadingProgress() {
+    const bar = document.querySelector("[data-reading-progress]");
+    if (!bar) return;
+    function update() {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.width = (h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0) + "%";
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    update();
+  }
+
   function initTocHighlight() {
     const tocLinks = Array.from(document.querySelectorAll("[data-alc-toc] a[href^='#']"));
     if (!tocLinks.length || !("IntersectionObserver" in window)) return;
@@ -401,12 +424,22 @@
       });
     });
 
+    // Open/close all details on chapter pages and quick reference
+    document.querySelectorAll("[data-page-toggle-all]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const items = Array.from(document.querySelectorAll("main details"));
+        const anyClosed = items.some((d) => !d.open);
+        items.forEach((d) => { d.open = anyClosed; });
+        btn.textContent = anyClosed ? "Close all" : "Open all";
+      });
+    });
+
     // Open/close all details on unit pages
     document.querySelectorAll("[data-unit-toggle-all]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const scope = document.querySelector(".alc-unit-content") || document;
         const items = Array.from(
-          scope.querySelectorAll("details.alc-law-details, details.alc-law-sub, details.alc-fold-details, details.alc-term-details")
+          scope.querySelectorAll("details.alc-law-details, details.alc-law-sub, details.alc-fold-details, details.alc-term-details, details.alc-answer-details")
         );
         const anyClosed = items.some((d) => !d.open);
         items.forEach((d) => {
@@ -780,6 +813,7 @@
     initMermaid();
     initServiceWorker();
     initTocHighlight();
+    initReadingProgress();
     initGlossaryFilter();
     initLawToggles();
     initSummaryPrint();

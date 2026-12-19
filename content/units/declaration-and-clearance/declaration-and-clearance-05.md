@@ -23,7 +23,9 @@ sources:
 ---answer---
 - **Answer 1:** Under Customs Act s.41, whenever the Director-General is dissatisfied with the sufficiency of any security previously given, the Director-General may require a fresh security.
 - **Answer 2:** Under s.43, securities may be cancelled by the Director-General only after the expiration of 3 years from their date or from the time specified for performance of their conditions, whichever is later.
-- **Answer 3:** Under s.43A(1)–(3) and (5), every business importer or exporter must keep a full and true written record in English or French and chronological copies of entries and supporting documents at their business premises for at least 5 years after completion of the transaction and make them available on demand; failing to do so is an offence carrying a fine up to 200,000 rupees and up to 3 years' imprisonment.
+- **Answer 3:** Under s.43A(1)–(3) and (5), every business importer or exporter must keep a full and true written record in English or French and chronological copies of entries and supporting documents at their business premises.
+- **Answer 3, period:** The records must be kept for at least 5 years after completion of the transaction and made available on demand (s.43A(1)–(3)).
+- **Answer 3, penalty:** Failing to do so is an offence carrying a fine up to 200,000 rupees and up to 3 years' imprisonment (s.43A(5)).
 {% endfloorCase %}
 
 {% streetRule %}

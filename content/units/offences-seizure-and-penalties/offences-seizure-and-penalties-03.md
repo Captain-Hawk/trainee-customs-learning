@@ -20,8 +20,12 @@ sources:
 - **Foreign invoices:** Separately, an importer presents commercial invoices written in French for a consignment under Customs control and refuses to provide further proof of valuation.
 - **Question:** What are the officer's and Director-General's powers and obligations?
 ---answer---
-- **Answer 1:** An officer may arrest without warrant a person reasonably believed to be involved in smuggling or importing prohibited goods, using reasonable force (s.137(1)(a)–(b), (4)), and must refer the arrested person to the police as soon as practicable and within 24 hours, where the police record the referral in the occurrence book (s.137(2)–(3)).
-- **Answer 2:** For the French invoices, the Director-General may require an English translation at the owner's expense by an approved translator (s.140), impound the documents while giving a certified copy on application (s.138(1)), and detain the goods or require further proof of ownership, description, value, or duty rate, refusing delivery if proof is not given (s.139).
+- **Answer 1:** An officer may arrest without warrant a person reasonably believed to be involved in smuggling or importing prohibited goods, using reasonable force (s.137(1)(a)–(b), (4)).
+- **Answer 1, referral:** The officer must refer the arrested person to the police as soon as practicable and within 24 hours (s.137(2)–(3)).
+- **Answer 1, record:** The police record the referral in the occurrence book (s.137(2)–(3)).
+- **Answer 2:** For the French invoices, the Director-General may require an English translation at the owner's expense by an approved translator (s.140).
+- **Answer 2, documents:** The Director-General may impound the documents while giving a certified copy on application (s.138(1)).
+- **Answer 2, goods:** The Director-General may detain the goods or require further proof of ownership, description, value, or duty rate, refusing delivery if proof is not given (s.139).
 {% endfloorCase %}
 
 {% streetRule %}

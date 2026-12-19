@@ -22,7 +22,8 @@ sources:
 ---answer---
 - **Answer 1:** Under Customs Act s.67(4), the Director-General may revoke an appointment by notice in writing where the proprietor or occupier continuously fails to comply with s.67(3A)(a), (b), or (c) for 6 months.
 - **Answer 2:** Under s.69(1), within 2 months of revocation the proprietor or occupier must pay duty, excise duty, and taxes on all warehoused goods (including unaccounted goods), or the owner must remove them to another approved warehouse or export them.
-- **Answer 3:** Because the 2-month deadline has passed, under s.69(2) the Director-General may transfer the goods to a customs warehouse or an approved auction warehouse for sale under s.61, and under s.69(3) failing to comply with s.69(1) is an offence carrying a fine up to 100,000 rupees.
+- **Answer 3:** Because the 2-month deadline has passed, under s.69(2) the Director-General may transfer the goods to a customs warehouse or an approved auction warehouse for sale under s.61.
+- **Answer 3, offence:** Under s.69(3), failing to comply with s.69(1) is an offence carrying a fine up to 100,000 rupees.
 {% endfloorCase %}
 
 {% streetRule %}

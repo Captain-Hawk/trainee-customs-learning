@@ -18,13 +18,16 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A ship arrives carrying containerised cargo and a consignment of sporting firearms in its hold, and the master submits an inward manifest without declaring where the firearms are kept or producing the clearance certificate from the last port of call.
+- **Situation:** A ship arrives carrying containerised cargo and a consignment of sporting firearms in its hold.
+- **Manifest:** The master submits an inward manifest without declaring where the firearms are kept or producing the clearance certificate from the last port of call.
 - **Container and unclaimed goods:** Meanwhile, a consignee of another container fails to produce a complete and certified list of the goods in the container, and a separate batch of landed goods has sat unclaimed for 3 months.
 - **Question:** How should Customs handle each issue?
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.20(2), the master or agent must produce the certificate of registration and the clearance certificate from the last port of call when submitting the report or manifest, and under reg.20(5) the master must make a written declaration of any arms, ammunition, explosives, and allied products on board and indicate where they are kept.
+- **Answer 1:** Under Customs Regulations reg.20(2), the master or agent must produce the certificate of registration and the clearance certificate from the last port of call when submitting the report or manifest.
+- **Answer 1, arms:** Under reg.20(5) the master must make a written declaration of any arms, ammunition, explosives, and allied products on board and indicate where they are kept.
 - **Answer 2:** Under reg.21, because the consignee failed to produce a complete and certified list of the containerised goods, the Comptroller may refuse to accept any entry for those goods.
-- **Answer 3:** For the goods unclaimed for more than 2 months since landing, Customs Act s.61(1) allows the Director-General to sell them by public auction or public tender (using the Customs e-auction system for public tender under s.61(2A)) after giving public notice.
+- **Answer 3:** For the goods unclaimed for more than 2 months since landing, Customs Act s.61(1) allows the Director-General to sell them by public auction or public tender after giving public notice.
+- **Answer 3, e-auction:** The Customs e-auction system is used for public tender under s.61(2A).
 {% endfloorCase %}
 
 {% streetRule %}

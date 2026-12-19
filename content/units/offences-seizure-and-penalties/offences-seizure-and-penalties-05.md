@@ -21,7 +21,8 @@ sources:
 - **Question:** Who bears the burden of proof, what can be seized, and what security is required?
 ---answer---
 - **Answer 1:** An officer may seize the concealed dutiable goods and smuggled goods (s.151(1)(b), (g)), which are liable to forfeiture (s.151(2)), together with the packages containing them (s.153(1)).
-- **Transport seizure:** Because the owner knowingly permitted the van to be used in conveying the goods, the van may be seized under s.152; and because the van was specially adapted to conceal goods, it may also be seized and is liable to forfeiture under s.153(2).
+- **Transport seizure:** Because the owner knowingly permitted the van to be used in conveying the goods, the van may be seized under s.152.
+- **Transport forfeiture:** Because the van was specially adapted to conceal goods, it may also be seized and is liable to forfeiture under s.153(2).
 - **Answer 2:** In any proceedings alleging the seizure was illegal, the burden of proof lies on the person making that allegation (s.147).
 - **Answer 3:** A judge may order delivery of seized goods only if the Director-General does not object, on a bond with at least one adequate surety for double the value of the goods (s.146(1)–(2)).
 {% endfloorCase %}

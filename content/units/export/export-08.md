@@ -16,11 +16,16 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** An importer re-exports unused machinery in the same state 7 months after import, with an F.O.B. export value lower than its C.I.F. import value, and files a drawback claim of 400 rupees four months after the export entry date.
+- **Situation:** An importer re-exports unused machinery in the same state 7 months after import, with an F.O.B. export value lower than its C.I.F. import value.
+- **Claim:** The importer files a drawback claim of 400 rupees four months after the export entry date.
 - **Stores application:** Separately, a ship's agent applies to load 2 litres of spirits per person per week as ship's stores from a bonded warehouse.
 ---answer---
-- **Answer 1:** For the re-exported machinery, the drawback claim fails on multiple grounds: under Customs Regulations reg.68(b)(i)–(ii), a same-state drawback claim cannot be made after 6 months from the time of import or where the F.O.B. export value is not greater than the C.I.F. import value; under reg.69(1)(a), every drawback claim must be made within 3 months from the date of entry for export; and under reg.69(3), no single drawback claim amounting to less than 500 rupees may be considered (unless aggregated with other claims to at least 5,000 rupees under reg.69(4)).
-- **Answer 2:** For the ship's stores, under reg.65(a) and reg.66(1)(b), the maximum quantity of spirits allowed as ship's stores is 1 litre of spirits of all kinds per person per week, so 2 litres per person per week exceeds the authorised maximum.
+- **Answer 1:** For the re-exported machinery, the drawback claim fails on multiple grounds (reg.68, reg.69).
+- **Answer 1, same-state rule:** Under Customs Regulations reg.68(b)(i)–(ii), a same-state drawback claim cannot be made after 6 months from the time of import or where the F.O.B. export value is not greater than the C.I.F. import value.
+- **Answer 1, time limit:** Under reg.69(1)(a), every drawback claim must be made within 3 months from the date of entry for export.
+- **Answer 1, minimum:** Under reg.69(3), no single drawback claim amounting to less than 500 rupees may be considered (unless aggregated with other claims to at least 5,000 rupees under reg.69(4)).
+- **Answer 2:** For the ship's stores, under reg.65(a) and reg.66(1)(b), the maximum quantity of spirits allowed as ship's stores is 1 litre of spirits of all kinds per person per week.
+- **Answer 2, result:** 2 litres per person per week exceeds the authorised maximum (reg.66(1)(b)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -158,7 +163,8 @@ that the aggregate amount of such claim at any one time is not less than 5,000 r
 - No single claim below 500 rupees may be considered—except that multiple claims each not exceeding 500 rupees may be considered together if their combined total at one time is at least 5,000 rupees.
 
 Officer can:
-- Require every drawback claim to be lodged within 3 months of export entry with a clear calculation and a copy of the export bill of entry, and verify that the goods were cleared for export by the proper officer (reg.69(1)–(2)).
+- Require every drawback claim to be lodged within 3 months of export entry with a clear calculation and a copy of the export bill of entry.
+- Verify that the goods were cleared for export by the proper officer (reg.69(1)–(2)).
 - Consider multiple small drawback claims (each not exceeding 500 rupees) where their aggregate amount at any one time is not less than 5,000 rupees (reg.69(4)).
 
 Officer cannot:

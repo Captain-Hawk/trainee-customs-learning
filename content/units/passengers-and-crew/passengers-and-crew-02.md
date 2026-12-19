@@ -20,7 +20,8 @@ sources:
 - **Question:** Which goods are within the allowance?
 ---answer---
 - **Answer:** A passenger aged 12 or over on a Mauritian passport may bring other goods up to a total value of Rs 30,000 for duty purposes, so the father's Rs 28,000 is within it (item E10).
-- **Lower allowance:** A passenger on a non-Mauritian passport, or under 12, has Rs 15,000 (item E10): the daughter's Rs 5,000 is within it, but the mother's Rs 20,000 is above it, so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
+- **Lower allowance:** A passenger on a non-Mauritian passport, or under 12, has Rs 15,000 (item E10): the daughter's Rs 5,000 is within it.
+- **Lower allowance, result:** The mother's Rs 20,000 is above it, so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
 - **Separate exemption:** Their own clothes and personal effects for their own use are a separate exemption under item E8(1).
 {% endfloorCase %}
 
@@ -71,7 +72,10 @@ Officer cannot:
 
 ### Personal effects and tourists' items (item E8; its law box is in the previous unit)
 
-Necessary wearing apparel and personal effects for the passenger's own use, and tools or instruments for the passenger's own profession, belonging to and accompanying the passenger, are duty-free (item E8(1)). The Director-General may allow baggage arriving up to 6 months after the passenger to be included (item E8). A tourist may bring one sporting firearm with up to 50 cartridges; duty becomes payable if it is not re-exported within 6 months or the further period the Director-General allows (item E8). Item E8 does not cover furniture, carpets, bicycles, motor vehicles, provisions, merchandise for sale, or arms and ammunition apart from the tourist's sporting firearm.
+- Necessary wearing apparel and personal effects for the passenger's own use, and tools or instruments for the passenger's own profession, belonging to and accompanying the passenger, are duty-free (item E8(1)).
+- The Director-General may allow baggage arriving up to 6 months after the passenger to be included (item E8).
+- A tourist may bring one sporting firearm with up to 50 cartridges; duty becomes payable if it is not re-exported within 6 months or the further period the Director-General allows (item E8).
+- Item E8 does not cover furniture, carpets, bicycles, motor vehicles, provisions, merchandise for sale, or arms and ammunition apart from the tourist's sporting firearm.
 
 {% limits %}
 - **Boundary:** Under item E10, the limit is on the total value for duty purposes of all the passenger's other goods.

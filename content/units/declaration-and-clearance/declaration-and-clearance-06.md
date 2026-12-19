@@ -20,8 +20,12 @@ sources:
 - **Incomplete invoice:** Meanwhile, for a separate shipment, the importer presents an invoice that omits the exporter's signed certification and buying commission, and asks whether Customs can require a deposit for a proper invoice.
 - **Question:** Can the importer obtain a duty refund for the missing accessories, and what can Customs do about the unsatisfactory invoice?
 ---answer---
-- **Answer 1:** Under Customs Regulations reg.16(3), no refund of duty or excise duty is allowed unless the shortage in a package has been verified by an officer prior to removal of the package from Customs control, and no refund claim is considered where the amount is less than 200 rupees on any one consignment—so the claim fails on both grounds (and reg.16(2) also requires the import manifest to be amended first).
-- **Answer 2:** Under reg.13(1), an invoice must specify buying and selling commissions and contain a signed certification from the exporter; under reg.13(5), whenever an invoice is considered unsatisfactory, the Comptroller may require the importer to make a deposit for the production of the necessary invoice, which is refunded after duty adjustment once produced (reg.13(6)) or paid into the Consolidated Fund if not produced (reg.13(7)).
+- **Answer 1:** Under Customs Regulations reg.16(3), no refund of duty or excise duty is allowed unless the shortage in a package has been verified by an officer prior to removal of the package from Customs control.
+- **Answer 1, basis:** No refund claim is considered where the amount is less than 200 rupees on any one consignment (reg.16(3)), so the claim fails on both grounds.
+- **Answer 1, also:** reg.16(2) also requires the import manifest to be amended first.
+- **Answer 2:** Under reg.13(1), an invoice must specify buying and selling commissions and contain a signed certification from the exporter.
+- **Answer 2, deposit:** Under reg.13(5), whenever an invoice is considered unsatisfactory, the Comptroller may require the importer to make a deposit for the production of the necessary invoice.
+- **Answer 2, result:** The deposit is refunded after duty adjustment once produced (reg.13(6)) or paid into the Consolidated Fund if not produced (reg.13(7)).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -33,7 +37,8 @@ sources:
 
 {% why %}
 - **reg.9(2), purpose:** The unit of time "for the purpose of calculating overtime shall be one hour, and any portion of one hour, shall count as a complete unit".
-- **reg.15(1):** Under reg.15(1), the importer must "produce such documentary evidence including bank drafts, copies of orders, copies of confirmation of order, catalogues, price lists and other documents as may be in his possession in support of such provisional bill of entry and the amount of estimated duty together with such sum as may be required as deposit under section 39 of the Act".
+- **reg.15(1):** Under reg.15(1), the importer must "produce such documentary evidence including bank drafts, copies of orders, copies of confirmation of order, catalogues, price lists and other documents as may be in his possession".
+- **reg.15(1) (continued):** Under reg.15(1), the evidence is "in support of such provisional bill of entry and the amount of estimated duty together with such sum as may be required as deposit under section 39 of the Act".
 - **reg.16(4):** An unidentifiable short-landed package involving the least duty shall "be assumed to be the one short landed".
 - For regulations reg.13 and reg.14, the Regulations do not state their purpose.
 {% endwhy %}
@@ -215,7 +220,8 @@ Officer can:
 - Assume that an unidentifiable short-landed package is the package involving the least amount of duty or excise duty among those imported by the importer (reg.16(4)).
 
 Officer cannot:
-- Cannot allow a refund before the import manifest is amended by the master or agent, unless an officer verified the shortage prior to removal from Customs control, or where the claim is less than 200 rupees on any one consignment (reg.16(2)–(3)).
+- Cannot allow a refund before the import manifest is amended by the master or agent (reg.16(2)).
+- Cannot allow a refund unless an officer verified the shortage prior to removal from Customs control, or where the claim is less than 200 rupees on any one consignment (reg.16(3)).
 
 {% limits %}
 - **Time limit:** Under reg.14, unclaimed temporary-admission deposits are transferred to the Consolidated Fund only after 6 months from the expiry of the temporary admission period.

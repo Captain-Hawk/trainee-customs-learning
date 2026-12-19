@@ -17,9 +17,11 @@ sources:
 
 {% floorCase %}
 - **Situation:** A proper officer at the port inspects a consignment of imported goods valued at 750,000 rupees and suspects that the items are prohibited imports under another enactment.
-- **Importer challenge:** The importer protests that Customs has no authority to hold up clearance while waiting for another ministry to respond, and asks how long the goods can be kept and whether Customs can also demand proof of how the purchase was funded.
+- **Importer challenge:** The importer protests that Customs has no authority to hold up clearance while waiting for another ministry to respond.
+- **Importer's questions:** The importer asks how long the goods can be kept and whether Customs can also demand proof of how the purchase was funded.
 ---answer---
-- **Answer 1:** Under Customs Act s.25C(1), where a proper officer suspects that prohibited goods have been imported, the officer must detain the goods and consult the Forensic Science Laboratory, the Mauritius Police Force, the Ministry responsible for the subject of commerce, or another relevant Government agency to confirm whether they are prohibited.
+- **Answer 1:** Under Customs Act s.25C(1), where a proper officer suspects that prohibited goods have been imported, the officer must detain the goods.
+- **Answer 1, consultation:** The officer must consult the Forensic Science Laboratory, the Mauritius Police Force, the Ministry responsible for the subject of commerce, or another relevant Government agency to confirm whether they are prohibited (s.25C(1)).
 - **Response deadline:** The consulted agency must respond within 30 days from the date of the request (s.25C(2)), and if it does not respond within that period, the Director-General may clear the goods (s.25C(3)).
 - **Answer 2:** In addition, because the goods are valued at at least 500,000 rupees, the Director-General must, on a risk management basis, require the importer to substantiate details of the source of funds used to purchase them (s.16AA).
 {% endfloorCase %}

@@ -21,7 +21,9 @@ sources:
 - **Officer review:** An officer reviews both matters.
 ---answer---
 - **Answer 1:** Under Excise Regulations reg.96, a licensed retailer of liquor, rum, local rum, and compounded spirits may only obtain those products from a wholesale dealer.
-- **Answer 2:** Under reg.97, no person licensed to sell rum, local rum, or compounded spirits may sell, store, or have on licensed premises or in any adjoining room any rum, local rum, or compounded spirits of less than 37 per cent ABV, so 35 per cent ABV in an adjoining room is prohibited.
+- **Answer 2:** Under reg.97, no person licensed to sell rum, local rum, or compounded spirits may sell, store, or have on licensed premises or in any adjoining room any such spirits.
+- **Answer 2, strength:** The ban covers rum, local rum, or compounded spirits of less than 37 per cent ABV (reg.97).
+- **Answer 2, result:** 35 per cent ABV in an adjoining room is prohibited (reg.97).
 - **Answer 3:** For the food-flavouring company, reg.95(1)(d) and (2)(a) require the application to state why denatured alcohol cannot be used and require the Director-General to be satisfied that denatured alcohol cannot be used before granting the application.
 {% endfloorCase %}
 

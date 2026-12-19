@@ -398,7 +398,9 @@ Officer cannot:
 - **Time limit:** Under Customs Regulations reg.77(1), an importer must claim official samples within one week after the passing of the perfect entry to have them returned as far as possible.
 - **Boundary:** Under Customs Regulations reg.90(8), no visitor refund may be made if the aggregate refundable amount before deducting administrative charges is less than 300 rupees.
 - **Time limit:** Under Customs Regulations reg.90(9), transferred goods remaining unclaimed for 8 days from the date of departure must be handed over to the proper officer.
-- **Time limit:** Under Customs Regulations reg.90(10)–(11), shop operators must file monthly returns and pay within 20 days after month-end, carry out annual physical stocktaking within 1 month of each 12-month period, and submit an auditor-certified stock statement within 1 month after the stocktaking month.
+- **Time limit:** Under Customs Regulations reg.90(10)–(11), shop operators must file monthly returns and pay within 20 days after month-end.
+- **Time limit, stocktaking:** Shop operators must carry out annual physical stocktaking within 1 month of each 12-month period (reg.90(10)–(11)).
+- **Time limit, stock statement:** They must submit an auditor-certified stock statement within 1 month after the stocktaking month (reg.90(10)–(11)).
 - **Time limit:** Under Customs Regulations reg.90(15), the approved person must submit the monthly Voucher Scheme return not later than 25 days after month-end.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}

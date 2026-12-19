@@ -12,11 +12,16 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A returning Mauritian Ambassador applies under Part IA Sub-Part B item 18 for 100 per cent excise duty exemption on a 3-year-old 1,950 c.c. motor car purchased in the country of posting, while a Senior Investigator at the Financial Crimes Commission with 6 years' service in that grade applies under item 28 for a 2-year-old 1,500 c.c. motor car.
+- **Situation:** A returning Mauritian Ambassador applies under Part IA Sub-Part B item 18 for 100 per cent excise duty exemption on a 3-year-old 1,950 c.c. motor car purchased in the country of posting.
+- **Second applicant:** A Senior Investigator at the Financial Crimes Commission with 6 years' service in that grade applies under item 28 for a 2-year-old 1,500 c.c. motor car.
 - **Question:** What approval or concession applies to each?
 ---answer---
-- **Ambassador's car:** Under Part IA, Sub-Part B, item 18(1), the Ambassador may receive 100 per cent of the excise duty payable on a motor car up to 4 years old not exceeding 2,000 c.c. or 180 kW purchased in the country of posting, granted once only and subject to the approval of the High-Powered Committee (First Schedule, Part IA, Sub-Part B, item 18).
-- **Investigator's car:** Under item 28(a), the Senior Investigator with at least 5 years' service in that grade qualifies for 70 per cent of the excise duty payable on a motor car not more than 4 years old with an engine capacity not exceeding 1,600 c.c., granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 28).
+- **Ambassador's car:** Under Part IA, Sub-Part B, item 18(1), the Ambassador may receive 100 per cent of the excise duty payable on a motor car (First Schedule, Part IA, Sub-Part B, item 18).
+- **Ambassador's car, age and size:** The car must be up to 4 years old, not exceed 2,000 c.c. or 180 kW, and be purchased in the country of posting (First Schedule, item 18).
+- **Ambassador's car, limits:** It is granted once only and subject to the approval of the High-Powered Committee (First Schedule, Part IA, Sub-Part B, item 18).
+- **Investigator's car:** Under item 28(a), the Senior Investigator with at least 5 years' service in that grade qualifies for 70 per cent of the excise duty payable on a motor car (First Schedule, Part IA, Sub-Part B, item 28).
+- **Investigator's car, age and size:** The car must be not more than 4 years old with an engine capacity not exceeding 1,600 c.c. (First Schedule, item 28).
+- **Investigator's car, limits:** It is granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 28).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -42,29 +47,104 @@ Note: All information in red is being implemented as administrative measures pen
 - The remaining fifteen active entries in Part IA, Sub-Part B (items 16 to 30, including item 20A and omitting deleted item 24) specify the amount of concession—again labelled "AMOUNT OF CONCESSION" in the Schedule—for contract Responsible.
 - Accounting Officers, contract executives, returning Ambassadors, primary-school heads and educators of the Roman Catholic Education Authority and Hindu Education Authority, five tiers of Financial Crimes Commission officers, and the Director of the Institute for Judicial and Legal Studies.
 
-| Item No. | Body, organisation or person | Rate of excise duty |
-|---|---|---|
-| 16 | (a) Contract officers appointed in the capacity of Responsible and Accounting Officer against established posts referred to in paragraph 16.2.121(i) of Volume 1 of the PRB Report 2026 and who have not opted for the (chauffeur-driven) Government official car; (b) Contract officers appointed in the capacity of Responsible and Accounting Officer against established posts referred to in paragraph 16.2.121(ii) of Volume 1 of the PRB Report 2026 and who have not opted for the (self-driven) Government official car. | 100 per cent of the excise duty payable on the motor car. |
-| 17 | A contract officer appointed in an executive capacity against an established post but not in a Responsible and Accounting position referred to in paragraph 16.2.165 of Volume 1 of the PRB Report 2026. | As applicable for corresponding grades in the service. |
-| 18 | Ambassadors returning to Mauritius after a tour of service in a mission abroad | 100 per cent of the excise duty payable on the motor car. |
-| 19 | Head of School Management and Curriculum/Training employed in a primary school of the Roman Catholic Education Authority drawing a monthly basic salary of 80,000 rupees or more and who has not opted for the monthly car allowance in lieu of duty exemption. | 100 per cent of the excise duty payable on the motor car. |
-| 20 | Head of Primary employed in a primary school of the Roman Catholic Education Authority drawing a monthly basic salary of 67,900 rupees or more and who has not opted for the monthly car allowance in lieu of duty exemption. | 100 per cent of the excise duty payable on the motor car. |
-| 20A | Head of Primary employed in a primary school of the Roman Catholic Education Authority drawing a monthly basic salary below 67,900 rupees and who has not opted for the monthly car allowance in lieu of duty exemption. | 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher; or Up to 250,000 rupees of the excise duty payable on the motor car; or 85 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher; or 100 per cent of the excise duty payable on the motor car. |
-| 21 | Head of School Management and Curriculum/Training employed in a primary school of the Roman Catholic Education Authority drawing a monthly basic salary below 80,000 rupees and who has not opted for the monthly car allowance in lieu of duty exemption. | 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher; or Up to 250,000 rupees of the excise duty payable on the motor car; or 85 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher; or 100 per cent of the excise duty payable on the motor car. |
-| 22 | (a) Conseiller Pedagogique employed in a primary school of the Roman Catholic Education Authority; or (b) School Inspector employed in a primary school of the Hindu Education Authority, who has not opted for the monthly car allowance in lieu of duty exemption. | 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher; or Up to 250,000 rupees of the excise duty payable on the motor car; or 85 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher; or 100 per cent of the excise duty payable on the motor car. |
-| 23 | Employees of primary schools of the Roman Catholic Education Authority or Hindu Education Authority (Head Master, Deputy Head Master, Mentor, Health and Physical Education Instructor, and Primary School Educator) who have never benefited from duty exemption on the purchase of a car and reckon at least 22 years’ service and draw a monthly basic salary of 51,200 rupees or more. | 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher; or Up to 250,000 rupees of the excise duty payable on the motor car. |
-| 25 | Officers of the Financial Crimes Commission (Chief Legal Adviser; Directors of Corporate Services, Education and Preventive, Asset Recovery and Management, and Investigations Divisions; Secretary to the Financial Crimes Commission). | 100 per cent of the excise duty payable on the motor car. |
-| 26 | Officers of the Financial Crimes Commission (Heads of Assets Recovery, Declaration of Assets, Unexplained Wealth, Financial Crimes, Financing of Drug Dealings, Administration and International Investigations Units, and Education and Preventive and Corporate Services Divisions). | 100 per cent of the excise duty payable on the motor car. |
-| 27 | Officers of the Financial Crimes Commission (Senior Digital Forensic, Legal Adviser, Attorney, specified Chief Officers, Chief Investigator, Senior Legal Officer, Senior Attorney, Officer-in-Charge (Prosecution), Staff Officer, specified Managers, Internal Auditor, Principal Legal Adviser, and Principal Attorney). | 100 per cent of the excise duty payable on the motor car. |
-| 28 | Officers of the Financial Crimes Commission (specified Senior Officers, Senior Investigator, Senior Editor, Marketing Specialist, and Data Analyst) who reckon at least 5 years’ service in that grade at the Financial Crimes Commission (including service at the former ICAC, IRSA, or ARID). | 70 per cent of the excise duty payable on the motor car; or Up to 200,000 rupees of the excise duty payable on the motor car. |
-| 29 | Officers holding substantive appointment at the Financial Crimes Commission who have never benefitted from duty exemption on the purchase of a car and reckon an aggregate of at least 22 years’ service in the public service and at the Financial Crimes Commission and draw a monthly salary of 43,301 rupees or more. | 70 per cent of the excise duty payable on the motor car; or Up to 200,000 rupees of the excise duty payable on the motor car. |
-| 30 | Director of the Institute for Judicial and Legal Studies | 100 per cent of the excise duty payable on the motor car. |
+**Item 16**
+- **Who (a):** Contract officers appointed in the capacity of Responsible and Accounting Officer against established posts referred to in paragraph 16.2.121(i) of Volume 1 of the PRB Report 2026.
+- **Condition (a):** They have not opted for the (chauffeur-driven) Government official car.
+- **Who (b):** Contract officers appointed in the capacity of Responsible and Accounting Officer against established posts referred to in paragraph 16.2.121(ii) of Volume 1 of the PRB Report 2026.
+- **Condition (b):** They have not opted for the (self-driven) Government official car.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 17**
+- **Who:** A contract officer appointed in an executive capacity against an established post but not in a Responsible and Accounting position referred to in paragraph 16.2.165 of Volume 1 of the PRB Report 2026.
+- **Rate:** As applicable for corresponding grades in the service.
+
+**Item 18**
+- **Who:** Ambassadors returning to Mauritius after a tour of service in a mission abroad.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 19**
+- **Who:** Head of School Management and Curriculum/Training employed in a primary school of the Roman Catholic Education Authority drawing a monthly basic salary of 80,000 rupees or more.
+- **Condition:** Has not opted for the monthly car allowance in lieu of duty exemption.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 20**
+- **Who:** Head of Primary employed in a primary school of the Roman Catholic Education Authority drawing a monthly basic salary of 67,900 rupees or more.
+- **Condition:** Has not opted for the monthly car allowance in lieu of duty exemption.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 20A**
+- **Who:** Head of Primary employed in a primary school of the Roman Catholic Education Authority drawing a monthly basic salary below 67,900 rupees.
+- **Condition:** Has not opted for the monthly car allowance in lieu of duty exemption.
+- **Rate, option 1:** 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher.
+- **Rate, option 2:** Up to 250,000 rupees of the excise duty payable on the motor car.
+- **Rate, option 3:** 85 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher.
+- **Rate, option 4:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 21**
+- **Who:** Head of School Management and Curriculum/Training employed in a primary school of the Roman Catholic Education Authority drawing a monthly basic salary below 80,000 rupees.
+- **Condition:** Has not opted for the monthly car allowance in lieu of duty exemption.
+- **Rate, option 1:** 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher.
+- **Rate, option 2:** Up to 250,000 rupees of the excise duty payable on the motor car.
+- **Rate, option 3:** 85 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher.
+- **Rate, option 4:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 22**
+
+**Who and condition**
+
+- **Who (a):** Conseiller Pedagogique employed in a primary school of the Roman Catholic Education Authority.
+- **Who (b):** School Inspector employed in a primary school of the Hindu Education Authority.
+- **Condition:** Has not opted for the monthly car allowance in lieu of duty exemption.
+
+**Rate options**
+
+- **Rate, option 1:** 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher.
+- **Rate, option 2:** Up to 250,000 rupees of the excise duty payable on the motor car.
+- **Rate, option 3:** 85 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher.
+- **Rate, option 4:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 23**
+- **Who:** Employees of primary schools of the Roman Catholic Education Authority or Hindu Education Authority (Head Master, Deputy Head Master, Mentor, Health and Physical Education Instructor, and Primary School Educator).
+- **Condition:** They have never benefited from duty exemption on the purchase of a car.
+- **Service and salary:** They reckon at least 22 years’ service and draw a monthly basic salary of 51,200 rupees or more.
+- **Rate, option 1:** 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is the higher.
+- **Rate, option 2:** Up to 250,000 rupees of the excise duty payable on the motor car.
+
+**Item 25**
+- **Who:** Officers of the Financial Crimes Commission (Chief Legal Adviser; Directors of Corporate Services, Education and Preventive, Asset Recovery and Management, and Investigations Divisions; Secretary to the Financial Crimes Commission).
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 26**
+- **Who:** Officers of the Financial Crimes Commission (Heads of Assets Recovery, Declaration of Assets, Unexplained Wealth, Financial Crimes, Financing of Drug Dealings, Administration and International Investigations Units, and Education and Preventive and Corporate Services Divisions).
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 27**
+- **Who:** Officers of the Financial Crimes Commission (Senior Digital Forensic, Legal Adviser, Attorney, specified Chief Officers, Chief Investigator, Senior Legal Officer, Senior Attorney, Officer-in-Charge (Prosecution), Staff Officer, specified Managers, Internal Auditor, Principal Legal Adviser, and Principal Attorney).
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
+
+**Item 28**
+- **Who:** Officers of the Financial Crimes Commission (specified Senior Officers, Senior Investigator, Senior Editor, Marketing Specialist, and Data Analyst).
+- **Condition:** They reckon at least 5 years’ service in that grade at the Financial Crimes Commission (including service at the former ICAC, IRSA, or ARID).
+- **Rate, option 1:** 70 per cent of the excise duty payable on the motor car.
+- **Rate, option 2:** Up to 200,000 rupees of the excise duty payable on the motor car.
+
+**Item 29**
+- **Who:** Officers holding substantive appointment at the Financial Crimes Commission.
+- **Condition:** They have never benefitted from duty exemption on the purchase of a car.
+- **Service and salary:** They reckon an aggregate of at least 22 years’ service in the public service and at the Financial Crimes Commission and draw a monthly salary of 43,301 rupees or more.
+- **Rate, option 1:** 70 per cent of the excise duty payable on the motor car.
+- **Rate, option 2:** Up to 200,000 rupees of the excise duty payable on the motor car.
+
+**Item 30**
+- **Who:** Director of the Institute for Judicial and Legal Studies.
+- **Rate:** 100 per cent of the excise duty payable on the motor car.
 
 - The MRA copy dated 1 October 2026 marks some entries in red as administrative measures pending gazetting; check the colour of an item in the PDF before relying on it.
 
 Officer can:
 - Count prior service at the former Independent Commission Against Corruption, the former Integrity Reporting Services Agency, or the former Asset Recovery Investigation Division toward the 5-year grade service requirement under item 28 (First Schedule, Part IA, Sub-Part B, item 28).
-- Grant a replacement-car exemption or concession where the Director-General is satisfied that the original motor car is damaged in an accident and is a total loss, subject to any 4-year-from-clearance time limit or once-only restriction stated in the applicable item (First Schedule, Part IA, Sub-Part B, items 16–30).
+- Grant a replacement-car exemption or concession where the Director-General is satisfied that the original motor car is damaged in an accident and is a total loss.
+- Grant it subject to any 4-year-from-clearance time limit or once-only restriction stated in the applicable item (First Schedule, Part IA, Sub-Part B, items 16–30).
 
 Officer cannot:
 - Cannot grant the returning-Ambassador exemption under item 18 without the approval of the High-Powered Committee, or more than once (First Schedule, Part IA, Sub-Part B, item 18).

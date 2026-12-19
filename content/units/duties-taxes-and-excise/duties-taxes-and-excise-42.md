@@ -19,7 +19,9 @@ sources:
 - **Tyre claim:** Separately, a tyre retreader claims a refund under s.52B(1) for 40 locally retreaded tyres.
 - **Question:** What rates and formula apply to each claim?
 ---answer---
-- **Plastic refund:** Under the Fourth Schedule [Section 52A(1)], the formula is `A = (R x Q) - P` with `R = Rs 30 per kg` for waste plastic bottles recycled into reusable goods, `Q = 1,500 kg` (cumulative Q1 + Q2), and `P = Rs 15,000` already refunded, giving `A = (30 x 1,500) - 15,000 = Rs 30,000`.
+- **Plastic refund:** Under the Fourth Schedule [Section 52A(1)], the formula is `A = (R x Q) - P` with `R = Rs 30 per kg` for waste plastic bottles recycled into reusable goods.
+- **Plastic refund, quantities:** `Q = 1,500 kg` (cumulative Q1 + Q2) and `P = Rs 15,000` already refunded (Fourth Schedule).
+- **Plastic refund, result:** `A = (30 x 1,500) - 15,000 = Rs 30,000` (Fourth Schedule).
 - **Tyre refund:** Under the Sixth Schedule [Section 52B(1)], the rate `R` for any tyre retreaded locally is `Rs 25` per tyre under item (B).
 {% endfloorCase %}
 

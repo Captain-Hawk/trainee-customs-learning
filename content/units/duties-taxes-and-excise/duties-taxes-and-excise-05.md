@@ -17,11 +17,15 @@ sources:
 
 {% floorCase %}
 - **Situation:** In mid-April, ahead of the National Budget, a beverage manufacturer tries to enter double its usual monthly volume of excisable goods listed in Part I of the Eighth Schedule for home consumption.
-- **Consolidated entry:** Separately, a bottler of water authorised to submit a consolidated monthly bill of entry asks when its June consolidated entry must be validated and paid, and what happens if it disputes the excise duty demanded at clearance.
+- **Consolidated entry:** Separately, a bottler of water authorised to submit a consolidated monthly bill of entry asks when its June consolidated entry must be validated and paid.
+- **Dispute:** The bottler also asks what happens if it disputes the excise duty demanded at clearance.
 ---answer---
-- **Answer 1:** Under Excise Act s.3F(1), (5), and (6), 1 April until the day after the National Budget presentation is a "controlled period" during which the Director-General may limit quantities entered for home consumption to combat excise duty forestalling, and no manufacturer may enter more than its allocated allowable quantity.
-- **Answer 2:** For the authorised water bottler, s.4(3)(c)(ii) and (d)(ii) require both validation of the June consolidated bill of entry and payment of excise duty not later than 2 days before the end of June (unlike other months, which validate at month-end and pay within 5 working days).
-- **Answer 3:** If a dispute arises on a validated bill of entry, s.5(1)(a) and (aa) allow the owner to pay under protest, obtain clearance, and receive a notice of assessment by registered post within 5 working days, with 28 days to object under s.5(1)(b).
+- **Answer 1:** Under Excise Act s.3F(1), (5), and (6), 1 April until the day after the National Budget presentation is a "controlled period" during which the Director-General may limit quantities entered for home consumption to combat excise duty forestalling.
+- **Answer 1, result:** No manufacturer may enter more than its allocated allowable quantity (s.3F(6)).
+- **Answer 2:** For the authorised water bottler, s.4(3)(c)(ii) and (d)(ii) require both validation of the June consolidated bill of entry and payment of excise duty not later than 2 days before the end of June.
+- **Answer 2, other months:** Unlike June, other months validate at month-end and pay within 5 working days (s.4(3)).
+- **Answer 3:** If a dispute arises on a validated bill of entry, s.5(1)(a) and (aa) allow the owner to pay under protest, obtain clearance, and receive a notice of assessment by registered post within 5 working days.
+- **Answer 3, objection:** The owner has 28 days to object under s.5(1)(b).
 {% endfloorCase %}
 
 {% streetRule %}
@@ -89,8 +93,10 @@ before the controlled period or during the controlled period.
 
 ### What s.3F means
 
-- To combat excise duty forestalling ahead of an anticipated budget rate increase, the Director-General may cap the quantities of Part I Eighth Schedule excisable goods entered for home consumption during the controlled period (from 1 April to the day after the National Budget presentation, or another prescribed period).
-- Existing importers and manufacturers receive formula-based allocations under Part II of the Eighth Schedule, while new entrants apply for scaled allocations (100%, 75%, 50%, or 25% depending on when they start), and no one may enter quantities exceeding their allocation.
+- To combat excise duty forestalling ahead of an anticipated budget rate increase, the Director-General may cap the quantities of Part I Eighth Schedule excisable goods entered for home consumption during the controlled period.
+- The controlled period runs from 1 April to the day after the National Budget presentation, or another prescribed period.
+- Existing importers and manufacturers receive formula-based allocations under Part II of the Eighth Schedule.
+- New entrants apply for scaled allocations (100%, 75%, 50%, or 25% depending on when they start), and no one may enter quantities exceeding their allocation.
 
 Officer can:
 - Limit home-consumption entries of Part I Eighth Schedule excisable goods during a controlled period to the allowable quantities in s.3F(2) and notify traders of their allocations (s.3F(1)–(4)).
@@ -287,7 +293,8 @@ Repealed — Excise Act s.6 (Claim for excise duty short paid – Repealed w.e.f
 {% limits %}
 - **Controlled period scope:** Under s.3F(1), (5), and (6), anti-forestalling caps apply only during the controlled period (1 April to the day after National Budget presentation, or prescribed period) to Part I Eighth Schedule goods.
 - **Entry exceptions:** Under s.4(1), molasses and sugar cane juice are excluded from the s.4(1) entry requirement; under s.4(3)(c)–(d), June consolidated entries must be both validated and paid not later than 2 days before month-end.
-- **Dispute deadlines:** Under s.5(1)(aa)(ii), a notice of assessment after payment under protest must be sent within 5 working days; post-clearance notices have a 2-year limit (3 years for undisclosed valuation information); objections must be filed within 28 days and determined within 4 months or they are considered allowed.
+- **Dispute deadlines:** Under s.5(1)(aa)(ii), a notice of assessment after payment under protest must be sent within 5 working days; post-clearance notices have a 2-year limit (3 years for undisclosed valuation information).
+- **Objection timing:** Objections must be filed within 28 days and determined within 4 months or they are considered allowed.
 {% endlimits %}
 
 {% recall %}

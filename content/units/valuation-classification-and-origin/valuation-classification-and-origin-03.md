@@ -18,8 +18,10 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** An importer declares industrial machinery from a related foreign supplier and lists a separate charge on the invoice for post-importation installation and technical assistance in Mauritius, while also paying a buying commission to an agent and a trademark royalty to the supplier.
-- **Amounts involved:** The officer checks whether the transaction value under section 18A can be accepted and how each cost must be treated; if transaction value fails and two qualifying identical-goods transaction values exist at different prices, the officer must decide which one to use.
+- **Situation:** An importer declares industrial machinery from a related foreign supplier and lists a separate charge on the invoice for post-importation installation and technical assistance in Mauritius.
+- **Other payments:** The importer is also paying a buying commission to an agent and a trademark royalty to the supplier.
+- **Amounts involved:** The officer checks whether the transaction value under section 18A can be accepted and how each cost must be treated.
+- **Identical goods:** If transaction value fails and two qualifying identical-goods transaction values exist at different prices, the officer must decide which one to use.
 ---answer---
 - **Answer 1:** Under Customs Regulations reg.10A(2)(a) and (3), transaction value may be accepted only if the transaction is at arm's length as if between unrelated persons.
 - **Answer 2:** If accepted, buying commissions are excluded from additions under reg.10A(1)(a)(i), trademark royalties must be added under reg.10A(1)(a)(iii), and post-importation installation and technical assistance costs are deducted if distinguished from the price paid or payable under reg.10A(1)(b).

@@ -21,7 +21,8 @@ sources:
 - **Question:** What application form is required, how must the repacked cartons be stored, and what happens to the unpacked balance?
 ---answer---
 - **Answer 1:** Under Customs Regulations reg.52, an application for authorisation to carry on operations under section 82 of the Act must be made on Form No. 17 of the First Schedule.
-- **Answer 2:** Under reg.53(1) and (3)(a), spirits and wines in cask or drum may be repacked into packages allowed by the Director-General, and under reg.53(2), unless removed at once, repacked goods must be stored in the warehouse separate from other packages.
+- **Answer 2:** Under reg.53(1) and (3)(a), spirits and wines in cask or drum may be repacked into packages allowed by the Director-General.
+- **Answer 2, storage:** Under reg.53(2), unless removed at once, repacked goods must be stored in the warehouse separate from other packages.
 - **Answer 3:** Under reg.53(4) (and reg.54(2) for reduced or blended wines or spirits not packed immediately into authorised containers), duty, excise duty, and taxes must be paid at once on any balance not repacked or packed.
 {% endfloorCase %}
 

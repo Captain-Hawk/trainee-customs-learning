@@ -17,10 +17,15 @@ sources:
 
 {% floorCase %}
 - **Situation:** A ship takes on board duty-free cigarettes, spirits, and marine lubricants as stores, as well as bunker fuel authorised for an eligible vessel.
-- **Seal and drawback:** Before the ship departs on its outward voyage, an officer finds that the seal on the cigarettes and spirits locker has been unlawfully broken, and the agent also asks whether drawback on a separate consignment of re-exported goods can be paid before the ship leaves Mauritius.
+- **Seal:** Before the ship departs on its outward voyage, an officer finds that the seal on the cigarettes and spirits locker has been unlawfully broken.
+- **Drawback:** The agent also asks whether drawback on a separate consignment of re-exported goods can be paid before the ship leaves Mauritius.
 ---answer---
-- **Answer 1:** Under Customs Act s.104(a), tobacco, cigars, cigarettes, spirits, wine, ale, or beer taken on board free of duty, excise duty, and taxes must be placed under seal by an officer and remain under seal until the ship has left Mauritius on the outward voyage, whereas marine lubricants may be placed without seal under s.104(b) if the Director-General is satisfied they are solely for servicing or maintenance.
-- **Answer 2:** Under s.105(1), unlawfully opening, altering, or breaking a seal under s.104(a) is an offence by the master carrying a fine up to 100,000 rupees (if value does not exceed 1,500 rupees) or the higher of 3 times the underpaid duty, excise duty, and taxes or 200,000 rupees (if value exceeds 1,500 rupees).
+- **Answer 1, seal:** Under Customs Act s.104(a), tobacco, cigars, cigarettes, spirits, wine, ale, or beer taken on board free of duty, excise duty, and taxes must be placed under seal by an officer (s.104(a)).
+- **Answer 1, duration:** The goods remain under seal until the ship has left Mauritius on the outward voyage (s.104(a)).
+- **Answer 1, lubricants:** Marine lubricants may be placed without seal under s.104(b) if the Director-General is satisfied they are solely for servicing or maintenance.
+- **Answer 2, offence:** Under s.105(1), unlawfully opening, altering, or breaking a seal under s.104(a) is an offence by the master, punishable by a fine.
+- **Answer 2, lower value:** The fine is up to 100,000 rupees if the value does not exceed 1,500 rupees (s.105(1)).
+- **Answer 2, higher value:** If the value exceeds 1,500 rupees, the fine is the higher of 3 times the underpaid duty, excise duty, and taxes or 200,000 rupees (s.105(1)).
 - **Answer 3:** Under s.106(3), no payment of drawback may be made until the ship carrying the goods has left Mauritius, unless the goods are admitted into a freeport zone exclusively for export under s.106(4).
 {% endfloorCase %}
 
@@ -33,7 +38,8 @@ sources:
 
 {% why %}
 - **s.105:** The section does not state its purpose.
-- **s.106(1), purpose:** The section applies "for the purpose of undergoing processing (including repacking, sorting and grading), manufacturing or repair and are thereafter exported, duty and excise duty paid at the time of import of such goods may be repaid as drawback on such conditions as may be prescribed".
+- **s.106(1), purpose:** The section applies "for the purpose of undergoing processing (including repacking, sorting and grading), manufacturing or repair and are thereafter exported".
+- **s.106(1) (continued):** It adds that "duty and excise duty paid at the time of import of such goods may be repaid as drawback on such conditions as may be prescribed".
 - **s.104, s.105A:** The Act does not state their purpose.
 {% endwhy %}
 
