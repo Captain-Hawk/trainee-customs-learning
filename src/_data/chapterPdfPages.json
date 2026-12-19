@@ -14,49 +14,54 @@
     "file": "chapter-3-arrival-and-reporting.pdf",
     "pages": 65
   },
-  "declaration-and-clearance": {
+  "passengers-and-crew": {
     "chapterNumber": 4,
-    "file": "chapter-4-declaration-and-clearance.pdf",
+    "file": "chapter-4-passengers-and-crew.pdf",
+    "pages": 18
+  },
+  "declaration-and-clearance": {
+    "chapterNumber": 5,
+    "file": "chapter-5-declaration-and-clearance.pdf",
     "pages": 57
   },
   "valuation-classification-and-origin": {
-    "chapterNumber": 5,
-    "file": "chapter-5-valuation-classification-and-origin.pdf",
+    "chapterNumber": 6,
+    "file": "chapter-6-valuation-classification-and-origin.pdf",
     "pages": 59
   },
   "duties-taxes-and-excise": {
-    "chapterNumber": 6,
-    "file": "chapter-6-duties-taxes-and-excise.pdf",
+    "chapterNumber": 7,
+    "file": "chapter-7-duties-taxes-and-excise.pdf",
     "pages": 245
   },
   "warehousing": {
-    "chapterNumber": 7,
-    "file": "chapter-7-warehousing.pdf",
+    "chapterNumber": 8,
+    "file": "chapter-8-warehousing.pdf",
     "pages": 54
   },
   "special-regimes": {
-    "chapterNumber": 8,
-    "file": "chapter-8-special-regimes.pdf",
+    "chapterNumber": 9,
+    "file": "chapter-9-special-regimes.pdf",
     "pages": 86
   },
   "export": {
-    "chapterNumber": 9,
-    "file": "chapter-9-export.pdf",
+    "chapterNumber": 10,
+    "file": "chapter-10-export.pdf",
     "pages": 49
   },
   "prohibited-and-restricted-goods": {
-    "chapterNumber": 10,
-    "file": "chapter-10-prohibited-and-restricted-goods.pdf",
+    "chapterNumber": 11,
+    "file": "chapter-11-prohibited-and-restricted-goods.pdf",
     "pages": 27
   },
   "offences-seizure-and-penalties": {
-    "chapterNumber": 11,
-    "file": "chapter-11-offences-seizure-and-penalties.pdf",
+    "chapterNumber": 12,
+    "file": "chapter-12-offences-seizure-and-penalties.pdf",
     "pages": 66
   },
   "drugs-and-smuggling": {
-    "chapterNumber": 12,
-    "file": "chapter-12-drugs-and-smuggling.pdf",
+    "chapterNumber": 13,
+    "file": "chapter-13-drugs-and-smuggling.pdf",
     "pages": 9
   }
 }

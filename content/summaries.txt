@@ -391,3 +391,21 @@
 - Dangerous drugs unlawfully imported or possessed can be seized. | s.151(1)(h) CA
 - Refusing a Magistrate-ordered medical examination for drugs hidden in the body carries a fine of up to Rs 1 million and up to 10 years in prison. | s.132(5) CA
 - The Director-General can authorise a controlled delivery of suspect dutiable goods to identify the people involved. | s.142A(1) CA
+
+
+# n
+## What a passenger can bring
+- A passenger aged 18 or over gets one alcohol and tobacco option: 250 g tobacco + 1 litre spirits + 2 litres wine, ale or beer, or 250 g tobacco + 2 litres spirits, or 250 g tobacco + 4 litres wine, ale or beer. | item E8 CTA
+- Duty and VAT are payable on alcohol and tobacco above the allowance, even when bought at a duty-free shop. | item E8 CTA
+- Other goods are duty-free up to a total value of Rs 30,000 for a passenger aged 12 or over on a Mauritian passport, and Rs 15,000 for anyone under 12 or on another passport. | item E10 CTA
+- Tobacco, wines and spirits, arms and ammunition and goods for sale are never in the value allowance. | item E10 CTA
+- Clothes, personal effects and work tools for the passenger's own use, belonging to and accompanying the passenger, are duty-free. | item E8 CTA
+## Rodrigues, residents and currency
+- From Rodrigues, goods bought there and carried as accompanied luggage are duty-free up to Rs 20,000, or Rs 10,000 for a passenger under 12. | s.116C(3) CA
+- New residents, citizens returning after at least 1 year abroad, non-citizens coming to work and citizens back from an official government tour bring their household effects duty-free within 6 months of their last arrival. | item E9 CTA
+- Currency, bearer negotiable instruments, precious stones and metals or high-value goods over Rs 500,000 are declared, arriving or leaving. | s.131A(1) CA; reg.81 CR
+## Channels and crew
+- Entering the green channel is a declaration of nothing prohibited, restricted or dutiable and nothing over Rs 500,000; being found with any of it is an offence and the goods are liable to seizure. | reg.80(2) CR; reg.80(3) CR
+- Goods for sale carried in baggage are declared as cargo on a bill of entry. | reg.82(2) CR
+- The master and each crew member can keep per day 30 g tobacco, 150 cc spirits, 300 cc wine and 500 cc ale or beer from stores already on board, for their own use on board while in Mauritius. | reg.63(1) CR; reg.63(2) CR
+- None of the crew allowance is landed without paying duty, excise duty and taxes. | reg.63(3) CR

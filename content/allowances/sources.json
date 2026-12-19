@@ -1,0 +1,4 @@
+{
+ "CTA": {"file": "sources/text/customs-tariff-act-part-ii.txt", "items": {"E8": [52, 86], "E9": [89, 130], "E10": [131, 148], "E96": [460, 481]}},
+ "FA2025": {"file": "sources/extra/finance-act-2025.txt", "items": {"E8": [1210, 1235], "E96": [1257, 1293]}}
+}

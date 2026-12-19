@@ -1070,3 +1070,44 @@ $alc-chapter-colours: (
     display: none !important;
   }
 }
+
+
+// Prompt 15: Chapter n (Passengers and crew) & printable passenger guide
+.alc-chapter-opener--n {
+  background-color: govuk-colour("green");
+  color: #ffffff;
+}
+.alc-card--n {
+  border-top-color: govuk-colour("green");
+}
+.alc-chapter-unit-card--n {
+  border-left-color: govuk-colour("green");
+}
+.alc-unit-band--n {
+  background-color: govuk-colour("green");
+  color: #ffffff;
+}
+.alc-summary--n {
+  border-top-color: govuk-colour("green");
+}
+.allowance-change {
+  border-left-color: govuk-colour("red");
+}
+@media print {
+  html.alc-print-guide-only body * {
+    visibility: hidden;
+  }
+  html.alc-print-guide-only .alc-passenger-guide,
+  html.alc-print-guide-only .alc-passenger-guide * {
+    visibility: visible;
+  }
+  html.alc-print-guide-only .alc-passenger-guide {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+  html.alc-print-guide-only .alc-passenger-guide .alc-no-print {
+    display: none !important;
+  }
+}

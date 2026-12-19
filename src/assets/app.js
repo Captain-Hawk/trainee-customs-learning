@@ -377,6 +377,17 @@
         window.print();
       });
     });
+    document.querySelectorAll("[data-print-guide]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.documentElement.classList.add("alc-print-guide-only");
+        const cleanup = () => {
+          document.documentElement.classList.remove("alc-print-guide-only");
+          window.removeEventListener("afterprint", cleanup);
+        };
+        window.addEventListener("afterprint", cleanup);
+        window.print();
+      });
+    });
   }
 
   function initQuickReference() {

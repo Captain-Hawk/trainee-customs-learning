@@ -22,69 +22,76 @@
   },
   {
     "chapterNumber": 4,
+    "letter": "n",
+    "slug": "passengers-and-crew",
+    "title": "Passengers and crew",
+    "description": "What a passenger or crew member can bring in duty-free, what must be declared, and which channel to use."
+  },
+  {
+    "chapterNumber": 5,
     "letter": "d",
     "slug": "declaration-and-clearance",
     "title": "Declaration and clearance",
     "description": "How goods are declared, duty is paid and goods are cleared."
   },
   {
-    "chapterNumber": 5,
+    "chapterNumber": 6,
     "letter": "e",
     "slug": "valuation-classification-and-origin",
     "title": "Valuation, classification and origin",
     "description": "How the value, tariff class and origin of goods are worked out."
   },
   {
-    "chapterNumber": 6,
+    "chapterNumber": 7,
     "letter": "f",
     "slug": "duties-taxes-and-excise",
     "title": "Duties, taxes and excise",
     "description": "What duty, excise and taxes are charged and how they are paid or refunded."
   },
   {
-    "chapterNumber": 7,
+    "chapterNumber": 8,
     "letter": "g",
     "slug": "warehousing",
     "title": "Warehousing",
     "description": "How goods are stored under Customs control before duty is paid."
   },
   {
-    "chapterNumber": 8,
+    "chapterNumber": 9,
     "letter": "h",
     "slug": "special-regimes",
     "title": "Special regimes",
     "description": "The regimes that suspend or relieve duty, such as drawback and temporary admission."
   },
   {
-    "chapterNumber": 9,
+    "chapterNumber": 10,
     "letter": "i",
     "slug": "export",
     "title": "Export",
     "description": "How goods leave Mauritius under Customs control."
   },
   {
-    "chapterNumber": 10,
+    "chapterNumber": 11,
     "letter": "j",
     "slug": "prohibited-and-restricted-goods",
     "title": "Prohibited and restricted goods",
     "description": "Which goods cannot come in or go out, or need a permit."
   },
   {
-    "chapterNumber": 11,
+    "chapterNumber": 12,
     "letter": "k",
     "slug": "offences-seizure-and-penalties",
     "title": "Offences, seizure and penalties",
     "description": "What officers can do when the law is broken, and the penalties."
   },
   {
-    "chapterNumber": 12,
+    "chapterNumber": 13,
     "letter": "l",
     "slug": "drugs-and-smuggling",
     "title": "Drugs and smuggling",
     "description": "The Customs rules on smuggling and dangerous drugs."
   },
   {
-    "chapterNumber": 13,
+    "chapterNumber": 14,
     "letter": "m",
     "slug": "international-conventions",
     "title": "International conventions",

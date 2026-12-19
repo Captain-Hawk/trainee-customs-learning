@@ -13,7 +13,8 @@ permalink: "/quick-reference/index.html"
     <a class="govuk-link" href="#section-156">Section 156 panel</a> &middot;
     <a class="govuk-link" href="#time-limits" data-qr-jump="time-limits">Time limits ({{ quickReference.timeLimits.length }})</a> &middot;
     <a class="govuk-link" href="#penalties" data-qr-jump="penalties">Fines, penalties and interest ({{ quickReference.penalties.length }})</a> &middot;
-    <a class="govuk-link" href="#seizures" data-qr-jump="seizures">Seizure and forfeiture ({{ quickReference.seizures.length }})</a>
+    <a class="govuk-link" href="#seizures" data-qr-jump="seizures">Seizure and forfeiture ({{ quickReference.seizures.length }})</a> &middot;
+    <a class="govuk-link" href="#allowances" data-qr-jump="allowances">Passenger and crew allowances ({{ allowances.rows.length }})</a>
   </nav>
 
   <div class="alc-qr-actions alc-no-print govuk-!-margin-top-4 govuk-!-margin-bottom-6">
@@ -112,6 +113,9 @@ permalink: "/quick-reference/index.html"
     </button>
     <button type="button" class="govuk-button govuk-button--secondary alc-qr-browse__btn" data-qr-browse="seizures" aria-expanded="false" aria-controls="seizures">
       Browse all seizure powers ({{ quickReference.seizures.length }})
+    </button>
+    <button type="button" class="govuk-button govuk-button--secondary alc-qr-browse__btn" data-qr-browse="allowances" aria-expanded="false" aria-controls="allowances">
+      Browse all passenger and crew allowances ({{ allowances.rows.length }})
     </button>
   </div>
 
@@ -217,6 +221,34 @@ permalink: "/quick-reference/index.html"
               </div>
               {% endif %}
             </td>
+            <td class="govuk-table__cell alc-no-print">
+              {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="alc-qr-group" id="allowances" data-qr-group="allowances" hidden>
+    <h2 class="govuk-heading-l" data-qr-group-heading="Passenger and crew allowances">Passenger and crew allowances ({{ allowances.rows.length }})</h2>
+    <div class="alc-table-wrap">
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th scope="col" class="govuk-table__header">Allowance</th>
+            <th scope="col" class="govuk-table__header">Rule</th>
+            <th scope="col" class="govuk-table__header">Law</th>
+            <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          {% for row in allowances.rows %}
+          <tr class="govuk-table__row" data-qr-row data-qr-id="{{ row.id }}" data-qr-ref="{{ row.ref }}">
+            <td class="govuk-table__cell govuk-!-font-weight-bold" data-qr-mark>{{ row.figure }}</td>
+            <td class="govuk-table__cell" data-qr-mark>{{ row.rule }}</td>
+            <td class="govuk-table__cell"><span data-qr-mark>{{ row.ref }}</span></td>
             <td class="govuk-table__cell alc-no-print">
               {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
             </td>
