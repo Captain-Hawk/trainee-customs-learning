@@ -1,0 +1,45 @@
+{
+  "note": "Official international and MRA texts used by the Learn the method units in Chapter 5. Downloaded and turned into text by scripts/fetch-international.js. Text files are checked by scripts/verify-official.js.",
+  "sources": [
+    {
+      "id": "wto-cva",
+      "title": "WTO Agreement on Implementation of Article VII of the GATT 1994 (Customs Valuation Agreement)",
+      "url": "https://www.wto.org/english/docs_e/legal_e/downloads_e/CVA_en.pdf",
+      "file": "wto-cva.pdf",
+      "downloaded": "2026-12-19",
+      "sha256": "0ba6669d3a9194f50338919b249bb2fcec6323a8796f42bc686f98016c45a9e5"
+    },
+    {
+      "id": "mra-tariff",
+      "title": "MRA Customs Tariff Schedules (Integrated Tariff) as at 01 October 2026, HS 2022 version",
+      "url": "https://mra.mu/download/TariffInf011026.pdf",
+      "file": "mra-tariff.pdf",
+      "downloaded": "2026-12-19",
+      "sha256": "c631ca50bfe4d5e8117983c35822af2dca858aa19285f5ce7d25de23141b035a"
+    },
+    {
+      "id": "mra-roo",
+      "title": "MRA Customs, Rules of Origin Handbook (updated 12 October 2026)",
+      "url": "https://mra.mu/download/RulesOfOriginHndbk.pdf",
+      "file": "mra-roo.pdf",
+      "downloaded": "2026-12-19",
+      "sha256": "972cbd413a6ea6fc669d2a1b3a4e57a8de6300256dd9c54a6c11ca69ecaf20bc"
+    },
+    {
+      "id": "mra-case-tent",
+      "title": "MRA complex classification case: disassembled tent",
+      "url": "https://mra.mu/download/DisassembledTent.pdf",
+      "file": "mra-case-tent.pdf",
+      "downloaded": "2026-12-19",
+      "sha256": "907129ef6a7ef22e18e8992065a9b3b036d61ed9e5816bf5c33d08db79f7d944"
+    },
+    {
+      "id": "mra-case-toy",
+      "title": "MRA complex classification case: stuffed toy animal with blanket",
+      "url": "https://mra.mu/download/StuffedToyAnimalBlanket.pdf",
+      "file": "mra-case-toy.pdf",
+      "downloaded": "2026-12-19",
+      "sha256": "124c08a3d1b65bd536a654466533839365a44fd578dae2c048f84bbc6e862877"
+    }
+  ]
+}

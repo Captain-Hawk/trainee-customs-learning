@@ -34,7 +34,7 @@ permalink: "/chapters/{{ group.slug }}/index.html"
 {% set groupUnits = collections.unit | unitsByGroup(group.slug) %}
 {% if groupUnits.length %}
 <ol class="alc-chapter-unit-list">
-  {% for unit in groupUnits %}
+  {% for unit in groupUnits | methodUnits(false) %}
   <li class="alc-chapter-unit-card alc-chapter-unit-card--{{ group.letter }}" data-unit-list-item="{{ unit.data.id }}">
     <div class="alc-chapter-unit-card__body">
       <h2 class="govuk-heading-m govuk-!-margin-bottom-1">
@@ -52,6 +52,25 @@ permalink: "/chapters/{{ group.slug }}/index.html"
   </li>
   {% endfor %}
 </ol>
+{% set methodList = groupUnits | methodUnits(true) %}
+{% if methodList.length %}
+<h2 class="govuk-heading-l govuk-!-margin-top-8" id="learn-the-method">Learn the method</h2>
+<p class="govuk-body">Step-by-step guides that show how to apply the law in this chapter, with worked examples, pictures and the official international texts.</p>
+<ol class="alc-chapter-unit-list">
+  {% for unit in methodList %}
+  <li class="alc-chapter-unit-card alc-chapter-unit-card--{{ group.letter }}" data-unit-list-item="{{ unit.data.id }}">
+    <div class="alc-chapter-unit-card__body">
+      <h2 class="govuk-heading-m govuk-!-margin-bottom-1">
+        {{ loop.index }}. {{ unit.data.title }}
+      </h2>
+    </div>
+    <div class="alc-chapter-unit-card__action">
+      <a class="govuk-link govuk-!-font-weight-bold" href="{{ unit.url }}">Start</a>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+{% endif %}
 {% else %}
 <p class="govuk-body">No units have been added to this chapter yet.</p>
 {% endif %}

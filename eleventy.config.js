@@ -341,6 +341,10 @@ module.exports = function (eleventyConfig) {
       .sort((a, b) => String(a.data.id || "").localeCompare(String(b.data.id || "")));
   });
 
+  eleventyConfig.addFilter("methodUnits", function (units, wanted) {
+    return (units || []).filter((u) => Boolean(u.data && u.data.method_guide) === Boolean(wanted));
+  });
+
   eleventyConfig.addFilter("findGroup", function (groups, slug) {
     return (groups || []).find((g) => g.slug === slug) || null;
   });
@@ -511,6 +515,48 @@ module.exports = function (eleventyConfig) {
   ${paragraphs(content)}
   ${sourceHtml}
 </div>`;
+  });
+
+  // Learn the method: official texts (WTO, WCO via MRA tariff, MRA guides)
+  const INTL_MANIFEST_PATH = path.join(process.cwd(), "sources/international/manifest.json");
+  const intlSources = () => {
+    try {
+      return JSON.parse(fs.readFileSync(INTL_MANIFEST_PATH, "utf8")).sources || [];
+    } catch (e) {
+      return [];
+    }
+  };
+
+  eleventyConfig.addPairedShortcode("official", function (content, title, provision, sourceId) {
+    const src = intlSources().find((s) => s.id === sourceId) || {};
+    const slug = slugifyId(`${sourceId}-${provision}`);
+    const lines = String(content || "")
+      .trim()
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean)
+      .map((l) => `<p class="govuk-body">${escapeHtml(l)}</p>`)
+      .join("\n    ");
+    const link = src.url
+      ? `<a class="govuk-link" href="${escapeHtml(src.url)}" rel="noopener noreferrer">${escapeHtml(src.title || sourceId)}</a><span class="alc-print-only"> (${escapeHtml(src.url)})</span>`
+      : escapeHtml(src.title || sourceId);
+    const date = src.downloaded ? `, downloaded ${escapeHtml(src.downloaded)}` : "";
+    return `
+<section class="alc-block alc-block--law alc-block--official" id="official-${escapeHtml(slug)}" aria-labelledby="heading-official-${escapeHtml(slug)}">
+  <h2 id="heading-official-${escapeHtml(slug)}" class="govuk-heading-m alc-block__heading">Official text: ${escapeHtml(provision)}</h2>
+  <div class="alc-law-box alc-official-box" data-official-source="${escapeHtml(sourceId)}">
+    ${lines}
+  </div>
+  <p class="alc-law-source">${escapeHtml(title)}, ${escapeHtml(provision)}. Copied word for word from ${link}${date}.</p>
+</section>`;
+  });
+
+  eleventyConfig.addPairedShortcode("visual", function (content, title) {
+    return `
+<figure class="alc-visual">
+  <figcaption class="govuk-body-s govuk-!-font-weight-bold">${escapeHtml(title || "")}</figcaption>
+  ${String(content || "").trim()}
+</figure>`;
   });
 
   // 8. recall

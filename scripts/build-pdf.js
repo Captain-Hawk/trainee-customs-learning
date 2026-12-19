@@ -5,6 +5,7 @@ const QRCode = require("qrcode");
 const { PDFDocument } = require("pdf-lib");
 const { chromium } = require("playwright");
 const { summaryBodyHtml } = require("./lib/summary-pdf.js");
+const { methodBodyHtml } = require("./lib/method-pdf.js");
 
 const ROOT = process.cwd();
 const GROUPS_PATH = path.join(ROOT, "src/_data/groups.json");
@@ -278,16 +279,9 @@ async function main() {
         .map((item, idx) => `<p class="recall-q"><strong>Question ${idx + 1}:</strong> ${escapeHtml(item.q)}</p>`)
         .join("");
 
-      const unitHtml = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>
-        <div class="unit-header" style="border-bottom-color:${chCol.bg};">
-          <div>
-            <div class="chapter-tag" style="background:${bandBg};color:${chCol.fg};">Chapter ${group.chapterNumber}: ${escapeHtml(group.title)}</div>
-            <h1 style="border-left:5px solid ${chCol.bg};padding-left:10px;">${escapeHtml(d.title || unitId)}</h1>
-            <p class="meta">Sections: ${escapeHtml(sectionsText)} &middot; Law checked against MRA copy dated 1 October 2026</p>
-          </div>
-          <div class="qr-box">${qrSvg}<div>Online unit</div></div>
-        </div>
-
+      const bodySectionHtml = d.method_guide
+        ? await methodBodyHtml(page, unitId)
+        : `
         <h2>Floor case</h2>
         <div class="floor-panel">
           ${paragraphs(floorScenario)}
@@ -310,7 +304,19 @@ async function main() {
         <h2>Limits</h2>
         <div class="limits-panel" style="background:${chCol.tint};border-left:5px solid ${chCol.bg};">
           ${paragraphs(limitsText)}
+        </div>`;
+
+      const unitHtml = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>
+        <div class="unit-header" style="border-bottom-color:${chCol.bg};">
+          <div>
+            <div class="chapter-tag" style="background:${bandBg};color:${chCol.fg};">Chapter ${group.chapterNumber}: ${escapeHtml(group.title)}</div>
+            <h1 style="border-left:5px solid ${chCol.bg};padding-left:10px;">${escapeHtml(d.title || unitId)}</h1>
+            <p class="meta">Sections: ${escapeHtml(sectionsText)} &middot; Law checked against MRA copy dated 1 October 2026</p>
+          </div>
+          <div class="qr-box">${qrSvg}<div>Online unit</div></div>
         </div>
+
+        ${bodySectionHtml}
 
         <h2>Quick recall</h2>
         <p class="meta">Answers appear in the Answer Key at the end of this chapter.</p>

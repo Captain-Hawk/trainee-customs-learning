@@ -809,3 +809,38 @@ $alc-chapter-colours: (
     print-color-adjust: exact;
   }
 }
+
+
+// Learn the method units (Chapter 5): tables, visuals, official text boxes
+.alc-unit table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 30px;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.alc-unit th,
+.alc-unit td {
+  border-bottom: 1px solid #b1b4b6;
+  padding: 10px 16px 10px 0;
+  text-align: left;
+  vertical-align: top;
+}
+.alc-unit th {
+  font-weight: 700;
+}
+.alc-visual {
+  margin: 0 0 30px;
+}
+.alc-visual__svg {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+}
+@media print {
+  .alc-visual,
+  .alc-unit table {
+    break-inside: avoid;
+  }
+}
