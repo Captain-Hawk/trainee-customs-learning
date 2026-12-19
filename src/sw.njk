@@ -2,7 +2,7 @@
 permalink: /sw.js
 eleventyExcludeFromCollections: true
 ---
-const CACHE_NAME = "alc-cache-v7";
+const CACHE_NAME = "alc-cache-v8";
 const PRECACHE_URLS = [
   "{{ '/' | url }}",
   "{{ '/glossary/' | url }}",
@@ -16,6 +16,8 @@ const PRECACHE_URLS = [
   "{{ '/assets/minisearch.js' | url }}",
   "{{ '/assets/search-core.js' | url }}",
   "{{ '/manifest.webmanifest' | url }}",
+  "{{ '/chapters/international-conventions/' | url }}",
+  "{{ '/print/international-conventions.pdf' | url }}",
   "{{ '/print/customs-legislation-repository.pdf' | url }}"{% for g in groups %}{% if g.letter != "m" %},
   "{{ ('/chapters/' + g.slug + '/') | url }}",
   "{{ ('/print/chapter-' + g.chapterNumber + '-' + g.slug + '.pdf') | url }}"{% endif %}{% endfor %}

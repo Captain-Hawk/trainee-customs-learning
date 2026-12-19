@@ -68,7 +68,7 @@
   }
 
   var KIND_WEIGHT = { Unit: 1.4, "In short": 1.2, "Meaning": 1.0, Example: 0.9, Why: 0.9, Limits: 0.9, Recall: 0.8, Law: 0.6,
-    Allowance: 1.6, "Quick reference": 1.2, Definition: 1.3, Summary: 0.9 };
+    Allowance: 1.6, "Quick reference": 1.2, Definition: 1.3, Convention: 1.3, Summary: 0.9 };
 
   function singular(w) {
     if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + "y";

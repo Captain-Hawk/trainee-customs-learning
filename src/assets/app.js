@@ -93,10 +93,11 @@
   function initSearch() {
     const inputs = Array.from(document.querySelectorAll("[data-alc-search-input]"));
     if (!inputs.length) return;
+    inputs.forEach((i) => { if (!i.getAttribute("placeholder")) i.setAttribute("placeholder", "Search the site"); });
     const resultsEl = document.getElementById("alc-search-results");
     const statusEl = document.getElementById("alc-search-status");
     const pageInput = document.getElementById("alc-search-input");
-    const GROUP_ORDER = ["Units", "Allowances", "Quick reference", "Definitions", "Summaries"];
+    const GROUP_ORDER = ["Units", "Allowances", "Quick reference", "Definitions", "Conventions", "Summaries"];
     const PER_GROUP = 5;
     let engine = null;
     let loading = null;
@@ -134,7 +135,7 @@
       return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
     function href(url) {
-      return PREFIX + url;
+      return PREFIX + String(url).replace(/^\//, "");
     }
     function snippet(r, words) {
       const text = (r.text || r.law || "").replace(/\s+/g, " ");
@@ -371,6 +372,42 @@
       };
       if (mq.addEventListener) mq.addEventListener("change", onChange);
     }
+  }
+
+  function initConventionFilter() {
+    const input = document.querySelector("[data-convention-filter]");
+    if (!input) return;
+    const rows = Array.from(document.querySelectorAll("[data-convention-row]"));
+    const cards = Array.from(document.querySelectorAll("[data-convention-card]"));
+    const cats = Array.from(document.querySelectorAll("[data-convention-cat-block]"));
+    const catRows = Array.from(document.querySelectorAll("[data-convention-cat]"));
+    const count = document.querySelector("[data-convention-count]");
+    const total = rows.length;
+    const textOf = (el) => (el.textContent || "").toLowerCase();
+    const rowText = new Map(rows.map((r) => [r.getAttribute("data-convention-row"), textOf(r)]));
+    function apply() {
+      const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      const visibleIds = new Set();
+      cards.forEach((card) => {
+        const id = card.getAttribute("data-convention-card");
+        const hay = textOf(card) + " " + (rowText.get(id) || "");
+        const ok = words.every((w) => hay.includes(w));
+        card.hidden = !ok;
+        if (ok) { shown += 1; visibleIds.add(id); }
+      });
+      rows.forEach((r) => { r.hidden = !visibleIds.has(r.getAttribute("data-convention-row")); });
+      cats.forEach((c) => { c.hidden = !Array.from(c.querySelectorAll("[data-convention-card]")).some((x) => !x.hidden); });
+      catRows.forEach((r) => {
+        const slug = r.getAttribute("data-convention-cat");
+        r.hidden = !rows.some((x) => x.getAttribute("data-convention-cat-of") === slug && !x.hidden);
+      });
+      if (count) {
+        count.hidden = false;
+        count.textContent = shown + " of " + total + " shown";
+      }
+    }
+    input.addEventListener("input", apply);
   }
 
   function initServiceWorker() {
@@ -834,6 +871,7 @@
     initSearch();
     initServiceWorker();
     initTheme();
+    initConventionFilter();
     initTocHighlight();
     initReadingProgress();
     initGlossaryFilter();

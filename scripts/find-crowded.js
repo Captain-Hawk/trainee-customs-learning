@@ -36,6 +36,7 @@ for (const file of walk(DIST)) {
   if (!m) continue;
   const html = stripExempt(m[0]).replace(/<svg\b[\s\S]*?<\/svg>/g, "");
   const isGlossary = rel.startsWith("glossary/");
+  if (rel.startsWith("chapters/international-conventions/")) continue; // reference data stored word for word, never reworded
   const add = (block, kind, n, sample) => rows.push([rel, block, kind, n, sample.slice(0, 80)]);
   // paragraphs
   for (const p of html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)) {

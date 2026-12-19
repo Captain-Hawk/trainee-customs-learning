@@ -1,0 +1,82 @@
+{# International conventions look-up page (reference, not a taught unit) #}
+{% set convGroups = conventions | byCategory %}
+<div class="alc-chapter-opener alc-chapter-opener--m">
+  <div class="govuk-width-container">
+    <p class="alc-chapter-opener__label">Reference</p>
+    <h1 class="alc-chapter-opener__title">{{ group.title }}</h1>
+    <p class="alc-chapter-opener__lead">{{ group.description }}</p>
+  </div>
+</div>
+
+<div class="govuk-!-margin-top-6 govuk-!-margin-bottom-6 alc-no-print">
+  {% set convPdf = chapterPdfPages["international-conventions"] %}
+  <a class="govuk-button govuk-!-margin-bottom-0" href="/print/international-conventions.pdf">Download this section (PDF)</a>
+  {% if convPdf and convPdf.pages %}<span class="govuk-body-s govuk-!-margin-left-3">{{ convPdf.pages }} pages</span>{% endif %}
+</div>
+
+<p class="govuk-body">This is a look-up list, not a lesson. For each international convention Mauritius has joined that matters at the border, it shows what the convention covers, when Mauritius joined, the Mauritian law that gives it effect, and what it means at the counter. Dates come from each convention's official depositary or secretariat record, checked on 19 December 2026. Where no Mauritian law link could be confirmed, the card says so.</p>
+
+<div class="govuk-form-group alc-no-print alc-convention-filter">
+  <label class="govuk-label govuk-label--s" for="alc-convention-filter">Find a convention</label>
+  <div class="govuk-hint" id="alc-convention-filter-hint">Type a name, a subject or a law, for example CITES, drugs or Customs Act</div>
+  <input class="govuk-input" id="alc-convention-filter" name="convention-filter" type="search" autocomplete="off" aria-describedby="alc-convention-filter-hint" data-convention-filter>
+  <p class="govuk-body-s govuk-!-margin-top-2 govuk-!-margin-bottom-0" aria-live="polite" data-convention-count hidden></p>
+</div>
+
+<div class="alc-convention-table-wrap" tabindex="0" role="region" aria-label="Summary table, scrolls sideways">
+<table class="govuk-table alc-convention-table">
+  <caption class="govuk-table__caption govuk-table__caption--m">Summary of the {{ conventions.length }} entries</caption>
+  <thead class="govuk-table__head">
+    <tr class="govuk-table__row">
+      <th scope="col" class="govuk-table__header">Convention</th>
+      <th scope="col" class="govuk-table__header">What it covers</th>
+      <th scope="col" class="govuk-table__header">Mauritius joined</th>
+      <th scope="col" class="govuk-table__header">Mauritian law</th>
+    </tr>
+  </thead>
+  <tbody class="govuk-table__body">
+  {% for cat in convGroups %}
+    <tr class="govuk-table__row alc-convention-cat-row" data-convention-cat="{{ cat.name | slugifyId }}"><th scope="colgroup" colspan="4" class="govuk-table__header">{{ cat.name }}</th></tr>
+    {% for c in cat.items %}
+    <tr class="govuk-table__row" data-convention-row="{{ c.id }}" data-convention-cat-of="{{ cat.name | slugifyId }}">
+      <td class="govuk-table__cell"><a class="govuk-link" href="#conv-{{ c.id }}">{{ c.short }}</a></td>
+      <td class="govuk-table__cell">{{ c.covers_short }}</td>
+      <td class="govuk-table__cell">{{ c.joined }}</td>
+      <td class="govuk-table__cell">{% if c.law_short == "Not confirmed" %}<strong class="govuk-tag govuk-tag--grey">Not confirmed</strong>{% else %}{{ c.law_short }}{% endif %}</td>
+    </tr>
+    {% endfor %}
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+
+{% for cat in convGroups %}
+<div data-convention-cat-block="{{ cat.name | slugifyId }}">
+<h2 class="govuk-heading-l govuk-!-margin-top-8" id="cat-{{ cat.name | slugifyId }}">{{ cat.name }}</h2>
+{% for c in cat.items %}
+<section class="alc-convention-card" id="conv-{{ c.id }}" data-convention-card="{{ c.id }}" data-law-unconfirmed="{% if c.law == 'Not confirmed' %}true{% else %}false{% endif %}">
+  <h3 class="govuk-heading-m govuk-!-margin-bottom-1">{{ c.short }}</h3>
+  <p class="govuk-body-s alc-convention-card__name">{{ c.name }}</p>
+  <dl class="govuk-summary-list">
+    <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">What it is</dt><dd class="govuk-summary-list__value">{{ c.covers }}</dd></div>
+    <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Mauritius joined</dt><dd class="govuk-summary-list__value"><p class="govuk-body">{{ c.joined }}</p>{% if c.mu_notes %}<p class="govuk-body">{{ c.mu_notes }}</p>{% endif %}</dd></div>
+    <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Mauritian law</dt><dd class="govuk-summary-list__value">
+      {% if c.law == "Not confirmed" %}<strong class="govuk-tag govuk-tag--grey">Not confirmed</strong> <p class="govuk-body">Mauritian implementing law: not confirmed.</p>
+      {% else %}<p class="govuk-body">{{ c.law }}</p>{% if c.law_source %}<p class="govuk-body"><a class="govuk-link" rel="noopener" href="{{ c.law_source }}">Read the law</a> ({{ c.law_source | urlHost }})</p>{% endif %}{% endif %}
+    </dd></div>
+    <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">At the counter</dt><dd class="govuk-summary-list__value">{{ c.counter }}</dd></div>
+    <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Sources</dt><dd class="govuk-summary-list__value"><ul class="govuk-list">
+      <li><a class="govuk-link" rel="noopener" href="{{ c.text_url }}">Official text</a> ({{ c.text_url | urlHost }})</li>
+      <li><a class="govuk-link" rel="noopener" href="{{ c.joined_source }}">Mauritius status record: {{ c.joined_record }}</a> ({{ c.joined_source | urlHost }})</li>
+      {% if c.law_source %}<li><a class="govuk-link" rel="noopener" href="{{ c.law_source }}">Law text</a> ({{ c.law_source | urlHost }})</li>{% endif %}
+    </ul></dd></div>
+    <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Checked</dt><dd class="govuk-summary-list__value">{{ c.checked | longDate }}</dd></div>
+  </dl>
+</section>
+{% endfor %}
+<p class="govuk-body alc-no-print"><a class="govuk-link" href="#main-content">Back to summary table</a></p>
+</div>
+{% endfor %}
+
+<h2 class="govuk-heading-l govuk-!-margin-top-8">Not listed yet</h2>
+<p class="govuk-body">These are left out until their official record is checked: the Treaty on the Non-Proliferation of Nuclear Weapons, the Biological Weapons Convention, the WCO Johannesburg Convention, the London, Copenhagen, Montreal and Beijing Amendments to the Montreal Protocol, the Basel Ban Amendment and plastic waste amendments, the SADC Protocol on Trade and the COMESA Treaty.</p>

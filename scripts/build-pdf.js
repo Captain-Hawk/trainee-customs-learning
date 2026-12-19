@@ -195,7 +195,7 @@ async function main() {
   // 1. Full PDF Cover + Design panel
   const tocItems = groups
     .map((g) => `<li><strong>Chapter ${g.chapterNumber}: ${escapeHtml(g.title)}</strong> &mdash; ${escapeHtml(g.description)}</li>`)
-    .join("");
+    .join("") + "<li><strong>Reference: International conventions</strong> &mdash; look-up list, at the end of this document</li>";
   const coverBuf = await renderPdfBuffer(
     page,
     `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>
@@ -490,6 +490,66 @@ async function main() {
       "Glossary Appendix — Customs Legislation Repository"
     );
     await appendBuf(fullPdf, fullGlossBuf);
+  }
+
+  // International conventions reference (light print, from src/_data/conventions.json)
+  {
+    const conventions = JSON.parse(fs.readFileSync(path.join(ROOT, "src/_data/conventions.json"), "utf8"));
+    const longDate = (d) => {
+      const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || ""));
+      const names = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+      return m ? `${Number(m[3])} ${names[Number(m[2]) - 1]} ${m[1]}` : String(d || "");
+    };
+    const cats = [];
+    for (const c of conventions) {
+      let g = cats.find((x) => x.name === c.category);
+      if (!g) cats.push((g = { name: c.category, items: [] }));
+      g.items.push(c);
+    }
+    const link = (label, url) => `<a href="${escapeHtml(url)}">${escapeHtml(label)}</a> (${escapeHtml(url)})`;
+    const tableRows = cats
+      .map(
+        (g) =>
+          `<tr><th colspan="4" style="text-align:left;background:#eeefef;">${escapeHtml(g.name)}</th></tr>` +
+          g.items
+            .map((c) => `<tr><td>${escapeHtml(c.short)}</td><td>${escapeHtml(c.covers_short)}</td><td>${escapeHtml(c.joined)}</td><td>${escapeHtml(c.law_short)}</td></tr>`)
+            .join("")
+      )
+      .join("");
+    const cardsHtml = cats
+      .map(
+        (g) =>
+          `<h2>${escapeHtml(g.name)}</h2>` +
+          g.items
+            .map(
+              (c) => `<div class="conv-card" style="break-inside:avoid;border:1px solid #ddd6c8;border-left:5px solid #505a5f;padding:8px 12px;margin:0 0 10px 0;">
+              <h3 style="margin:0 0 2px 0;">${escapeHtml(c.short)}</h3><p class="meta">${escapeHtml(c.name)}</p>
+              <p><strong>What it is:</strong> ${escapeHtml(c.covers)}</p>
+              <p><strong>Mauritius joined:</strong> ${escapeHtml(c.joined)}${c.mu_notes ? "<br>" + escapeHtml(c.mu_notes) : ""}</p>
+              <p><strong>Mauritian law:</strong> ${c.law === "Not confirmed" ? "Not confirmed. Mauritian implementing law: not confirmed." : escapeHtml(c.law) + (c.law_source ? " " + link("Read the law", c.law_source) : "")}</p>
+              <p><strong>At the counter:</strong> ${escapeHtml(c.counter)}</p>
+              <p><strong>Sources:</strong> ${link("Official text", c.text_url)}; ${link("Mauritius status record: " + c.joined_record, c.joined_source)}${c.law_source ? "; " + link("Law text", c.law_source) : ""}</p>
+              <p class="meta">Checked ${escapeHtml(longDate(c.checked))}</p></div>`
+            )
+            .join("")
+      )
+      .join("");
+    const convHtml = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES} table{width:100%;border-collapse:collapse;font-size:9pt;} td,th{border-bottom:1px solid #ddd6c8;padding:3px 4px;vertical-align:top;}</style></head><body>
+      <h1>International conventions (reference)</h1>
+      <p>This is a look-up list, not a lesson. For each international convention Mauritius has joined that matters at the border, it shows what the convention covers, when Mauritius joined, the Mauritian law that gives it effect, and what it means at the counter. Dates come from each convention's official depositary or secretariat record, checked on 19 December 2026. Where no Mauritian law link could be confirmed, the card says so.</p>
+      <h2>Summary of the ${conventions.length} entries</h2>
+      <table><thead><tr><th>Convention</th><th>What it covers</th><th>Mauritius joined</th><th>Mauritian law</th></tr></thead><tbody>${tableRows}</tbody></table>
+      ${cardsHtml}
+      <h2>Not listed yet</h2>
+      <p>These are left out until their official record is checked: the Treaty on the Non-Proliferation of Nuclear Weapons, the Biological Weapons Convention, the WCO Johannesburg Convention, the London, Copenhagen, Montreal and Beijing Amendments to the Montreal Protocol, the Basel Ban Amendment and plastic waste amendments, the SADC Protocol on Trade and the COMESA Treaty.</p>
+    </body></html>`;
+    const convBuf = await renderPdfBuffer(page, convHtml, "International conventions (reference) — Customs Legislation Repository");
+    const convPdf = await PDFDocument.create();
+    await appendBuf(convPdf, convBuf);
+    fs.writeFileSync(path.join(PRINT_DIR, "international-conventions.pdf"), await convPdf.save());
+    await appendBuf(fullPdf, convBuf);
+    chapterPageCounts["international-conventions"] = { file: "international-conventions.pdf", pages: convPdf.getPageCount() };
+    console.log(`Built international-conventions.pdf (${convPdf.getPageCount()} pages)`);
   }
 
   await browser.close();

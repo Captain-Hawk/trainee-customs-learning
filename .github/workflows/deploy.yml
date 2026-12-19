@@ -50,6 +50,9 @@ jobs:
       - name: Verify printable PDFs
         run: npm run verify:print
 
+      - name: Verify international conventions page and PDF
+        run: node scripts/verify-conventions.js --pdf
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

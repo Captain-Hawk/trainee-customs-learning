@@ -89,7 +89,8 @@ $alc-chapter-colours: (
   j: (bg: govuk-colour("red"), text: govuk-colour("white")),
   k: (bg: govuk-colour("dark-blue"), text: govuk-colour("white")),
   l: (bg: govuk-colour("black"), text: govuk-colour("white")),
-  o: (bg: govuk-colour("dark-grey"), text: govuk-colour("white"))
+  o: (bg: govuk-colour("dark-grey"), text: govuk-colour("white")),
+  m: (bg: govuk-colour("dark-grey"), text: govuk-colour("white"))
 );
 
 // Header: GOV.UK blue, white text
@@ -1655,7 +1656,8 @@ $alc-dark-map: (
   k: (bg: #003078, fg: #f3f2f1),
   l: (bg: #0b0c0c, fg: #f3f2f1),
   n: (bg: #00703c, fg: #f3f2f1),
-  o: (bg: #505a5f, fg: #f3f2f1)
+  o: (bg: #505a5f, fg: #f3f2f1),
+  m: (bg: #505a5f, fg: #f3f2f1)
 );
 @media screen {
   html[data-theme="dark"] {
@@ -1730,3 +1732,16 @@ $alc-dark-map: (
 html[data-theme="dark"] .alc-theme-toggle__sun { display: inline; }
 html[data-theme="dark"] .alc-theme-toggle__moon { display: none; }
 @media print { .alc-theme-toggle { display: none !important; } }
+
+// 18: conventions look-up
+.alc-convention-table-wrap { overflow-x: auto; margin-bottom: 32px; }
+.alc-convention-table { min-width: 640px; font-size: 16px; }
+.alc-convention-cat-row th { background: var(--alc-panel); }
+.alc-convention-card { background: var(--alc-panel); border: 1px solid var(--alc-border); border-left: 5px solid #505a5f; padding: 16px; margin: 0 0 24px; }
+.alc-convention-card__name { color: var(--alc-text-2); }
+.alc-convention-card .govuk-summary-list__key, .alc-convention-card .govuk-summary-list__value { color: var(--alc-text); }
+.alc-convention-card .govuk-summary-list__value p { margin-bottom: 8px; }
+@media print {
+  .alc-convention-card { break-inside: avoid; }
+  .alc-convention-filter { display: none !important; }
+}

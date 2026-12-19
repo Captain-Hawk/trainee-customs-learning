@@ -97,6 +97,12 @@ if (fs.existsSync(guidePage)) {
   });
 }
 
+// ---- International conventions (look-up cards)
+for (const c of require("../src/_data/conventions.json")) {
+  add({ kind: "Convention", type: "Convention", group: "Conventions", title: c.short, heading: `${c.name} ${c.category} ${c.id}`, chapter: c.category, refs: "",
+    url: `/chapters/international-conventions/#conv-${c.id}`, text: `${c.covers_short} ${c.law_short}`, label: `joined: ${c.joined} · law: ${c.law_short}`, law: c.law_short });
+}
+
 // ---- Quick reference
 const qr = require("../src/_data/quickReference.js")();
 const qrUrl = (ref) => `quick-reference/?q=${encodeURIComponent(ref)}`;

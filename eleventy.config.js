@@ -441,6 +441,9 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("formatDate", formatDate);
   eleventyConfig.addFilter("slugifyId", slugifyId);
+  eleventyConfig.addFilter("urlHost", (u) => { try { return new URL(u).hostname; } catch (e) { return ""; } });
+  eleventyConfig.addFilter("longDate", (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || "")); if (!m) return String(d || ""); const names = ["January","February","March","April","May","June","July","August","September","October","November","December"]; return `${Number(m[3])} ${names[Number(m[2]) - 1]} ${m[1]}`; });
+  eleventyConfig.addFilter("byCategory", (list) => { const out = []; for (const c of list || []) { let g = out.find((x) => x.name === c.category); if (!g) { g = { name: c.category, items: [] }; out.push(g); } g.items.push(c); } return out; });
 
   eleventyConfig.addFilter("unitsByGroup", function (units, groupSlug) {
     return (units || [])
