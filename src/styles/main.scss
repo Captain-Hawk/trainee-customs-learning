@@ -1747,3 +1747,45 @@ html[data-theme="dark"] .alc-theme-toggle__moon { display: none; }
   .alc-convention-card { break-inside: avoid; }
   .alc-convention-filter { display: none !important; }
 }
+
+// Prompt 19B: amber panel (where the Customs Act gives no power) and the drugs legal framework map
+.alc-amber {
+  margin: 20px 0;
+  padding: 15px 20px;
+  background-color: var(--alc-panel);
+  color: var(--alc-text);
+  border: 2px solid var(--alc-border);
+  border-left: 10px solid #ffdd00;
+  p { margin: 0; }
+}
+
+.alc-map {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  margin: 20px 0 30px;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 48.0625em) {
+  .alc-map { grid-template-columns: repeat(3, 1fr); }
+}
+.alc-map__col {
+  background-color: var(--alc-panel);
+  color: var(--alc-text);
+  border: 2px solid var(--alc-border);
+  border-top: 8px solid #1d70b8;
+  padding: 15px;
+}
+.alc-map__col h3 { margin: 0 0 4px; }
+.alc-map__tag {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 2px 8px;
+  font-size: 14px;
+  font-weight: 700;
+  background-color: #1d70b8;
+  color: #ffffff;
+}
+.alc-map__col ul { margin: 0; padding-left: 18px; }
+.alc-map__col li { margin-bottom: 6px; }

@@ -13,3 +13,5 @@ Examples:
 `scripts/verify-quotes.js` checks every `{% law %}` block in non-draft units against the file named in its `source_file` attribute. Whitespace is normalised, and the quoted legal text must appear word for word in the corresponding file in this folder.
 
 Legal texts belong to their respective official publishers. Add the plain-text files here locally or in your repository before marking a unit as `verified`.
+
+- `dangerous-drugs-act.txt`: Dangerous Drugs Act (Revised Laws copy). Extracted with pdftotext and cleaned by `scripts/extract-dangerous-drugs-clean.js` (running headers, issue marks and page-continuation lines removed).

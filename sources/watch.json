@@ -52,5 +52,45 @@
       "consumer-protection-goods-03",
       "consumer-protection-goods-04"
     ]
+  },
+  {
+    "name": "Dangerous Drugs Act (Revised Laws of Mauritius, Act 41 of 2000), Ministry of Health copy",
+    "url": "https://health.govmu.org/health/wp-content/uploads/2023/03/DANGEROUS-DRUGS-ACT-2000-1.pdf",
+    "sha256": "0a87b1cc74958b67282f057128d918bab9c40469b7c8bbd7b5de47b18b4fbd37",
+    "copy_date": "2026-12-19",
+    "units": [
+      "drugs-and-smuggling-02",
+      "drugs-and-smuggling-03",
+      "drugs-and-smuggling-04",
+      "drugs-and-smuggling-05",
+      "drugs-and-smuggling-06",
+      "drugs-and-smuggling-07",
+      "drugs-and-smuggling-08",
+      "drugs-and-smuggling-09"
+    ]
+  },
+  {
+    "name": "Dangerous Drugs (Amendment) Act 2022 (Act No. 17 of 2022), National Assembly copy",
+    "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/act1722.pdf",
+    "sha256": "34ae34c1ed9df6e2b63f269c859a47a43e5a1e95f8f3bf84ee8301f11d73f660",
+    "copy_date": "2026-12-19",
+    "units": [
+      "drugs-and-smuggling-03",
+      "drugs-and-smuggling-04",
+      "drugs-and-smuggling-05",
+      "drugs-and-smuggling-06",
+      "drugs-and-smuggling-07",
+      "drugs-and-smuggling-08",
+      "drugs-and-smuggling-09"
+    ]
+  },
+  {
+    "name": "MRA notice to economic operators, Amendments to the Dangerous Drugs Act: medicinal cannabis (20 December 2022)",
+    "url": "https://www.mra.mu/download/Notice201222.pdf",
+    "sha256": "b3835d5c74f5b4483a7d61b615fb5d6bf1e06c912610e213de44ca624643ae28",
+    "copy_date": "2026-12-19",
+    "units": [
+      "drugs-and-smuggling-03"
+    ]
   }
 ]

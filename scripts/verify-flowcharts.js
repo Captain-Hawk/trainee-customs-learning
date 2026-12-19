@@ -50,7 +50,8 @@ const EXPECTED = {
   "duties-taxes-and-excise-11": 1,
   "duties-taxes-and-excise-12": 1,
   "duties-taxes-and-excise-14": 2,
-  "foundations-records-and-computers": 1
+  "foundations-records-and-computers": 1,
+  "drugs-and-smuggling-02": 1
 };
 
 function walk(dir) {

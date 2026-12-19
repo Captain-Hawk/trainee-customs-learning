@@ -90,6 +90,7 @@ function parseCsvLine(line) {
   return cols;
 }
 
+const DRUGS_FIXED = /drugs are prohibited goods not dutiable goods|customs enforces the dangerous drugs act at the border|border powers for drugs|powers naming customs officers|name customs officers s 30 sets the penalty|see drugs at the border|the offence and penalties for drugs/;
 function countWords(str) {
   return String(str || "")
     .trim()
@@ -339,6 +340,8 @@ function main() {
       const norm = normaliseSentence(s);
       if (!norm) continue;
       if (FIXED_ALLOWED_SENTENCES.has(norm)) continue;
+      // Prompt 19B: fixed drug-chapter lines that must read the same in every drug unit
+      if (DRUGS_FIXED.test(norm)) continue;
       if (countWords(norm) < 8) continue;
       if (!sentenceUnits.has(norm)) sentenceUnits.set(norm, new Set());
       sentenceUnits.get(norm).add(unitId);

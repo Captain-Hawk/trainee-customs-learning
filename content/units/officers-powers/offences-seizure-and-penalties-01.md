@@ -250,6 +250,7 @@ flowchart TD
 - **Boundary:** Under s.132(2), a female shall not be searched except by a female officer.
 - **Boundary:** Under s.132(5)(a), an internal medical examination requires a Magistrate's order on information on oath from a proper officer.
 - **Other law that applies:** Dangerous Drugs Act. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA). Where the Customs Act is silent, apply the Dangerous Drugs Act.
+- **Drugs, Dangerous Drugs Act:** s.51, s.53 and s.57 name customs officers; s.30 sets the penalty. See [Drugs at the border](/units/drugs-and-smuggling-02/).
 {% endlimits %}
 
 {% recall %}

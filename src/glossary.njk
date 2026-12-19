@@ -5,7 +5,7 @@ permalink: /glossary/index.html
 ---
 <h1 class="govuk-heading-xl govuk-!-margin-bottom-3">Glossary</h1>
 <p class="govuk-body-l">
-  Statutory definitions from the Customs Act (s.2), Customs Regulations (reg.2), Excise Act (s.2) and Excise Regulations (reg.2).
+  Statutory definitions from the Customs Act (s.2), Customs Regulations (reg.2), Excise Act (s.2) and Excise Regulations (reg.2) and selected terms from the Dangerous Drugs Act (s.2).
 </p>
 
 <section class="alc-search alc-no-print" aria-labelledby="glossary-filter-heading">
@@ -39,8 +39,8 @@ permalink: /glossary/index.html
       <div class="alc-def-row__body">
         <p class="govuk-body govuk-!-margin-bottom-2">{{ entry.definition }}</p>
         <p class="alc-law-source govuk-!-margin-bottom-0">
-          {{ entry.instrument }}, {{ entry.section }}. Checked against the MRA copy dated 1 October 2026.
-          {{ verifyResults.checks["verify-glossary"].passed | verifiedBadge("Checked against " + entry.instrument + ", " + entry.section + ", MRA copy dated 1 October 2026", false) | safe }}
+          {{ entry.instrument }}, {{ entry.section }}. {% if entry.instrument == "Dangerous Drugs Act" %}Checked against the Revised Laws copy (Ministry of Health), downloaded 19 December 2026.{% else %}Checked against the MRA copy dated 1 October 2026.{% endif %}
+          {{ verifyResults.checks["verify-glossary"].passed | verifiedBadge("Checked against " + entry.instrument + ", " + entry.section + (", MRA copy dated 1 October 2026" if entry.instrument != "Dangerous Drugs Act" else ", Revised Laws copy"), false) | safe }}
           {% if entry.unitId %}
             &middot; <a class="govuk-link" href="/units/{{ entry.unitId }}/">Read in unit</a>
           {% endif %}

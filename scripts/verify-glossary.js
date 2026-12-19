@@ -15,6 +15,7 @@ const INST_FILES = {
   "Excise Regulations": { file: "excise-regulations.txt", section: "reg.2" }
 };
 
+const EXTRA_INST = { "Dangerous Drugs Act": { file: "dangerous-drugs-act.txt" } }; // Prompt 19B: verified verbatim, not part of the quoted-line count
 function parseCsvLine(line) {
   const cols = [];
   let cur = "";
@@ -71,6 +72,10 @@ function main() {
     const raw = fs.readFileSync(path.join(TEXT_DIR, meta.file), "utf8");
     rawLinesCache[inst] = raw.split(/\r?\n/);
     sourceCache[inst] = normText(raw);
+  }
+
+  for (const [inst, meta] of Object.entries(EXTRA_INST)) {
+    sourceCache[inst] = normText(fs.readFileSync(path.join(TEXT_DIR, meta.file), "utf8"));
   }
 
   // 1b. Count every line in the four definition sections starting with a quoted term; fail if any is missing

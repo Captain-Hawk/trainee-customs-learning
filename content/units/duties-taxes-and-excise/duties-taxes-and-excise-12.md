@@ -171,6 +171,7 @@ flowchart TD
 - **Sale and disposal:** Under s.37(1)–(2), sale by public auction or tender and Ministerial directions to destroy or reserve for public use are subject to any Court order.
 - **Police powers:** Under s.37A, police officers' Excise Act powers are limited to detecting offences under ss.20(1), 29, 32, 33, 34 and supporting s.49.
 - **Other law that applies:** Dangerous Drugs Act. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA). Where the Customs Act is silent, apply the Dangerous Drugs Act.
+- **Drugs, Dangerous Drugs Act:** s.51, s.53 and s.57 name customs officers; s.30 sets the penalty. See [Drugs at the border](/units/drugs-and-smuggling-02/).
 {% endlimits %}
 
 {% recall %}

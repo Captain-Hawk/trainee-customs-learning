@@ -3443,5 +3443,105 @@
     "section": "s.2",
     "unitId": "foundations-12",
     "definition": "“ wine ” means a beverage having an alcoholic strength of not less than 1.2 per cent and not more than 18 per cent of alcohol by volume obtained from the fermentation of juice of fresh grapes, sound grapes or grape must. PART II – LIABILITY TO EXCISE DUTY“, MID LEVY AND CO 2 LEVY OR GRANTING OF CO 2 REBATE"
+  },
+  {
+    "id": "def-dangerous-drugs-act-adsu",
+    "term": "ADSU",
+    "forms": [
+      "ADSU"
+    ],
+    "letter": "A",
+    "instrument": "Dangerous Drugs Act",
+    "section": "s.2",
+    "unitId": "drugs-and-smuggling-03",
+    "definition": "\"ADSU\" means the Anti-Drug and Smuggling Unit of the Police organised for the prevention and detection of offences in connection with dangerous drugs;"
+  },
+  {
+    "id": "def-dangerous-drugs-act-coca-leaves",
+    "term": "coca leaves",
+    "forms": [
+      "coca leaves"
+    ],
+    "letter": "C",
+    "instrument": "Dangerous Drugs Act",
+    "section": "s.2",
+    "unitId": "drugs-and-smuggling-03",
+    "definition": "\"coca leaves\" means the leaves of any plant of the genus erythroxylaceae from which cocaine can be extracted directly or by chemical transformation;"
+  },
+  {
+    "id": "def-dangerous-drugs-act-dangerous-drug",
+    "term": "dangerous drug",
+    "forms": [
+      "dangerous drug",
+      "dangerous drugs"
+    ],
+    "letter": "D",
+    "instrument": "Dangerous Drugs Act",
+    "section": "s.2",
+    "unitId": "drugs-and-smuggling-03",
+    "definition": "\"dangerous drug\" means— (a) any plant or part thereof or substance listed in the First, Second or Third Schedule; (b) the isomers of the listed drugs, unless specifically excepted, whenever the existence of such isomers is possible within the specific chemical designation; (c) the esters and ethers of the drugs listed in the First, Second or Third Schedule whenever their existence is possible; (d) the salts and esters of the drugs listed in the First, Second or Third Schedule including the salts of ethers and isomers whenever the existence of such salts is possible; (e) the preparations of these substances, other than those listed in the Fifth Schedule;"
+  },
+  {
+    "id": "def-dangerous-drugs-act-diversion-certificate",
+    "term": "diversion certificate",
+    "forms": [
+      "diversion certificate"
+    ],
+    "letter": "D",
+    "instrument": "Dangerous Drugs Act",
+    "section": "s.2",
+    "unitId": "drugs-and-smuggling-03",
+    "definition": "\"diversion certificate\" means a certificate in the form prescribed, issued by the Authority;"
+  },
+  {
+    "id": "def-dangerous-drugs-act-gandia",
+    "term": "gandia",
+    "forms": [
+      "gandia"
+    ],
+    "letter": "G",
+    "instrument": "Dangerous Drugs Act",
+    "section": "s.2",
+    "unitId": "drugs-and-smuggling-03",
+    "definition": "\"gandia\" means bhang, babzi, siddhi and all the parts of the plant known as Cannabis Sativa L or Cannabis Indica but does not include hashish, charras or chiras;"
+  },
+  {
+    "id": "def-dangerous-drugs-act-hashish",
+    "term": "hashish",
+    "forms": [
+      "hashish",
+      "charras",
+      "chiras"
+    ],
+    "letter": "H",
+    "instrument": "Dangerous Drugs Act",
+    "section": "s.2",
+    "unitId": "drugs-and-smuggling-03",
+    "definition": "\"hashish\", \"charras\" or \"chiras\" means the resin obtained from the cannabis plant;"
+  },
+  {
+    "id": "def-dangerous-drugs-act-indian-hemp",
+    "term": "Indian hemp",
+    "forms": [
+      "Indian hemp"
+    ],
+    "letter": "I",
+    "instrument": "Dangerous Drugs Act",
+    "section": "s.2",
+    "unitId": "drugs-and-smuggling-03",
+    "definition": "\"Indian hemp\" means the dried flowering or fruiting tops of the cannabis plant from which the resin has not been extracted;"
+  },
+  {
+    "id": "def-dangerous-drugs-act-precursor",
+    "term": "precursor",
+    "forms": [
+      "precursor",
+      "precursors"
+    ],
+    "letter": "P",
+    "instrument": "Dangerous Drugs Act",
+    "section": "s.2",
+    "unitId": "drugs-and-smuggling-03",
+    "definition": "\"precursor\" means any substance listed in the Fourth Schedule;"
   }
 ]

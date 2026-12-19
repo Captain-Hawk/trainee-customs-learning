@@ -38,6 +38,53 @@ permalink: "/chapters/{{ group.slug }}/index.html"
 <p class="govuk-body">Goods controlled by the consumer protection laws (banned goods, import permits, safety certificates, toys) are in the chapter <a class="govuk-link" href="/chapters/consumer-protection-goods/">Consumer protection goods</a>.</p>
 {% endif %}
 
+{% if group.letter == "l" %}
+<p class="govuk-body govuk-!-font-weight-bold">Drugs are prohibited goods, not dutiable goods: no duty, value or value-based fine applies.</p>
+<p class="govuk-body-s">Rule stated by Koogen Vencatasawmy, Technical Officer, MRA Customs. For drugs in the First Schedule, s.6 DDA prohibits import and export.</p>
+<h2 class="govuk-heading-m">In short</h2>
+<ul class="govuk-list govuk-list--bullet">
+  <li><strong>Two Acts:</strong> Drugs: Customs powers come from the Customs Act; the offence and penalty come from the Dangerous Drugs Act.</li>
+  <li><strong>Referral:</strong> A person detained or arrested is referred to the Police within 24 hours (s.132(1B) and s.137(2) CA). MRA Customs practice (stated by Koogen Vencatasawmy, Technical Officer, MRA Customs): Hand over to the Police Anti Drug and Smuggling Unit (ADSU).</li>
+  <li><strong>Prosecution:</strong> All drug offences are prosecuted under the Dangerous Drugs Act by ADSU, not under the Customs Act (MRA Customs practice, stated by Koogen Vencatasawmy, Technical Officer, MRA Customs).</li>
+  <li><strong>Start here:</strong> <a class="govuk-link" href="/units/drugs-and-smuggling-02/">Drugs at the border: from suspicion to handover</a>.</li>
+</ul>
+<h2 class="govuk-heading-m">Legal framework map</h2>
+<div class="alc-map">
+  <div class="alc-map__col">
+    <h3 class="govuk-heading-s">Dangerous Drugs Act</h3>
+    <p class="alc-map__tag">Main law</p>
+    <ul class="govuk-list">
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-03/">What a dangerous drug is, the Schedules (s.2, s.3, s.6)</a></li>
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-04/">Import, export, transit (s.12, s.13, s.16)</a></li>
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-05/">Precursors (s.27, s.33)</a></li>
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-06/">Offences and penalties (s.21, s.29, s.30, s.41, s.46, s.47)</a></li>
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-07/">Search, seizure, arrest (s.51 to s.54, s.57)</a></li>
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-08/">Sealing and evidence (s.58, s.59)</a> and <a class="govuk-link" href="/units/drugs-and-smuggling-09/">controlled delivery (s.55)</a></li>
+    </ul>
+  </div>
+  <div class="alc-map__col">
+    <h3 class="govuk-heading-s">Customs Act</h3>
+    <p class="alc-map__tag">Border powers</p>
+    <ul class="govuk-list">
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-02/">The step path: suspicion to handover</a></li>
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-10/">Enforcement, questioning, search, seizure (s.125, s.126, s.131, s.132, s.151(1)(h))</a></li>
+      <li><a class="govuk-link" href="/units/drugs-and-smuggling-01/">Controlled delivery of dutiable goods and smuggling (s.142A, s.156)</a></li>
+    </ul>
+  </div>
+  <div class="alc-map__col">
+    <h3 class="govuk-heading-s">Conventions</h3>
+    <p class="alc-map__tag">International basis</p>
+    <ul class="govuk-list">
+      <li><a class="govuk-link" href="/chapters/international-conventions/#conv-single-1961">Single Convention on Narcotic Drugs, 1961</a></li>
+      <li><a class="govuk-link" href="/chapters/international-conventions/#conv-psychotropic-1971">Convention on Psychotropic Substances, 1971</a></li>
+      <li><a class="govuk-link" href="/chapters/international-conventions/#conv-vienna-1988">UN Convention against Illicit Traffic, 1988</a></li>
+    </ul>
+  </div>
+</div>
+<p class="govuk-body-s">The Dangerous Drugs Act text here is the Revised Laws copy. The Dangerous Drugs (Amendment) Act 2022 is noted but not applied, so those units are under review.</p>
+<h2 class="govuk-heading-m">Units in this chapter</h2>
+{% endif %}
+
 {% if group.letter == "o" %}
 {% include "powers-chapter.njk" %}
 {% endif %}

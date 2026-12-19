@@ -21,13 +21,14 @@ sources:
 - **No defence:** Under s.142A(2), the exercise of this power under subsection (1)(b) is not a defence to any person charged with an offence under customs laws.
 - **Smuggling penalty:** Under s.156(1)(a) and (2)(a)(ii) and (b), smuggling goods valued at more than 1,500 rupees is an offence.
 - **Smuggling fine:** Under s.156(2)(a)(ii) and (b), the fine is 3 times the duty, excise duty and taxes on those goods or 200,000 rupees, whichever is higher.
-- **Smuggling term:** Under s.156(1)(a), imprisonment is for up to 8 years, and the goods are liable to forfeiture.
+- **Smuggling term:** Under s.156(2)(b), imprisonment is for up to 8 years, and the goods are liable to forfeiture.
 {% endfloorCase %}
 
 {% streetRule %}
+- **Prohibited goods:** Drugs are prohibited goods, not dutiable goods: no duty, value or value-based fine applies.
 - **Controlled delivery:** The Director-General may authorise entry of suspected dutiable goods—in the same state or after seizure and replacement—to identify offenders (s.142A).
 - **No defence:** Seizing and replacing suspected dutiable goods under controlled delivery gives no defence to a person charged with a customs offence (s.142A).
-- **Smuggling offences:** Smuggling, importing prohibited or restricted goods, or unlawfully possessing unpaid or unaccounted goods carries a fine, up to 8 years' imprisonment, and forfeiture (s.156).
+- **Smuggling offences:** Smuggling, importing prohibited or restricted goods, or unlawfully possessing unpaid goods is an offence (s.156).
 {% endstreetRule %}
 
 {% why %}
@@ -112,9 +113,11 @@ Officer cannot:
 - **Suspicion required:** Under s.142A(1), the Director-General must suspect that dutiable goods being imported into Mauritius or put for home consumption may result in an offence under customs laws.
 - **Purpose limit:** Under s.142A(1), controlled delivery may be used only for the purpose of identifying the persons involved.
 - **Boundary:** Under s.156(2)(a), the fine on conviction is capped at 100,000 rupees where the value of the goods does not exceed 1,500 rupees.
-- **Boundary:** Under s.156(2)(b), the fine is fixed at 3 times the duty, excise duty and taxes or 200,000 rupees (whichever is higher) where the value exceeds 1,500 rupees.
+- **Boundary:** Under s.156(2)(a)(ii), the fine is fixed at 3 times the duty, excise duty and taxes or 200,000 rupees (whichever is higher) where the value exceeds 1,500 rupees.
 - **Time limit:** Under s.156(2)(b), imprisonment on conviction must not exceed 8 years.
-- **Other law that applies:** Dangerous Drugs Act. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA). Where the Customs Act is silent, apply the Dangerous Drugs Act.
+- **Dutiable goods only:** Section 142A applies to dutiable goods. The duty-based and value-based fines in s.156(2) are for dutiable goods, not for drugs.
+- **Drugs:** For drugs, the offence and penalty come from the Dangerous Drugs Act (s.30 DDA), and controlled delivery of dangerous drugs is in s.55 DDA; s.142A applies to dutiable goods. See [the drugs path](/units/drugs-and-smuggling-02/).
+- **Other law that applies:** Dangerous Drugs Act (offences and penalties for drugs). Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

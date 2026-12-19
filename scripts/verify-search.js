@@ -24,6 +24,12 @@ const tests = [
   ["warehous", (r) => /warehousing/.test(r.url)],
   ["rodrigues", (r) => r.group === "Allowances" && /rodrigues/i.test(r.title + r.heading + r.text)],
   ["proper officer", (r) => r.kind === "Definition" && /proper officer/i.test(r.title)],
+  ["cannabis", (r) => /drugs-and-smuggling/.test(r.url)],
+  ["heroin", (r) => /drugs-and-smuggling/.test(r.url)],
+  ["body concealment", (r) => /drugs-and-smuggling/.test(r.url)],
+  ["controlled delivery", (r) => /drugs-and-smuggling-(01|02|09)|drugs-and-smuggling\/$/.test(r.url)],
+  ["dangerous drug", (r) => /drugs-and-smuggling|glossary/.test(r.url)],
+  ["precursor", (r) => /drugs-and-smuggling-05|glossary|drugs-and-smuggling\/$/.test(r.url)],
   ["allowence", (r) => r.group === "Allowances" || /allowance/i.test(r.title)]
 ];
 let failed = 0;

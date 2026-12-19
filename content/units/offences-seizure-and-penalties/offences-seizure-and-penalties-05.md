@@ -197,6 +197,7 @@ Officer cannot:
 - **Boundary:** Under s.151(1)(n), baggage belonging to crew, master, or passengers is excluded from the unmanifested-goods seizure ground.
 - **Boundary:** Under s.152, seizure of a mode of transport requires that the owner knowingly used it or permitted it to be used in conveying seizable goods.
 - **Other law that applies:** Dangerous Drugs Act. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA). Where the Customs Act is silent, apply the Dangerous Drugs Act.
+- **Drugs, Dangerous Drugs Act:** s.51, s.53 and s.57 name customs officers; s.30 sets the penalty. See [Drugs at the border](/units/drugs-and-smuggling-02/).
 {% endlimits %}
 
 {% recall %}

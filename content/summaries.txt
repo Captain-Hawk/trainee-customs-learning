@@ -394,6 +394,18 @@
 - Dangerous drugs unlawfully imported or possessed can be seized. | s.151(1)(h) CA
 - Refusing a Magistrate-ordered medical examination for drugs hidden in the body carries a fine of up to Rs 1 million and up to 10 years in prison. | s.132(5) CA
 - The Director-General can authorise a controlled delivery of suspect dutiable goods to identify the people involved. | s.142A(1) CA
+## Drugs and smuggling: the two Acts
+- Drugs are prohibited goods, not dutiable goods: no duty, value or value-based fine applies. | s.151(1)(h) CA
+- Customs powers come from the Customs Act; the offence and penalty come from the Dangerous Drugs Act. | s.30(1)(b) DDA; s.132(1) CA
+## Dangerous Drugs Act
+- A dangerous drug is a plant or substance listed in the First, Second or Third Schedule. | s.2 DDA
+- No person shall import, export or transit any plant, substance or preparation listed in the First Schedule. | s.6 DDA
+- A consignment entering or leaving Mauritius with no proper authorisation is detained by the customs authorities, and seized where no authorisation has been granted. | s.12(7) DDA
+- Importing or exporting a dangerous drug unlawfully carries a fine up to one million rupees and penal servitude up to 25 years. | s.30(1) DDA
+- A police officer or customs officer can seize a suspected dangerous drug found with an arrested person. | s.51(1) DDA
+- A police officer or customs officer can search the body and luggage of a person seeking to enter Mauritius at a point of entry. | s.53(1) DDA
+- A police, forest or customs officer can arrest without warrant on the grounds in the Act. | s.57 DDA
+- Controlled delivery of dangerous drugs is authorised by a police officer not below the rank of Superintendent of Police. | s.55(1) DDA
 
 
 # n
