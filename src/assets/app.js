@@ -365,6 +365,289 @@
     window.addEventListener("hashchange", openForHash);
   }
 
+  function initSummaryPrint() {
+    document.querySelectorAll("[data-print-summary]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.documentElement.classList.add("alc-print-summary-only");
+        const cleanup = () => {
+          document.documentElement.classList.remove("alc-print-summary-only");
+          window.removeEventListener("afterprint", cleanup);
+        };
+        window.addEventListener("afterprint", cleanup);
+        window.print();
+      });
+    });
+  }
+
+  function initQuickReference() {
+    const root = document.querySelector("[data-quickref-page]");
+    if (!root) return;
+
+    const input = document.getElementById("alc-qr-search-input");
+    const statusRow = document.getElementById("alc-qr-status-row");
+    const statusEl = document.getElementById("alc-qr-status");
+    const clearBtn = document.getElementById("alc-qr-clear");
+    const browseWrap = document.getElementById("alc-qr-browse");
+    const s156Panel = root.querySelector("[data-qr-s156]");
+    const printQueryEl = document.getElementById("alc-qr-print-query");
+    const groups = Array.from(root.querySelectorAll("[data-qr-group]"));
+    const browseBtns = Array.from(root.querySelectorAll("[data-qr-browse]"));
+    const jumpLinks = Array.from(root.querySelectorAll("[data-qr-jump]"));
+
+    const NUM_WORDS = {
+      "1": "one", "2": "two", "3": "three", "4": "four", "5": "five",
+      "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten",
+      "11": "eleven", "12": "twelve", "13": "thirteen", "14": "fourteen", "15": "fifteen",
+      "16": "sixteen", "17": "seventeen", "18": "eighteen", "19": "nineteen", "20": "twenty",
+      "21": "twenty one", "22": "twenty two", "23": "twenty three", "24": "twenty four", "25": "twenty five",
+      "26": "twenty six", "27": "twenty seven", "28": "twenty eight", "29": "twenty nine", "30": "thirty"
+    };
+    const WORD_TO_NUM = {};
+    Object.keys(NUM_WORDS).forEach((k) => { WORD_TO_NUM[NUM_WORDS[k]] = k; });
+
+    function escapeRe(s) {
+      return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function normText(raw) {
+      let s = String(raw || "").toLowerCase();
+      // Preserve section refs like s.156, reg.22, s.24a while replacing other dots/hyphens with spaces
+      s = s.replace(/\b(s|reg)\.(\d+[a-z]*)/g, "$1__DOT__$2");
+      s = s.replace(/[-.]/g, " ");
+      s = s.replace(/__DOT__/g, ".");
+      return s.replace(/\s+/g, " ").trim();
+    }
+
+    function tokenizeQuery(rawQ) {
+      let q = normText(rawQ);
+      if (!q) return [];
+      // Merge two-word number words like "twenty four" into single token
+      q = q.replace(/\btwenty (one|two|three|four|five|six|seven|eight|nine)\b/g, "twenty_$1");
+      return q.split(/\s+/).filter(Boolean).map((tok) => tok.replace(/_/g, " "));
+    }
+
+    function tokenMatchesText(tok, text, refText) {
+      // Section ref: s.156 or reg.22 -> match the row's ref s.156, s.156(1) etc., NOT s.156a
+      if (/^(s|reg)\.\d+[a-z]*$/i.test(tok)) {
+        const target = refText !== undefined ? refText : text;
+        const re = new RegExp(`\\b${escapeRe(tok)}(?![a-z0-9])`, "i");
+        return re.test(target);
+      }
+      // Number or number word
+      if (/^\d+$/.test(tok)) {
+        const numRe = new RegExp(`(?<!\\d)${escapeRe(tok)}(?!\\d)`);
+        if (numRe.test(text)) return true;
+        if (NUM_WORDS[tok]) {
+          const wRe = new RegExp(`\\b${escapeRe(NUM_WORDS[tok])}\\b`, "i");
+          if (wRe.test(text)) return true;
+        }
+        return false;
+      }
+      if (WORD_TO_NUM[tok]) {
+        const wRe = new RegExp(`\\b${escapeRe(tok)}\\b`, "i");
+        if (wRe.test(text)) return true;
+        const d = WORD_TO_NUM[tok];
+        const numRe = new RegExp(`(?<!\\d)${escapeRe(d)}(?!\\d)`);
+        return numRe.test(text);
+      }
+      // Time units: day/days -> also matches working day(s); month/months; year/years; hour/hours
+      if (/^(day|days|month|months|year|years|hour|hours)$/.test(tok)) {
+        const stem = tok.replace(/s$/, "");
+        return new RegExp(`\\b${stem}s?\\b`, "i").test(text);
+      }
+      return text.includes(tok);
+    }
+
+    function matchesAll(tokens, text, refText) {
+      for (let i = 0; i < tokens.length; i++) {
+        if (!tokenMatchesText(tokens[i], text, refText)) return false;
+      }
+      return true;
+    }
+
+    // Cache original HTML of markable cells and normalised text per row
+    const groupData = groups.map((sec) => {
+      const heading = sec.querySelector("[data-qr-group-heading]");
+      const baseTitle = heading ? heading.getAttribute("data-qr-group-heading") : "";
+      const rows = Array.from(sec.querySelectorAll("[data-qr-row]")).map((tr) => {
+        const markEls = Array.from(tr.querySelectorAll("[data-qr-mark]")).map((el) => ({
+          el,
+          orig: el.textContent
+        }));
+        const rawText = markEls.map((m) => m.orig).join(" ");
+        const refNorm = normText(tr.getAttribute("data-qr-ref") || "");
+        return { tr, markEls, norm: normText(rawText), refNorm };
+      });
+      return { sec, id: sec.getAttribute("data-qr-group"), heading, baseTitle, rows };
+    });
+
+    const s156Norm = s156Panel ? normText(s156Panel.textContent) : "";
+
+    function highlightCell(el, origText, tokens) {
+      if (!tokens.length) {
+        el.textContent = origText;
+        return;
+      }
+      const patterns = [];
+      tokens.forEach((tok) => {
+        if (/^(s|reg)\.\d+[a-z]*$/i.test(tok)) {
+          patterns.push(`\\b${escapeRe(tok)}(?![a-z0-9])`);
+        } else if (/^\d+$/.test(tok)) {
+          patterns.push(`(?<!\\d)${escapeRe(tok)}(?!\\d)`);
+          if (NUM_WORDS[tok]) patterns.push(`\\b${escapeRe(NUM_WORDS[tok]).replace(/ /g, "[ -]")}\\b`);
+        } else if (WORD_TO_NUM[tok]) {
+          patterns.push(`\\b${escapeRe(tok).replace(/ /g, "[ -]")}\\b`);
+          patterns.push(`(?<!\\d)${escapeRe(WORD_TO_NUM[tok])}(?!\\d)`);
+        } else if (/^(day|days|month|months|year|years|hour|hours)$/.test(tok)) {
+          const stem = tok.replace(/s$/, "");
+          patterns.push(`\\b${stem}s?\\b`);
+        } else {
+          patterns.push(escapeRe(tok));
+        }
+      });
+      const re = new RegExp(`(${patterns.join("|")})`, "gi");
+      const esc = origText
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+      el.innerHTML = esc.replace(re, "<mark>$1</mark>");
+    }
+
+    function applyQuery(rawQ, updateUrl) {
+      const q = String(rawQ || "").trim();
+      const tokens = tokenizeQuery(q);
+
+      if (updateUrl) {
+        const url = new URL(window.location.href);
+        if (q) url.searchParams.set("q", q);
+        else url.searchParams.delete("q");
+        window.history.replaceState({}, "", url.toString());
+      }
+
+      if (!tokens.length) {
+        root.classList.remove("alc-qr--searching");
+        if (statusRow) statusRow.hidden = true;
+        if (printQueryEl) { printQueryEl.hidden = true; printQueryEl.textContent = ""; }
+        if (s156Panel) s156Panel.hidden = false;
+        if (browseWrap) browseWrap.hidden = false;
+        groupData.forEach((g) => {
+          if (g.heading) g.heading.textContent = `${g.baseTitle} (${g.rows.length})`;
+          g.rows.forEach((r) => {
+            r.tr.hidden = false;
+            r.markEls.forEach((m) => { m.el.textContent = m.orig; });
+          });
+          const btn = browseBtns.find((b) => b.getAttribute("data-qr-browse") === g.id);
+          const expanded = btn && btn.getAttribute("aria-expanded") === "true";
+          g.sec.hidden = !expanded;
+        });
+        return;
+      }
+
+      root.classList.add("alc-qr--searching");
+      if (browseWrap) browseWrap.hidden = true;
+      if (printQueryEl) {
+        printQueryEl.textContent = `Search: ${q}`;
+        printQueryEl.hidden = false;
+      }
+
+      if (s156Panel) {
+        s156Panel.hidden = !matchesAll(tokens, s156Norm);
+      }
+
+      let totalMatches = 0;
+      groupData.forEach((g) => {
+        let count = 0;
+        g.rows.forEach((r) => {
+          const hit = matchesAll(tokens, r.norm, r.refNorm);
+          r.tr.hidden = !hit;
+          if (hit) {
+            count++;
+            r.markEls.forEach((m) => highlightCell(m.el, m.orig, tokens));
+          } else {
+            r.markEls.forEach((m) => { m.el.textContent = m.orig; });
+          }
+        });
+        totalMatches += count;
+        if (g.heading) g.heading.textContent = `${g.baseTitle} (${count})`;
+        g.sec.hidden = count === 0;
+      });
+
+      if (statusRow && statusEl) {
+        statusRow.hidden = false;
+        if (totalMatches === 0) {
+          statusEl.textContent = `Nothing found for ${q}. Try fewer words, or a number on its own, for example 28.`;
+        } else {
+          statusEl.textContent = `${totalMatches} ${totalMatches === 1 ? "rule" : "rules"} found for ${q}`;
+        }
+      }
+    }
+
+    browseBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-qr-browse");
+        const sec = document.getElementById(targetId);
+        if (!sec) return;
+        const nextOpen = btn.getAttribute("aria-expanded") !== "true";
+        btn.setAttribute("aria-expanded", String(nextOpen));
+        sec.hidden = !nextOpen;
+        if (nextOpen) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    jumpLinks.forEach((lnk) => {
+      lnk.addEventListener("click", () => {
+        const targetId = lnk.getAttribute("data-qr-jump");
+        const sec = document.getElementById(targetId);
+        const btn = browseBtns.find((b) => b.getAttribute("data-qr-browse") === targetId);
+        if (sec && sec.hidden && !input.value.trim()) {
+          sec.hidden = false;
+          if (btn) btn.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    if (clearBtn) {
+      clearBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        input.value = "";
+        applyQuery("", true);
+        input.focus();
+      });
+    }
+
+    let timer = null;
+    if (input) {
+      input.addEventListener("input", () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => applyQuery(input.value, true), 150);
+      });
+    }
+
+    // Print: when search is empty, show all 3 full tables and s.156 panel
+    let hiddenBeforePrint = [];
+    window.addEventListener("beforeprint", () => {
+      if (input && input.value.trim()) return;
+      hiddenBeforePrint = [];
+      groupData.forEach((g) => {
+        if (g.sec.hidden) {
+          hiddenBeforePrint.push(g.sec);
+          g.sec.hidden = false;
+        }
+      });
+    });
+    window.addEventListener("afterprint", () => {
+      hiddenBeforePrint.forEach((sec) => { sec.hidden = true; });
+      hiddenBeforePrint = [];
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const initialQ = params.get("q") || "";
+    if (input && initialQ) {
+      input.value = initialQ;
+      applyQuery(initialQ, false);
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initProgressTracking();
     initRevealButtons();
@@ -374,5 +657,7 @@
     initTocHighlight();
     initGlossaryFilter();
     initLawToggles();
+    initSummaryPrint();
+    initQuickReference();
   });
 })();

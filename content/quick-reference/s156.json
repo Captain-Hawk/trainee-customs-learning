@@ -1,0 +1,98 @@
+{
+ "ref": "s.156 CA",
+ "title": "Section 156 of the Customs Act: smuggling and other prohibited activities",
+ "unit": "drugs-and-smuggling-01",
+ "offence_intro": "Any person who:",
+ "limbs": [
+  {
+   "ref": "s.156(1)(a) CA",
+   "text": "smuggles into Mauritius any goods",
+   "verbatim": "smuggles into Mauritius any goods"
+  },
+  {
+   "ref": "s.156(1)(b) CA",
+   "text": "imports any prohibited or restricted goods",
+   "verbatim": "imports any prohibited or restricted goods"
+  },
+  {
+   "ref": "s.156(1)(c)(i) CA",
+   "text": "unlawfully conveys or has in his possession any goods on which any duty, excise duty and taxes payable have not been paid",
+   "verbatim": "any goods on which any duty, excise duty and taxes payable have not been paid"
+  },
+  {
+   "ref": "s.156(1)(c)(ii) CA",
+   "text": "unlawfully conveys or has in his possession any goods, whether dutiable or not, which cannot be accounted for to the satisfaction of the Director-General",
+   "verbatim": "any goods, whether dutiable or not, which cannot be accounted for to the satisfaction of the Director-General"
+  },
+  {
+   "ref": "s.156(1)(c)(iii) CA",
+   "text": "unlawfully conveys or has in his possession any smuggled goods, prohibited goods or restricted goods",
+   "verbatim": "any smuggled goods, prohibited goods or restricted goods"
+  }
+ ],
+ "penalties": [
+  {
+   "ref": "s.156(2)(a)(i) CA",
+   "when": "Value of the goods does not exceed 1,500 rupees",
+   "penalty": "Fine not exceeding 100,000 rupees"
+  },
+  {
+   "ref": "s.156(2)(a)(ii) CA",
+   "when": "Value of the goods exceeds 1,500 rupees",
+   "penalty": "Fine of 3 times the amount of duty, excise duty and taxes on those goods or 200,000 rupees, whichever is the higher"
+  },
+  {
+   "ref": "s.156(2)(b) CA",
+   "when": "In every case",
+   "penalty": "Imprisonment for a term not exceeding 8 years"
+  },
+  {
+   "ref": "s.156(2) CA",
+   "when": "In every case",
+   "penalty": "The goods, the subject-matter of the offence, are liable to forfeiture"
+  }
+ ],
+ "change": "Finance Act 2026 (Act No. 14 of 2026), from 1 September 2026: s.156(2)(a)(i) was a fixed fine of 4,000 rupees and is now a fine not exceeding 100,000 rupees; in s.156(2)(a)(ii) the 20,000 rupees became 200,000 rupees.",
+ "read_with": [
+  {
+   "ref": "s.2 CA",
+   "text": "\"Value\", in respect of any penalty or forfeiture imposed under this Act and based upon the value of any goods, means the duty, excise duty and taxes underpaid, if any, on those goods at the time and place of the commission of the offence by which the penalty or forfeiture is incurred."
+  },
+  {
+   "ref": "s.2 CA",
+   "text": "\"Prohibited goods\" means any goods the import or export of which is prohibited by law, and includes any restricted goods. \"Restricted goods\" means any goods the import or export of which is restricted by law."
+  },
+  {
+   "ref": "s.2 CA",
+   "text": "\"Smuggling\" means any import, introduction, export or attempted import, introduction or export of goods with the intent to defraud or evade the payment of duty, excise duty, taxes and other payable charges, or to evade any prohibition of, restriction on, or regulation as to, the import, introduction or export of any goods."
+  },
+  {
+   "ref": "s.145 CA",
+   "text": "The value of goods seized is the value at the time of seizure. Damage done in trying to destroy or make away with the goods does not lower their value for a fine based on value."
+  },
+  {
+   "ref": "s.137 CA",
+   "text": "Any officer can arrest without warrant a person reasonably believed to be involved in smuggling, importing or exporting prohibited goods, or unlawfully conveying or possessing smuggled or prohibited goods; the person is referred to the Police not later than 24 hours after arrest."
+  },
+  {
+   "ref": "s.151 CA",
+   "text": "Smuggled goods, prohibited or restricted goods imported, and dangerous drugs unlawfully imported or possessed can be seized by any officer and are liable to forfeiture; s.152 extends seizure to a vehicle, aircraft or ship knowingly used by its owner to carry them, and s.153 to packages and concealment conveyances."
+  },
+  {
+   "ref": "s.143 CA",
+   "text": "Notice of seizure within 21 days; the owner claims in writing within one month and goes to court within 3 months of that claim, or the goods are treated as condemned."
+  },
+  {
+   "ref": "s.156A CA",
+   "text": "Importing selected prohibited goods (listed on the MRA website) carries a penalty up to 100,000 rupees by written notice, without prejudice to s.156(1)(b)."
+  },
+  {
+   "ref": "s.162 CA",
+   "text": "The Director-General can compound the offence, with the consent of the Director of Public Prosecutions, on a committee's recommendation and the person's written agreement."
+  },
+  {
+   "ref": "s.161 CA",
+   "text": "A Magistrate has jurisdiction to try all offences under the Act except s.157, and can impose any penalty in the Act."
+  }
+ ]
+}

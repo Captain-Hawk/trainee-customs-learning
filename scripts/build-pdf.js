@@ -6,6 +6,7 @@ const { PDFDocument } = require("pdf-lib");
 const { chromium } = require("playwright");
 const { summaryBodyHtml } = require("./lib/summary-pdf.js");
 const { methodBodyHtml } = require("./lib/method-pdf.js");
+const { quickRefPdfHtml } = require("./lib/quickref-pdf.js");
 
 const ROOT = process.cwd();
 const GROUPS_PATH = path.join(ROOT, "src/_data/groups.json");
@@ -415,6 +416,48 @@ async function main() {
     "How this was designed — Aditee's Learning Corner"
   );
   await appendBuf(fullPdf, designBuf);
+
+  // 3b. Summaries-only PDF (dist/print/chapter-summaries.pdf)
+  const summariesPdf = await PDFDocument.create();
+  const sumCoverBuf = await renderPdfBuffer(
+    page,
+    `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>
+      <div class="opener-band" style="background:#1d70b8;color:#ffffff;">
+        <p class="opener-label">Aditee's Learning Corner</p>
+        <h1 class="opener-title">Chapter summaries &middot; Aditee's Learning Corner</h1>
+        <p class="opener-lead">Key points of every chapter, checked against the law as at 1 October 2026.</p>
+      </div>
+    </body></html>`,
+    "Chapter summaries — Aditee's Learning Corner"
+  );
+  await appendBuf(summariesPdf, sumCoverBuf);
+  for (const group of groups) {
+    const chCol = CHAPTER_COLOURS[group.letter] || CHAPTER_COLOURS.a;
+    const sHtml = summaryBodyHtml(group, chCol.bg);
+    if (!sHtml) continue;
+    const sBuf = await renderPdfBuffer(
+      page,
+      `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>${sHtml}</body></html>`,
+      `Chapter summary — Chapter ${group.chapterNumber}: ${group.title}`
+    );
+    await appendBuf(summariesPdf, sBuf);
+  }
+  const sumPdfPath = path.join(PRINT_DIR, "chapter-summaries.pdf");
+  fs.writeFileSync(sumPdfPath, await summariesPdf.save());
+  console.log(`Built chapter-summaries.pdf (${summariesPdf.getPageCount()} pages)`);
+
+  // 3c. Quick-reference PDF (dist/print/quick-reference.pdf) + append to full PDF before glossary
+  const qrPdf = await PDFDocument.create();
+  const qrBuf = await renderPdfBuffer(
+    page,
+    `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>${quickRefPdfHtml()}</body></html>`,
+    "Quick reference — Aditee's Learning Corner"
+  );
+  await appendBuf(qrPdf, qrBuf);
+  const qrPdfPath = path.join(PRINT_DIR, "quick-reference.pdf");
+  fs.writeFileSync(qrPdfPath, await qrPdf.save());
+  console.log(`Built quick-reference.pdf (${qrPdf.getPageCount()} pages)`);
+  await appendBuf(fullPdf, qrBuf);
 
   // 4. Full Glossary Appendix in full PDF
   if (glossary.length > 0) {

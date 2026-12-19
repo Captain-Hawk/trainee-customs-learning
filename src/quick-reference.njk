@@ -1,0 +1,229 @@
+---
+layout: base.njk
+title: "Quick reference"
+permalink: "/quick-reference/index.html"
+---
+<div class="alc-quickref" data-quickref-page>
+  <h1 class="govuk-heading-xl govuk-!-margin-bottom-3">Quick reference</h1>
+  <p class="govuk-body-l">Every time limit, fine and seizure power in one place, for look-up, not memorising. Each row is in plain words and ends with the section it comes from.</p>
+  <p class="govuk-body-s govuk-!-margin-bottom-2">Checked against {{ quickReference.checkedAgainst }}.</p>
+  <p class="govuk-body-s alc-qr-key">CA Customs Act &middot; CR Customs Regulations &middot; EA Excise Act &middot; ER Excise Regulations &middot; FA Freeport Act</p>
+
+  <nav class="alc-qr-contents alc-no-print" aria-label="Quick reference sections">
+    <a class="govuk-link" href="#section-156">Section 156 panel</a> &middot;
+    <a class="govuk-link" href="#time-limits" data-qr-jump="time-limits">Time limits ({{ quickReference.timeLimits.length }})</a> &middot;
+    <a class="govuk-link" href="#penalties" data-qr-jump="penalties">Fines, penalties and interest ({{ quickReference.penalties.length }})</a> &middot;
+    <a class="govuk-link" href="#seizures" data-qr-jump="seizures">Seizure and forfeiture ({{ quickReference.seizures.length }})</a>
+  </nav>
+
+  <div class="alc-qr-actions alc-no-print govuk-!-margin-top-4 govuk-!-margin-bottom-6">
+    <button type="button" class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0 govuk-!-margin-right-3" onclick="window.print()">Print or save this page as PDF</button>
+    <a class="govuk-link govuk-!-font-weight-bold" href="/print/quick-reference.pdf">Download the quick reference (PDF)</a>
+  </div>
+
+  <div class="alc-qr-search-wrap alc-no-print">
+    <details class="govuk-details govuk-!-margin-bottom-4">
+      <summary class="govuk-details__summary">
+        <span class="govuk-details__summary-text">How to search</span>
+      </summary>
+      <div class="govuk-details__text">
+        <ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-0">
+          <li>Type a time: 28 days, 3 days, 7 working days, 2 years, 48 hours.</li>
+          <li>Type a word: seizure, forfeiture, manifest, warehouse, drawback, refund, appeal, penalty.</li>
+          <li>Type a section: s.156, s.24A, reg.22. Add CA, CR, EA, ER or FA to pick one law, for example s.41 EA.</li>
+          <li>Type two words to narrow it down: 28 days appeal, seizure vehicle.</li>
+          <li>Clear the box to see the section 156 panel and the three browse buttons again.</li>
+        </ul>
+      </div>
+    </details>
+
+    <div class="govuk-form-group govuk-!-margin-bottom-3">
+      <label class="govuk-label govuk-label--l" for="alc-qr-search-input">Search the quick reference</label>
+      <div id="alc-qr-search-hint" class="govuk-hint">Type a number of days, a word or a section. Results appear as you type.</div>
+      <input class="govuk-input alc-qr-search-input" id="alc-qr-search-input" name="q" type="search" autocomplete="off" aria-describedby="alc-qr-search-hint">
+    </div>
+
+    <div class="alc-qr-status-row" id="alc-qr-status-row" hidden>
+      <p class="govuk-body govuk-!-margin-bottom-0" id="alc-qr-status" aria-live="polite"></p>
+      <a class="govuk-link govuk-!-margin-left-3" href="/quick-reference/" id="alc-qr-clear">Clear search</a>
+    </div>
+  </div>
+
+  <p class="alc-print-only alc-qr-print-query" id="alc-qr-print-query" hidden></p>
+
+  <section class="alc-s156-panel" id="section-156" aria-labelledby="heading-s156" data-qr-s156>
+    <p class="govuk-!-margin-bottom-2"><strong class="govuk-tag govuk-tag--red">The main offence section Customs uses</strong></p>
+    <h2 id="heading-s156" class="govuk-heading-l govuk-!-margin-bottom-3">{{ quickReference.s156.title }}</h2>
+    <p class="govuk-body govuk-!-font-weight-bold">{{ quickReference.s156.offence_intro }}</p>
+    <ul class="govuk-list govuk-list--bullet">
+      {% for limb in quickReference.s156.limbs %}
+      <li>{{ limb.text }} ({{ limb.ref }})</li>
+      {% endfor %}
+    </ul>
+    <p class="govuk-body govuk-!-font-weight-bold">shall commit an offence.</p>
+
+    <h3 class="govuk-heading-m govuk-!-margin-top-5">Penalty on conviction</h3>
+    <div class="alc-table-wrap">
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th scope="col" class="govuk-table__header">When</th>
+            <th scope="col" class="govuk-table__header">Penalty</th>
+            <th scope="col" class="govuk-table__header">Law</th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          {% for pen in quickReference.s156.penalties %}
+          <tr class="govuk-table__row">
+            <td class="govuk-table__cell">{{ pen.when }}</td>
+            <td class="govuk-table__cell">{{ pen.penalty }}</td>
+            <td class="govuk-table__cell">{{ pen.ref }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="govuk-inset-text alc-s156-change">
+      <p class="govuk-body govuk-!-font-weight-bold govuk-!-margin-bottom-1">Changed by the Finance Act 2026</p>
+      <p class="govuk-body govuk-!-margin-bottom-0">{{ quickReference.s156.change }}</p>
+    </div>
+
+    <h3 class="govuk-heading-m govuk-!-margin-top-5">Read with</h3>
+    <ul class="govuk-list govuk-list--bullet">
+      {% for rw in quickReference.s156.read_with %}
+      <li>{{ rw.text }} <strong>({{ rw.ref }})</strong></li>
+      {% endfor %}
+    </ul>
+
+    {% if quickReference.s156.unit %}
+    <p class="govuk-body govuk-!-margin-bottom-0 alc-no-print">
+      <a class="govuk-link govuk-!-font-weight-bold" href="/units/{{ quickReference.s156.unit }}/">Read in unit</a>
+    </p>
+    {% endif %}
+  </section>
+
+  <div class="alc-qr-browse alc-no-print" id="alc-qr-browse">
+    <button type="button" class="govuk-button govuk-button--secondary alc-qr-browse__btn" data-qr-browse="time-limits" aria-expanded="false" aria-controls="time-limits">
+      Browse all time limits ({{ quickReference.timeLimits.length }})
+    </button>
+    <button type="button" class="govuk-button govuk-button--secondary alc-qr-browse__btn" data-qr-browse="penalties" aria-expanded="false" aria-controls="penalties">
+      Browse all fines and penalties ({{ quickReference.penalties.length }})
+    </button>
+    <button type="button" class="govuk-button govuk-button--secondary alc-qr-browse__btn" data-qr-browse="seizures" aria-expanded="false" aria-controls="seizures">
+      Browse all seizure powers ({{ quickReference.seizures.length }})
+    </button>
+  </div>
+
+  <section class="alc-qr-group" id="time-limits" data-qr-group="time-limits" hidden>
+    <h2 class="govuk-heading-l" data-qr-group-heading="Time limits">Time limits ({{ quickReference.timeLimits.length }})</h2>
+    <div class="alc-table-wrap">
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th scope="col" class="govuk-table__header">Time limit</th>
+            <th scope="col" class="govuk-table__header">Rule</th>
+            <th scope="col" class="govuk-table__header">Law</th>
+            <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          {% for row in quickReference.timeLimits %}
+          <tr class="govuk-table__row" data-qr-row data-qr-ref="{{ row.ref }}">
+            <td class="govuk-table__cell govuk-!-font-weight-bold" data-qr-mark>{{ row.figure }}</td>
+            <td class="govuk-table__cell" data-qr-mark>{{ row.rule }}</td>
+            <td class="govuk-table__cell">
+              <span data-qr-mark>{{ row.ref }}</span>
+              {% if row.change %}
+              <div class="alc-qr-change">
+                <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
+                <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
+              </div>
+              {% endif %}
+            </td>
+            <td class="govuk-table__cell alc-no-print">
+              {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="alc-qr-group" id="penalties" data-qr-group="penalties" hidden>
+    <h2 class="govuk-heading-l" data-qr-group-heading="Fines, penalties and interest">Fines, penalties and interest ({{ quickReference.penalties.length }})</h2>
+    <div class="alc-table-wrap">
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th scope="col" class="govuk-table__header">Offence or failure</th>
+            <th scope="col" class="govuk-table__header">Fine, penalty or interest</th>
+            <th scope="col" class="govuk-table__header">Law</th>
+            <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          {% for row in quickReference.penalties %}
+          <tr class="govuk-table__row" data-qr-row data-qr-ref="{{ row.ref }}">
+            <td class="govuk-table__cell" data-qr-mark>{{ row.offence }}</td>
+            <td class="govuk-table__cell" data-qr-mark>{{ row.penalty }}</td>
+            <td class="govuk-table__cell">
+              <span data-qr-mark>{{ row.ref }}</span>
+              {% if row.change %}
+              <div class="alc-qr-change">
+                <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
+                <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
+              </div>
+              {% endif %}
+            </td>
+            <td class="govuk-table__cell alc-no-print">
+              {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="alc-qr-group" id="seizures" data-qr-group="seizures" hidden>
+    <h2 class="govuk-heading-l" data-qr-group-heading="Seizure and forfeiture">Seizure and forfeiture ({{ quickReference.seizures.length }})</h2>
+    <div class="alc-table-wrap">
+      <table class="govuk-table">
+        <thead class="govuk-table__head">
+          <tr class="govuk-table__row">
+            <th scope="col" class="govuk-table__header">Who acts</th>
+            <th scope="col" class="govuk-table__header">What</th>
+            <th scope="col" class="govuk-table__header">When</th>
+            <th scope="col" class="govuk-table__header">What happens next</th>
+            <th scope="col" class="govuk-table__header">Law</th>
+            <th scope="col" class="govuk-table__header alc-no-print">Unit</th>
+          </tr>
+        </thead>
+        <tbody class="govuk-table__body">
+          {% for row in quickReference.seizures %}
+          <tr class="govuk-table__row" data-qr-row data-qr-ref="{{ row.ref }}">
+            <td class="govuk-table__cell" data-qr-mark>{{ row.who }}</td>
+            <td class="govuk-table__cell" data-qr-mark>{{ row.what }}</td>
+            <td class="govuk-table__cell" data-qr-mark>{{ row.when }}</td>
+            <td class="govuk-table__cell" data-qr-mark>{{ row.next }}</td>
+            <td class="govuk-table__cell">
+              <span data-qr-mark>{{ row.ref }}</span>
+              {% if row.change %}
+              <div class="alc-qr-change">
+                <strong class="govuk-tag govuk-tag--grey">Changed in 2026</strong>
+                <p class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0" data-qr-mark>{{ row.change }}</p>
+              </div>
+              {% endif %}
+            </td>
+            <td class="govuk-table__cell alc-no-print">
+              {% if row.unit %}<a class="govuk-link" href="/units/{{ row.unit }}/">Read in unit</a>{% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>

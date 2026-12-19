@@ -16,6 +16,16 @@ eleventyExcludeFromCollections: true
     "unitUrl": {{ ('/units/' + entry.unitId + '/') | url | dump | safe }}
   },
 {%- endfor %}
+  {
+    "type": "Unit",
+    "id": "quick-reference",
+    "title": "Quick reference: time limits, fines and seizures",
+    "group": "quick-reference",
+    "groupTitle": "Quick reference",
+    "sections": ["Time limits", "Fines, penalties and interest", "Seizure and forfeiture", "s.156 CA"],
+    "status": "verified",
+    "url": {{ '/quick-reference/' | url | dump | safe }}
+  },
 {%- for unit in collections.unit %}
   {%- set g = groups | findGroup(unit.data.group) %}
   {

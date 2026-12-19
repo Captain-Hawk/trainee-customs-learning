@@ -47,6 +47,9 @@ jobs:
           SITE_URL: https://captain-hawk.github.io/trainee-customs-learning
         run: npm run build:pdf
 
+      - name: Verify printable PDFs
+        run: npm run verify:print
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
