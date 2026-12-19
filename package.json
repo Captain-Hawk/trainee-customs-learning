@@ -25,8 +25,9 @@
     "verify:quickref": "node scripts/verify-quick-reference.js",
     "verify:allowances": "node scripts/verify-allowances.js",
     "verify:print": "node scripts/verify-print.js",
-    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units && npm run verify:contrast && npm run verify:law-render && npm run verify:nav && npm run verify:glossary && npm run verify:summaries && npm run verify:schedules && npm run verify:official && npm run verify:law-toggle && npm run verify:quickref && npm run verify:allowances",
-    "build:site": "npm run verify && npm run build:css && eleventy",
+    "verify:built": "npm run verify:law-render && npm run verify:law-toggle",
+    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units && npm run verify:contrast && npm run verify:law-render && npm run verify:nav && npm run verify:glossary && npm run verify:summaries && npm run verify:schedules && npm run verify:official && npm run verify:quickref && npm run verify:allowances",
+    "build:site": "npm run verify && npm run build:css && eleventy && npm run verify:built",
     "build:pdf": "node scripts/build-pdf.js",
     "build": "npm run build:site"
   },
