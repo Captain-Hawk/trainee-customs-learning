@@ -153,3 +153,26 @@
 ## L. Drugs and smuggling (1 units)
 
 - **drugs-and-smuggling-01** — Controlled delivery: Customs Act s.142A, Customs Act s.156
+
+
+## Schedule Units (19 units covering 32 Schedules)
+
+- **foundations-16** — Overtime rates, access pass fees, ruling fees, and officer uniform: Customs Regulations SEVENTH SCHEDULE, Customs Regulations EIGHTH SCHEDULE, Customs Regulations NINTH SCHEDULE, Customs Regulations TENTH SCHEDULE
+- **foundations-17** — Transitional excise licence renewal table: Excise Act THIRD SCHEDULE
+- **before-arrival-02** — Coordinated Border Management Unit: Customs Act FOURTH SCHEDULE
+- **declaration-and-clearance-09** — Entry documents and bill of entry processing fees: Customs Act THIRD SCHEDULE, Customs Act FIFTH SCHEDULE
+- **declaration-and-clearance-10** — Customs Regulations Fifth Schedule (reference): Customs Regulations FIFTH SCHEDULE
+- **duties-taxes-and-excise-36** — Excise Act First Schedule: how to read the rate tables: Excise Act FIRST SCHEDULE
+- **duties-taxes-and-excise-37** — Excise Act First Schedule Part IA concessions (Sub-Part A, items 1 to 35): Excise Act FIRST SCHEDULE
+- **duties-taxes-and-excise-38** — Excise Act First Schedule Part IA concessions (Sub-Part A, items 37 to 103): Excise Act FIRST SCHEDULE
+- **duties-taxes-and-excise-39** — Excise Act First Schedule Part IA concessions (Sub-Part B, items 1 to 15): Excise Act FIRST SCHEDULE
+- **duties-taxes-and-excise-40** — Excise Act First Schedule Part IA concessions (Sub-Part B, items 16 to 30): Excise Act FIRST SCHEDULE
+- **duties-taxes-and-excise-41** — Excise Act Second Schedule: excise licence fees: Excise Act SECOND SCHEDULE
+- **duties-taxes-and-excise-42** — Excise refund formulas, thresholds, and electric vehicle refund items: Excise Act FOURTH SCHEDULE, Excise Act FIFTH SCHEDULE, Excise Act SIXTH SCHEDULE, Excise Act SEVENTH SCHEDULE
+- **duties-taxes-and-excise-43** — Cigarette formula and excise entry processing fees: Excise Act EIGHTH SCHEDULE, Excise Act NINTH SCHEDULE
+- **duties-taxes-and-excise-44** — Testing institutions, liquor trading hours, licence categories, and attendance fees: Excise Regulations FIRST SCHEDULE, Excise Regulations SECOND SCHEDULE, Excise Regulations FOURTH SCHEDULE, Excise Regulations EIGHTH SCHEDULE
+- **duties-taxes-and-excise-45** — Excise licence bond and application forms: Excise Regulations FIFTH SCHEDULE, Excise Regulations SIXTH SCHEDULE, Excise Regulations SEVENTH SCHEDULE
+- **duties-taxes-and-excise-46** — Requirements for alcohol for export and revoked Tenth Schedule: Excise Regulations NINTH SCHEDULE, Excise Regulations TENTH SCHEDULE
+- **special-regimes-12** — Deferred duty and VAT goods list and refund administrative charges: Customs Act FIRST SCHEDULE, Customs Regulations SIXTH SCHEDULE
+- **special-regimes-13** — Freeport zones, freeport activities, and annual fees: Freeport Act FIRST SCHEDULE, Freeport Act SECOND SCHEDULE, Freeport Act THIRD SCHEDULE
+- **offences-seizure-and-penalties-10** — Search warrant form: Customs Act SECOND SCHEDULE

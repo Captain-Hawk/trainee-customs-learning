@@ -2,12 +2,12 @@
   "foundations": {
     "chapterNumber": 1,
     "file": "chapter-1-foundations.pdf",
-    "pages": 116
+    "pages": 123
   },
   "before-arrival": {
     "chapterNumber": 2,
     "file": "chapter-2-before-arrival.pdf",
-    "pages": 13
+    "pages": 16
   },
   "arrival-and-reporting": {
     "chapterNumber": 3,
@@ -17,7 +17,7 @@
   "declaration-and-clearance": {
     "chapterNumber": 4,
     "file": "chapter-4-declaration-and-clearance.pdf",
-    "pages": 50
+    "pages": 56
   },
   "valuation-classification-and-origin": {
     "chapterNumber": 5,
@@ -27,7 +27,7 @@
   "duties-taxes-and-excise": {
     "chapterNumber": 6,
     "file": "chapter-6-duties-taxes-and-excise.pdf",
-    "pages": 190
+    "pages": 238
   },
   "warehousing": {
     "chapterNumber": 7,
@@ -37,7 +37,7 @@
   "special-regimes": {
     "chapterNumber": 8,
     "file": "chapter-8-special-regimes.pdf",
-    "pages": 72
+    "pages": 84
   },
   "export": {
     "chapterNumber": 9,
@@ -52,7 +52,7 @@
   "offences-seizure-and-penalties": {
     "chapterNumber": 11,
     "file": "chapter-11-offences-seizure-and-penalties.pdf",
-    "pages": 58
+    "pages": 62
   },
   "drugs-and-smuggling": {
     "chapterNumber": 12,
