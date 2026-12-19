@@ -1,0 +1,76 @@
+{# Officers' powers chapter: powers at a glance, cross-links, place words, comparisons, other law #}
+<section aria-labelledby="glance-heading" class="alc-powers">
+  <h2 id="glance-heading" class="govuk-heading-l">Powers at a glance</h2>
+  <p class="govuk-body">One row for each power. Each cell comes from the words of the section; a cell the section is silent on reads "Not stated". Open the section to read the law as it is.</p>
+  <table class="govuk-table alc-glance alc-stack">
+    <caption class="govuk-table__caption govuk-visually-hidden">Powers at a glance</caption>
+    <thead class="govuk-table__head">
+      <tr class="govuk-table__row">
+        <th scope="col" class="govuk-table__header">Power</th>
+        <th scope="col" class="govuk-table__header">Who</th>
+        <th scope="col" class="govuk-table__header">Where</th>
+        <th scope="col" class="govuk-table__header">Condition</th>
+        <th scope="col" class="govuk-table__header">Limit</th>
+        <th scope="col" class="govuk-table__header">Section</th>
+      </tr>
+    </thead>
+    <tbody class="govuk-table__body">
+      {% for row in powers.rows %}
+      <tr class="govuk-table__row">
+        <th scope="row" class="govuk-table__header" data-label="Power">{{ row.power }}</th>
+        <td class="govuk-table__cell" data-label="Who">{{ row.who }}</td>
+        <td class="govuk-table__cell" data-label="Where">{{ row.where }}</td>
+        <td class="govuk-table__cell" data-label="Condition">{{ row.condition }}</td>
+        <td class="govuk-table__cell" data-label="Limit">{{ row.limit }}</td>
+        <td class="govuk-table__cell" data-label="Section"><a class="govuk-link" href="/units/{{ row.unit }}/#sec-{{ row.section | replace('(5)', '') | lower | replace('.', '-') }}">{{ row.ref }}</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p class="govuk-body-s">Section 150 (Protection to Officers) is listed in this part of the Act with no operative text in the MRA copy; footnote 843 records that Sub-Part III of Part XV, which held it, was repealed (ACT-33/2004, w.e.f. 01-July-2006). <a class="govuk-link" href="/units/foundations-05/#sec-s-150">Read s.150</a>.</p>
+
+  <h3 class="govuk-heading-m">Also a power</h3>
+  <ul class="govuk-list govuk-list--bullet">
+    <li><a class="govuk-link" href="/units/prohibited-and-restricted-goods-03/#sec-s-131a">s.131A</a>: physical cross-border transportation (declaration of currency and high-value goods). The text stays in its own chapter.</li>
+    <li><a class="govuk-link" href="/units/drugs-and-smuggling-01/#sec-s-142a">s.142A</a>: controlled delivery. The text stays in its own chapter.</li>
+  </ul>
+
+  <h2 class="govuk-heading-l govuk-!-margin-top-6">Place words used in these sections</h2>
+  <p class="govuk-body">Each definition is quoted from section 2 of the Customs Act.</p>
+  <ul class="govuk-list govuk-list--bullet">
+    {% for p in powers.places %}
+    <li><strong><a class="govuk-link" href="/glossary/#{{ p.gid }}">{{ p.term }}</a></strong>{% if p.note %} ({{ p.note }}){% endif %} &ldquo;{{ p.quote }}&rdquo; ({{ p.section }} CA)</li>
+    {% endfor %}
+    <li><strong>territorial waters</strong> and <strong>air space</strong>: used in s.128 and s.142. Section 2 of the Customs Act has no entry for either term.</li>
+  </ul>
+
+  <h2 class="govuk-heading-l govuk-!-margin-top-6">Powers that look alike</h2>
+  {% for c in powers.comparisons %}
+  <h3 class="govuk-heading-m">{{ c.title }}</h3>
+  <table class="govuk-table alc-stack">
+    <thead class="govuk-table__head">
+      <tr class="govuk-table__row">
+        <th scope="col" class="govuk-table__header"></th>
+        <th scope="col" class="govuk-table__header">{{ c.a }}</th>
+        <th scope="col" class="govuk-table__header">{{ c.b }}</th>
+      </tr>
+    </thead>
+    <tbody class="govuk-table__body">
+      {% for r in c.rows %}
+      <tr class="govuk-table__row">
+        <th scope="row" class="govuk-table__header">{{ r.label }}</th>
+        <td class="govuk-table__cell" data-label="{{ c.a }}">{{ r.a }}</td>
+        <td class="govuk-table__cell" data-label="{{ c.b }}">{{ r.b }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endfor %}
+
+  <h2 class="govuk-heading-l govuk-!-margin-top-6">Other law that applies</h2>
+  <ul class="govuk-list govuk-list--bullet">
+    <li>Section 125 and section 126 of the Customs Act reach other enactments so far as import or export is concerned (s.125(1), s.126 CA).</li>
+    <li>Where a power is used for drugs, the Dangerous Drugs Act applies as well; the Customs Act names it in s.151(1)(h). Its detail comes in a later chapter.</li>
+  </ul>
+</section>
+<h2 class="govuk-heading-l govuk-!-margin-top-8">Units in this chapter</h2>

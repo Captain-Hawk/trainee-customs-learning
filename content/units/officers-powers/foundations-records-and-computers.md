@@ -1,7 +1,8 @@
 ---
 id: foundations-records-and-computers
 title: "Examination of goods, production of records, and access to computers"
-group: foundations
+group: officers-powers
+order: 2
 sections:
   - "Customs Act s.127"
   - "Customs Act s.127A"

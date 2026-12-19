@@ -1,7 +1,8 @@
 ---
 id: offences-seizure-and-penalties-01
 title: "Boarding aircraft and ships, coast patrols, questioning, and person searches"
-group: offences-seizure-and-penalties
+group: officers-powers
+order: 3
 sections:
   - "Customs Act s.128"
   - "Customs Act s.129"
@@ -89,14 +90,29 @@ of any port, bay or harbour.
 
 ### What s.129 means
 
-- An officer acting in the course of duty can patrol and move freely along any part of the coast, or along the shores, banks, or beaches of any port, bay, or harbour.
-- This right of free passage also extends to any person or persons assisting the officer.
+- Who: any officer in the course of his duty, and any person or persons assisting him.
+- What: patrol upon and pass freely along and over the places the section names.
+- Where, certain on every reading: the shores, banks or beaches of any port, bay or harbour. The section also names "any part of the coast"; how far that reaches is explained in the Go deeper box below.
+- Limit: only "in the course of his duty".
+- If someone refuses: the section states no offence or penalty.
 
 Officer can:
-- Patrol upon and pass freely along and over any part of the coast, shores, banks, or beaches of any port, bay, or harbour while acting in the course of duty, together with assisting persons (s.129).
+- Patrol upon and pass freely along and over the shores, banks or beaches of any port, bay or harbour while acting in the course of duty, together with assisting persons (s.129).
 
 Officer cannot:
-- Cannot patrol or pass along the coast, shores, banks, or beaches when not acting in the course of duty (s.129).
+- Cannot patrol or pass along under s.129 when not acting in the course of duty (s.129).
+
+{% goDeeper "Does the closing phrase of s.129 also limit the coast?" %}
+- **The words:** "any part of the coast or of the shores, banks or beaches of any port, bay or harbour".
+- **Reading 1:** "of any port, bay or harbour" belongs only to "the shores, banks or beaches".
+- **Reading 1, places:** the officer may then patrol (a) any part of the coast, and (b) the shores, banks or beaches of any port, bay or harbour.
+- **Reading 1, basis:** the second "of" starts a new phrase after "or".
+- **Reading 2:** "of any port, bay or harbour" belongs to the whole list, "the coast" and "the shores, banks or beaches".
+- **Reading 2, places:** the officer may then patrol the coast, shores, banks or beaches only where they are those of a port, bay or harbour.
+- **Reading 2, basis:** the closing phrase comes last in the sentence, after both parts of the list.
+- **What both readings share:** the shores, banks or beaches of any port, bay or harbour, in the course of duty.
+- **For comparison:** s.130 reads "upon any part of the coast or upon the shores, banks, or beaches of any port, bay or harbour". The Act does not say whether s.129 is to be read the same way.
+{% endgoDeeper %}
 
 {% law "Customs Act", "s.130", "customs-act.txt" %}
 130. Boats to be moored in any place

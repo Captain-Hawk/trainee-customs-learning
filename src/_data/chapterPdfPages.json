@@ -1,67 +1,72 @@
 {
-  "foundations": {
+  "officers-powers": {
     "chapterNumber": 1,
-    "file": "chapter-1-foundations.pdf",
-    "pages": 130
+    "file": "chapter-1-officers-powers.pdf",
+    "pages": 37
+  },
+  "foundations": {
+    "chapterNumber": 2,
+    "file": "chapter-2-foundations.pdf",
+    "pages": 121
   },
   "before-arrival": {
-    "chapterNumber": 2,
-    "file": "chapter-2-before-arrival.pdf",
+    "chapterNumber": 3,
+    "file": "chapter-3-before-arrival.pdf",
     "pages": 17
   },
   "arrival-and-reporting": {
-    "chapterNumber": 3,
-    "file": "chapter-3-arrival-and-reporting.pdf",
+    "chapterNumber": 4,
+    "file": "chapter-4-arrival-and-reporting.pdf",
     "pages": 67
   },
   "passengers-and-crew": {
-    "chapterNumber": 4,
-    "file": "chapter-4-passengers-and-crew.pdf",
+    "chapterNumber": 5,
+    "file": "chapter-5-passengers-and-crew.pdf",
     "pages": 18
   },
   "declaration-and-clearance": {
-    "chapterNumber": 5,
-    "file": "chapter-5-declaration-and-clearance.pdf",
+    "chapterNumber": 6,
+    "file": "chapter-6-declaration-and-clearance.pdf",
     "pages": 61
   },
   "valuation-classification-and-origin": {
-    "chapterNumber": 6,
-    "file": "chapter-6-valuation-classification-and-origin.pdf",
+    "chapterNumber": 7,
+    "file": "chapter-7-valuation-classification-and-origin.pdf",
     "pages": 63
   },
   "duties-taxes-and-excise": {
-    "chapterNumber": 7,
-    "file": "chapter-7-duties-taxes-and-excise.pdf",
+    "chapterNumber": 8,
+    "file": "chapter-8-duties-taxes-and-excise.pdf",
     "pages": 252
   },
   "warehousing": {
-    "chapterNumber": 8,
-    "file": "chapter-8-warehousing.pdf",
+    "chapterNumber": 9,
+    "file": "chapter-9-warehousing.pdf",
     "pages": 57
   },
   "special-regimes": {
-    "chapterNumber": 9,
-    "file": "chapter-9-special-regimes.pdf",
+    "chapterNumber": 10,
+    "file": "chapter-10-special-regimes.pdf",
     "pages": 90
   },
   "export": {
-    "chapterNumber": 10,
-    "file": "chapter-10-export.pdf",
+    "chapterNumber": 11,
+    "file": "chapter-11-export.pdf",
     "pages": 51
   },
   "prohibited-and-restricted-goods": {
-    "chapterNumber": 11,
-    "file": "chapter-11-prohibited-and-restricted-goods.pdf",
+    "chapterNumber": 12,
+    "file": "chapter-12-prohibited-and-restricted-goods.pdf",
     "pages": 27
   },
   "offences-seizure-and-penalties": {
-    "chapterNumber": 12,
-    "file": "chapter-12-offences-seizure-and-penalties.pdf",
-    "pages": 67
+    "chapterNumber": 13,
+    "file": "chapter-13-offences-seizure-and-penalties.pdf",
+    "pages": 49
   },
   "drugs-and-smuggling": {
-    "chapterNumber": 13,
-    "file": "chapter-13-drugs-and-smuggling.pdf",
+    "chapterNumber": 14,
+    "file": "chapter-14-drugs-and-smuggling.pdf",
     "pages": 9
   }
 }

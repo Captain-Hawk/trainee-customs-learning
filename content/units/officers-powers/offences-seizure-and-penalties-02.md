@@ -1,7 +1,8 @@
 ---
 id: offences-seizure-and-penalties-02
 title: "Stopping vehicles, restricting electronic devices, and premises search warrants"
-group: offences-seizure-and-penalties
+group: officers-powers
+order: 4
 sections:
   - "Customs Act s.133"
   - "Customs Act s.134"

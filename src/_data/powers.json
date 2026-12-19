@@ -1,0 +1,376 @@
+{
+ "rows": [
+  {
+   "section": "s.125",
+   "unit": "foundations-05",
+   "power": "Enforce customs laws",
+   "who": "Director-General",
+   "where": "Within the customs area, port premises, airport or freeport zone (exclusive); anywhere in Mauritius (s.125(2))",
+   "condition": "In so far as import or export of goods is concerned",
+   "limit": "Not stated",
+   "ref": "s.125"
+  },
+  {
+   "section": "s.125A",
+   "unit": "foundations-05",
+   "power": "Waive penalty, interest, surcharge or rent",
+   "who": "Director-General",
+   "where": "Not stated",
+   "condition": "Satisfied that failure to comply with the customs laws was attributable to a just, or reasonable, cause",
+   "limit": "The Director-General shall, in writing, record the reason",
+   "ref": "s.125A"
+  },
+  {
+   "section": "s.125B",
+   "unit": "foundations-05",
+   "power": "Issue Statements of Practice",
+   "who": "Director-General",
+   "where": "Not stated",
+   "condition": "From time to time",
+   "limit": "Not stated",
+   "ref": "s.125B"
+  },
+  {
+   "section": "s.126",
+   "unit": "foundations-05",
+   "power": "Enforce customs and other laws",
+   "who": "Every officer",
+   "where": "Not stated",
+   "condition": "In so far as import or export is concerned and in so far as the assistance of Customs is required",
+   "limit": "Not stated",
+   "ref": "s.126"
+  },
+  {
+   "section": "s.127",
+   "unit": "foundations-records-and-computers",
+   "power": "Examine goods",
+   "who": "Any officer",
+   "where": "Not stated",
+   "condition": "Goods subject to the control of Customs",
+   "limit": "Not stated",
+   "ref": "s.127"
+  },
+  {
+   "section": "s.127A",
+   "unit": "foundations-records-and-computers",
+   "power": "Require books and records",
+   "who": "Director-General or a proper officer",
+   "where": "At such time and place as may be specified by the Director-General",
+   "condition": "For the purpose of enforcing customs laws, in respect of the entry of any goods",
+   "limit": "Retention not exceeding 2 months",
+   "ref": "s.127A"
+  },
+  {
+   "section": "s.127B",
+   "unit": "foundations-records-and-computers",
+   "power": "Access computers and devices",
+   "who": "Director-General",
+   "where": "Not stated",
+   "condition": "For the purposes of section 127A, at any reasonable time",
+   "limit": "Not stated",
+   "ref": "s.127B"
+  },
+  {
+   "section": "s.128",
+   "unit": "offences-seizure-and-penalties-01",
+   "power": "Board, search and secure aircraft or ships",
+   "who": "Any proper officer",
+   "where": "Within the borders of Mauritius including its territorial waters and air space",
+   "condition": "Not stated",
+   "limit": "Not stated",
+   "ref": "s.128"
+  },
+  {
+   "section": "s.129",
+   "unit": "offences-seizure-and-penalties-01",
+   "power": "Patrol the coast",
+   "who": "Any officer, and any person or persons assisting him",
+   "where": "The shores, banks or beaches of any port, bay or harbour (and the coast: see Go deeper)",
+   "condition": "In the course of his duty",
+   "limit": "Not stated",
+   "ref": "s.129"
+  },
+  {
+   "section": "s.130",
+   "unit": "offences-seizure-and-penalties-01",
+   "power": "Haul and moor boats",
+   "who": "Officer in charge of any vessel or boat employed in the service of Customs",
+   "where": "Any part of the coast or the shores, banks, or beaches of any port, bay or harbour",
+   "condition": "Not stated",
+   "limit": "For such time as he thinks necessary",
+   "ref": "s.130"
+  },
+  {
+   "section": "s.131",
+   "unit": "offences-seizure-and-penalties-01",
+   "power": "Question persons and inspect travel documents",
+   "who": "Any officer",
+   "where": "Not stated",
+   "condition": "Person who has landed from or got out of, or is about to embark on, any aircraft or ship",
+   "limit": "Not stated",
+   "ref": "s.131"
+  },
+  {
+   "section": "s.132",
+   "unit": "offences-seizure-and-penalties-01",
+   "power": "Detain and search a person",
+   "who": "Any officer",
+   "where": "Not stated",
+   "condition": "Reasonable cause to believe that the person is unlawfully carrying goods subject to the control of Customs or any prohibited goods",
+   "limit": "Referred to the Police or released not later than 24 hours; a female shall not be searched except by a female officer",
+   "ref": "s.132"
+  },
+  {
+   "section": "s.132(5)",
+   "unit": "offences-seizure-and-penalties-01",
+   "power": "Order a medical examination",
+   "who": "A Magistrate, on an information on oath from a proper officer",
+   "where": "Not stated",
+   "condition": "Reasonably suspected of having concealed any dangerous drug, currency, precious stone, precious metal or jewellery inside his body",
+   "limit": "Not stated",
+   "ref": "s.132(5)"
+  },
+  {
+   "section": "s.133",
+   "unit": "offences-seizure-and-penalties-02",
+   "power": "Stop and search vehicles inside the customs area",
+   "who": "Any officer",
+   "where": "Within the customs area, port premises, airport or freeport zone",
+   "condition": "Reasonable suspicion",
+   "limit": "Not stated",
+   "ref": "s.133"
+  },
+  {
+   "section": "s.134",
+   "unit": "offences-seizure-and-penalties-02",
+   "power": "Stop and search vehicles outside the customs area",
+   "who": "Any officer or police officer",
+   "where": "Not stated",
+   "condition": "Reasonable suspicion",
+   "limit": "Not stated",
+   "ref": "s.134"
+  },
+  {
+   "section": "s.134A",
+   "unit": "offences-seizure-and-penalties-02",
+   "power": "Prohibit electronic devices",
+   "who": "Director-General; a proper officer directs",
+   "where": "Within a customs area, or any place where goods are imported or exported under customs control",
+   "condition": "A sign is displayed",
+   "limit": "Not stated",
+   "ref": "s.134A"
+  },
+  {
+   "section": "s.135",
+   "unit": "offences-seizure-and-penalties-02",
+   "power": "Search premises under warrant",
+   "who": "Director-General issues the warrant to an officer",
+   "where": "Any premises",
+   "condition": "Reasonably suspects that an offence against this Act has been, is being or is likely to be committed",
+   "limit": "Warrant in the form set out in the Second Schedule",
+   "ref": "s.135"
+  },
+  {
+   "section": "s.136",
+   "unit": "offences-seizure-and-penalties-02",
+   "power": "Take assistance",
+   "who": "Any officer acting under a warrant issued under section 135",
+   "where": "Not stated",
+   "condition": "Acting under a warrant",
+   "limit": "Not stated",
+   "ref": "s.136"
+  },
+  {
+   "section": "s.137",
+   "unit": "offences-seizure-and-penalties-03",
+   "power": "Arrest without warrant",
+   "who": "Any officer",
+   "where": "Not stated",
+   "condition": "Reasonable ground to believe the person is involved in the commission or attempted commission of any of the following offences",
+   "limit": "Referred to the police not later than within 24 hours; reasonable force",
+   "ref": "s.137"
+  },
+  {
+   "section": "s.138",
+   "unit": "offences-seizure-and-penalties-03",
+   "power": "Impound documents",
+   "who": "Director-General",
+   "where": "Not stated",
+   "condition": "Document presented in connection with any entry or required to be produced under this Act",
+   "limit": "Certified copy given on application",
+   "ref": "s.138"
+  },
+  {
+   "section": "s.139",
+   "unit": "offences-seizure-and-penalties-03",
+   "power": "Require proof of proper entry",
+   "who": "Director-General",
+   "where": "Not stated",
+   "condition": "Proof by declaration, or by the production of documents, that the goods are owned as claimed and properly described, valued or rated for duty",
+   "limit": "Not stated",
+   "ref": "s.139"
+  },
+  {
+   "section": "s.140",
+   "unit": "offences-seizure-and-penalties-03",
+   "power": "Require a translation",
+   "who": "Director-General",
+   "where": "Not stated",
+   "condition": "Document in a language other than English",
+   "limit": "Translation by such person as the Director-General may approve",
+   "ref": "s.140"
+  },
+  {
+   "section": "s.141",
+   "unit": "offences-seizure-and-penalties-03",
+   "power": "Take customs samples",
+   "who": "Director-General",
+   "where": "Not stated",
+   "condition": "Goods under the control of Customs, for any purpose deemed necessary by the Director-General",
+   "limit": "In the prescribed manner",
+   "ref": "s.141"
+  },
+  {
+   "section": "s.141A",
+   "unit": "officers-powers-01",
+   "power": "Test a proportion of seized goods",
+   "who": "Proper officer",
+   "where": "Not stated",
+   "condition": "Goods suspected of being in breach of customs laws or otherwise liable to seizure have been seized",
+   "limit": "Request not later than 14 days after the importer has been informed; analysis not later than 30 days after the request",
+   "ref": "s.141A"
+  },
+  {
+   "section": "s.142",
+   "unit": "officers-powers-01",
+   "power": "Board hovering ships",
+   "who": "Any officer",
+   "where": "Within the territorial waters of Mauritius",
+   "condition": "In the course of his duty; master of a ship hovering within the territorial waters required to depart",
+   "limit": "Within 24 hours thereafter",
+   "ref": "s.142"
+  }
+ ],
+ "comparisons": [
+  {
+   "id": "vehicles",
+   "title": "Stopping vehicles: s.133 inside the customs area, s.134 outside",
+   "a": "s.133",
+   "b": "s.134",
+   "unitA": "offences-seizure-and-penalties-02",
+   "unitB": "offences-seizure-and-penalties-02",
+   "rows": [
+    {
+     "label": "Who",
+     "a": "Any officer",
+     "b": "Any officer or police officer"
+    },
+    {
+     "label": "Where",
+     "a": "Within the customs area, port premises, airport or freeport zone",
+     "b": "Not stated"
+    },
+    {
+     "label": "Condition",
+     "a": "Reasonable suspicion",
+     "b": "Reasonable suspicion"
+    },
+    {
+     "label": "If the driver does not stop",
+     "a": "The driver who fails to stop or fails to permit the search commits an offence",
+     "b": "The driver who fails to stop or fails to permit the search commits an offence"
+    }
+   ]
+  },
+  {
+   "id": "person",
+   "title": "Detaining a person (s.132) or arresting a person (s.137)",
+   "a": "s.132",
+   "b": "s.137",
+   "unitA": "offences-seizure-and-penalties-01",
+   "unitB": "offences-seizure-and-penalties-03",
+   "rows": [
+    {
+     "label": "Who",
+     "a": "Any officer",
+     "b": "Any officer"
+    },
+    {
+     "label": "Condition",
+     "a": "Reasonable cause to believe that the person is unlawfully carrying goods subject to the control of Customs or any prohibited goods",
+     "b": "Reasonable ground to believe the person is involved in the commission or attempted commission of any of the following offences"
+    },
+    {
+     "label": "What the officer may do",
+     "a": "Detain and search the suspected person",
+     "b": "Arrest the person without warrant"
+    },
+    {
+     "label": "Limit",
+     "a": "Referred to the Police or released not later than 24 hours from the commencement of detention",
+     "b": "Referred to the police not later than within 24 hours of the arrest"
+    }
+   ]
+  },
+  {
+   "id": "ships",
+   "title": "Boarding a ship: s.128 compared with s.142 (hovering ships)",
+   "a": "s.128",
+   "b": "s.142",
+   "unitA": "offences-seizure-and-penalties-01",
+   "unitB": "officers-powers-01",
+   "rows": [
+    {
+     "label": "Who",
+     "a": "Any proper officer",
+     "b": "Any officer"
+    },
+    {
+     "label": "Where",
+     "a": "Within the borders of Mauritius including its territorial waters and air space",
+     "b": "Within the territorial waters of Mauritius"
+    },
+    {
+     "label": "Condition",
+     "a": "Not stated",
+     "b": "In the course of his duty; the ship fails to depart accordingly within 24 hours thereafter"
+    },
+    {
+     "label": "What the officer may do",
+     "a": "Board, search and secure goods on any aircraft or ship",
+     "b": "Board the ship, have her brought into port and searched"
+    }
+   ]
+  }
+ ],
+ "places": [
+  {
+   "term": "customs area",
+   "section": "s.2",
+   "quote": "means an area approved by the Director-General for the landing of passengers and the deposit of goods subject to customs control",
+   "note": "in respect of a port or an airport",
+   "gid": "def-customs-act-customs-area"
+  },
+  {
+   "term": "port premises",
+   "section": "s.2",
+   "quote": "has the same meaning as in the Ports Act",
+   "note": "",
+   "gid": "def-customs-act-port-premises"
+  },
+  {
+   "term": "airport",
+   "section": "s.2",
+   "quote": "means such airport as may be prescribed",
+   "note": "",
+   "gid": "def-customs-act-airport"
+  },
+  {
+   "term": "freeport zone",
+   "section": "s.2",
+   "quote": "has the same meaning as in the Freeport Act",
+   "note": "",
+   "gid": "def-customs-act-freeport-zone"
+  }
+ ]
+}

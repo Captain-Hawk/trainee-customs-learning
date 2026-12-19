@@ -41,12 +41,26 @@ permalink: /index.html
 </div>
 
 
+{% set startGroup = groups | findGroup("officers-powers") %}
+{% if startGroup %}
+{% set startUnits = collections.unit | unitsByGroup(startGroup.slug) %}
+<section aria-labelledby="start-heading" class="alc-start-here alc-card--{{ startGroup.letter }}" data-group-card="{{ startGroup.slug }}">
+  <h2 id="start-heading" class="govuk-heading-l">Start here</h2>
+  <p class="govuk-body">The powers of officers come first: what an officer may do, where, to whom and on what condition.</p>
+  <h3 class="govuk-heading-s govuk-!-margin-bottom-1"><a class="govuk-link alc-card__link" href="/chapters/{{ startGroup.slug }}/">Chapter {{ startGroup.chapterNumber }}: {{ startGroup.title }}</a></h3>
+  <p class="govuk-body-s govuk-!-margin-bottom-0">
+    <span data-group-count="{{ startUnits.length }}">{{ startUnits.length }} units</span>
+    <span data-group-progress="{{ startGroup.slug }}"></span>
+  </p>
+</section>
+{% endif %}
+
 <section aria-labelledby="groups-heading">
   <h2 id="groups-heading" class="govuk-heading-l">Follow the goods</h2>
   <p class="govuk-body">The chapters in the order the goods move. Your progress stays on this device only.</p>
   <ol class="alc-path">
     {% for group in groups %}
-      {% if group.letter != "m" %}
+      {% if group.letter != "m" and group.letter != "o" %}
       {% set groupUnits = collections.unit | unitsByGroup(group.slug) %}
       <li class="alc-path__item alc-card--{{ group.letter }}" data-group-card="{{ group.slug }}">
         <span class="alc-path__number" aria-hidden="true">{{ group.chapterNumber }}</span>

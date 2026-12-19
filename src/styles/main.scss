@@ -71,7 +71,8 @@ $alc-chapter-colours: (
   i: (bg: govuk-colour("bright-purple"), text: govuk-colour("white")),
   j: (bg: govuk-colour("red"), text: govuk-colour("white")),
   k: (bg: govuk-colour("dark-blue"), text: govuk-colour("white")),
-  l: (bg: govuk-colour("black"), text: govuk-colour("white"))
+  l: (bg: govuk-colour("black"), text: govuk-colour("white")),
+  o: (bg: govuk-colour("dark-grey"), text: govuk-colour("white"))
 );
 
 // Header: GOV.UK blue, white text
@@ -1600,3 +1601,14 @@ strong > .alc-term-link, b > .alc-term-link { color: #003078; }
   .alc-s156-panel h3 { margin-top: 8px !important; margin-bottom: 8px; }
   .alc-s156-panel h4 { margin-bottom: 4px; margin-top: 8px; }
 }
+
+// 14I: Powers at a glance (six columns by request; stacked cards on phones)
+.alc-glance { font-size: 16px; }
+.alc-glance th, .alc-glance td { vertical-align: top; padding: 8px 10px 8px 0; }
+@media (min-width: 40.0625em) { .alc-glance { table-layout: auto; } }
+@media (max-width: 40.0525em) {
+  .alc-glance.alc-stack tr, .alc-stack tr { border-bottom: 1px solid #b1b4b6; padding: 8px 0; }
+  .alc-glance.alc-stack td::before, .alc-glance.alc-stack th[data-label]::before { content: attr(data-label) ": "; font-weight: 700; }
+}
+@media (max-width: 40.0525em) { .govuk-table.alc-stack th.govuk-table__header { display: block; width: 100%; } }
+.alc-start-here { border-top: 5px solid #505a5f; padding-top: 16px; margin-bottom: 32px; position: relative; max-width: 68ch; }

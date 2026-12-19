@@ -35,6 +35,10 @@ permalink: "/chapters/{{ group.slug }}/index.html"
 <p class="govuk-body">Allowances for passengers and crew are in <a class="govuk-link" href="/chapters/passengers-and-crew/#guide">Chapter 4: Passengers and crew</a>.</p>
 {% endif %}
 
+{% if group.letter == "o" %}
+{% include "powers-chapter.njk" %}
+{% endif %}
+
 {% if group.letter == "n" %}
 {% include "passenger-guide.njk" %}
 <h2 class="govuk-heading-l govuk-!-margin-top-8">Units in this chapter</h2>

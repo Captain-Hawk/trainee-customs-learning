@@ -1,7 +1,8 @@
 ---
 id: foundations-05
 title: "General enforcement powers, waivers, Statements of Practice, and officer protection"
-group: foundations
+group: officers-powers
+order: 1
 sections:
   - "Customs Act s.125"
   - "Customs Act s.125A"
@@ -138,6 +139,8 @@ Officer cannot:
 ### What s.150 means
 
 - In the consolidated MRA text of the Customs Act, section 150 appears under Subpart III (Protection to Officers) with no operative text printed after the section number.
+- A footnote in the MRA copy records that ACT-33/2004 amended the Customs Act, with effect from 01-July-2006, "by repealing Sub-Part III of Part XV".
+- Sub-Part III held s.150 (Reasonable Cause for Seizure – a Bar to Action).
 - Because the consolidated copy contains no text for s.150, officers cannot rely on s.150 itself as a standalone source of protection or authority from this text.
 
 Officer can:

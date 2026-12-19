@@ -115,6 +115,7 @@ const CHAPTER_COLOURS = {
   j: { bg: "#d4351c", fg: "#ffffff", tint: "#fbebe8" },
   k: { bg: "#003078", fg: "#ffffff", tint: "#e6eaf2" },
   l: { bg: "#0b0c0c", fg: "#ffffff", tint: "#e7e7e7" },
+  o: { bg: "#505a5f", fg: "#ffffff", tint: "#eeefef" },
   n: { bg: "#00703c", fg: "#ffffff", tint: "#e6f4ee" }
 };
 
@@ -218,7 +219,7 @@ async function main() {
   for (const group of groups) {
     const groupUnits = units
       .filter((u) => u.data.group === group.slug)
-      .sort((a, b) => String(a.data.id || "").localeCompare(String(b.data.id || "")));
+      .sort((a, b) => (Number(a.data.order) || 1e6) - (Number(b.data.order) || 1e6) || String(a.data.id || "").localeCompare(String(b.data.id || "")));
 
     if (!groupUnits.length) continue;
 

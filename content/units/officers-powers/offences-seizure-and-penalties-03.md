@@ -1,7 +1,8 @@
 ---
 id: offences-seizure-and-penalties-03
 title: "Arrest without warrant, impounding documents, proof of entry, translations, and samples"
-group: offences-seizure-and-penalties
+group: officers-powers
+order: 5
 sections:
   - "Customs Act s.137"
   - "Customs Act s.138"

@@ -57,7 +57,7 @@ for (const file of walk(DIST)) {
   // tables
   for (const tb of html.matchAll(/<table\b[\s\S]*?<\/table>/g)) {
     const cols = (tb[0].match(/<tr\b[\s\S]*?<\/tr>/) || [""])[0].match(/<t[hd]\b/g) || [];
-    if (cols.length > 4) add("table", "table wider than 4 columns", cols.length, text(tb[0]));
+    if (cols.length > 4 && !/class="[^"]*alc-glance/.test(tb[0].slice(0, 200))) add("table", "table wider than 4 columns", cols.length, text(tb[0]));
     for (const c of tb[0].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/g)) {
       const t = text(c[1]);
       if (words(t) > 25) add("td", "table cell over 25 words", words(t), t);

@@ -445,7 +445,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("unitsByGroup", function (units, groupSlug) {
     return (units || [])
       .filter((u) => u.data && u.data.group === groupSlug)
-      .sort((a, b) => String(a.data.id || "").localeCompare(String(b.data.id || "")));
+      .sort((a, b) => (Number(a.data.order) || 1e6) - (Number(b.data.order) || 1e6) || String(a.data.id || "").localeCompare(String(b.data.id || "")));
   });
 
   eleventyConfig.addFilter("methodUnits", function (units, wanted) {
@@ -465,7 +465,7 @@ module.exports = function (eleventyConfig) {
     for (const g of groups) {
       const gu = allUnits
         .filter((u) => u.data && u.data.group === g.slug)
-        .sort((a, b) => String(a.data.id || "").localeCompare(String(b.data.id || "")));
+        .sort((a, b) => (Number(a.data.order) || 1e6) - (Number(b.data.order) || 1e6) || String(a.data.id || "").localeCompare(String(b.data.id || "")));
       ordered.push(...gu);
     }
     return ordered;
@@ -669,13 +669,13 @@ module.exports = function (eleventyConfig) {
     </summary>
     <div class="govuk-details__text">
       ${qHtml}
-      ${content}
+      ${paragraphs(content)}
     </div>
   </details>
   <div class="alc-print-only alc-go-deeper-print">
     <h2 class="govuk-heading-s">Go deeper: not settled</h2>
     ${qHtml}
-    ${content}
+    ${paragraphs(content)}
   </div>
 </section>`;
   });

@@ -3,6 +3,27 @@
 // Format: "# a" starts chapter a, "## Topic" starts a topic, "- Point | s.49(1) CA; reg.22(1) CR" is one point.
 // Every point ends with " | " and its section references. scripts/verify-summaries.js checks them.
 
+# o
+## Powers over places, goods and people
+- The Director-General has exclusive power to enforce customs laws in the customs area, port premises, airport and freeport zone. | s.125(1) CA
+- The Director-General can enforce customs laws anywhere in Mauritius and can ask the police for help. | s.125(2) CA; s.125(3) CA
+- Every officer can enforce the Customs Act, the Customs Tariff Act and any other law so far as import or export is concerned. | s.126 CA
+- An officer can open packages and examine, weigh, mark and seal any goods under customs control, at the owner's risk. | s.127(1) CA
+- Examination can include testing, drilling, dismantling, detector dogs, and x-ray or other imaging equipment. | s.127(1A) CA
+- The owner pays the cost of examination, including moving the goods to and from the place of examination. | s.127(2) CA
+- A proper officer can board, search and secure goods on any aircraft or ship within Mauritius, its territorial waters and air space. | s.128(1) CA
+- An officer stationed on a ship gets suitable accommodation and food from the master. | s.128(2) CA
+- An officer can patrol freely along the coast, shores and beaches. | s.129 CA
+- An officer can question anyone landing or embarking, and scan their travel documents. | s.131 CA
+- An officer with reasonable cause can detain and search a person, and the person goes to the police or is released within 24 hours. | s.132(1) CA; s.132(1B) CA
+- A female is searched only by a female officer. | s.132(2) CA
+- A Magistrate can order a medical examination of a person suspected of hiding drugs, currency or precious stones or metals inside their body. | s.132(5) CA
+- An officer can stop and search vehicles on reasonable suspicion, and refusing to stop is an offence. | s.133 CA; s.134 CA
+- Ignoring an officer's direction to stop using a phone or other electronic device where a prohibition sign is displayed carries a fine of up to Rs 100,000. | s.134A(4) CA
+- The Director-General can issue a search warrant, and licensed premises can be searched without one. | s.135(1) CA; s.135(2) CA
+- An officer can arrest without warrant for smuggling, prohibited imports or exports, money laundering under s.131A, or assaulting an officer. | s.137(1) CA
+- An arrested person goes to the police within 24 hours, and reasonable force can be used. | s.137(2) CA; s.137(4) CA
+- A ship hovering in territorial waters that does not leave within 24 hours of being told can be boarded and brought into port. | s.142(1) CA
 # a
 ## Key words in the law
 - "Goods" means all kinds of articles, wares, merchandise, animals and movable property, whether for sale or not. | s.2 CA
@@ -16,12 +37,6 @@
 - "Importer" includes the owner, the agent and anyone in possession of or beneficially interested in the goods at the time of import. | s.2 CA
 - "Duty" includes special duty, surcharge, penalty and interest, and "taxes" include VAT on imports. | s.2 CA
 ## Who enforces the law
-- The Director-General has exclusive power to enforce customs laws in the customs area, port premises, airport and freeport zone. | s.125(1) CA
-- The Director-General can enforce customs laws anywhere in Mauritius and can ask the police for help. | s.125(2) CA; s.125(3) CA
-- Every officer can enforce the Customs Act, the Customs Tariff Act and any other law so far as import or export is concerned. | s.126 CA
-- An officer can open packages and examine, weigh, mark and seal any goods under customs control, at the owner's risk. | s.127(1) CA
-- Examination can include testing, drilling, dismantling, detector dogs, and x-ray or other imaging equipment. | s.127(1A) CA
-- The owner pays the cost of examination, including moving the goods to and from the place of examination. | s.127(2) CA
 - An officer gets a firearm only for use on duty, only after weapon training or a Police competency test, and only with the Director-General's written authorisation. | s.4B(5) CA
 ## Agents, brokers and customs clerks
 - Only a person the Director-General authorises in writing can act as an agent or broker for entry and clearance. | s.117 CA
@@ -347,20 +362,6 @@
 - On conviction, the court can confiscate what was carried. | s.131A(5B) CA
 
 # k
-## Officers' powers
-- A proper officer can board, search and secure goods on any aircraft or ship within Mauritius, its territorial waters and air space. | s.128(1) CA
-- An officer stationed on a ship gets suitable accommodation and food from the master. | s.128(2) CA
-- An officer can patrol freely along the coast, shores and beaches. | s.129 CA
-- An officer can question anyone landing or embarking, and scan their travel documents. | s.131 CA
-- An officer with reasonable cause can detain and search a person, and the person goes to the police or is released within 24 hours. | s.132(1) CA; s.132(1B) CA
-- A female is searched only by a female officer. | s.132(2) CA
-- A Magistrate can order a medical examination of a person suspected of hiding drugs, currency or precious stones or metals inside their body. | s.132(5) CA
-- An officer can stop and search vehicles on reasonable suspicion, and refusing to stop is an offence. | s.133 CA; s.134 CA
-- Ignoring an officer's direction to stop using a phone or other electronic device where a prohibition sign is displayed carries a fine of up to Rs 100,000. | s.134A(4) CA
-- The Director-General can issue a search warrant, and licensed premises can be searched without one. | s.135(1) CA; s.135(2) CA
-- An officer can arrest without warrant for smuggling, prohibited imports or exports, money laundering under s.131A, or assaulting an officer. | s.137(1) CA
-- An arrested person goes to the police within 24 hours, and reasonable force can be used. | s.137(2) CA; s.137(4) CA
-- A ship hovering in territorial waters that does not leave within 24 hours of being told can be boarded and brought into port. | s.142(1) CA
 ## Seizure
 - Seizable goods include smuggled, unclaimed, prohibited and concealed duty-unpaid goods, dangerous drugs, and goods sent under false names or addresses. | s.151(1) CA
 - All seized goods are liable to forfeiture. | s.151(2) CA

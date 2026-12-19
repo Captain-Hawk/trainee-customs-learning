@@ -150,7 +150,8 @@
 - **offences-seizure-and-penalties-01** — Power to board and search aircraft or ship: Customs Act s.128, Customs Act s.129, Customs Act s.130, Customs Act s.131, Customs Act s.132
 - **offences-seizure-and-penalties-02** — Power to stop vehicles within customs area: Customs Act s.133, Customs Act s.134, Customs Act s.134A, Customs Act s.135, Customs Act s.136
 - **offences-seizure-and-penalties-03** — Arrest of persons: Customs Act s.137, Customs Act s.138, Customs Act s.139, Customs Act s.140, Customs Act s.141
-- **offences-seizure-and-penalties-04** — Proportional testing of goods seized: Customs Act s.141A, Customs Act s.142, Customs Act s.143, Customs Act s.144, Customs Act s.145
+- **offences-seizure-and-penalties-04** — Seizure notices, disposal, and value of seized goods: Customs Act s.143, Customs Act s.144, Customs Act s.145
+- **officers-powers-01** — Proportional testing of seized goods and hovering ships: Customs Act s.141A, Customs Act s.142
 - **offences-seizure-and-penalties-05** — Security may be given for goods seized: Customs Act s.146, Customs Act s.147, Customs Act s.151, Customs Act s.152, Customs Act s.153
 - **offences-seizure-and-penalties-06** — Penalties applying to owner of aircraft or ship: Customs Act s.154, Customs Act s.155, Customs Act s.157, Customs Act s.158, Customs Act s.158A
 - **offences-seizure-and-penalties-07** — Photograph, video or other image of goods as evidence: Customs Act s.158B, Customs Act s.159, Customs Act s.160, Customs Act s.161, Customs Act s.162

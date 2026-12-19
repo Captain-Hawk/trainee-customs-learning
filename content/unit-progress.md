@@ -143,7 +143,8 @@
 - [done] offences-seizure-and-penalties-01 (5 sections): Customs Act s.128, Customs Act s.129, Customs Act s.130, Customs Act s.131, Customs Act s.132
 - [done] offences-seizure-and-penalties-02 (5 sections): Customs Act s.133, Customs Act s.134, Customs Act s.134A, Customs Act s.135, Customs Act s.136
 - [done] offences-seizure-and-penalties-03 (5 sections): Customs Act s.137, Customs Act s.138, Customs Act s.139, Customs Act s.140, Customs Act s.141
-- [done] offences-seizure-and-penalties-04 (5 sections): Customs Act s.141A, Customs Act s.142, Customs Act s.143, Customs Act s.144, Customs Act s.145
+- [done] offences-seizure-and-penalties-04 (3 sections): Customs Act s.143, Customs Act s.144, Customs Act s.145
+- [done] officers-powers-01 (2 sections): Customs Act s.141A, Customs Act s.142
 - [done] offences-seizure-and-penalties-05 (5 sections): Customs Act s.146, Customs Act s.147, Customs Act s.151, Customs Act s.152, Customs Act s.153
 - [done] offences-seizure-and-penalties-06 (5 sections): Customs Act s.154, Customs Act s.155, Customs Act s.157, Customs Act s.158, Customs Act s.158A
 - [done] offences-seizure-and-penalties-07 (5 sections): Customs Act s.158B, Customs Act s.159, Customs Act s.160, Customs Act s.161, Customs Act s.162
