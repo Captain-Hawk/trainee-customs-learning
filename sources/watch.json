@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "name": "Customs Tariff Act, First Schedule Part II (Exemptions)",
+    "url": "https://www.mra.mu/download/CTAPARTIIExemptions.pdf",
+    "sha256": "cc3cf329d567cc9f8455dd6762c5abd5e5471328c1524f560697253e0ae0d9fa",
+    "units": [
+      "passengers-and-crew-01",
+      "passengers-and-crew-02",
+      "passengers-and-crew-03"
+    ]
+  }
+]

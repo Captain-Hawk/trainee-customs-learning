@@ -52,7 +52,7 @@ function main() {
     const instrument = cols[0];
     const section = cols[1];
     if (/^(PART\b|.*SCHEDULE\b)/i.test(section)) continue;
-    const num = section.replace(/^(?:s\.|reg\.)/, "");
+    const num = section.replace(/^(?:s\.|reg\.|item\s+)/, "");
     numberedRows.push({ instrument, section, num, key: `${instrument}|${num}` });
   }
 

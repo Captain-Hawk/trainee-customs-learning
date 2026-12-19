@@ -114,7 +114,8 @@ const CHAPTER_COLOURS = {
   i: { bg: "#912b88", fg: "#ffffff", tint: "#f4eaf3" },
   j: { bg: "#d4351c", fg: "#ffffff", tint: "#fbebe8" },
   k: { bg: "#003078", fg: "#ffffff", tint: "#e6eaf2" },
-  l: { bg: "#0b0c0c", fg: "#ffffff", tint: "#e7e7e7" }
+  l: { bg: "#0b0c0c", fg: "#ffffff", tint: "#e7e7e7" },
+  n: { bg: "#00703c", fg: "#ffffff", tint: "#e6f4ee" }
 };
 
 const PRINT_STYLES = `

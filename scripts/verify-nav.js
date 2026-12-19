@@ -26,7 +26,7 @@ async function main() {
       continue;
     }
     const html = fs.readFileSync(chPath, "utf8");
-    const links = [...html.matchAll(/href="[^"]*\/units\/([^/"]+)\/"/g)].map((m) => m[1]);
+    const links = [...html.matchAll(/data-unit-list-item="([^"]+)"/g)].map((m) => m[1]);
     for (const uid of new Set(links)) {
       unitChapterCount.set(uid, (unitChapterCount.get(uid) || 0) + 1);
     }

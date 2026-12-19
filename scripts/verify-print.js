@@ -43,7 +43,7 @@ async function main() {
   }
 
   const qrRes = await extractPdfText(pdfjsLib, qrPath);
-  for (const needle of ["Section 156", "Time limits", "Fines, penalties and interest", "Seizure and forfeiture"]) {
+  for (const needle of ["Section 156", "Time limits", "Fines, penalties and interest", "Seizure and forfeiture", "Passenger and crew allowances"]) {
     if (!qrRes.text.includes(needle)) fail(`quick-reference.pdf missing "${needle}"`);
   }
 

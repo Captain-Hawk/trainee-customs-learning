@@ -67,6 +67,14 @@ function quickRefPdfHtml() {
       <tbody>${seizures.map((r) => `<tr style="break-inside:avoid;"><td style="${tdStyle}">${esc(r.who)}</td><td style="${tdStyle}">${esc(r.what)}</td><td style="${tdStyle}">${esc(r.when)}</td><td style="${tdStyle}">${esc(r.next)}</td><td style="${tdStyle}">${esc(r.ref)}${changeHtml(r.change)}</td></tr>`).join("")}</tbody>
     </table>`;
 
+  const allowRows = JSON.parse(fs.readFileSync(path.join(process.cwd(), "content/allowances/allowances.json"), "utf8"));
+  const allowHtml = `
+    <h2 style="page-break-before:always;">Passenger and crew allowances (${allowRows.length})</h2>
+    <table style="${tblStyle}">
+      <thead style="display:table-header-group;"><tr><th style="${thStyle}width:22%;">Allowance</th><th style="${thStyle}">Rule</th><th style="${thStyle}width:22%;">Law</th></tr></thead>
+      <tbody>${allowRows.map((r) => `<tr style="break-inside:avoid;"><td style="${tdStyle}"><strong>${esc(r.figure)}</strong></td><td style="${tdStyle}">${esc(r.rule)}</td><td style="${tdStyle}">${esc(r.ref)}</td></tr>`).join("")}</tbody>
+    </table>`;
+
   return `
     <h1>Quick reference &middot; Time limits, fines and seizures</h1>
     <p class="meta">Checked against ${esc(checkedAgainst)}.</p>
@@ -75,6 +83,7 @@ function quickRefPdfHtml() {
     ${tlHtml}
     ${penHtml}
     ${seizHtml}
+    ${allowHtml}
   `;
 }
 

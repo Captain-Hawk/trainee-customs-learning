@@ -297,7 +297,7 @@ function main() {
         );
         failures++;
       }
-      if (!/\([0-9a-zA-Z]+\)/.test(answer)) {
+      if (!/\([0-9a-zA-Z]+\)|\(item\s+E\d+[A-Z]?\)/i.test(answer)) {
         console.error(
           `FAIL [verify-units] Unit ${unitId}: floorCase answer does not cite a subsection in brackets.`
         );
