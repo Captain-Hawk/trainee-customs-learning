@@ -912,9 +912,9 @@ module.exports = function (eleventyConfig) {
   // (a listed section with no law block, a glossary letter with no entries), so no page has a dead anchor.
   eleventyConfig.addTransform("dropDeadAnchors", function (content) {
     if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
-    if (!/href="#(?:law|meaning|letter)-/.test(content)) return content;
+    if (!/href="#(?:law|meaning|letter|why)-/.test(content)) return content;
     const ids = new Set([...content.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
-    const dead = (id) => /^(?:law|meaning|letter)-/.test(id) && !ids.has(id);
+    const dead = (id) => /^(?:law|meaning|letter|why)-/.test(id) && !ids.has(id);
     let out = content.replace(/<li(?:\s[^>]*)?>\s*<a\s[^>]*href="#([^"]+)"[^>]*>[^<]*<\/a>\s*<\/li>\s*/g, (all, id) => (dead(id) ? "" : all));
     out = out.replace(/<a\s[^>]*href="#([^"]+)"[^>]*>([\s\S]*?)<\/a>/g, (all, id, text) => (dead(id) ? text : all));
     return out;
