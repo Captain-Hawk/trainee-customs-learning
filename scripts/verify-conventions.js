@@ -31,7 +31,7 @@ if (!fs.existsSync(DATA)) {
   if (list) {
     if (!Array.isArray(list)) fail("conventions.json must be an array.");
     else {
-      const sha = crypto.createHash("sha256").update(JSON.stringify(list), "utf8").digest("hex");
+      const sha = crypto.createHash("sha256").update(JSON.stringify(list.map((c) => { if (!c || typeof c !== "object" || !("review" in c)) return c; const { review, ...rest } = c; return rest; })), "utf8").digest("hex");
       if (sha !== EXPECTED_SHA) fail("conventions.json content differs from the checked data (sha256 " + sha + "). Copy Parts 2 and 3 again exactly; never edit the data.");
       const ids = list.map((c) => c && c.id);
       if (ids.length !== EXPECTED_IDS.length) fail("expected " + EXPECTED_IDS.length + " conventions, found " + ids.length + ".");
@@ -39,7 +39,7 @@ if (!fs.existsSync(DATA)) {
       if (new Set(ids).size !== ids.length) fail("duplicate ids in conventions.json.");
       for (const c of list) {
         const id = (c && c.id) || "(no id)";
-        const keys = Object.keys(c || {});
+        const keys = Object.keys(c || {}).filter((k) => k !== "review"); // review is added only by the law watch
         if (keys.join(",") !== KEYS.join(",")) fail(id + ": keys must be exactly " + KEYS.join(", ") + ".");
         for (const k of REQUIRED) if (!c[k] || !String(c[k]).trim()) fail(id + ": field " + k + " is empty.");
         for (const k of KEYS) if (PLACEHOLDER_RE.test(String(c[k] || ""))) fail(id + ": field " + k + " has placeholder text.");

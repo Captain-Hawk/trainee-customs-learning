@@ -7,7 +7,10 @@
       "passengers-and-crew-01",
       "passengers-and-crew-02",
       "passengers-and-crew-03"
-    ]
+    ],
+    "file": "sources/pdf/CTAPartIIExemptions.pdf",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19"
   },
   {
     "name": "Consumer Protection (Control of Imports) Regulations 2017 (GN 160 of 2017)",
@@ -16,7 +19,11 @@
     "units": [
       "consumer-protection-goods-02",
       "consumer-protection-goods-03"
-    ]
+    ],
+    "file": "sources/pdf/CPControlOfImportsRegs2017.pdf",
+    "copy_date": "2026-12-19",
+    "instrument": "Consumer Protection (Control of Imports) Regulations 2017",
+    "prefix": "reg."
   },
   {
     "name": "Consumer Protection (Price and Supplies Control) Act (Ministry of Commerce copy 24.09.24)",
@@ -24,7 +31,11 @@
     "sha256": "9efffecc1402ed6ef5a19d5893069efb27efe23c045fbf51d676f77b108040bf",
     "units": [
       "consumer-protection-goods-01"
-    ]
+    ],
+    "file": "sources/pdf/CPPriceSuppliesControlAct.pdf",
+    "copy_date": "2026-12-19",
+    "instrument": "Consumer Protection (Price and Supplies Control) Act",
+    "prefix": "s."
   },
   {
     "name": "Consumer Protection (Safety Requirements) Regulations 2019 (GN 142 of 2019)",
@@ -32,7 +43,11 @@
     "sha256": "7c897a4579968845a328d3a32f8ca3175643f3f43f338323f9f0c3b2a5ee1796",
     "units": [
       "consumer-protection-goods-04"
-    ]
+    ],
+    "file": "sources/pdf/CPSafetyRequirementsRegs2019.pdf",
+    "copy_date": "2026-12-19",
+    "instrument": "Consumer Protection (Safety Requirements) Regulations 2019",
+    "prefix": "reg."
   },
   {
     "name": "Toys (Safety) Regulations 2021 (GN 262 of 2021)",
@@ -40,7 +55,11 @@
     "sha256": "50da3cfa0dd280690ba3c3b5d3cee2bd345e776ebfa9151a9c3ce3ea4e1f4030",
     "units": [
       "consumer-protection-goods-04"
-    ]
+    ],
+    "file": "sources/pdf/ToysSafetyRegs2021.pdf",
+    "copy_date": "2026-12-19",
+    "instrument": "Toys (Safety) Regulations 2021",
+    "prefix": "reg."
   },
   {
     "name": "Ministry of Commerce: Acts and Regulations page (flags new amendments)",
@@ -67,7 +86,11 @@
       "drugs-and-smuggling-07",
       "drugs-and-smuggling-08",
       "drugs-and-smuggling-09"
-    ]
+    ],
+    "last_checked": "2026-12-19",
+    "instrument": "Dangerous Drugs Act",
+    "prefix": "s.",
+    "file": "sources/pdf/DangerousDrugsAct2000.pdf"
   },
   {
     "name": "Dangerous Drugs (Amendment) Act 2022 (Act No. 17 of 2022), National Assembly copy",
@@ -82,7 +105,9 @@
       "drugs-and-smuggling-07",
       "drugs-and-smuggling-08",
       "drugs-and-smuggling-09"
-    ]
+    ],
+    "last_checked": "2026-12-19",
+    "file": "sources/extra/dangerous-drugs/DangerousDrugsAmendmentAct2022.pdf"
   },
   {
     "name": "MRA notice to economic operators, Amendments to the Dangerous Drugs Act: medicinal cannabis (20 December 2022)",
@@ -91,6 +116,1307 @@
     "copy_date": "2026-12-19",
     "units": [
       "drugs-and-smuggling-03"
+    ],
+    "file": "sources/extra/dangerous-drugs/MRA-Notice-20-12-2022.pdf",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "name": "Customs Act",
+    "url": "https://mra.mu/download/CustomsAct1988.pdf",
+    "file": "sources/pdf/CustomsAct1988.pdf",
+    "sha256": "658d46fb3107bf36e09d371140bf4c1d9656be079589a23b8ceae3a164aa0c5e",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "arrival-and-reporting-01",
+      "arrival-and-reporting-02",
+      "arrival-and-reporting-03",
+      "arrival-and-reporting-04",
+      "arrival-and-reporting-05",
+      "arrival-and-reporting-06",
+      "before-arrival-01",
+      "declaration-and-clearance-01",
+      "declaration-and-clearance-02",
+      "declaration-and-clearance-03",
+      "declaration-and-clearance-04",
+      "declaration-and-clearance-05",
+      "drugs-and-smuggling-01",
+      "drugs-and-smuggling-02",
+      "drugs-and-smuggling-10",
+      "duties-taxes-and-excise-01",
+      "duties-taxes-and-excise-02",
+      "duties-taxes-and-excise-03",
+      "export-01",
+      "export-02",
+      "export-03",
+      "export-04",
+      "export-05",
+      "foundations-01",
+      "foundations-02",
+      "foundations-03",
+      "foundations-04",
+      "foundations-05",
+      "foundations-06",
+      "foundations-07",
+      "foundations-records-and-computers",
+      "offences-seizure-and-penalties-01",
+      "offences-seizure-and-penalties-02",
+      "offences-seizure-and-penalties-03",
+      "offences-seizure-and-penalties-04",
+      "offences-seizure-and-penalties-05",
+      "offences-seizure-and-penalties-06",
+      "offences-seizure-and-penalties-07",
+      "officers-powers-01",
+      "prohibited-and-restricted-goods-01",
+      "prohibited-and-restricted-goods-02",
+      "prohibited-and-restricted-goods-03",
+      "special-regimes-01",
+      "special-regimes-02",
+      "special-regimes-03",
+      "valuation-classification-and-origin-01",
+      "valuation-classification-and-origin-02",
+      "valuation-classification-and-origin-03",
+      "valuation-classification-and-origin-method-01",
+      "valuation-classification-and-origin-method-02",
+      "valuation-classification-and-origin-method-04",
+      "valuation-classification-and-origin-method-07",
+      "warehousing-01",
+      "warehousing-02",
+      "warehousing-03",
+      "warehousing-04",
+      "warehousing-05",
+      "warehousing-06"
+    ],
+    "instrument": "Customs Act",
+    "prefix": "s.",
+    "conventions": [
+      "wco",
+      "istanbul",
+      "ata"
+    ]
+  },
+  {
+    "name": "Customs Regulations",
+    "url": "https://mra.mu/download/CustomsRegulations1989.pdf",
+    "file": "sources/pdf/CustomsRegulations1989.pdf",
+    "sha256": "d93d5b178e77839e0a00e44b30e0a5ca70db940bb0865c5ed0e1f9ed1862df0c",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "arrival-and-reporting-06",
+      "arrival-and-reporting-07",
+      "arrival-and-reporting-08",
+      "arrival-and-reporting-09",
+      "arrival-and-reporting-10",
+      "arrival-and-reporting-11",
+      "declaration-and-clearance-06",
+      "declaration-and-clearance-07",
+      "declaration-and-clearance-08",
+      "export-05",
+      "export-06",
+      "export-07",
+      "export-08",
+      "export-09",
+      "foundations-07",
+      "foundations-08",
+      "foundations-09",
+      "foundations-10",
+      "foundations-11",
+      "special-regimes-04",
+      "special-regimes-05",
+      "valuation-classification-and-origin-03",
+      "valuation-classification-and-origin-04",
+      "valuation-classification-and-origin-method-01",
+      "valuation-classification-and-origin-method-02",
+      "warehousing-06",
+      "warehousing-07",
+      "warehousing-08",
+      "warehousing-09",
+      "warehousing-10"
+    ],
+    "instrument": "Customs Regulations",
+    "prefix": "reg.",
+    "conventions": [
+      "wto"
+    ]
+  },
+  {
+    "name": "Excise Act",
+    "url": "",
+    "file": "sources/pdf/ExciseAct.pdf",
+    "sha256": "250d99ea77bc7d019f0daf223ba17484a9a42b6bdb7df348fdb4061edc8306c7",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "duties-taxes-and-excise-03",
+      "duties-taxes-and-excise-04",
+      "duties-taxes-and-excise-05",
+      "duties-taxes-and-excise-06",
+      "duties-taxes-and-excise-07",
+      "duties-taxes-and-excise-08",
+      "duties-taxes-and-excise-09",
+      "duties-taxes-and-excise-10",
+      "duties-taxes-and-excise-11",
+      "duties-taxes-and-excise-12",
+      "duties-taxes-and-excise-13",
+      "duties-taxes-and-excise-14",
+      "foundations-12",
+      "foundations-13",
+      "foundations-14",
+      "offences-seizure-and-penalties-08",
+      "offences-seizure-and-penalties-09"
+    ],
+    "no_url_recorded": true,
+    "instrument": "Excise Act",
+    "prefix": "s."
+  },
+  {
+    "name": "Excise Regulations",
+    "url": "",
+    "file": "sources/pdf/ExciseRegulations1994.pdf",
+    "sha256": "ec1e1730192035b83118ac591873ff6e0ff1d61ebfb3aafa3ccfd42375994c25",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "duties-taxes-and-excise-14",
+      "duties-taxes-and-excise-15",
+      "duties-taxes-and-excise-16",
+      "duties-taxes-and-excise-17",
+      "duties-taxes-and-excise-18",
+      "duties-taxes-and-excise-19",
+      "duties-taxes-and-excise-20",
+      "duties-taxes-and-excise-21",
+      "duties-taxes-and-excise-22",
+      "duties-taxes-and-excise-23",
+      "duties-taxes-and-excise-24",
+      "duties-taxes-and-excise-25",
+      "duties-taxes-and-excise-26",
+      "duties-taxes-and-excise-27",
+      "duties-taxes-and-excise-28",
+      "duties-taxes-and-excise-29",
+      "duties-taxes-and-excise-30",
+      "duties-taxes-and-excise-31",
+      "duties-taxes-and-excise-32",
+      "duties-taxes-and-excise-33",
+      "duties-taxes-and-excise-34",
+      "duties-taxes-and-excise-35",
+      "foundations-14",
+      "foundations-15"
+    ],
+    "no_url_recorded": true,
+    "instrument": "Excise Regulations",
+    "prefix": "reg."
+  },
+  {
+    "name": "Freeport Act 2004",
+    "url": "",
+    "file": "sources/extra/FreeportAct2004.pdf",
+    "sha256": "8988bf614a25275e1ebed83929865bf1a82f4ad49cdfc1eda3f7fb03b44e2019",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "special-regimes-05",
+      "special-regimes-06",
+      "special-regimes-07",
+      "special-regimes-08",
+      "special-regimes-09",
+      "special-regimes-10",
+      "special-regimes-11"
+    ],
+    "no_url_recorded": true,
+    "instrument": "Freeport Act",
+    "prefix": "s."
+  },
+  {
+    "name": "Finance Act 2025 (extract used for the Customs Tariff changes)",
+    "url": "",
+    "file": "sources/extra/FinanceAct2025.pdf",
+    "sha256": "c1402a51a505632671121e864b1d4a02a8374baefab8f855e421c3fb54d3a7eb",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "no_url_recorded": true
+  },
+  {
+    "name": "Consumer Protection amending notices (35 Government Notices, saved in sources/extra/consumer-protection)",
+    "url": "",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [
+      "consumer-protection-goods-02",
+      "consumer-protection-goods-03",
+      "consumer-protection-goods-04"
+    ],
+    "no_url_recorded": true,
+    "note": "Files only; no download URL is recorded in the repo."
+  },
+  {
+    "name": "WTO Agreement on Implementation of Article VII of the GATT 1994 (Customs Valuation Agreement)",
+    "url": "https://www.wto.org/english/docs_e/legal_e/downloads_e/CVA_en.pdf",
+    "file": "",
+    "sha256": "0ba6669d3a9194f50338919b249bb2fcec6323a8796f42bc686f98016c45a9e5",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "valuation-classification-and-origin-method-01",
+      "valuation-classification-and-origin-method-02",
+      "valuation-classification-and-origin-method-03",
+      "valuation-classification-and-origin-method-04",
+      "valuation-classification-and-origin-method-05",
+      "valuation-classification-and-origin-method-06",
+      "valuation-classification-and-origin-method-07"
+    ],
+    "local_copy_ignored_by_git": true
+  },
+  {
+    "name": "MRA Customs Tariff Schedules (Integrated Tariff) as at 01 October 2026, HS 2022 version",
+    "url": "https://mra.mu/download/TariffInf011026.pdf",
+    "file": "",
+    "sha256": "c631ca50bfe4d5e8117983c35822af2dca858aa19285f5ce7d25de23141b035a",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "valuation-classification-and-origin-method-01",
+      "valuation-classification-and-origin-method-02",
+      "valuation-classification-and-origin-method-03",
+      "valuation-classification-and-origin-method-04",
+      "valuation-classification-and-origin-method-05",
+      "valuation-classification-and-origin-method-06",
+      "valuation-classification-and-origin-method-07"
+    ],
+    "local_copy_ignored_by_git": true,
+    "conventions": [
+      "hs",
+      "afcfta"
+    ]
+  },
+  {
+    "name": "MRA Customs, Rules of Origin Handbook (updated 12 October 2026)",
+    "url": "https://mra.mu/download/RulesOfOriginHndbk.pdf",
+    "file": "",
+    "sha256": "972cbd413a6ea6fc669d2a1b3a4e57a8de6300256dd9c54a6c11ca69ecaf20bc",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "valuation-classification-and-origin-method-01",
+      "valuation-classification-and-origin-method-02",
+      "valuation-classification-and-origin-method-03",
+      "valuation-classification-and-origin-method-04",
+      "valuation-classification-and-origin-method-05",
+      "valuation-classification-and-origin-method-06",
+      "valuation-classification-and-origin-method-07"
+    ],
+    "local_copy_ignored_by_git": true
+  },
+  {
+    "name": "MRA complex classification case: disassembled tent",
+    "url": "https://mra.mu/download/DisassembledTent.pdf",
+    "file": "",
+    "sha256": "907129ef6a7ef22e18e8992065a9b3b036d61ed9e5816bf5c33d08db79f7d944",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "valuation-classification-and-origin-method-01",
+      "valuation-classification-and-origin-method-02",
+      "valuation-classification-and-origin-method-03",
+      "valuation-classification-and-origin-method-04",
+      "valuation-classification-and-origin-method-05",
+      "valuation-classification-and-origin-method-06",
+      "valuation-classification-and-origin-method-07"
+    ],
+    "local_copy_ignored_by_git": true
+  },
+  {
+    "name": "MRA complex classification case: stuffed toy animal with blanket",
+    "url": "https://mra.mu/download/StuffedToyAnimalBlanket.pdf",
+    "file": "",
+    "sha256": "124c08a3d1b65bd536a654466533839365a44fd578dae2c048f84bbc6e862877",
+    "copy_date": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "units": [
+      "valuation-classification-and-origin-method-01",
+      "valuation-classification-and-origin-method-02",
+      "valuation-classification-and-origin-method-03",
+      "valuation-classification-and-origin-method-04",
+      "valuation-classification-and-origin-method-05",
+      "valuation-classification-and-origin-method-06",
+      "valuation-classification-and-origin-method-07"
+    ],
+    "local_copy_ignored_by_git": true
+  },
+  {
+    "name": "MRA motor vehicles page",
+    "url": "https://www.mra.mu/index.php/customs1/motor-vehicles",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": []
+  },
+  {
+    "name": "Convention record: WCO membership (official text)",
+    "url": "https://www.wcoomd.org/~/media/wco/public/global/pdf/about-us/legal-instruments/conventions-and-agreements/ccc/convccc.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "wco"
+    ]
+  },
+  {
+    "name": "Convention record: WCO membership (Mauritius status record)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/wco-members/list-of-members-with-membership-date.pdf?db=web",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "wco",
+      "arusha",
+      "safe-framework"
+    ]
+  },
+  {
+    "name": "Convention record: HS Convention (official text)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-convention/hs-convention_en.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "hs"
+    ]
+  },
+  {
+    "name": "Convention record: HS Convention (Mauritius status record)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/overview/hs-contracting-parties/positions-of-cp/situation_hs.pdf?db=web",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "hs"
+    ]
+  },
+  {
+    "name": "Convention record: Revised Kyoto Convention (official text)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/facilitation/instruments-and-tools/conventions/kyoto-convention/revised-kyoto-convention/body_gen-annex-and-specific-annexes.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "revised-kyoto"
+    ]
+  },
+  {
+    "name": "Convention record: Revised Kyoto Convention (Mauritius status record)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/conventions-and-agreements/revised-kyoto/pg0354ea.pdf?db=web",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "revised-kyoto"
+    ]
+  },
+  {
+    "name": "Convention record: Revised Arusha Declaration (official text)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/declarations/revised_arusha_declaration_en.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "arusha"
+    ]
+  },
+  {
+    "name": "Convention record: WCO SAFE Framework of Standards (official text)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/facilitation/instruments-and-tools/tools/safe-package/safe-framework-2025_en.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "safe-framework"
+    ]
+  },
+  {
+    "name": "Convention record: Istanbul Convention (official text)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/conventions-and-agreements/istanbul/istanbul_legal_text_eng.pdf?la=en&la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "istanbul"
+    ]
+  },
+  {
+    "name": "Convention record: Istanbul Convention (Mauritius status record)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/conventions-and-agreements/conventions/pg0343ea.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "istanbul"
+    ]
+  },
+  {
+    "name": "Convention record: ATA Convention (official text)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/conventions-and-agreements/ata/pf_ata_conv_text.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "ata"
+    ]
+  },
+  {
+    "name": "Convention record: ATA Convention (Mauritius status record)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/conventions-and-agreements/conventions/pg0352ea.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "ata"
+    ]
+  },
+  {
+    "name": "Convention record: Nairobi Convention (official text)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/conventions-and-agreements/nairobi/naireng1.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "nairobi"
+    ]
+  },
+  {
+    "name": "Convention record: Nairobi Convention (Mauritius status record)",
+    "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/conventions-and-agreements/conventions/eg0019e1.pdf?la=en",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "nairobi"
+    ]
+  },
+  {
+    "name": "Convention record: WTO membership (official text)",
+    "url": "https://www.wto.org/english/docs_e/legal_e/20-val_01_e.htm",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "wto"
+    ]
+  },
+  {
+    "name": "Convention record: WTO membership (Mauritius status record)",
+    "url": "https://www.wto.org/english/thewto_e/countries_e/mauritius_e.htm",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "wto"
+    ]
+  },
+  {
+    "name": "Convention record: WTO Trade Facilitation Agreement (official text)",
+    "url": "https://www.wto.org/english/docs_e/legal_e/tfa_e.htm",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "wto-tfa"
+    ]
+  },
+  {
+    "name": "Convention record: WTO Trade Facilitation Agreement (Mauritius status record)",
+    "url": "https://tfadatabase.org/en/members/mauritius/pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "wto-tfa"
+    ]
+  },
+  {
+    "name": "Convention record: AfCFTA Agreement (official text)",
+    "url": "https://au.int/sites/default/files/treaties/36437-treaty-consolidated_text_on_cfta_-_en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "afcfta"
+    ]
+  },
+  {
+    "name": "Convention record: AfCFTA Agreement (Mauritius status record)",
+    "url": "https://au.int/sites/default/files/treaties/36437-sl-AGREEMENT_ESTABLISHING_THE_AFRICAN_CONTINENTAL_FREE_TRADE_AREA_1.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "afcfta"
+    ]
+  },
+  {
+    "name": "Convention record: Single Convention 1961 (official text)",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20976/volume-976-I-14152-English.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "single-1961"
+    ]
+  },
+  {
+    "name": "Convention record: Single Convention 1961 (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-15.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "single-1961"
+    ]
+  },
+  {
+    "name": "Convention record: Single Convention 1961 (Mauritian law)",
+    "url": "https://www.importlicensing.wto.org/sites/default/files/members/96/Dangerous%20Drugs%20Act%202000_29.12.2000.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "single-1961",
+      "psychotropic-1971",
+      "vienna-1988"
+    ]
+  },
+  {
+    "name": "Convention record: 1972 Protocol (official text)",
+    "url": "https://treaties.un.org/doc/Treaties/1975/08/19750808%2007-44%20PM/Ch_VI_17p.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "protocol-1972"
+    ]
+  },
+  {
+    "name": "Convention record: 1972 Protocol (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-17.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "protocol-1972"
+    ]
+  },
+  {
+    "name": "Convention record: Psychotropic Substances 1971 (official text)",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201019/volume-1019-I-14956-English.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "psychotropic-1971"
+    ]
+  },
+  {
+    "name": "Convention record: Psychotropic Substances 1971 (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/vi-16.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "psychotropic-1971"
+    ]
+  },
+  {
+    "name": "Convention record: 1988 Vienna Convention (official text)",
+    "url": "https://unodc.org/pdf/convention_1988_en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "vienna-1988"
+    ]
+  },
+  {
+    "name": "Convention record: 1988 Vienna Convention (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20VI/VI-19.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "vienna-1988"
+    ]
+  },
+  {
+    "name": "Convention record: UNTOC (official text)",
+    "url": "https://treaties.un.org/doc/Treaties/2000/11/20001115%2011-11%20AM/Ch_XVIII_12p.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "untoc"
+    ]
+  },
+  {
+    "name": "Convention record: UNTOC (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/XVIII-12.en.xml",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "untoc"
+    ]
+  },
+  {
+    "name": "Convention record: Trafficking in Persons Protocol (official text)",
+    "url": "https://treaties.un.org/doc/Treaties/2000/11/20001115%2011-38%20AM/Ch_XVIII_12_ap.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "trafficking-persons"
+    ]
+  },
+  {
+    "name": "Convention record: Trafficking in Persons Protocol (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/xviii-12-a.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "trafficking-persons"
+    ]
+  },
+  {
+    "name": "Convention record: Trafficking in Persons Protocol (Mauritian law)",
+    "url": "https://sherloc.unodc.org/cld/es/legislation/mus/combating_of_trafficking_in_persons_act_2009/combating_of_trafficking_in_persons_act_2009/section_2_11_14/section_2_11_14.html",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "trafficking-persons"
+    ]
+  },
+  {
+    "name": "Convention record: Smuggling of Migrants Protocol (official text)",
+    "url": "https://treaties.un.org/doc/Treaties/2000/11/20001115%2011-21%20AM/Ch_XVIII_12_bp.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "smuggling-migrants"
+    ]
+  },
+  {
+    "name": "Convention record: Smuggling of Migrants Protocol (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/XVIII-12-b.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "smuggling-migrants"
+    ]
+  },
+  {
+    "name": "Convention record: UNCAC (official text)",
+    "url": "https://treaties.un.org/doc/source/RecentTexts/Corruption_E.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "uncac"
+    ]
+  },
+  {
+    "name": "Convention record: UNCAC (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/xviii-14.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "uncac"
+    ]
+  },
+  {
+    "name": "Convention record: Firearms Protocol (official text)",
+    "url": "https://treaties.un.org/doc/Treaties/2001/05/20010531%2011-11%20AM/Ch_XVIII_12_cp.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "firearms-protocol"
+    ]
+  },
+  {
+    "name": "Convention record: Firearms Protocol (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/XVIII-12-c.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "firearms-protocol"
+    ]
+  },
+  {
+    "name": "Convention record: Arms Trade Treaty (official text)",
+    "url": "https://treaties.un.org/doc/Treaties/2013/04/20130410%2012-01%20PM/Ch_XXVI_08.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "att"
+    ]
+  },
+  {
+    "name": "Convention record: Arms Trade Treaty (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/XXVI-8.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "att"
+    ]
+  },
+  {
+    "name": "Convention record: Chemical Weapons Convention (official text)",
+    "url": "https://www.opcw.org/fileadmin/OPCW/CWC/CWC_en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cwc"
+    ]
+  },
+  {
+    "name": "Convention record: Chemical Weapons Convention (Mauritius status record)",
+    "url": "https://opcw.org/evolution-status-participation-convention",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cwc"
+    ]
+  },
+  {
+    "name": "Convention record: Chemical Weapons Convention (Mauritian law)",
+    "url": "https://www.opcw.org/sites/default/files/documents/LAO/article_VII/legislation_database/MU_CWAct2003.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cwc"
+    ]
+  },
+  {
+    "name": "Convention record: IAEA safeguards (official text)",
+    "url": "https://www.iaea.org/node/7173",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "iaea-safeguards"
+    ]
+  },
+  {
+    "name": "Convention record: IAEA safeguards (Mauritius status record)",
+    "url": "https://ola.iaea.org/Applications/FactSheets/Country/Detail?code=MU",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "iaea-safeguards"
+    ]
+  },
+  {
+    "name": "Convention record: IAEA safeguards (Mauritian law)",
+    "url": "https://faolex.fao.org/docs/pdf/mat184799.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "iaea-safeguards"
+    ]
+  },
+  {
+    "name": "Convention record: Basel Convention (official text)",
+    "url": "https://www.basel.int/TheConvention/Overview/TextoftheConvention/tabid/1275/Default.aspx",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "basel"
+    ]
+  },
+  {
+    "name": "Convention record: Basel Convention (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/xxvii-3.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "basel"
+    ]
+  },
+  {
+    "name": "Convention record: Rotterdam Convention (official text)",
+    "url": "https://www.pic.int/TheConvention/Overview/TextoftheConvention/tabid/1048/language/en-US/Default.aspx",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "rotterdam"
+    ]
+  },
+  {
+    "name": "Convention record: Rotterdam Convention (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/XXVII-14.en.xml",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "rotterdam"
+    ]
+  },
+  {
+    "name": "Convention record: Stockholm Convention (official text)",
+    "url": "https://chm.pops.int/Convention/ConventionText/tabid/2232/Default.aspx",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "stockholm"
+    ]
+  },
+  {
+    "name": "Convention record: Stockholm Convention (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/XXVII-15.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "stockholm"
+    ]
+  },
+  {
+    "name": "Convention record: Minamata Convention (official text)",
+    "url": "https://minamataconvention.org/en/documents/minamata-convention-mercury-text-and-annexes",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "minamata"
+    ]
+  },
+  {
+    "name": "Convention record: Minamata Convention (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/XXVII-17.en.xml",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "minamata"
+    ]
+  },
+  {
+    "name": "Convention record: Vienna Ozone Convention (official text)",
+    "url": "https://ozone.unep.org/node/246",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "vienna-ozone"
+    ]
+  },
+  {
+    "name": "Convention record: Vienna Ozone Convention (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/XXVII-2.en.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "vienna-ozone"
+    ]
+  },
+  {
+    "name": "Convention record: Montreal Protocol (official text)",
+    "url": "https://ozone.unep.org/node/199",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "montreal"
+    ]
+  },
+  {
+    "name": "Convention record: Montreal Protocol (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/XXVII-2-a.en.xml",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "montreal"
+    ]
+  },
+  {
+    "name": "Convention record: Kigali Amendment (official text)",
+    "url": "https://treaties.un.org/doc/Treaties/2016/10/20161015%2003-23%20PM/Ch_XXVII-2.f-English%20and%20French.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "kigali"
+    ]
+  },
+  {
+    "name": "Convention record: Kigali Amendment (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/XXVII-2-f.en.xml",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "kigali"
+    ]
+  },
+  {
+    "name": "Convention record: CITES (official text)",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20993/volume-993-I-14537-English.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cites"
+    ]
+  },
+  {
+    "name": "Convention record: CITES (Mauritius status record)",
+    "url": "https://cites.org/sites/default/files/eng/reports/annual/annual-reports.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cites"
+    ]
+  },
+  {
+    "name": "Convention record: CITES (Mauritian law)",
+    "url": "https://faolex.fao.org/docs/pdf/mat161113.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cites"
+    ]
+  },
+  {
+    "name": "Convention record: Biological Diversity (CBD) (official text)",
+    "url": "https://www.cbd.int/convention/text/",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cbd"
+    ]
+  },
+  {
+    "name": "Convention record: Biological Diversity (CBD) (Mauritius status record)",
+    "url": "https://www.cbd.int/convention/parties/list/",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cbd"
+    ]
+  },
+  {
+    "name": "Convention record: Cartagena Protocol (official text)",
+    "url": "https://bch.cbd.int/protocol/text/",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cartagena"
+    ]
+  },
+  {
+    "name": "Convention record: Cartagena Protocol (Mauritius status record)",
+    "url": "https://bch.cbd.int/protocol/parties/",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "cartagena"
+    ]
+  },
+  {
+    "name": "Convention record: Nagoya Protocol (official text)",
+    "url": "https://www.cbd.int/abs/text/",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "nagoya"
+    ]
+  },
+  {
+    "name": "Convention record: Nagoya Protocol (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/XXVII-8-b.en.xml",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "nagoya"
+    ]
+  },
+  {
+    "name": "Convention record: Plant Protection (IPPC) (official text)",
+    "url": "https://assets.ippc.int/static/media/files/publication/en/2024/04/DTP15_IPPC_Convention_text_EN.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "ippc"
+    ]
+  },
+  {
+    "name": "Convention record: Plant Protection (IPPC) (Mauritius status record)",
+    "url": "https://www.fao.org/4/J0423e/J0423e01.htm",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "ippc"
+    ]
+  },
+  {
+    "name": "Convention record: Plant Protection (IPPC) (Mauritian law)",
+    "url": "https://faolex.fao.org/docs/pdf/mat74277.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "ippc"
+    ]
+  },
+  {
+    "name": "Convention record: WHO FCTC (official text)",
+    "url": "https://fctc.who.int/resources/publications/9241591013",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "fctc"
+    ]
+  },
+  {
+    "name": "Convention record: WHO FCTC (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IX/IX-4.en.xml",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "fctc"
+    ]
+  },
+  {
+    "name": "Convention record: Illicit Tobacco Protocol (official text)",
+    "url": "https://fctc.who.int/resources/publications/9789241505246",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "illicit-tobacco"
+    ]
+  },
+  {
+    "name": "Convention record: Illicit Tobacco Protocol (Mauritius status record)",
+    "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IX/IX-4-a.en.xml",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "illicit-tobacco"
+    ]
+  },
+  {
+    "name": "Convention record: Port State Measures Agreement (official text)",
+    "url": "https://www.fao.org/port-state-measures/resources/detail/en/c/1111621/",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "psma"
+    ]
+  },
+  {
+    "name": "Convention record: Port State Measures Agreement (Mauritius status record)",
+    "url": "https://www.fao.org/fi/static-media/MeetingDocuments/PSMA/Parties/3e.pdf",
+    "file": "",
+    "sha256": "",
+    "copy_date": "",
+    "last_checked": "2026-12-19",
+    "units": [],
+    "conventions": [
+      "psma"
     ]
   }
 ]

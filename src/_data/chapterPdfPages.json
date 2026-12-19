@@ -62,12 +62,12 @@
   "offences-seizure-and-penalties": {
     "chapterNumber": 13,
     "file": "chapter-13-offences-seizure-and-penalties.pdf",
-    "pages": 51
+    "pages": 52
   },
   "drugs-and-smuggling": {
     "chapterNumber": 14,
     "file": "chapter-14-drugs-and-smuggling.pdf",
-    "pages": 9
+    "pages": 59
   },
   "consumer-protection-goods": {
     "chapterNumber": 15,
@@ -76,6 +76,6 @@
   },
   "international-conventions": {
     "file": "international-conventions.pdf",
-    "pages": 12
+    "pages": 13
   }
 }

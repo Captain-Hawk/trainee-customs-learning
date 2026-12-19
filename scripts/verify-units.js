@@ -111,7 +111,7 @@ function main() {
 
   // 1. Ensure no file in scripts/ writes teaching content into content/units/
   for (const file of fs.readdirSync(SCRIPTS_DIR)) {
-    if (!file.endsWith(".js") || file === "verify-units.js" || file === "build-pdf.js" || file === "build-search-index.js" || file === "check-law-changes.js") continue;
+    if (!file.endsWith(".js") || file === "verify-units.js" || file === "build-pdf.js" || file === "build-search-index.js" || file === "check-law-changes.js" || file === "seed-watch.js" || file === "verify-watch.js") continue;
     const code = fs.readFileSync(path.join(SCRIPTS_DIR, file), "utf8");
     if (/content\/units|content\\units/i.test(code) && /writeFile/i.test(code)) {
       console.error(`FAIL [verify-units] Script scripts/${file} appears to write into content/units/.`);

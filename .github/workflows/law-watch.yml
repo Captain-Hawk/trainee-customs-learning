@@ -1,4 +1,8 @@
-name: Weekly Law-Change Watch
+name: Update the law
+
+# Checks every watched law source. If anything changed it opens a pull request; it never pushes to main.
+# Press "Run workflow" to start it by hand. It also runs every Monday.
+# Needs the repository setting: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
 
 on:
   schedule:
@@ -7,7 +11,6 @@ on:
 
 permissions:
   contents: write
-  issues: write
   pull-requests: write
 
 jobs:
@@ -26,64 +29,61 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Check watched legal sources
+      - name: Install poppler-utils
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Check every watched source
         run: node scripts/check-law-changes.js
 
-      - name: Open issue and pull request on change
+      - name: Summary, branch and pull request
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require("fs");
             const { execSync } = require("child_process");
-
-            if (!fs.existsSync("law-watch-report.json")) return;
             const report = JSON.parse(fs.readFileSync("law-watch-report.json", "utf8"));
+            const date = report.date;
+            const failed = report.failed || [];
+            const failedLines = failed.map((f) => `- ${f.name}: ${f.error}`);
+            const summary = core.summary;
+
             if (!report.changes || report.changes.length === 0) {
-              core.info("No legal source changes detected.");
+              summary.addHeading(`No changes on ${date}`, 2);
+              summary.addRaw(`Checked ${report.checked.length} sources. Nothing changed. No pull request was opened.`, true);
+              if (failedLines.length) { summary.addHeading("Could not check", 3); summary.addRaw(failedLines.join("\n"), true); }
+              await summary.write();
               return;
             }
 
-            const lines = [
-              "The weekly law-change watch detected changes in the following watched source(s):",
-              ""
-            ];
+            const body = [`Law update ${date}.`, "", `Checked ${report.checked.length} sources. Changed: ${report.changes.length}.`, ""];
             for (const c of report.changes) {
-              lines.push(`### ${c.name}`);
-              lines.push(`- **URL:** ${c.url}`);
-              lines.push(`- **Previous SHA-256:** \`${c.oldHash}\``);
-              lines.push(`- **New SHA-256:** \`${c.newHash}\``);
-              lines.push(`- **Affected units:** ${c.units.length ? c.units.join(", ") : "None mapped"}`);
-              lines.push("");
+              body.push(`### ${c.name}`);
+              body.push(`- Address: ${c.url}`);
+              body.push(`- Sections changed: ${c.sections && c.sections.length ? c.sections.join(", ") : "whole source (no section diff)"}`);
+              body.push(`- Units now under review: ${c.units.length ? c.units.join(", ") : "none mapped"}`);
+              body.push("");
             }
-            lines.push("A pull request has been opened to mark affected units as `under-review`. No legal text or teaching text was modified.");
+            if (failedLines.length) { body.push("### Could not check", "", ...failedLines, ""); }
+            body.push("Only the status line of each affected unit and an amber panel with the new section text were added. No teaching text or law text was changed. Press Merge to publish.");
 
-            const issue = await github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title: `Law change detected: ${report.changes.map(c => c.name).join(", ")}`,
-              body: lines.join("\n")
-            });
-
-            const branch = `law-watch/update-${Date.now()}`;
+            const branch = `law-update/${date}`;
             execSync('git config user.name "github-actions[bot]"');
             execSync('git config user.email "41898282+github-actions[bot]@users.noreply.github.com"');
             execSync(`git checkout -b ${branch}`);
-            execSync("git add sources/watch.json content/units");
-
-            const status = execSync("git status --porcelain").toString().trim();
-            if (!status) {
-              core.info("No file changes to commit.");
-              return;
-            }
-
-            execSync('git commit -m "chore(law-watch): mark affected units under-review"');
+            execSync("git add -A");
+            execSync(`git commit -m "Law update ${date}"`);
             execSync(`git push origin ${branch}`);
 
-            await github.rest.pulls.create({
+            const pr = await github.rest.pulls.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: "Mark affected units as under-review after law change",
+              title: `Law update ${date}`,
               head: branch,
               base: "main",
-              body: `Automated law-change watch update for issue #${issue.data.number}.\n\nOnly front-matter \`status: under-review\` and \`sources/watch.json\` hashes were updated. No legal text or teaching text was edited.`
+              body: body.join("\n")
             });
+
+            summary.addHeading(`Law update ${date}`, 2);
+            summary.addRaw(`Changed: ${report.changes.length}. Pull request: ${pr.data.html_url}`, true);
+            if (failedLines.length) { summary.addHeading("Could not check", 3); summary.addRaw(failedLines.join("\n"), true); }
+            await summary.write();

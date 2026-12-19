@@ -51,7 +51,9 @@
       <p class="govuk-body-s govuk-!-margin-bottom-2">
         Customs Legislation Repository. Developed by Koogen Vencatasawmy.
       </p>
+      <p class="govuk-body-s govuk-!-margin-bottom-2">Last checked: {{ watchStatus.lastChecked }}. The date moves only when an update run produces a change report.</p>
       <ul class="alc-footer__links govuk-!-margin-bottom-0">
+        <li><a class="govuk-link" href="/sources/">Sources and updates</a></li>
         <li><a class="govuk-link" href="/how-this-was-designed/">How this was designed</a></li>
         <li><a class="govuk-link" href="{{ site.pdfPath }}">Download the whole reference (PDF)</a></li>
       </ul>

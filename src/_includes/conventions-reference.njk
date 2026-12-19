@@ -57,10 +57,11 @@
 {% for c in cat.items %}
 <details class="alc-conv-tile" id="conv-{{ c.id }}" data-convention-card="{{ c.id }}" data-law-unconfirmed="{% if c.law == 'Not confirmed' %}true{% else %}false{% endif %}">
   <summary>
-    <span class="alc-conv-tile__title">{{ c.short }}{% if c.kind == "declaration" %} <span class="alc-conv-tag">WCO declaration</span>{% elif c.kind == "framework" %} <span class="alc-conv-tag">WCO framework</span>{% endif %}</span>
+    <span class="alc-conv-tile__title">{{ c.short }}{% if c.kind == "declaration" %} <span class="alc-conv-tag">WCO declaration</span>{% elif c.kind == "framework" %} <span class="alc-conv-tag">WCO framework</span>{% endif %}{% if c.review %} <span class="alc-conv-tag">Under review</span>{% endif %}</span>
     <span class="alc-conv-tile__covers">{{ c.covers_short }}</span>
   </summary>
   <div class="alc-conv-tile__body">
+  {% if c.review %}<div class="alc-amber" role="note"><p>{{ c.review.note }}</p><p><a class="govuk-link" href="{{ c.review.record }}">New official record</a></p></div>{% endif %}
   <p class="govuk-body-s alc-convention-card__name">{{ c.name }}</p>
   <dl class="govuk-summary-list">
     <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">What it is</dt><dd class="govuk-summary-list__value">{{ c.covers }}</dd></div>
