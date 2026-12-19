@@ -26,7 +26,7 @@ Every approved warehouse proprietor (except the Mauritius Ports Authority and th
 {% endstreetRule %}
 
 {% why %}
-Section 70 states that the bond is given for the payment of the full duty, excise duty, and taxes due on any goods warehoused therein or for export. Section 72(a) states that stacking and arrangement must provide reasonable access for the purpose of examination of the packages. For sections 71 and 71A, the Act does not state their purpose.
+Section 70 states that the bond is given for the payment of the full duty, excise duty, and taxes due on any goods warehoused therein or for export. Section 72(a) states that stacking and arrangement must provide reasonable access for the purpose of examination of the packages. Section 71(1) states that the proper officer shall "enter the outcome of the verification in the Customs Management System operated by the Customs Department of the Authority". Section 71A(3) states that proper officer shall "at all times have online access to the computerised records of the goods in the bonded warehouse, kept and maintained by the proprietor or occupier".
 {% endwhy %}
 
 {% law "Customs Act", "s.70", "customs-act.txt" %}

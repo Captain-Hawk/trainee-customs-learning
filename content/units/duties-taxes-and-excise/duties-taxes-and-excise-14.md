@@ -28,7 +28,7 @@ Quarterly claims for exported/recycled waste plastic bottles or flakes (s.52A) a
 {% endstreetRule %}
 
 {% why %}
-The Act and Regulations do not state their purpose for these provisions; their direct effect is to pay statutory incentives for recycling/exporting waste plastic bottles and waste tyres and for qualifying electric vehicle purchases, and to set processing timelines, refusal grounds, bond rules, and public-objection procedures for Part I and Part II excise licences.
+Regulation 3(1) states that it applies "For the purpose of paragraphs (c) and (d), the officer shall notify his decision to grant or refuse to grant a Part I licence, as the case may be, to the applicant, through the Na". Regulation 4(2) states that authority shall "renew a Part II licence". For s.52A, s.52B and s.52C, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.52A", "excise-act.txt" %}

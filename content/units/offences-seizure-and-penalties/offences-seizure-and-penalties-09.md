@@ -27,7 +27,7 @@ Excise Act s.45 covers unauthorized entry to locked factories, false declaration
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 49(2) states that authority shall "affix a notice of the revocation or cancellation in a conspicuous place of the licensed premises during a period of 14 days as from the date of the re". For s.45, s.46, s.47, s.48 and s.50, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.45", "excise-act.txt" %}

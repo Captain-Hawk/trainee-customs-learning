@@ -26,7 +26,7 @@ Distiller-bottler goods are controlled like imported goods (s.21); risk manageme
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 21 states that it applies "for the purpose of control, be dealt with in the same manner as imported goods of the like nature". Section 21A(1) states that it applies "for the purpose of enforcing control on excisable goods imported or manufactured locally, use risk management for the systematic identification of risk and the implementation of n". Section 23(3) states that the Director-General shall "ensure that the goods are exported in such manner as he may direct". For s.22 and s.24, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.21", "excise-act.txt" %}

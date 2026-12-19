@@ -24,7 +24,7 @@ Officers may examine goods at the owner's risk and expense (s.127), require prod
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 127A(1) states that it applies "For the purpose of enforcing customs laws, including through audit-based control, the Director-General or a proper officer may, in respect of the entry of any goods, require the i". For s.127 and s.127B, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.127", "customs-act.txt" %}

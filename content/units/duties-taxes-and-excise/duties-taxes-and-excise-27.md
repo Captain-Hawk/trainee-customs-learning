@@ -26,7 +26,7 @@ A person in possession of a still cannot be registered until seals are affixed (
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 64 to 68. Their direct effect is to control still registration, sealing, and identification, require prior notice for molasses and wash residue removals, and enforce physical dual-lock security in distilleries.
+Their direct effect is to control still registration, sealing, and identification, require prior notice for molasses and wash residue removals, and enforce physical dual-lock security in distilleries. Regulation 65(2) states that the Director-General shall "affix seals to the still". Regulation 67 states that it applies "for the purpose of using them as manure or in the manufacture of manure or for any other lawful purpose shall give a prior notice, in writing, to the Director-General stating the". For reg.64, reg.66 and reg.68, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.64", "excise-regulations.txt" %}

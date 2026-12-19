@@ -26,7 +26,7 @@ Foreign aircraft and ships in coasting trade follow the same rules as Mauritian 
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 115(2) states that the master shall "be liable to pay treble the duty, excise duty and taxes due on such excess". For s.112, s.113, s.114 and s.116, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.112", "customs-act.txt" %}

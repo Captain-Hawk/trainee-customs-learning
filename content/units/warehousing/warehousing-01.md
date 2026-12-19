@@ -26,7 +26,7 @@ The Director-General appoints bonded warehouses with mandatory CCTV and online a
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 67(3A) states that The Director-General shall "be granted online access to the CCTV system or to any other electronic system in place at the warehouse and their recordings shall be provided, on dem". Section 68 states that it applies "for the purpose of establishing a central bonded warehouse". Section 69(1) states that it applies "for the purpose of auction sales and sold in accordance with section 61". For s.22A and s.67A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.22A", "customs-act.txt" %}

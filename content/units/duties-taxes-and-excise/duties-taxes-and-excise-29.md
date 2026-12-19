@@ -26,7 +26,7 @@ Non-reg.73 spirit samples must be receipted, split into three labelled sealed bo
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 74 to 78. Their direct effect is to establish chain-of-custody sampling procedures, block excess-furfuraldehyde alcohol from rum production, and control matured rum storage and bottling accounting.
+Their direct effect is to establish chain-of-custody sampling procedures, block excess-furfuraldehyde alcohol from rum production, and control matured rum storage and bottling accounting. Regulation 76(1) states that the Director-General shall "give notice thereof in writing to the person from whom the sample was taken". For reg.74, reg.75, reg.77 and reg.78, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.74", "excise-regulations.txt" %}

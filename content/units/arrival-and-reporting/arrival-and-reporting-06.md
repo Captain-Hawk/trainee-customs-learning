@@ -28,7 +28,7 @@ Landed goods unclaimed or unremoved for 2 months may be sold by public auction o
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Regulation 20(5) states that the master shall "make a written declaration to the Comptroller and indicate the place where the goods are kept". For s.61, reg.14A, reg.14B and reg.21, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.61", "customs-act.txt" %}

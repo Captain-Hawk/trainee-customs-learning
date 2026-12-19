@@ -26,7 +26,7 @@ Certificate holders ceasing or transferring business must notify both the Chief 
 {% endstreetRule %}
 
 {% why %}
-Section 15(1)(c) states the purpose of CCTV, electronic systems, and online Director-General access: for control purposes. For sections 13, 14, 16, and 17, the Act does not state its purpose.
+Section 15(1)(c) states the purpose of CCTV, electronic systems, and online Director-General access: for control purposes. Section 16(2) states that it applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone". Section 17(1) states that it applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone shall be entered on payment of duty, excise duty and value added tax". For s.13 and s.14, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.13", "freeport-act.txt" %}

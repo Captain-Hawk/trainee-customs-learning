@@ -26,7 +26,7 @@ Duty-free tobacco and alcohol stores must be sealed until departure and breaking
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 105(1) states that the master shall "commit an offence and shall, on conviction, be liable to a fine which shall -(a) where the value of the goods does not exceed 1,500 rupees, be not exc". Section 106(1) states that it applies "for the purpose of undergoing processing (including repacking, sorting and grading), manufacturing or repair and are thereafter exported, duty and excise duty paid at the time of". For s.104 and s.105A, the Act does not state their purpose.
 {% endwhy %}
 
 ### Customs Act s.103

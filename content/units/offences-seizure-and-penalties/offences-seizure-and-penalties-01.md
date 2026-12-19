@@ -26,7 +26,7 @@ Officers may board, search, and seal aircraft or ships within Mauritius (s.128),
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 128(2) states that the master shall "provide suitable accommodation and suitable and sufficient food for that officer". For s.129, s.130, s.131 and s.132, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.128", "customs-act.txt" %}

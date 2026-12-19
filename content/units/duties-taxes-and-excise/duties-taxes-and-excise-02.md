@@ -26,7 +26,7 @@ Administrators must notify Customs within 15 days of appointment (s.14D); disput
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for these sections; their direct effect is to require timely notice of insolvency appointments, establish structured assessment, refund, recovery, and independent objection-directorate review procedures with fixed time limits, and protect revenue when duties are underpaid or erroneously refunded.
+Section 15(1) states that the Director-General shall "– (i) on payment, clear the goods". Section 23(2A) states that the Director-General shall "refund any amount of duty or excise duty paid in excess of the amount determined to be payable, together with interest at the prevailing Key rate dete". Section 24(1) states that the importer shall "pay the amount of duty, excise duty and taxes within 28 days of the date of the demand". For s.14D and s.24A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.14D", "customs-act.txt" %}

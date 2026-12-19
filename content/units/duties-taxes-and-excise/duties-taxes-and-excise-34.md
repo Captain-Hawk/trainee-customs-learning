@@ -26,7 +26,7 @@ Consumers may only buy rum or compounded spirits from licensed retailers (reg.98
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+Regulation 99C(5) states that it applies "For the purpose of sub subparagraph (i), the allowance shall be applied on product basis referred to in subparagraph (b)". For reg.98, reg.99, reg.99A and reg.99B, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.98", "excise-regulations.txt" %}

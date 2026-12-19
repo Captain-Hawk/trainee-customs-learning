@@ -26,7 +26,7 @@ Magistrates have full jurisdiction to try Freeport Act offences and impose any p
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 26(10) states that Authority shall "be deemed to have been commenced, and may be continued, by or against the Economic Development Board and any contract entered into by the Government i". For s.23, s.24, s.24A and s.25, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.23", "freeport-act.txt" %}

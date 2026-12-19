@@ -26,7 +26,7 @@ Pre-landing damage may qualify for proportional duty abatement unless caused wil
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 17, 17A, 18, 27, or 28. Their direct effect is to govern duty abatement or refund for damaged or defective goods, control removal of unsound food and potable spirits, require complete statistical and commission disclosures on entries, and prescribe Single Goods Declaration Form No. 36.
+Their direct effect is to govern duty abatement or refund for damaged or defective goods, control removal of unsound food and potable spirits, require complete statistical and commission disclosures on entries, and prescribe Single Goods Declaration Form No. 36. Regulation 27(1) states that it applies "for the purpose of compiling the trade statistics of Mauritius". For reg.17, reg.17A, reg.18 and reg.28, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.17", "customs-regulations.txt" %}

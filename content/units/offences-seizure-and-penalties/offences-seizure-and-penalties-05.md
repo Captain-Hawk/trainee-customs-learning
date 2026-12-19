@@ -26,7 +26,7 @@ A judge may release seized goods only if the Director-General does not object an
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 153(2) states that it applies "for the purpose of concealing goods, that ship, aircraft, vehicle or container may be seized and shall be liable to forfeiture". For s.146, s.147, s.151 and s.152, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.146", "customs-act.txt" %}

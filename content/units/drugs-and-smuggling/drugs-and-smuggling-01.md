@@ -23,7 +23,7 @@ The Director-General may authorise controlled delivery of suspected dutiable goo
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 142A(1) states that it applies "for the purpose of identifying the persons involved in the commission of the offence, authorise the – (a) entry and clearance of the goods in the same state". For s.156, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.142A", "customs-act.txt" %}

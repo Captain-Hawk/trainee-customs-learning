@@ -26,7 +26,7 @@ Verified date-time-position photographs and videos taken by proper officers are 
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 158B(2) states that it applies "for the purpose of enforcing Customs laws and simultaneously the date and time and position from which the photograph, the video or other image is taken are superimposed on the ph". Section 162(1) states that the Director-General shall "set up a committee consisting of himself as Chairperson and 3 other officers of the management team of the Authority to examine the question". For s.159, s.160 and s.161, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.158B", "customs-act.txt" %}

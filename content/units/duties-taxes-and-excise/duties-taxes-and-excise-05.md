@@ -26,7 +26,7 @@ During a controlled period (1 April to the day after the National Budget), entri
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 3F(1) states that it applies "For the purpose of combatting excise duty forestalling in respect of imported or manufactured excisable goods specified in Part I of the Eighth Schedule, the Director-General may". Section 5(1) states that the Director-General shall "– (i) on payment, clear the excisable goods". For s.4 and s.4A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.3F", "excise-act.txt" %}

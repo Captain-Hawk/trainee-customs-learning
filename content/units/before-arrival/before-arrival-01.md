@@ -27,7 +27,7 @@ The Director-General may allow electronic submissions and advance cargo informat
 {% endstreetRule %}
 
 {% why %}
-Section 16C(1) states that information may be shared for the discharge of a public sector agency's or parastatal body's functions, including for border protection purposes. Section 25A(1) states its purpose: with a view to enforcing customs laws, for the systematic identification of risk and the implementation of necessary measures to limit exposure to risk; s.25A(2) requires risk management to exercise border control. For sections 16A, 16B, 16D, and 25, the Act does not state its purpose.
+Section 16C(1) states that information may be shared for the discharge of a public sector agency's or parastatal body's functions, including for border protection purposes. Section 25A(1) states its purpose: with a view to enforcing customs laws, for the systematic identification of risk and the implementation of necessary measures to limit exposure to risk; s.25A(2) requires risk management to exercise border control. Section 16B(5) states that it applies "for the purpose of examining the documents referred to in subsection". Section 16D(1) states that The Coordinated Border Management Unit shall "– (a) comprise the Ministries and agencies specified in the Fourth Schedule". For s.16A and s.25, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.16A", "customs-act.txt" %}

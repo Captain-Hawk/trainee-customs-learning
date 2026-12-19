@@ -26,7 +26,7 @@ Manifested dutiable goods are chargeable unless proved not landed (s.13), entry 
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for sections 11, 13, 16, 17, or 25B. Their direct effect is to govern tare allowances, duty liability on manifested goods, document submission and retention at entry, compulsory document production when smuggling or under-declaration is suspected, and the clearance, agency handover, inspection, and post-control audit of goods.
+Their direct effect is to govern tare allowances, duty liability on manifested goods, document submission and retention at entry, compulsory document production when smuggling or under-declaration is suspected, and the clearance, agency handover, inspection, and post-control audit of goods. Section 16(1) states that The Director-General shall "save the scanned or electronic document in the Customs Management System operated by the Customs Department of the Authority". Section 17(1) states that exporter shall "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from, all books or documents of any kind i". Section 25B(3) states that it applies "for the purpose of verification, testing or analysis and the goods may, on submission of the clearance from the relevant Government agency, be cleared from customs control". For s.11 and s.13, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.11", "customs-act.txt" %}

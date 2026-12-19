@@ -26,7 +26,7 @@ Duty-free or reduced-rate removals from a factory must carry a customs declarati
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 25 to 29. Their direct effect is to control duty-free and export removals, enforce licensed premises opening hours, and set stocktaking intervals and allowable manufacturing deficits.
+Their direct effect is to control duty-free and export removals, enforce licensed premises opening hours, and set stocktaking intervals and allowable manufacturing deficits. Regulation 29(1) states that The Director-General shall "cause a stocktaking of the excisable goods in a factory to be made-(a) every quarter". For reg.25, reg.26, reg.27 and reg.28, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.25", "excise-regulations.txt" %}

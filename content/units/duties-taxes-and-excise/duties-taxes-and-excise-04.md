@@ -26,7 +26,7 @@ The State Trading Corporation must pay MID levy on imported petroleum products a
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for these sections; their direct effect is to set a 30-day MID levy payment period for State Trading Corporation fuel imports, establish and suspend the motor car CO2 levy/rebate regime, and impose a levy on specified electrical appliances removed for home consumption.
+Section 3C(8) states that the Director-General shall "give notice, in such form and manner as may be prescribed, of the CO2 emission of a motor car of that make and with that model code". For s.3B, s.3CA and s.3E, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.3B", "excise-act.txt" %}

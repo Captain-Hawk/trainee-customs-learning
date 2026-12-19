@@ -25,7 +25,7 @@ Importers clearing exempt goods for another person must file the beneficiary's r
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 29, 30, 31, or 33. Their direct effect is to verify delivery of exempt or concessionary goods imported on behalf of others, prescribe the form and 250-rupee de minimis threshold for entry amendments, define when passing of a bill of entry is complete, and control aircraft or ship parts landed for repair and reshipment.
+Their direct effect is to verify delivery of exempt or concessionary goods imported on behalf of others, prescribe the form and 250-rupee de minimis threshold for entry amendments, define when passing of a bill of entry is complete, and control aircraft or ship parts landed for repair and reshipment. Regulation 29(1)(b) states that the importer shall "be liable to pay forthwith the amount of duty, excise duty and taxes payable on the goods together with any penalty or fine which may be imposed". Regulation 30(1) states that the importer shall "make the necessary amendment on the Single Goods Declaration Form No". For reg.31 and reg.33, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.29", "customs-regulations.txt" %}

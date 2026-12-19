@@ -26,7 +26,7 @@ Every arriving ship or aircraft must submit a full inward manifest within strict
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for sections 48, 49, 50, 51, or 52.
+Section 49(4) states that The Director-General shall "issue to the master, owner or duly authorised agent of a ship or an aircraft a written notice claiming the amount of penalty referred to in subsection". For s.48, s.50, s.51 and s.52, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.48", "customs-act.txt" %}

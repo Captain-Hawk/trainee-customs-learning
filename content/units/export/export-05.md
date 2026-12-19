@@ -28,7 +28,7 @@ Only actual exporters may apply for drawback, and misdescribed or unshipped draw
 {% endstreetRule %}
 
 {% why %}
-The Act and Regulations do not state their purpose.
+Regulation 20A(5) states that The Director-General shall "issue to the master, owner or duly authorised agent of an aircraft or a ship a written notice claiming the amount of penalty referred to in paragraph". For s.107, s.108, s.109 and reg.51, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.107", "customs-act.txt" %}

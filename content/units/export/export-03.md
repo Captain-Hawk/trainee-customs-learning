@@ -26,7 +26,7 @@ Ship's stores may only be used by passengers and crew for the service of the ves
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 100(3) states that the master shall "commit an offence and shall, on conviction, be liable to a fine which shall-(a) where the value of the deficiency in excess does not exceed 1,500 rupe". Section 102 states that it applies "for the purpose of the application, the Director-General may restrict the amount to be taken free of duty, excise duty and taxes to such quantity as he shall consider fair and rea". For s.98, s.99 and s.101, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.98", "customs-act.txt" %}

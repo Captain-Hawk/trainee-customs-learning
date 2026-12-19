@@ -26,7 +26,7 @@ VAT on imported plant and machinery worth at least 500,000 rupees duty-paid may 
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for these sections; their direct effect is to allow conditional VAT deferral on qualifying capital goods, secure and recover unpaid duties and taxes with statutory penalties and interest, and make a private company's principal officer accountable for retaining funds to meet customs liabilities.
+Section 9B(2A) states that The Director-General shall "issue to the VAT registered person a written notice claiming the amount of penalty payable under paragraph (a)". Section 14C(1) states that it applies "in order to pay duty, excise duty and taxes which is, are or will become payable by that company". For s.14, s.14A and s.14B, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.9B", "customs-act.txt" %}

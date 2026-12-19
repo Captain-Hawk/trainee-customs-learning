@@ -26,7 +26,7 @@ Ship and aircraft owners face fines up to 2 million rupees and vessel detention 
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 154(1) states that it applies "for the purpose of concealing goods or having any hole, pipe or other device adapted for the purpose of smuggling goods". Section 155 states that it applies "for the purpose of seizing or causing the seizure of any aircraft or ship or goods and the police officer obtaining any reward for such seizure". For s.157, s.158 and s.158A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.154", "customs-act.txt" %}

@@ -26,7 +26,7 @@ Officers may stop and search vehicles on reasonable suspicion inside or outside 
 {% endstreetRule %}
 
 {% why %}
-Sections 133(1) and 134(1) state their purpose: for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained in the vehicle. For sections 134A, 135, and 136, the Act does not state their purpose.
+Sections 133(1) and 134(1) state their purpose: for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained in the vehicle. Section 133(1) states that it applies "for the purpose of ascertaining whether any dutiable goods, or any prohibits or restricted imports or exports, are contained therein". Section 134(1) states that it applies "for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained therein". Section 134A(1) states that the Director-General shall "display a sign indicating that the use of any electronic communication device is prohibited". For s.135 and s.136, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.133", "customs-act.txt" %}

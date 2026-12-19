@@ -26,7 +26,7 @@ Departing travellers carrying over 500,000 rupees in currency, bearer negotiable
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+Regulation 84 states that it applies "for the purpose of examination, be dealt with in the same manner as baggage accompanying a person". For reg.81, reg.82, reg.83 and reg.85, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.81", "customs-regulations.txt" %}

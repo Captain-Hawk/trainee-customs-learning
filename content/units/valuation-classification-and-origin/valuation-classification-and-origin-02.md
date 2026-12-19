@@ -26,7 +26,7 @@ When earlier methods fail, use computed value (s.18E) then fall back (s.18F, nev
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 19(1) states that the importer shall "pay duty, excise duty and taxes, if any, on the values so determined". Section 19A(1) states that it applies "for the purpose of – (a) administering customs laws and any other Revenue Laws". Section 19B(8) states that The Director-General shall "post a notice on the website of the Authority to the effect that a ruling which he has previously published shall cease to be binding with effect from". For s.18E and s.18F, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.18E", "customs-act.txt" %}

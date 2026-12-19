@@ -26,7 +26,7 @@ The Director-General may require fresh security if dissatisfied with existing se
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for sections 41, 42, 43, 43A, or 43B. Their direct effect is to allow replacement of insufficient securities, authorise general bonds, set the 3-year cancellation threshold for securities, and mandate 5-year record retention by business importers, exporters, and the Director-General.
+Their direct effect is to allow replacement of insufficient securities, authorise general bonds, set the 3-year cancellation threshold for securities, and mandate 5-year record retention by business importers, exporters, and the Director-General. Section 43B(1) states that The Director-General shall "keep all documents for at least 5 years, whether electronically or in such form and manner as he may determine". For s.41, s.42, s.43 and s.43A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.41", "customs-act.txt" %}

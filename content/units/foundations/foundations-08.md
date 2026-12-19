@@ -26,7 +26,7 @@ The Customs flag is a square blue flag with bold white "MAURITIUS Customs" lette
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Regulation 5(3) states that The Comptroller shall "determine what is to be deemed special attendance". For reg.3, reg.3A, reg.3B and reg.4, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.3", "customs-regulations.txt" %}

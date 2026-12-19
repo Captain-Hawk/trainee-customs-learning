@@ -24,7 +24,7 @@ Manufacturers and importers must keep daily excise stamp records with monthly su
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Regulation 99D(1) states that importer shall "keep a daily record with a summary at the end of each month, on computer or otherwise, of excise stamps showing, in respect of each type and colour –". Regulation 99F(1) states that the Director-General shall "clear the goods as excisable goods contained in plastic bottles". For reg.99E, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.99D", "excise-regulations.txt" %}

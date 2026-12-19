@@ -26,7 +26,7 @@ Proportional testing of seized consignments creates a rebuttable presumption wit
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 141A(3) states that it applies "for the purpose of determining the nature, identity, quantity, quality and weight of the goods". For s.142, s.143, s.144 and s.145, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.141A", "customs-act.txt" %}

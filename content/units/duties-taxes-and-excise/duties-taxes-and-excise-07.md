@@ -26,7 +26,7 @@ Excise licences apply only to the specified premises and expire on 31 December (
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for these sections; their direct effect is to restrict licences to named premises and authorised trades, enforce renewal surcharges and controlled transfers, allow factory closure for non-compliance with s.25 directions, and protect minors through age-of-sale prohibitions and mandatory signage.
+Section 12(1) states that authority shall "renew a licence specified in Part I or Part II of the Second Schedule – (a) on being satisfied that the prescribed conditions have been fulfilled". Section 13(2) states that authority shall "amend the licence with respect to the licensee’s name or, as the case may be, the location of the factory or licensed premises". Section 15(1) states that licensee shall "sell any liquor, alcoholic products, beer, spirit cooler, fruit wine, fortified fruit wine, wine or fortified wine to, or allow such goods to be consu". For s.11, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.11", "excise-act.txt" %}

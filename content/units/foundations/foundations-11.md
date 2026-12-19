@@ -26,7 +26,7 @@ Regulatory securities take the form approved by the Director-General (reg.93), c
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Regulation 94A states that it applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be, shall". For reg.93, reg.93A and reg.94, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.93", "customs-regulations.txt" %}

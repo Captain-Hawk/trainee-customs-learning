@@ -26,7 +26,7 @@ Part III licences follow the Seventh Schedule form with Commissioner consultatio
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for these provisions; their direct effect is to cap the duration of occasional and restaurant-extension liquor licences, enforce renewal deadlines, prevent repeated applications after refusal or transfers during active prosecutions, provide for duplicate licences, and maintain a public register of Part I and Part II licences.
+Regulation 9(2) states that The Director-General shall "— (a) cause a register of all Part I and Part II licences to be kept in such manner as he may determine". For reg.5, reg.6, reg.7 and reg.8, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.5", "excise-regulations.txt" %}

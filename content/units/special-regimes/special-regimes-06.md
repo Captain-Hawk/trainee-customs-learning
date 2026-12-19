@@ -26,7 +26,7 @@ The Freeport Act leaves the customs laws and Ports Act intact and exempts freepo
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 5 states that it applies "to ensure that the freeport zone allocated to him is properly enclosed and the enclosure is properly maintained and guarded". Section 7(3) states that it applies "for the purpose of holding local exhibitions, trade fairs and other events". For s.3, s.4 and s.6, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.3", "freeport-act.txt" %}

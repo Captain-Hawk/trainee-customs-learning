@@ -26,7 +26,7 @@ Prohibited goods on a calling ship or aircraft consigned abroad are not unlawful
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 66A(1) states that the Director-General shall "immediately waive the suspension and clear the goods imported or being exported or release the goods being detained under subparagraph (ia)". Section 66B(1) states that the Director-General shall "within 7 days of the date of receipt of the application – (a) grant or reject the application". Section 66BA states that The Director-General shall "give public notice of – (a) his decision to grant an application under section 66B". For s.65 and s.66, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.65", "customs-act.txt" %}

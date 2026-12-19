@@ -27,7 +27,7 @@ IP suspensions expire after 10 working days (3 working days for refrigerated goo
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 66C(3) states that The Director-General shall "release the goods forthwith where he is informed by the registered owner or authorised user referred to in section 66A that the patent, industrial des". Section 131A(3) states that it applies "so as to allow for an investigation to be carried out by the Director-General". Section 156A(2) states that The Director-General shall "issue to the person a written notice claiming the amount of penalty referred to in subsection". For s.66D, s.66DA and s.66E, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.66C", "customs-act.txt" %}

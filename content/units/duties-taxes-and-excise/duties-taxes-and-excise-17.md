@@ -26,7 +26,7 @@ Factories operate 8 a.m.–4 p.m. weekdays and 8 a.m.–1 p.m. Saturdays, with o
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+Regulation 18(1) states that it applies "for the purpose of exercising control over excisable goods — (a) station one or more officers at a factory". For reg.17 and reg.19, the Regulations do not state their purpose.
 {% endwhy %}
 
 ### reg.15

@@ -26,7 +26,7 @@ Overtime is billed in whole-hour units paid into the Consolidated Fund (reg.9), 
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose for regulations 9, 13, 14, 15, or 16. Their direct effect is to set how overtime charges are rounded and accounted for, specify mandatory invoice particulars and deposits for unsatisfactory invoices, govern unclaimed temporary-admission deposits, detail provisional-entry documentation and refunds, and establish strict proof and threshold rules for missing-goods duty refunds.
+Their direct effect is to set how overtime charges are rounded and accounted for, specify mandatory invoice particulars and deposits for unsatisfactory invoices, govern unclaimed temporary-admission deposits, detail provisional-entry documentation and refunds, and establish strict proof and threshold rules for missing-goods duty refunds. Regulation 9(2) states that it applies "for the purpose of calculating overtime shall be one hour, and any portion of one hour, shall count as a complete unit". Regulation 13(3) states that importer shall "specify-(a) the name and business address of the exporter (b) the date of issue of invoice". Regulation 15(1) states that the importer shall "produce such documentary evidence including bank drafts, copies of orders, copies of confirmation of order, catalogues, price lists and other document". Regulation 16(4) states that the importer shall "be assumed to be the one short landed". For reg.14, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.9", "customs-regulations.txt" %}

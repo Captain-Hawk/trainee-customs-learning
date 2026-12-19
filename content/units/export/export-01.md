@@ -26,7 +26,7 @@ Exported goods must be entered electronically on the prescribed export form with
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 93 states that the exporter shall "immediately report the fact to the Director-General and shall amend the entry for the goods not later than 7 working days after the clearance of such". For s.31, s.91, s.91A and s.92, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.31", "customs-act.txt" %}

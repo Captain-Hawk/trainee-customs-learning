@@ -26,7 +26,7 @@ Goods may only be loaded or unloaded at a port, quay, wharf, or airport unless t
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 55(2) states that it applies "for the purpose of ensuring compliance with this Act, by written direction to the master of a ship or aircraft, prohibit the loading and unloading or delivery of goods to or from". Section 57 states that Authority shall "submit to the Director-General, electronically or in such other manner as the Director-General may determine, a return showing the cargo which has bee". For s.53, s.54 and s.56, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.53", "customs-act.txt" %}

@@ -26,7 +26,7 @@ The Mauritius Ports Authority, freight forwarding agents unstuffing consignments
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 57B(2) states that it applies "For the purpose of accounting of goods at the premises of a freight forwarding agent pursuant to subsection". Section 58(2) states that authority shall "submit to the Director-General, electronically or in such other manner as the Director-General may determine, a return as described under subsection". For s.57A, s.59 and s.60, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.57A", "customs-act.txt" %}

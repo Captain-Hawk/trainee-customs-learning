@@ -26,7 +26,7 @@ Nobody may act as a customs clerk without registration (s.120) or enter goods wi
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 120(1) states that exporter shall "apply to the Director-General for such person as may be designated by him to assist him in transacting his business at Customs, to be registered as cu". For s.121, s.122, s.123 and s.124, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.120", "customs-act.txt" %}

@@ -26,7 +26,7 @@ Bonded warehouse proprietors must provide officer facilities, keep directed reco
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+Regulation 45(1) states that The Director-General shall "issue to the proprietor or occupier of the bonded warehouse a written notice claiming the amount of penalty payable under sub subparagraph (i)". Regulation 45A(3) states that The Director-General shall "issue to the proprietor or occupier of the bonded warehouse a written notice claiming the amount of penalty payable under paragraph". For reg.46, reg.47 and reg.48, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.45", "customs-regulations.txt" %}

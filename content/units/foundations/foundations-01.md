@@ -26,7 +26,7 @@ Read every operational term in the Customs Act through its statutory definition 
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 4 states that The Director-General shall "be entitled to administer any oath required by law in any matter relating to Customs". For s.1, s.2 and s.4A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.1", "customs-act.txt" %}

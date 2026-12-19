@@ -26,7 +26,7 @@ Import entries are made on prescribed forms for home consumption, warehousing, t
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for sections 30, 30A, 33, 34, or 35. Their direct effect is to prescribe the forms and exceptions for import entries, allow split shipments under one classification, protect holders of drafts and bills of lading, specify how bill-of-entry particulars are arranged, and treat entries as self-assessments subject to questioning and processing fees.
+Their direct effect is to prescribe the forms and exceptions for import entries, allow split shipments under one classification, protect holders of drafts and bills of lading, specify how bill-of-entry particulars are arranged, and treat entries as self-assessments subject to questioning and processing fees. Section 33(2) states that the importer shall "have no claim against the Director-General for any expenses or other costs incurred by him in connection with the entering of the goods". For s.30, s.30A, s.34 and s.35, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.30", "customs-act.txt" %}

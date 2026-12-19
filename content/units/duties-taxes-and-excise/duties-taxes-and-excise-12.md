@@ -26,7 +26,7 @@ The Director-General may authorise controlled delivery (in the same state or aft
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose.
+Section 34A(1) states that it applies "for the purpose of identifying the persons involved in the commission of the offence, authorise the – (a) entry and clearance of the goods in the same state". Section 37A states that it applies "for the purpose of detecting the commission of an offence, exercise all or any of the powers under sections 20". For s.35, s.36 and s.37, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.34A", "excise-act.txt" %}

@@ -26,7 +26,7 @@ Human remains may be landed and removed without entry or examination on producti
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+Regulation 35A(1) states that the Comptroller shall "have due regard to the bid which presents the best prospects for maximum return from the sale". For reg.32, reg.34, reg.35 and reg.35B, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.32", "customs-regulations.txt" %}

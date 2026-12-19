@@ -26,7 +26,7 @@ Masters and agents must reconcile and amend manifest discrepancies within 5 work
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+Regulation 22(1) states that it applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be". Regulation 25 states that it applies "for the purpose of taking provisions or stores, may be dispensed with the requirement of making a report or manifest under regulation 20 under such conditions as the Comptroller m". For reg.23, reg.24 and reg.26, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.22", "customs-regulations.txt" %}

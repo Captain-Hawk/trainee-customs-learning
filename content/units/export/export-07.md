@@ -26,7 +26,7 @@ Export entries use Single Goods Declaration Form No. 36 and no export delivery p
 {% endstreetRule %}
 
 {% why %}
-The Regulations do not state their purpose.
+Regulation 60(1) states that exporter shall "pass an export bill of entry in accordance with the Single Goods Declaration Form No". For reg.61, reg.62, reg.63 and reg.64, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.60", "customs-regulations.txt" %}

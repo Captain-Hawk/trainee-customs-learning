@@ -26,7 +26,7 @@ Warehoused goods may be entered for home consumption, export, or export as ship'
 {% endstreetRule %}
 
 {% why %}
-The Act does not state the purpose of sections 74, 74A, 76, or 77.
+Section 77(1) states that it applies "for the purpose of auction sales and be sold in accordance with section 61". For s.74, s.74A and s.76, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.74", "customs-act.txt" %}

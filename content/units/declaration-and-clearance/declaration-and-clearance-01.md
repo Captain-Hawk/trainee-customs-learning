@@ -26,7 +26,7 @@ Duty is charged at the rate in force when the bill of entry is validated (s.9), 
 {% endstreetRule %}
 
 {% why %}
-The Act does not state its purpose for sections 8, 9, 9A, 9C, or 10. Their direct effect is to establish when duty, excise duty, and taxes must be paid, which rate applies at validation or delivery, the filing and payment deadlines for importers and exporters, and the standard weights and measures used for specific duties.
+Their direct effect is to establish when duty, excise duty, and taxes must be paid, which rate applies at validation or delivery, the filing and payment deadlines for importers and exporters, and the standard weights and measures used for specific duties. Section 9A(1) states that importer shall "submit his bill of entry from the time the partial or the full and complete inward manifest is submitted under section 49 and not later than 5 working". Section 9C(1) states that exporter shall "submit his bill of entry before a full and complete outward manifest is submitted under regulation 20A(i) of the Customs Regulations 1989". For s.8, s.9 and s.10, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.8", "customs-act.txt" %}

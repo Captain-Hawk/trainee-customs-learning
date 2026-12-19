@@ -26,7 +26,7 @@ Passing an entry is the officer's warrant to deal with the goods (s.36); provisi
 {% endstreetRule %}
 
 {% why %}
-Section 39(1) states its purpose: for compliance with the Act and generally for the protection of the revenue. For sections 36, 37, 38, and 40, the Act does not state its purpose.
+Section 39(1) states its purpose: for compliance with the Act and generally for the protection of the revenue. Section 37(1) states that importer shall "pay any estimated duty, excise duty, and taxes, and shall make such deposit as may be required by the Director-General". Section 38(3) states that the importer shall "complete such perfect entry immediately". For s.36 and s.40, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.36", "customs-act.txt" %}
