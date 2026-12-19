@@ -158,6 +158,17 @@ Officer can:
 Officer cannot:
 - Cannot take samples from goods that are not under the control of Customs, or take, utilise, or dispose of them outside the prescribed manner (s.141).
 
+{% flowchart "Arrest without warrant" %}
+flowchart TD
+  A["Officer has reasonable ground to believe a person is involved in smuggling, prohibited goods, money laundering, financing of terrorism, or obstructing or assaulting an officer (s.137(1))"]
+  B["Officer may arrest without warrant, using reasonable force (s.137(1), s.137(4))"]
+  C["Person referred to the Police as soon as practicable, within 24 hours at most (s.137(2))"]
+  D["Police record the referral in the occurrence book (s.137(3))"]
+  A --> B
+  B --> C
+  C --> D
+{% endflowchart %}
+
 {% limits %}
 - **Authority required:** Under s.137(1)–(2) and (4), arrest without warrant is limited to the listed offences on reasonable ground, using reasonable force only, with referral to the police as soon as practicable and within 24 hours.
 - **Boundary:** Under s.138(1), when a document is impounded, the entitled person must be given a certified copy on application.

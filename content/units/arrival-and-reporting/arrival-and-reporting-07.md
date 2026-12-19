@@ -192,6 +192,21 @@ Officer can:
 Officer cannot:
 - Cannot require security under paragraph (2) or realise security under paragraph (3) where the Director-General is satisfied the boat failed to leave at the expiry of 90 or 183 days due to just or reasonable cause (reg.26(4)).
 
+{% flowchart "Correcting the manifest after arrival" %}
+flowchart TD
+  A["Master or agent accounts for every difference between the manifest and the landing account (reg.22(1)(a))"]
+  B["Amendments made within 5 working days of the aircraft landing or the ship berthing (reg.22(1)(b))"]
+  C["Fee of Rs 300 for each consignment amended, unless Customs accepts a just or reasonable cause (reg.22(5))"]
+  D["Late: penalty of Rs 500 a day, at most Rs 5,000 (reg.22(2))"]
+  E["Customs claims the penalty by written notice, by registered post or electronically (reg.22(3))"]
+  F["Object to the notice; if still aggrieved, written representations to the Assessment Review Committee (reg.22(4))"]
+  A --> B
+  B -->|In time| C
+  B -->|Late| D
+  D --> E
+  E --> F
+{% endflowchart %}
+
 {% limits %}
 - **Amendment deadline and cap:** Under reg.22(1)(b) and (2), manifest amendments must be made within 5 working days of landing or berthing; the late penalty is capped at 5,000 rupees.
 - **Amendment objection:** Under reg.22(4), the recipient may object under s.24A(3) and lodge written representations with the Assessment Review Committee.

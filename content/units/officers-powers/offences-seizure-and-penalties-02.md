@@ -180,6 +180,23 @@ Officer can:
 Officer cannot:
 - Cannot take assistance from a police officer or other persons when not acting under a warrant issued under s.135 (s.136).
 
+{% flowchart "Searching premises" %}
+flowchart TD
+  A["Director-General reasonably suspects an offence has been, is being or is likely to be committed (s.135(1))"]
+  B["Search warrant issued to an officer in the Second Schedule form (s.135(1))"]
+  C["Licensed premises may be searched without a warrant (s.135(2))"]
+  D["Officer may be assisted by police officers and other persons needed (s.136)"]
+  E["Officer may question people there, copy documents and computer data, and detain or seal suspected goods (s.135(3))"]
+  F["Detained goods removed to a customs warehouse (s.135(3)(c))"]
+  G["On request, goods other than prohibited goods may be released on a bank guarantee, with samples kept as exhibits (s.135(4))"]
+  A --> B
+  B --> D
+  C --> E
+  D --> E
+  E --> F
+  F --> G
+{% endflowchart %}
+
 {% limits %}
 - **Boundary:** Under s.133(1) and s.134(1), stopping and searching a vehicle requires reasonable suspicion and must be for ascertaining whether dutiable, prohibited, or restricted imports or exports are contained therein.
 - **Boundary:** Under s.134A(2)–(3) and (5), a direction to stop using an electronic communication device requires a displayed prohibition sign and excludes disability devices.

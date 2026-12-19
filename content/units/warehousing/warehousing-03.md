@@ -144,6 +144,23 @@ Officer can:
 Officer cannot:
 - Cannot transfer overdue warehoused goods for auction without giving 15 days' notice in writing to the owner (s.77(1)).
 
+{% flowchart "How long goods can stay in a bonded warehouse" %}
+flowchart TD
+  A["Goods entered for warehousing (s.76(1))"]
+  B["Period: 24 months for goods entered from 1 November 2017; 36 months for goods entered from 2 November 2019 to 31 December 2020 (s.76(1)(c), s.76(2))"]
+  C["Cleared within the period: entered for home consumption, export or ship's stores (s.74, s.77(1))"]
+  D["Not cleared in time: 15 days' written notice to the owner (s.77(1))"]
+  E["Goods moved to a customs or approved auction warehouse and sold (s.77(1))"]
+  F["Failing to clear in time is an offence: fine up to Rs 100,000 (s.77(2))"]
+  G["Sold or transferred to a freeport operator: removed, and not put into any other bonded warehouse (s.74A)"]
+  A --> B
+  B --> C
+  B -->|Not cleared in time| D
+  D --> E
+  B -->|Not cleared in time| F
+  A -->|Sold to a freeport operator| G
+{% endflowchart %}
+
 {% limits %}
 - **Boundary:** Under s.74, warehoused goods may only be entered for home consumption, export, or export as ship's stores (paragraphs (c) and (e) are repealed).
 - **Boundary:** Under s.74A, goods sold or transferred from a bonded warehouse to a freeport zone operator must not enter any other bonded warehouse.

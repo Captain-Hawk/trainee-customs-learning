@@ -148,6 +148,22 @@ Officer can:
 Officer cannot:
 - Cannot grant police officers Excise Act powers outside ss.20(1), 29, 32, 33, 34, and s.49 support (s.37A).
 
+{% flowchart "Excise seized goods and the Court" %}
+flowchart TD
+  A["Action entered in Court against the seizure (s.35)"]
+  B["Court may release the goods on security of 2 times their value, including excise duty (s.35)"]
+  D["On conviction, Court orders forfeiture of any still, molasses, sugar cane juice, wash or wash residue produced (s.36(1))"]
+  E["On conviction, Court may order forfeiture of other seized goods, apparatus, vehicles or articles produced (s.36(2))"]
+  F["Seized goods in the Director-General's custody sold by public auction or public tender, subject to any Court order (s.37(1))"]
+  G["Unless the Court orders otherwise, the Minister may direct destruction or reservation for public use (s.37(2))"]
+  A --> B
+  A -->|Conviction| D
+  A -->|Conviction| E
+  D --> F
+  E --> F
+  E --> G
+{% endflowchart %}
+
 {% limits %}
 - **Controlled delivery:** Under s.34A(1), controlled delivery requires the Director-General's authorisation and must be for identifying persons involved in a suspected offence.
 - **Release on security:** Under s.35, Court-ordered release of seized goods requires security of 2 times the duty-inclusive value furnished to the Director-General.

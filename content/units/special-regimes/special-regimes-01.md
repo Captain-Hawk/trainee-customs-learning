@@ -238,6 +238,41 @@ Officer can:
 Officer cannot:
 - Cannot excuse a coasting aircraft or ship from touching at a foreign port or deviating unless forced to do so by unavoidable circumstances (s.111(1)).
 
+{% flowchart "Temporary admission" %}
+flowchart TD
+  A["Importer furnishes adequate security for the duty and taxes, unless exempted for goods on a convention document approved by the Minister (s.21(1)(a), s.21(2))"]
+  B["Customs authorises temporary admission for 6 months, extendable by 6; for a project, up to 3 years (s.21(1))"]
+  C["Customs may mark, seal or sample the goods to identify them (s.21(3))"]
+  D{"End of the period (s.21(4)-(8))"}
+  E["Goods exported (s.21(8)(a))"]
+  F["Allowed to remain on payment of duty, taxes and interest at 0.5% a month (s.21(4))"]
+  G["Abandoned, destroyed or made commercially valueless under supervision: admission ends (s.21(5))"]
+  H["Not exported and not allowed to remain: offence, fine of at least 3 times the duty, goods seized and forfeited (s.21(8))"]
+  A --> B
+  B --> C
+  C --> D
+  D --> E
+  D --> F
+  D --> G
+  D --> H
+{% endflowchart %}
+
+{% flowchart "Transit or transhipment" %}
+flowchart TD
+  A["Goods specifically manifested for transit or transhipment at import (s.110(1))"]
+  B["Owner applies, and Customs may permit transit or transhipment without duty (s.110(1))"]
+  C["Appropriate entry passed first (s.110(2))"]
+  D["Goods that must leave the customs area first: security and a Customs seal may be required (s.110(3))"]
+  E["Goods transited or transhipped (s.110(2))"]
+  F["Transhipping without authorisation, or taking the goods out of Customs control: offence, goods liable to forfeiture (s.110(4))"]
+  A --> B
+  B --> C
+  C --> E
+  C -->|Must leave the customs area| D
+  D --> E
+  B -->|Without authorisation| F
+{% endflowchart %}
+
 {% limits %}
 - **Time limit:** Under s.21(1)(a)–(b), temporary admission is limited to 6 months, extendable by another 6 months, and up to a maximum of 3 years for project implementation, subject to adequate security.
 - **Boundary:** Under s.21(6)–(7), no duty, excise duty, or taxes are payable on temporarily admitted goods destroyed or lost by accident or force majeure, except on remaining waste or scrap put to use in Mauritius.

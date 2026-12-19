@@ -189,6 +189,23 @@ Officer can:
 Officer cannot:
 - Cannot approve, revoke, or alter a Customs-Approved Storeroom otherwise than by notice in writing from the Director-General (s.97A(1), (4)).
 
+{% flowchart "Clearing a ship or aircraft outwards" %}
+flowchart TD
+  S{"Calling only for bunkers, provisions and stores? (s.94)"}
+  N["No certificate of clearance needed (s.94)"]
+  A["Master makes due report outwards in the prescribed manner (s.95)"]
+  B["Delivers any outward manifest Customs requires (s.95(a))"]
+  C["Furnishes the information and documents required on the vessel, voyage and cargo (s.95(b))"]
+  D["Complies with all legal requirements for the vessel and its inward and outward cargo (s.95(c))"]
+  E["Certificate of clearance received immediately before leaving; for ships, from the Director of Shipping with Customs' consent (s.94)"]
+  S -->|Yes| N
+  S -->|No| A
+  A --> B
+  B --> C
+  C --> D
+  D --> E
+{% endflowchart %}
+
 {% limits %}
 - **Clearance exclusion:** Under s.94, an aircraft or ship calling for bunkers, provisions, and stores is excluded from the clearance certificate requirement, and ship clearance by the Director of Shipping requires the Director-General's consent.
 - **Clearance requisites:** Under s.95, no clearance certificate may be issued until due outward report, manifest delivery, required documents, and all legal requirements for inward and outward cargo are satisfied.

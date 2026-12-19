@@ -34,7 +34,7 @@ for (const file of walk(DIST)) {
   const raw = fs.readFileSync(file, "utf8");
   const m = raw.match(/<main[\s\S]*?<\/main>/);
   if (!m) continue;
-  const html = stripExempt(m[0]);
+  const html = stripExempt(m[0]).replace(/<svg\b[\s\S]*?<\/svg>/g, "");
   const isGlossary = rel.startsWith("glossary/");
   const add = (block, kind, n, sample) => rows.push([rel, block, kind, n, sample.slice(0, 80)]);
   // paragraphs

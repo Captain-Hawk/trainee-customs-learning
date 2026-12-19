@@ -451,6 +451,43 @@ Officer cannot:
 - Cannot treat goods as "selected prohibited goods" unless they are prohibited goods determined by the Director-General and listed as such on the Authority's website (s.156A(6)).
 - Cannot impose a penalty exceeding 100,000 rupees under s.156A(1) (s.156A(1)).
 
+{% flowchart "Declaring currency and high-value goods" %}
+flowchart TD
+  A["Carrying currency, bearer negotiable instruments, precious stones and metals or high-value goods over Rs 500,000 across the border (s.131A(1))"]
+  B{"Declaration made to the proper officer? (s.131A(1))"}
+  C["Officer forwards a copy of the declaration to the FIU at once (s.131A(1A)(a))"]
+  D["Officer who reasonably suspects an undeclared amount over Rs 500,000, or a crime, requires a declaration (s.131A(1A)(b))"]
+  E["Person may be questioned and travel documents inspected (s.131A(2))"]
+  F["Refusal to declare, or a declaration believed false or misleading: person detained and searched (s.131A(3))"]
+  G["Suspected money laundering, financing of terrorism or other crime: information passed on and the amount detained for investigation (s.131A(4)(a)-(b))"]
+  H["After the investigation, evidence and the amount remitted to the Financial Crimes Commission, the Police or another investigating body (s.131A(4)(c))"]
+  A --> B
+  B -->|Yes| C
+  B -->|No| D
+  C --> E
+  D --> E
+  E --> F
+  E --> G
+  F --> G
+  G --> H
+{% endflowchart %}
+
+{% flowchart "How long a suspension lasts" %}
+flowchart TD
+  A["Applicant served notice of the suspension (s.66C(1))"]
+  T["Time limit for telling Customs in writing that legal proceedings have started: 10 working days, or 3 for refrigerated goods (s.66C(1)-(1A))"]
+  X["On the applicant's request, Customs may extend by up to 10 more working days (s.66C(2))"]
+  E["Not told within the time limit: goods released, if all other import or export conditions are met (s.66C(1))"]
+  I["Right holder says the right is no longer valid: goods released at once, if other conditions are met (s.66C(3))"]
+  G["Owner admits infringement and agrees to destruction, right holder settles and consents: goods may be destroyed (s.66C(4))"]
+  A --> T
+  A --> X
+  X --> T
+  T --> E
+  A --> I
+  A --> G
+{% endflowchart %}
+
 {% limits %}
 **Time limits and thresholds**
 - **Time limit:** Under s.66C(1)–(2), suspended goods must be released after 10 working days (3 working days for refrigerated goods) if no written notice of legal proceedings is received.

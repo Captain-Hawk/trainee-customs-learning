@@ -217,6 +217,26 @@ Officer cannot:
 - Cannot search a female except by a female officer (s.132(2)).
 - Cannot compel an internal medical examination where a Magistrate has not made an order on an information on oath from a proper officer (s.132(5)(a)).
 
+{% flowchart "Detaining and searching a suspected person" %}
+flowchart TD
+  A["Officer has reasonable cause to believe a person is unlawfully carrying goods under Customs control or prohibited goods (s.132(1))"]
+  B["Officer may detain and search the person (s.132(1))"]
+  C["A female is searched only by a female officer (s.132(2))"]
+  D["Search may use x-ray scanning or other imaging equipment (s.132(3))"]
+  E{"Person refuses the search? (s.132(4))"}
+  F["Magistrate, on information on oath, may order a medical examination for dangerous drugs, currency, precious stones, metals or jewellery inside the body (s.132(5)(a))"]
+  G["Government Medical Officer reports to Customs; refusing the examination is an offence (s.132(5)(b)-(c))"]
+  H["Within 24 hours of the start of detention, referred to the Police or released (s.132(1B))"]
+  A --> B
+  B --> C
+  C --> D
+  D --> E
+  E -->|Yes| F
+  F --> G
+  G --> H
+  E -->|No| H
+{% endflowchart %}
+
 {% limits %}
 **Where and when the powers apply**
 

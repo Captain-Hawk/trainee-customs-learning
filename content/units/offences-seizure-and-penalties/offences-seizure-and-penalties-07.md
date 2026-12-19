@@ -221,6 +221,23 @@ Officer cannot:
 - Cannot compound an offence where the 4-member committee has not recommended compounding, the Director of Public Prosecutions has not consented, or there is no written agreement witnessed by an officer (s.162(1)–(3)).
 - Cannot initiate further proceedings against a person in respect of a compounded offence (s.162(5)(b)).
 
+{% flowchart "Compounding an offence" %}
+flowchart TD
+  A["Question of compounding an offence arises (s.162(1))"]
+  B["Committee examines it: the Director-General as Chairperson and 3 officers of the management team (s.162(1))"]
+  C{"Committee recommends, DPP consents and the person agrees in writing to pay? (s.162(2))"}
+  D["Amount: unpaid duty and taxes, penalty up to 50%, interest, and up to the maximum fine for the offence (s.162(2)(a)-(b))"]
+  E["Written agreement witnessed by an officer; final, copy given to the person (s.162(3)-(4))"]
+  F["Amount recoverable as duty; no further proceedings for that offence (s.162(5))"]
+  G["With DPP consent: notice for unpaid duty, or case referred to the Police for legal proceedings (s.162(6))"]
+  A --> B
+  B --> C
+  C -->|Yes| D
+  D --> E
+  E --> F
+  C -->|DPP refuses or person does not agree| G
+{% endflowchart %}
+
 {% limits %}
 - **Boundary:** Under s.158B(3), superimposed date, time, and position are prima facie evidence only if the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer.
 - **Image conditions:** The image must be taken by a proper officer, and any digitally transmitted image must be verified and confirmed.

@@ -519,6 +519,43 @@ Officer cannot:
 - Cannot issue a s.24A(1) notice for a validated bill of entry passed more than 2 years earlier, except under s.7A or the 3-year undisclosed-valuation exception (s.24A(2), (2A)).
 - Cannot delay issuing a post-agreement or post-decision payment notice beyond the 5-working-day statutory period after notification from the Committee or Tribunal (s.24A(6)(a)).
 
+{% flowchart "Objecting to a notice for unpaid duty" %}
+flowchart TD
+  A["Customs serves a written notice: duty or taxes, penalty up to 50% and interest, payable within 28 days (s.24A(1))"]
+  C["Object within 28 days on the approved form, with detailed grounds, paying 5% of the amount or Rs 5 million, whichever is lower (s.24A(3)(a)-(b))"]
+  D{"Grounds given and 5% paid? (s.24A(3)(bb))"}
+  E["Objection lapses; Customs gives written notice (s.24A(3)(bb))"]
+  F["Objection directorate reviews the notice and allows or disallows it, in whole or in part (s.24A(4)(a))"]
+  G["Notice of determination within 4 months, or the objection is treated as allowed (s.24A(4)(b)-(c))"]
+  H["Appeal to the Revenue Tribunal within 28 days (s.24A(5))"]
+  A -->|Dissatisfied| C
+  C --> D
+  D -->|No| E
+  D -->|Yes| F
+  F --> G
+  G -->|Aggrieved| H
+  E -->|Aggrieved| H
+{% endflowchart %}
+
+{% flowchart "Payment under protest" %}
+flowchart TD
+  A["Dispute over the amount, rate or liability on a validated bill of entry, and the owner wants the goods cleared (s.15(1))"]
+  B["Owner pays the sum demanded under protest (s.15(1))"]
+  C["Customs clears the goods on payment (s.15(1A)(a))"]
+  D["Within 5 working days, notice of assessment by registered post, with a penalty up to 50% of the difference (s.15(1A)(a))"]
+  E["Owner may object within 28 days on the approved form, with detailed grounds (s.15(2)(a)-(b))"]
+  F["Objection directorate decides; notice within 4 months, or the objection is treated as allowed (s.15(2A))"]
+  G["Appeal to the Revenue Tribunal within 28 days (s.15(2B))"]
+  H["Underpaid amounts claimed; overpaid amounts refunded with interest (s.15(3)-(5))"]
+  A --> B
+  B --> C
+  C --> D
+  D --> E
+  E --> F
+  F -->|Aggrieved| G
+  F --> H
+{% endflowchart %}
+
 {% limits %}
 **Notices and refunds**
 - **Administrator notice:** Under s.14D, an administrator, executor, receiver, or liquidator has 15 days from appointment to notify the Director-General.

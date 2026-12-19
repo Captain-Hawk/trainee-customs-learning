@@ -176,6 +176,25 @@ Officer can:
 Officer cannot:
 - Cannot obtain judgment on production of a security before its due date or where release or satisfaction of the security is established (s.40).
 
+{% flowchart "From provisional entry to perfect entry" %}
+flowchart TD
+  A["Importer declares that full particulars are not yet available and is authorised to make a provisional entry (s.37(1))"]
+  B["Importer pays the estimated duty, excise duty and taxes and any deposit required (s.37(2))"]
+  C["Customs passes the entry, the warrant for dealing with the goods (s.36)"]
+  D["Complete entry within 3 months of passing; Customs may allow up to 3 more months (s.38(1))"]
+  E{"Complete entry made in time? (s.38(1))"}
+  F["Complete entry made as if there had been no provisional entry (s.38(2))"]
+  G["Deposit forfeited (s.38(1))"]
+  H["Importer already holding all particulars completes the perfect entry at once; failing is an offence (s.38(3)-(4))"]
+  A --> B
+  B --> C
+  C --> D
+  D --> E
+  E -->|Yes| F
+  E -->|No| G
+  C -->|All particulars already held| H
+{% endflowchart %}
+
 {% limits %}
 - **Authority required:** Under s.38(1), the initial deadline for a perfect entry is 3 months from passing the provisional entry, and any extension by the Director-General must not exceed 3 further months.
 - **Boundary:** Under s.38(4), the maximum fine for failing to complete a perfect entry immediately once all particulars are held is 3 times the duty, excise duty, and taxes involved.

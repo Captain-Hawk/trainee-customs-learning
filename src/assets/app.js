@@ -340,17 +340,6 @@
     });
   }
 
-  function initMermaid() {
-    if (window.mermaid && document.querySelector(".mermaid")) {
-      window.mermaid.initialize({
-        startOnLoad: true,
-        theme: "neutral",
-        securityLevel: "strict"
-      });
-      window.mermaid.run({ querySelector: ".mermaid" });
-    }
-  }
-
   function initServiceWorker() {
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
@@ -810,7 +799,6 @@
     initProgressTracking();
     initRevealButtons();
     initSearch();
-    initMermaid();
     initServiceWorker();
     initTocHighlight();
     initReadingProgress();

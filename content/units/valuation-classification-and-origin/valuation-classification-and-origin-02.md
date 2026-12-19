@@ -296,6 +296,25 @@ Officer cannot:
 - Cannot indicate the identity of the person to whom the ruling relates when publishing it (s.19B(6)).
 - Cannot make a website revocation notice take effect earlier than the date of the notice (s.19B(8)).
 
+{% flowchart "Releasing goods while the value is still being decided" %}
+flowchart TD
+  A["Customs needs more time for the final value and may authorise delivery in writing (s.19(2A))"]
+  B["Importer pays the declared duty, lodges a deposit or bank guarantee for the difference, and gives samples (s.19(2A)(a)-(c))"]
+  C["Within 28 days, importer submits the documents asked for in writing (s.19(2B))"]
+  D{"Documents submitted in time? (s.19(2F))"}
+  E["Customs makes the final value decision within 14 days and notifies the importer (s.19(2C))"]
+  F["Within 7 days, importer passes an amendment bill of entry and pays the extra amount (s.19(2D))"]
+  G["Deposit refunded or guarantee released within 14 days of payment (s.19(2E))"]
+  H["Customs' figure becomes final, deposit or guarantee forfeited, importer notified (s.19(2F))"]
+  A --> B
+  B --> C
+  C --> D
+  D -->|Yes| E
+  E -->|Extra amount due| F
+  F --> G
+  D -->|No| H
+{% endflowchart %}
+
 {% limits %}
 - **Boundary:** Under s.18F(3), fall back valuation must never use Mauritian domestic prices of locally produced goods, the higher of two alternative values, or domestic market prices in the export country.
 - **Banned bases:** Under s.18F(3), it must also never use non-s.18E production costs, export prices to third countries, or minimum, arbitrary, or fictitious values.

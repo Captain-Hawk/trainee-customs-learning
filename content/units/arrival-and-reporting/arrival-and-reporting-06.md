@@ -246,6 +246,25 @@ Officer can:
 Officer cannot:
 - Cannot refuse an entry under this regulation where the consignee has produced a complete and certified list of the goods consigned to them in the container (reg.21).
 
+{% flowchart "Unclaimed goods: sale or disposal" %}
+flowchart TD
+  A["Landed goods not claimed or removed within 2 months (s.61(1))"]
+  B["Customs gives public notice of the sale (s.61(1))"]
+  C{"Can the goods be sold for enough to cover duty, excise duty and taxes? (s.61(6)(a))"}
+  S["Sold by public auction or public tender; tender bids go through the Customs e-auction system (s.61(1), s.61(2A))"]
+  D["Proceeds pay duty, excise duty and taxes, penalties and charges, then freight and other charges (s.61(4))"]
+  E["Balance paid into the Consolidated Fund; a person entitled to it may apply within 1 year of the sale (s.61(5))"]
+  F["Destroyed, or reserved for a Government body, foreign government or charity (s.61(6)(a))"]
+  G["Perishable goods: sold at once, or destroyed at the owner's expense (s.61(8)(a))"]
+  A --> B
+  B --> C
+  C -->|Yes| S
+  S --> D
+  D --> E
+  C -->|No| F
+  A -->|Perishable| G
+{% endflowchart %}
+
 {% limits %}
 - **Unclaimed sale notice:** Under s.61(1), ordinary sale of unclaimed landed goods applies after 2 months from landing and requires public notice.
 - **Proceeds refund deadline:** Under s.61(5)(b), a person entitled to the balance of sale proceeds paid into the Consolidated Fund must apply for a refund not later than one year after the day of the sale.

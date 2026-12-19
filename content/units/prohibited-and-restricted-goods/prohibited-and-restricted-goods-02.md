@@ -199,6 +199,42 @@ Officer can:
 Officer cannot:
 - Cannot omit giving public notice after granting an application under s.66B(3) or deciding to act under s.66A(1A)(a) (s.66BA).
 
+{% flowchart "Right holder asks Customs to suspend clearance" %}
+flowchart TD
+  A["Owner or authorised user of an intellectual property right applies in writing to suspend clearance or detain goods (s.66A(1))"]
+  B["Application states a period of up to 2 years, proof of ownership, grounds with prima facie evidence, and a description of the goods (s.66A(2)-(3))"]
+  C["Applicant furnishes adequate security (s.66A(4))"]
+  D{"Security furnished? (s.66B(2))"}
+  E["Application rejected (s.66B(2))"]
+  F["Decision within 7 days of receipt, applicant notified in writing (s.66B(1))"]
+  G["If granted: applicant, importer, exporter or agent notified of the suspension (s.66B(3))"]
+  H["Public notice of the decision (s.66BA)"]
+  A --> B
+  B --> C
+  C --> D
+  D -->|No| E
+  D -->|Yes| F
+  F --> G
+  G --> H
+{% endflowchart %}
+
+{% flowchart "Customs acts on its own initiative" %}
+flowchart TD
+  A["Customs has reason to believe a right has been or is likely to be infringed (s.66A(1A)(a))"]
+  B["Clearance suspended for 21 working days, or goods on the local market detained (s.66A(1A)(a))"]
+  C["Right holder notified and invited to apply within 21 working days (s.66A(1A)(a))"]
+  H["Public notice of the action (s.66BA)"]
+  D{"Application lodged within 21 working days? (s.66A(1A)(b))"}
+  E["Suspension waived at once; goods cleared or released (s.66A(1A)(b))"]
+  F["Application decided within 7 days (s.66B(1))"]
+  A --> B
+  B --> C
+  B --> H
+  C --> D
+  D -->|No| E
+  D -->|Yes| F
+{% endflowchart %}
+
 {% limits %}
 **Transit goods and own-initiative suspension**
 

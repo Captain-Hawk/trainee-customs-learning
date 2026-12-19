@@ -339,6 +339,38 @@ Officer can:
 Officer cannot:
 - Cannot transfer a Part II licence to premises in a different district, town, or village, or entertain an objection unless received within 21 days as required by reg.4(3)(b) (reg.4(1)(b), (3)(b)).
 
+{% flowchart "Part I licence" %}
+flowchart TD
+  A["Application for a Part I licence through the National Electronic Licensing System (reg.3(1)(b))"]
+  F["Fourth Schedule licence: security by bond with at least one surety before issue or transfer (reg.3(3))"]
+  B{"Site visit needed? (reg.3(1)(d))"}
+  C["Officer grants or refuses within 2 working days of the effective date of receipt (reg.3(1)(c))"]
+  D["Officer grants or refuses within 2 working days after the site visit (reg.3(1)(d))"]
+  E["Decision notified through the system (reg.3(1)(e))"]
+  A -->|Fourth Schedule licence| F
+  A --> B
+  F --> B
+  B -->|No| C
+  B -->|Yes| D
+  C --> E
+  D --> E
+{% endflowchart %}
+
+{% flowchart "Part II licence: application and objections" %}
+flowchart TD
+  A["Application for issue or transfer of a Part II licence on the Sixth Schedule form (reg.4(1)(a))"]
+  B["Processing fee of Rs 1,500 paid (reg.4(1)(aa))"]
+  C["Within 7 days, applicant publishes notice in the Gazette and 2 daily newspapers and posts it at the premises (reg.4(1)(d))"]
+  D["Premises owner, neighbours within 400 metres, places of worship or schools may object in writing within 21 days of the Gazette notice (reg.4(3))"]
+  E["Licensing authority hears and determines the application and any objection (reg.4(5))"]
+  F["Licence issued or transferred, or refused on a ground such as a cancelled licence or unsuitable premises (reg.4(1)(a), reg.4(4))"]
+  A --> B
+  B --> C
+  C --> D
+  D --> E
+  E --> F
+{% endflowchart %}
+
 {% limits %}
 - **Waste claims:** Under Excise Act s.52A(2)–(5) and s.52B(2)–(5), waste plastic and waste tyre claims require exceeding 1,000 kg in the calendar year, filing within 15 days of quarter-end, and payment within 15 days of receipt.
 - **Electric vehicle claims:** Under Excise Act s.52C(2)–(3), electric vehicle claims must be filed within 30 days of purchase (unless late filing is allowed for just or reasonable cause) and paid within 15 days of receipt.

@@ -171,6 +171,26 @@ Officer cannot:
 - Cannot pay drawback on goods unless they have been cleared for export by the proper officer (reg.69(2)).
 - Cannot consider a single drawback claim amounting to less than 500 rupees unless it is part of an aggregate claim of at least 5,000 rupees under paragraph (4) (reg.69(3)–(4)).
 
+{% flowchart "Claiming drawback" %}
+flowchart TD
+  A{"Goods exported after manufacture, or in the same state? (reg.67, reg.68)"}
+  B["Before export, exporter agrees with Customs the share of imported materials in the product (reg.67(b))"]
+  C["Claim on Form No. 32; Customs may ask for a Mauritius Standards Bureau certificate (reg.67(a), reg.67(c))"]
+  D["Written claim with the export bill of entry, a copy of the import bill of entry and the invoice (reg.68(a))"]
+  E["Claim limits: within 6 months of import; FOB value at export greater than CIF value at import (reg.68(b))"]
+  F["Every claim: made by the exporter within 3 months of entry for export, showing the calculation, with a copy of the export bill (reg.69(1))"]
+  G["Paid only if the goods were cleared for export by the proper officer (reg.69(2))"]
+  H["Claims under Rs 500 not considered, unless several together reach at least Rs 5,000 (reg.69(3)-(4))"]
+  A -->|After manufacture| B
+  B --> C
+  C --> F
+  A -->|Same state| D
+  D --> E
+  E --> F
+  F --> G
+  G --> H
+{% endflowchart %}
+
 {% limits %}
 - **Stores allowance:** Under reg.66(1), maximum stores allowances are 250 gms tobacco, 1 litre spirits, and 1 litre wine per person per week.
 - **Prior arrangements:** Under reg.67(b), no manufactured-goods drawback claim may be considered without prior arrangements with the Comptroller before exportation.

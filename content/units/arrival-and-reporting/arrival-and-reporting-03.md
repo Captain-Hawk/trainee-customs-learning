@@ -196,6 +196,26 @@ Officer can:
 Officer cannot:
 - This section states no express limit.
 
+{% flowchart "Reporting the cargo with the inward manifest" %}
+flowchart TD
+  A["Master, owner or agent delivers a full inward manifest for the ship or aircraft, its cargo and passengers (s.49(1), s.49(1A))"]
+  X{"Ship or aircraft? (s.49(1))"}
+  B["Ship: 5 hours before arrival from Reunion or Madagascar; from other ports, 24 hours after loading at the last port (s.49(1)(a))"]
+  C["Aircraft: flight up to 4 hours, at wheels up after take-off; longer flight, 4 hours before arrival (s.49(1)(b))"]
+  D["Report made before bulk is broken, unless Customs allows otherwise (s.49(2)(a))"]
+  E["Customs may allow obvious errors to be amended (s.49(2)(b))"]
+  G["Not made in time: penalty of Rs 500 a day, at most Rs 5,000, claimed by written notice (s.49(3)-(4))"]
+  H["Object to the notice; if still aggrieved, appeal to the Revenue Tribunal (s.49(5))"]
+  A --> X
+  X -->|Ship| B
+  X -->|Aircraft| C
+  B --> D
+  C --> D
+  D --> E
+  A -->|Late or not made| G
+  G --> H
+{% endflowchart %}
+
 {% limits %}
 - **Manifest amendments:** Under s.49(2)(b), post-submission amendment of a cargo report is limited to obvious errors permitted by the Director-General.
 - **Penalty cap:** Under s.49(3), the daily penalty of 500 rupees for non-compliance with s.49(1) is capped at a total of 5,000 rupees.

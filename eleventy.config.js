@@ -636,14 +636,27 @@ module.exports = function (eleventyConfig) {
   });
 
   // 6. flowchart
-  eleventyConfig.addPairedShortcode("flowchart", function (content) {
+  const flowchartLib = require("./scripts/lib/flowchart.js");
+  const FLOWCHART_SVGS = path.join(__dirname, "src/_data/flowchartSvgs.json");
+  let flowchartCache = { mtime: 0, data: {} };
+  function flowchartSvgs() {
+    const st = fs.existsSync(FLOWCHART_SVGS) ? fs.statSync(FLOWCHART_SVGS).mtimeMs : 0;
+    if (st !== flowchartCache.mtime) {
+      flowchartCache = { mtime: st, data: st ? JSON.parse(fs.readFileSync(FLOWCHART_SVGS, "utf8")) : {} };
+    }
+    return flowchartCache.data;
+  }
+  eleventyConfig.addPairedShortcode("flowchart", function (content, title) {
     const diagram = String(content || "").trim();
-    return `
-<section class="alc-block alc-block--flowchart" id="procedure-flowchart" aria-labelledby="heading-flowchart">
-  <h2 id="heading-flowchart" class="govuk-heading-m alc-block__heading">Procedure flowchart</h2>
-  <div class="alc-flowchart">
-    <pre class="mermaid">${escapeHtml(diagram)}</pre>
-  </div>
+    const t = String(title || "").trim();
+    const svg = flowchartSvgs()[flowchartLib.hashDiagram(diagram)];
+    if (!svg) throw new Error(`Flowchart not rendered: run npm run build:flowcharts (${t || "untitled"})`);
+    const slug = t ? "-" + slugifyId(t) : "";
+    const oneLine = String(svg).replace(/\s*\n\s*/g, " ");
+    return `<section class="alc-block alc-block--flowchart" id="procedure-flowchart${slug}" aria-labelledby="heading-flowchart${slug}">
+<h2 id="heading-flowchart${slug}" class="govuk-heading-m alc-block__heading">Procedure flowchart${t ? ": " + escapeHtml(t) : ""}</h2>
+<div class="alc-flowchart" role="img" aria-label="${escapeHtml(flowchartLib.ariaLabel(t, diagram))}">${oneLine}</div>
+<details class="govuk-details alc-no-print alc-flowchart__text"><summary class="govuk-details__summary"><span class="govuk-details__summary-text">Steps as text</span></summary><div class="govuk-details__text">${flowchartLib.stepsAsTextHtml(diagram)}</div></details>
 </section>`;
   });
 

@@ -178,6 +178,23 @@ Officer can:
 Officer cannot:
 - Cannot permit landed baggage or goods to be removed from the designated place before chargeable duty, excise duty, and taxes are paid and the proper officer has cleared them, subject to regulation 82(2) (reg.80(3A)).
 
+{% flowchart "Arriving passengers: green or red channel" %}
+flowchart TD
+  A["Every passenger, master and crew member declares all goods in their baggage and opens packages for examination when asked (reg.79)"]
+  B{"Prohibited, restricted or dutiable goods, or currency or high-value goods over Rs 500,000? (reg.80(4))"}
+  C["Red channel (reg.80(4)(b))"]
+  D["Currency and high-value goods over Rs 500,000 declared on the approved form (reg.80(2A))"]
+  E["Duty, excise duty and taxes paid and baggage cleared by the proper officer before it is removed (reg.80(3A))"]
+  F["Green channel: entering it is a declaration of none of these goods (reg.80(2))"]
+  G["Found with any of them in the green channel: offence, goods liable to seizure (reg.80(3))"]
+  A --> B
+  B -->|Yes| C
+  C --> D
+  D --> E
+  B -->|No| F
+  F -->|Found with such goods| G
+{% endflowchart %}
+
 {% limits %}
 - **Non-quay conditions:** Under reg.36, loading or unloading outside legal quays requires a written request and an undertaking to bear officer attendance expenses.
 - **Green-channel threshold:** Under reg.80(3), the offence and seizure power for green-channel currency, bearer negotiable instruments, precious stones/metals, or high-value goods applies to amounts of more than 500,000 rupees or its equivalent in foreign currency.

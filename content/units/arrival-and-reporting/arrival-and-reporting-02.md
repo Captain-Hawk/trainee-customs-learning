@@ -140,6 +140,17 @@ Officer can:
 Officer cannot:
 - Cannot prevent the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry from boarding before the proper officer (s.47).
 
+{% flowchart "Boarding a ship or aircraft on arrival" %}
+flowchart TD
+  A["Ship arriving in territorial waters brings to for boarding when signalled by a Customs or Government vessel (s.45)"]
+  B["Ship or aircraft from beyond the seas brought to the boarding station, with the means to board provided (s.46(1))"]
+  C["No one boards before the proper officer, except the Port Pilot and health officers (s.47)"]
+  D["Proper officer boards on a risk management basis, once master and crew have complied with the Customs Regulations (s.46(2))"]
+  A --> B
+  B --> C
+  C --> D
+{% endflowchart %}
+
 {% limits %}
 - **Luggage exemption:** Under s.32, exemption from entry applies only to bona fide personal goods that are luggage of passengers, master, and crew, and is subject to any prescribed conditions.
 - **Non-port entry:** Under s.44(1), entering a place other than a port is permitted only from stress of weather or other reasonable cause, or for pleasure boats authorised by the Director-General subject to s.48 (s.44(2)).

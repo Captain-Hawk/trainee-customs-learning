@@ -151,6 +151,21 @@ Officer can:
 Officer cannot:
 - This section states no express limit.
 
+{% flowchart "Loading goods for export" %}
+flowchart TD
+  A["Exporter or agent makes the electronic export declaration on the bill of entry (s.92(1))"]
+  B["All duty, excise duty and taxes on the goods paid (s.92(1))"]
+  C["Goods taken on board the ship or aircraft (s.92(1))"]
+  E["Exporter reports to Customs at once (s.93)"]
+  F["Entry amended within 7 working days after the ship or aircraft is cleared (s.93)"]
+  G["Not unshipped or relanded without Customs' prior authorisation (s.91)"]
+  A --> B
+  B --> C
+  C -->|Entered goods not shipped| E
+  E --> F
+  C -->|Goods to come off again| G
+{% endflowchart %}
+
 {% limits %}
 - **Relanding authorisation:** Under s.91, unshipping or relanding export goods in Mauritius is prohibited without the prior authorisation of the Director-General.
 - **Passengers' baggage exception:** Under s.92(1), passengers' baggage is excluded from the requirement to make an electronic export bill of entry before loading.

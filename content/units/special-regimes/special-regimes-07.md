@@ -237,6 +237,26 @@ Officer can:
 Officer cannot:
 - Cannot suspend or revoke a freeport certificate without completing the 30-day written show-cause notice procedure and consultation with the Director-General (s.12(1)).
 
+{% flowchart "Getting a freeport certificate" %}
+flowchart TD
+  A["Company or cooperative society not trading outside the zone applies under the Economic Development Board Act 2017; Global Business Corporations excepted (s.9(1), s.9(3))"]
+  B["Application gives name, address, freeport zone and freeport activities (s.9(4))"]
+  C["Chief Executive Officer may ask for more information, then refers it to the Board with recommendations (s.9(5))"]
+  D{"Board decision (s.9(6))"}
+  E["Rejected: applicant notified (s.9(6)(a), s.9(7))"]
+  F["Referred back for more information (s.9(6)(b))"]
+  G["Approved on conditions: applicant notified within 30 days for developers, manufacturing or processing, otherwise 15 days, from the effective date (s.9(7))"]
+  H["Certificate issued and displayed; annual fee paid at issue and every 12 months (s.10(1), s.10(4), s.11(2))"]
+  A --> B
+  B --> C
+  C --> D
+  D -->|Reject| E
+  D -->|Refer back| F
+  F --> C
+  D -->|Approve| G
+  G --> H
+{% endflowchart %}
+
 {% limits %}
 - **Boundary:** Under s.9(3), except for a Global Business Corporation, an applicant for a freeport certificate must be a company or cooperative society not engaged in any business activity outside the freeport zone.
 - **Time limit:** Under s.9(7), notification of approval or rejection must be given within 30 days of the effective date for developers or manufacturing/processing operators, and within 15 days in any other case.

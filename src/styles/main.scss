@@ -655,6 +655,7 @@ $alc-chapter-colours: (
 }
 
 .alc-flowchart {
+  text-align: center;
   overflow-x: auto;
   padding: govuk-spacing(4);
   background-color: $alc-panel-bg;
@@ -1612,3 +1613,11 @@ strong > .alc-term-link, b > .alc-term-link { color: #003078; }
 }
 @media (max-width: 40.0525em) { .govuk-table.alc-stack th.govuk-table__header { display: block; width: 100%; } }
 .alc-start-here { border-top: 5px solid #505a5f; padding-top: 16px; margin-bottom: 32px; position: relative; max-width: 68ch; }
+
+.alc-flowchart__svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.alc-flowchart__text { margin-top: govuk-spacing(3); }
+@media print {
+  .alc-block--flowchart { break-inside: avoid; }
+  .alc-flowchart__svg { max-height: 22cm; width: auto; }
+  .alc-flowchart__text { display: none; }
+}

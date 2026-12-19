@@ -34,12 +34,6 @@ sources:
 [PLACEHOLDER: Exact statutory text will be supplied later and verified against sources/text/customs-act.txt.]
 {% endlaw %}
 
-{% flowchart %}
-flowchart TD
-  A["[PLACEHOLDER: Step 1 — Initial trigger] ([PLACEHOLDER: Act s.M1])"] --> B["[PLACEHOLDER: Step 2 — Officer check] ([PLACEHOLDER: Act s.M1])"]
-  B --> C["[PLACEHOLDER: Step 3 — Decision or action] ([PLACEHOLDER: Act s.M1])"]
-{% endflowchart %}
-
 {% limits %}
 - **Boundary:** What an officer can do: [PLACEHOLDER: Authorised actions under this section.]
 - **Boundary:** What an officer cannot do: [PLACEHOLDER: Statutory limits, conditions, or required authorisations.]

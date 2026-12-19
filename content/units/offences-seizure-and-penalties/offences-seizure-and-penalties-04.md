@@ -126,6 +126,25 @@ Officer can:
 Officer cannot:
 - Cannot deem seized goods to be of less value for penalty purposes by reason of damage or injury sustained during an attempt to destroy or make away with them (s.145(2)).
 
+{% flowchart "Seized goods: notice, claim and sale" %}
+flowchart TD
+  A["Goods seized under the Customs Act (s.143(1))"]
+  B["Within 21 days, written notice of seizure with the reasons served on the person or their agent (s.143(1))"]
+  C{"Written claim within 1 month, and court action within 3 months of that claim? (s.143(2))"}
+  D["Goods deemed condemned (s.143(2))"]
+  E["Sold by public auction or public tender (s.144(1))"]
+  F["Or the Minister directs destruction, or reserves them for a Government body, foreign government or charity (s.144(2))"]
+  G["Court decides; any sale follows the Court's order (s.144(1))"]
+  H["Perishable or wasting goods: may be sold at once with the owner's consent, proceeds held in escrow (s.143(3))"]
+  A --> B
+  B --> C
+  C -->|No| D
+  D --> E
+  D --> F
+  C -->|Yes| G
+  A -->|Perishable or wasting| H
+{% endflowchart %}
+
 {% limits %}
 - **Authority required:** Under s.143(1)–(2), the Director-General must serve written notice of seizure within 21 days, and the claimant has 1 month to give written claim notice and 3 months from that notice to file a court action.
 - **Authority required:** Under s.143(3)(a), immediate sale of perishable or wasting seized goods requires the consent of the owner or agent.

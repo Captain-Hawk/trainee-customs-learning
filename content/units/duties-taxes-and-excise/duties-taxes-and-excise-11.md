@@ -171,6 +171,25 @@ Officer cannot:
 - Cannot fail to serve a notice of seizure stating the reasons within 21 days of seizure (s.34(2)).
 - Cannot sell wasting non-perishable goods that are the subject matter of criminal proceedings without the consent of the person (s.34(4)(a)(ii)(A)).
 
+{% flowchart "Excise seizure" %}
+flowchart TD
+  B["Officer seizes excisable goods, apparatus, material, vehicles or articles reasonably suspected to be linked to an offence (s.34(1))"]
+  C["Within 21 days, notice of seizure with the reasons served (s.34(2))"]
+  D["Within 1 month, written claim; court action within 3 months of that claim (s.34(3))"]
+  X{"No action entered: are the goods part of criminal proceedings? (s.34(4)(a))"}
+  F["No: goods sold or otherwise disposed of (s.34(4)(a))"]
+  G["Yes: perishable goods, or wasting goods with consent, may be sold at once, proceeds held in escrow (s.34(4)(a)-(b))"]
+  E["Otherwise, seized goods produced to the Court, or to the Director-General where compounded (s.34(1))"]
+  H["Goods suspected injurious to health may be destroyed (s.34(5))"]
+  B --> C
+  C --> D
+  D -->|No action entered| X
+  X -->|No| F
+  X -->|Yes| G
+  B --> E
+  B --> H
+{% endflowchart %}
+
 {% limits %}
 - **Reasonable suspicion threshold:** Under s.30, s.32(1), s.33(1), and s.34(1), warrant issue, vehicle search, arrest, and seizure each require reasonable suspicion of an Excise Act offence.
 - **Police referral deadline:** Under s.33(3), every arrested person must be referred to the Police as soon as practicable and at any rate within 24 hours.

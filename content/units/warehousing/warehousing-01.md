@@ -215,6 +215,25 @@ Officer can:
 Officer cannot:
 - Cannot transfer and sell warehoused goods before the 2-month period from revocation has expired (s.69(1)–(2)).
 
+{% flowchart "Appointing and revoking a bonded warehouse" %}
+flowchart TD
+  A["On application, Customs appoints approved premises as a bonded warehouse by written notice (s.67(1))"]
+  B["Public notice of the appointment (s.67(5))"]
+  C["Warehouse fitted with CCTV, and Customs given online access (s.67(3A))"]
+  D["Grounds: not operating for 6 months, misconduct, dishonesty, malpractice or fraud, or CCTV rules broken for 6 months (s.67(3)-(4))"]
+  E["Appointment revoked or altered by written notice, with public notice (s.67(3), s.67(5))"]
+  F["Within 2 months: proprietor pays duty on all the goods, or owners move them to another warehouse or export them (s.69(1))"]
+  G["Goods not dealt with: moved to a customs or approved auction warehouse and sold (s.69(2))"]
+  H["Failing to comply is an offence: fine up to Rs 100,000 (s.69(3))"]
+  A --> B
+  B --> C
+  C --> D
+  D --> E
+  E --> F
+  F -->|Not done| G
+  F -->|Not done| H
+{% endflowchart %}
+
 {% limits %}
 - **Time limit:** Under s.67(3), revocation or alteration of a warehouse appointment requires establishing either 6 continuous months of non-operation or misconduct, dishonesty, malpractice, or fraud; under s.67(4), CCTV revocation requires 6 continuous months of non-compliance with s.67(3A)(a), (b), or (c).
 - **Boundary:** Under s.67(3B)(a), the daily penalty of 5,000 rupees for CCTV non-compliance is capped at 50,000 rupees in total, and under s.67(3B)(c) the proprietor or occupier may object under s.24A(3) and appeal to the Revenue Tribunal.

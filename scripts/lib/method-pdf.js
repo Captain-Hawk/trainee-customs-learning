@@ -14,7 +14,7 @@ async function methodBodyHtml(page, unitId) {
     if (!art) return "";
     const clone = art.cloneNode(true);
     clone
-      .querySelectorAll(".alc-no-print, nav, .govuk-pagination, .govuk-breadcrumbs, #procedure-flowchart, #quick-recall, script, button")
+      .querySelectorAll(".alc-no-print, nav, .govuk-pagination, .govuk-breadcrumbs, #quick-recall, script, button")
       .forEach((n) => n.remove());
     clone.querySelectorAll("h1").forEach((n) => n.remove());
     return clone.innerHTML;

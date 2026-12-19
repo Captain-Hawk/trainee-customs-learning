@@ -159,6 +159,24 @@ Officer can:
 Officer cannot:
 - Cannot issue a Part I or Part II licence without a DPP certificate of character, or a Part III licence without Commissioner of Police clearance (s.10(1)(c)–(d)).
 
+{% flowchart "Getting an excise licence" %}
+flowchart TD
+  A["Business listed in column 3 of the Second Schedule needs a licence; a composite licence may be applied for (s.9(1)-(2))"]
+  B["Application made in the prescribed manner (s.10(1))"]
+  C["Prescribed conditions met and licence fee paid to the Director-General (s.10(1)(a)-(b), s.10(3))"]
+  D{"Which part of the Second Schedule? (s.10(1)(c)-(d))"}
+  E["Part I or Part II: certificate of character from the Director of Public Prosecutions (s.10(1)(c))"]
+  F["Part III: clearance from the Commissioner of Police (s.10(1)(d))"]
+  G["Licence issued on terms and conditions, or refused on a prescribed ground (s.10(1)-(2))"]
+  A --> B
+  B --> C
+  C --> D
+  D -->|Part I or II| E
+  D -->|Part III| F
+  E --> G
+  F --> G
+{% endflowchart %}
+
 {% limits %}
 - **Late payment rates:** Under s.7(2) and s.7A(2), late excise payment penalty is fixed at 5% and interest is fixed at 0.5% per month or part of a month.
 - **Export scope:** Under s.8, the export exemption applies only to excisable goods exported under Customs control or exported as ship's stores.

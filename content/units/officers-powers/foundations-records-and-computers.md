@@ -173,6 +173,21 @@ Officer can:
 Officer cannot:
 - Cannot access computers or electronic devices under s.127B outside a reasonable time or for purposes other than s.127A (s.127B).
 
+{% flowchart "Producing records for audit" %}
+flowchart TD
+  A["Customs requires the importer, exporter, agent or broker to produce records for examination at a set time and place (s.127A(1)(a))"]
+  B["Records may be kept up to 2 months or copied; reasonable assistance and answers given (s.127A(1)(a)-(b))"]
+  D["Customs claims the unpaid duty and taxes by notice, with a penalty up to 50% and interest (s.127A(1A)(a))"]
+  E["Amount paid within 28 days of the notice (s.127A(1A)(b))"]
+  F["Object to the notice; if still aggrieved, appeal to the Revenue Tribunal (s.127A(1B))"]
+  G["Failing to comply with the request is an offence: fine up to Rs 200,000 and up to 2 years (s.127A(2))"]
+  A --> B
+  B -->|Not satisfied, or records not produced| D
+  D --> E
+  D -->|Dissatisfied| F
+  A -->|Fails to comply| G
+{% endflowchart %}
+
 {% limits %}
 - **Goods under control:** Under s.127(1) and (2), examination is limited to goods subject to the control of Customs, and is at the risk and expense of the owner.
 - **Documents required:** Under s.127A(1)(a)(i), documents required must relate to the entry of goods and be in the possession, custody, or under the control of the importer or exporter.

@@ -7,11 +7,13 @@ const { chromium } = require("playwright");
 const { summaryBodyHtml } = require("./lib/summary-pdf.js");
 const { methodBodyHtml } = require("./lib/method-pdf.js");
 const { quickRefPdfHtml } = require("./lib/quickref-pdf.js");
+const { extractFlowcharts, hashDiagram } = require("./lib/flowchart.js");
 
 const ROOT = process.cwd();
 const GROUPS_PATH = path.join(ROOT, "src/_data/groups.json");
 const CHAPTER_PAGES_JSON = path.join(ROOT, "src/_data/chapterPdfPages.json");
 const UNITS_DIR = path.join(ROOT, "content/units");
+const FLOWCHART_SVGS = JSON.parse(fs.readFileSync(path.join(ROOT, "src/_data/flowchartSvgs.json"), "utf8"));
 const PRINT_DIR = path.join(ROOT, "dist/print");
 const OUTPUT_PATH = path.join(PRINT_DIR, "customs-legislation-repository.pdf");
 const SITE_URL = (process.env.SITE_URL || "https://captain-hawk.github.io/trainee-customs-learning").replace(/\/$/, "");
@@ -120,6 +122,8 @@ const CHAPTER_COLOURS = {
 };
 
 const PRINT_STYLES = `
+  .flowchart-box { break-inside: avoid; text-align: center; border: 1px solid #ddd6c8; background: #fcfaf5; padding: 8px; margin: 8px 0 12px 0; }
+  .flowchart-box svg { max-width: 100%; max-height: 20cm; height: auto; }
   ${fontFaceCss()}
   body {
     font-family: "Public Sans Variable", "Public Sans", Arial, sans-serif;
@@ -276,7 +280,14 @@ async function main() {
           <div class="law-box" style="background:${chCol.tint};border-left:5px solid ${chCol.bg};">${escapeHtml(lb.content)}</div>
           <p class="meta">${escapeHtml(lb.act)}, ${escapeHtml(lb.section)}. Checked against the MRA copy dated 1 October 2026.</p>`
         )
-        .join("");
+        .join("") +
+        extractFlowcharts(unit.body)
+          .map((fc) => {
+            const svg = FLOWCHART_SVGS[hashDiagram(fc.diagram)];
+            if (!svg) throw new Error(`Flowchart not rendered: run npm run build:flowcharts (${fc.title || "untitled"})`);
+            return `<h2>Procedure flowchart${fc.title ? ": " + escapeHtml(fc.title) : ""}</h2><div class="flowchart-box">${svg}</div>`;
+          })
+          .join("");
 
       const recallQuestionsHtml = recallItems
         .map((item, idx) => `<p class="recall-q"><strong>Question ${idx + 1}:</strong> ${escapeHtml(item.q)}</p>`)
