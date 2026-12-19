@@ -43,12 +43,13 @@ function getSourceNorm(sourceFile) {
   return n;
 }
 
-function stripWhyLinePrefix(line) {
-  return String(line || "")
-    .trim()
-    .replace(/^[-*]\s+/, "")
-    .replace(/^\*\*[^*]+:\*\*\s*/, "")
-    .trim();
+function parseWhyLine(rawLine) {
+  const trimmed = String(rawLine || "").trim().replace(/^[-*]\s+/, "");
+  const lm = trimmed.match(/^\*\*([^*]+?):\*\*\s*(.*)$/);
+  if (lm) {
+    return { label: lm[1].trim(), body: lm[2].trim() };
+  }
+  return { label: "", body: trimmed };
 }
 
 function main() {
@@ -71,11 +72,11 @@ function main() {
     const wm = parsed.content.match(/\{%\s*why\s*%\}([\s\S]*?)\{%\s*endwhy\s*%\}/i);
     if (!wm) continue;
 
-    // Strip leading markdown list markers (`- `) and bold labels (`**...:** `) from each line
+    // Parse each line into optional bold label (`**...:** `) and body text
     const whyLines = wm[1]
       .split(/\r?\n/)
-      .map(stripWhyLinePrefix)
-      .filter(Boolean);
+      .map(parseWhyLine)
+      .filter((x) => x.body.length > 0);
 
     // Map section key (e.g. "16d", "s.16d", "reg.10") -> { sourceFile, lawNorm }
     const lawByNum = new Map();
@@ -97,14 +98,15 @@ function main() {
     let unitQuotesFound = 0;
     let unitQuotesVerified = 0;
 
-    for (const line of whyLines) {
+    for (const { label, body: line } of whyLines) {
       // Extract all quoted phrases in this line (straight or curly double quotes)
       const quotes = [...line.matchAll(/["“]([^"”]+)["”]/g)].map((m) => m[1]);
       unitQuotesFound += quotes.length;
 
       if (quotes.length > 0) {
-        // Check if the line cites a specific Section or Regulation
-        const citeMatch = line.match(/\b(Section|Regulation|s\.|reg\.)\s*(\d+[A-Z]*)\b/i);
+        // Check if the line or its bold label cites a specific Section or Regulation
+        const citeRe = /\b(Section|Regulation|s\.|reg\.)\s*(\d+[A-Z]*)\b/i;
+        const citeMatch = line.match(citeRe) || label.match(citeRe);
         if (citeMatch) {
           const rawPrefix = citeMatch[1].toLowerCase();
           const prefix = rawPrefix.startsWith("reg") ? "reg." : "s.";
@@ -153,7 +155,8 @@ function main() {
 
       // Check every section named in a "does not state" sentence exists in the unit's {% law %} blocks
       if (/do(?:es)? not state (?:its|their|the) purpose/i.test(line)) {
-        const refs = [...line.matchAll(/\b((?:s\.|reg\.)\d+[A-Z]*)\b/gi)].map((x) => x[1].toLowerCase());
+        const combined = `${label} ${line}`;
+        const refs = [...combined.matchAll(/\b((?:s\.|reg\.)\d+[A-Z]*)\b/gi)].map((x) => x[1].toLowerCase());
         for (const r of refs) {
           if (!lawByNum.has(r)) {
             fail(`${unitId}: "${r}" named in "does not state" sentence is not in unit's {% law %} blocks`);

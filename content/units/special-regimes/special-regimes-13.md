@@ -17,14 +17,14 @@ sources:
 - **Situation:** A licensed freeport operator wants to run a "Fullfillment Centre" that includes light manufacturing, and asks what annual fee applies if it pays its freeport operator certificate fee after the due date.
 - **Question:** Can the operator include manufacturing in a Fullfillment Centre under the Second Schedule, and what late annual fee applies under the Third Schedule?
 ---answer---
-- **Applying the law:** No. Under Freeport Act SECOND SCHEDULE item 3(18)(i), a Fullfillment Centre is permitted only provided that it does not include any manufacturing activity (or international buying and selling of tradable commodities in its own name without physically landing them in Mauritius under item 3(18)(ii)).
-- **Time limit:** Under Freeport Act THIRD SCHEDULE item 3, the annual fee for a freeport certificate as a freeport operator is Rs 20,000 within the due date and Rs 30,000 after the due date.
+- **Answer 1:** No. Under Freeport Act SECOND SCHEDULE item 3(18)(i), a Fullfillment Centre is permitted only provided that it does not include any manufacturing activity (or international buying and selling of tradable commodities in its own name without physically landing them in Mauritius under item 3(18)(ii)).
+- **Answer 2:** Under Freeport Act THIRD SCHEDULE item 3, the annual fee for a freeport certificate as a freeport operator is Rs 20,000 within the due date and Rs 30,000 after the due date.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** The First Schedule to the Freeport Act defines the designated freeport zones by Mauritius National Grid coordinates (s.4 (FIRST SCHEDULE).
-- **Regime:** 24), the Second Schedule lists the permitted freeport activities for developers and operators (s.2 and 7).
-- **Core principle:** The Third Schedule fixes the annual certificate and authorisation fees payable within and after the due date (s.11 and 24).
+- **Zone coordinates:** The First Schedule defines the designated freeport zones by Mauritius National Grid coordinates (First Schedule).
+- **Permitted activities:** The Second Schedule lists the freeport activities permitted for developers and operators (Second Schedule).
+- **Annual fees:** The Third Schedule fixes the annual certificate and authorisation fees payable within and after the due date (Third Schedule).
 {% endstreetRule %}
 
 {% why %}
@@ -49,7 +49,7 @@ point.
 
 ### What FIRST SCHEDULE means
 
-- The First Schedule demarcates the physical freeport zones under sections 4 and 24 using Mauritius National Grid coordinates, with plans available for consultation at the office of the Economic Development Board.
+- Under s.4 and s.24, the First Schedule demarcates the physical freeport zones using Mauritius National Grid coordinates, with plans available for consultation at the office of the Economic Development Board.
 - In addition to Zone 1 quoted above, the Schedule lists active Zones 5, 6, 7, 8, 9 (within SSR International Airport), 11, 12, 16, 21, 22, 25, 26, 27, 28, 29, 30, 31, 32.
 - 33, while Zones 13, 14, 15, 17, 18, 19, 20, 23, and 24 are marked deleted.
 
@@ -132,7 +132,7 @@ physically landed in Mauritius.
 
 ### What SECOND SCHEDULE means
 
-- The Second Schedule defines the authorised freeport activities under sections 2 and 7 across three tiers: item 1 for a private freeport developer managing its own facilities.
+- Under s.2 and s.7, the Second Schedule defines the authorised freeport activities across three tiers: item 1 for a private freeport developer managing its own facilities.
 - Item 3 activities, item 2 for a third party freeport developer building and renting facilities, and item 3 for specific freeport operator activities.
 - Item 3(18) allows a Fullfillment Centre only if it excludes manufacturing and non-landed global trading, and item 3(15) restricts security, courier, assaying, or exhibition areas to use wholly and exclusively for item 3(14) vault items.
 
@@ -195,7 +195,7 @@ section 7(3)(a)(vi)
 
 ### What THIRD SCHEDULE means
 
-- The Third Schedule fixes the annual fees payable under sections 11 and 24 for freeport certificates and special developer authorisations, with higher late fees after the due date.
+- Under s.11 and s.24, the Third Schedule fixes the annual fees payable for freeport certificates and special developer authorisations, with higher late fees after the due date.
 - Developer certificates cost Rs 200,000 on time (Rs 300,000 late), operator certificates cost Rs 20,000 on time (Rs 30,000 late), per-enterprise warehousing or space-rental authorisations cost Rs 3,000 on time (Rs 4,500 late).
 - Exhibition or trade-fair authorisations are charged per event day.
 

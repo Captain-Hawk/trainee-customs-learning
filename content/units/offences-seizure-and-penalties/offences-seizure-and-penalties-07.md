@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** While enforcing Customs laws, a proper officer takes a photograph of seized import goods valued at 50,000 rupees using a camera directly connected to an accurate, verified date-time-position instrument.
-- **Parties:** The importer asks to compound the offence instead of going to court.
+- **Compounding request:** The importer asks to compound the offence instead of going to court.
 - **Question:** What makes the photograph prima facie evidence, and what steps are required to compound the offence?
 ---answer---
-- **Applying the law:** Under s.158B(2)–(3), the photograph is prima facie evidence of the date, time, and position if those details are simultaneously superimposed, the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer, the photo was taken by a proper officer, and any digitally transmitted image is verified and confirmed; the officer may also give an appended certificate under s.158B(4).
-- **Consequence:** To compound the offence under s.162, the Director-General must set up a committee of himself as Chairperson and 3 management officers (s.162(1)); if the committee recommends compounding, the Director-General needs the consent of the Director of Public Prosecutions and the offender's written agreement—witnessed by an officer—to pay unpaid duties/taxes, up to 50% penalty, 0.5% monthly interest from the offence date, and an amount up to the maximum pecuniary penalty (s.162(2)–(3)).
+- **Answer 1:** Under s.158B(2)–(3), the photograph is prima facie evidence of the date, time, and position if those details are simultaneously superimposed, the camera is directly connected to an accurate instrument verified as soon as possible by a proper officer, the photo was taken by a proper officer, and any digitally transmitted image is verified and confirmed; the officer may also give an appended certificate under s.158B(4).
+- **Answer 2:** To compound the offence under s.162, the Director-General must set up a committee of himself as Chairperson and 3 management officers (s.162(1)); if the committee recommends compounding, the Director-General needs the consent of the Director of Public Prosecutions and the offender's written agreement—witnessed by an officer—to pay unpaid duties/taxes, up to 50% penalty, 0.5% monthly interest from the offence date, and an amount up to the maximum pecuniary penalty (s.162(2)–(3)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Verified date-time-position photographs and videos taken by proper officers are prima facie evidence (s.158B).
-- **Core principle:** Joint pecuniary penalties are recoverable in full from each person (s.159).
-- **Enforcement:** Residual import and export penalties apply where no specific penalty is set (s.160).
-- **Core principle:** Magistrates can try all Customs Act offences except s.157 (s.161).
+- **Photographic evidence:** Verified photographs and videos with superimposed date, time, and position taken by proper officers are prima facie evidence (s.158B).
+- **Joint and residual penalties:** Joint pecuniary penalties are recoverable in full from each person, and residual import or export penalties apply where none is specified (s.159, s.160).
+- **Court jurisdiction:** Magistrates may try all Customs Act offences except shooting offences and impose any penalty under the Act (s.161).
+- **Compounding offences:** Compounding requires a 4-member committee recommendation, Director of Public Prosecutions consent, and an officer-witnessed written agreement (s.162).
 {% endstreetRule %}
 
 {% why %}
-- **s.158B(2), statutory duty:** Section 158B(2) states that it applies "for the purpose of enforcing Customs laws and simultaneously the date and time and position from which the photograph, the video or other image is taken are superimposed on the photograph, video or other image, it shall be prima facie evidence that the photograph, the video or other image was taken on the date, at the time and in the position so appearing".
-- **s.162(1), statutory duty:** Section 162(1) states that the Director-General shall "set up a committee consisting of himself as Chairperson and 3 other officers of the management team of the Authority to examine the question".
-- **Statutory aim:** For s.159, s.160 and s.161, the Act does not state their purpose.
+- **s.158B(2), purpose:** "for the purpose of enforcing Customs laws and simultaneously the date and time and position from which the photograph, the video or other image is taken are superimposed on the photograph, video or other image, it shall be prima facie evidence".
+- **s.162(1):** The Director-General shall "set up a committee consisting of himself as Chairperson and 3 other officers of the management team of the Authority to examine the question".
+- For s.159, s.160, and s.161, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.158B", "customs-act.txt" %}

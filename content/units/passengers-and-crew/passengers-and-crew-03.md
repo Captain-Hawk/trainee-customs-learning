@@ -14,24 +14,23 @@ sources:
 {% floorCase %}
 - **Situation:** A Mauritian citizen comes home after 3 years working in Canada.
 - **Timing:** Four months after she lands, her container arrives with her furniture, fridge, television and kitchenware, all bought and used in Canada.
-- **Key facts:** She plans to keep them.
+- **Personal use:** She plans to keep them.
 - **Question:** Are they duty-free?
 ---answer---
-- **Applying the law:** A citizen returning after living abroad for at least 1 year is one of the passengers item E9 covers.
-- **Time limit:** Household and personal effects such as furniture, refrigerators, television sets and crockery are covered when they are not for sale and are imported within 6 months of her last arrival (item E9).
-- **Time limit:** Her container arrived after 4 months, within the 6 months (item E9).
-- **Time limit:** If she wants to sell, transfer or otherwise dispose of the effects within 4 years, she gives written notice to the Director-General first (item E9).
+- **Answer:** A citizen returning after living abroad for at least 1 year is one of the passengers item E9 covers.
+- **Eligible effects:** Household and personal effects such as furniture, refrigerators, television sets and crockery are covered when they are not for sale and are imported within 6 months of her last arrival (item E9).
+- **Import window:** Her container arrived after 4 months, within the 6 months (item E9).
+- **Disposal notice:** If she wants to sell, transfer or otherwise dispose of the effects within 4 years, she gives written notice to the Director-General first (item E9).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** New residents, citizens returning after at least 1 year abroad, non-citizens coming to work (item E9).
-- **Core principle:** Citizens back from an official government tour may bring their household (item E9).
-- **Duty and value:** Personal effects duty-free, if not for sale and imported within 6 months of their last arrival (item E9).
-- **Core principle:** Selling or transferring them within 4 years needs written notice to the Director-General first (item E9).
+- **Eligible passengers:** New residents, citizens returning after 1 year abroad, incoming foreign workers, and citizens back from government tours qualify (item E9).
+- **Import conditions:** Their household and personal effects enter duty-free if purchased abroad, not for sale, and imported within 6 months of last arrival (item E9).
+- **Four-year restriction:** Selling, transferring, or diverting exempted effects within 4 years requires prior written notice to the Director-General (item E9).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** The Customs Tariff Act does not state the purpose of item E9.
+- The Customs Tariff Act does not state the purpose of item E9.
 {% endwhy %}
 
 {% law "Customs Tariff Act", "item E9", "customs-tariff-act-part-ii.txt" %}

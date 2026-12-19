@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A bank holding a draft with a bill of lading as guarantee of payment gives written notice to the Director-General before the importer passes an entry for a consignment of machinery imported in two split air shipments.
-- **Documents:** The importer tries to pass the entry without the bank's consent and refuses to answer an officer's questions about the machinery's specifications, arguing that the bill of entry speaks for itself.
+- **Importer's refusal:** The importer tries to pass the entry without the bank's consent and refuses to answer an officer's questions about the machinery's specifications, arguing that the bill of entry speaks for itself.
 - **Question:** Can Customs pass the entry without the bank's consent, and must the importer answer the officer's questions?
 ---answer---
-- **Applying the law:** Under Customs Act s.33(1), once the holder of a draft with a bill of lading in guarantee of payment gives written notice to the Director-General, the Director-General must not allow the passing of entry of those goods without the holder's written consent.
-- **Legal outcome:** Under s.35(1) and (2), any person making an entry must, if required by the Director-General, answer questions relating to the goods referred to in the entry, and the entry is deemed to be a self-assessment with respect to the particulars contained in it.
-- **Legal outcome:** Under s.30A, importing the machinery in multiple or split shipments under the same classification is permitted only if allowed by the Director-General on such conditions as the Director-General determines.
+- **Answer 1:** Under Customs Act s.33(1), once the holder of a draft with a bill of lading in guarantee of payment gives written notice to the Director-General, the Director-General must not allow the passing of entry of those goods without the holder's written consent.
+- **Answer 2:** Under s.35(1) and (2), any person making an entry must, if required by the Director-General, answer questions relating to the goods referred to in the entry, and the entry is deemed to be a self-assessment with respect to the particulars contained in it.
+- **Answer 3:** Under s.30A, importing the machinery in multiple or split shipments under the same classification is permitted only if allowed by the Director-General on such conditions as the Director-General determines.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** Import entries are made on prescribed forms for home consumption, warehousing, transhipment, or transit—with exceptions for airfreight newspapers (s.30).
-- **Records and entries:** Disaster relief, emergencies, and authorised monthly consolidated air entries (s.30)—while every entry counts as a self-assessment requiring answers to questions (s.30).
-- **Records and entries:** A processing fee (s.35), and a draft-holder's written notice blocks passing of entry without written consent (s.33).
+- **Import entry forms:** Imported goods are entered on prescribed forms for home consumption, warehousing, transhipment, or transit (s.30).
+- **Entry exceptions:** Exceptions cover airfreight newspapers, disaster relief, emergencies, and authorised monthly consolidated air entries (s.30).
+- **Self-assessment:** Every entry counts as a self-assessment requiring answers to questions and a prescribed processing fee (s.35).
+- **Draft-holder notice:** Written notice from a draft-holder with a bill of lading blocks passing of entry without written consent (s.33).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Their direct effect is to prescribe the forms and exceptions for import entries, allow split shipments under one classification, protect holders of drafts and bills of lading, specify how bill-of-entry particulars are arranged, and treat entries as self-assessments subject to questioning and processing fees.
-- **s.33(2), statutory duty:** Section 33(2) states that the importer shall "have no claim against the Director-General for any expenses or other costs incurred by him in connection with the entering of the goods".
-- **Statutory aim:** For s.30, s.30A, s.34 and s.35, the Act does not state their purpose.
+- **s.33(2):** The importer shall "have no claim against the Director-General for any expenses or other costs incurred by him in connection with the entering of the goods".
+- For sections s.30, s.30A, s.34 and s.35, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.30", "customs-act.txt" %}

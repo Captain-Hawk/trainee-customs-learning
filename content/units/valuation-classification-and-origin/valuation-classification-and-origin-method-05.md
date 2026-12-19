@@ -16,22 +16,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A shop imports a stuffed toy owl, 33 cm high, packed for retail sale together with a 100% polyester blanket of 130 x 180 cm.
-- **Parties:** The importer declares both under the toy heading 95.03 as one set.
-- **Parties:** Another officer says the blanket should decide, because it costs more.
+- **Importer view:** The importer declares both under the toy heading 95.03 as one set.
+- **Officer view:** Another officer says the blanket should decide, because it costs more.
 - **Question:** How do you classify the two items?
 ---answer---
-- **Applying the law:** First check whether they form a set put up for retail sale under GIR 3(b).
-- **Legal outcome:** MRA's published case tested three conditions: the items are different articles in different headings (met), they are put together to meet a particular need or carry out a specific activity (not met), and they are packed for sale to users without repacking (met) (General Interpretative Rules 2 and 3 (HS 2022)).
-- **Legal outcome:** Because the second condition fails, there is no set, so each item is classified on its own: the blanket under 6301.40.00 and the toy under 9503.00.30, using GIR 1, GIR 3(b) and GIR 6 (MRA case, stuffed toy animal with blanket).
+- **Answer 1:** First check whether they form a set put up for retail sale under GIR 3(b).
+- **Answer 2:** MRA's published case tested three conditions: the items are different articles in different headings (met), they are put together to meet a particular need or carry out a specific activity (not met), and they are packed for sale to users without repacking (met) (General Interpretative Rules 2 and 3 (HS 2022)).
+- **Answer 3:** Because the second condition fails, there is no set, so each item is classified on its own: the blanket under 6301.40.00 and the toy under 9503.00.30, using GIR 1, GIR 3(b) and GIR 6 (MRA case, stuffed toy animal with blanket).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** If goods seem to fit two headings, try in this order: the most specific heading (3(a)), then what (General Interpretative Rules 2 and 3 (HS 2022)).
-- **Core principle:** Gives the goods their essential character (3(b)), then the heading that comes last in number (3(c)) (General Interpretative Rules 2 and 3 (HS 2022)).
+- **Specificity first:** If two headings fit, try the most specific under GIR 3(a) first (General Interpretative Rules 2 and 3 (HS 2022)).
+- **Character and order:** If GIR 3(a) fails, use essential character (3(b)), then the last heading in numerical order (3(c)) (General Interpretative Rules 2 and 3 (HS 2022)).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** GIR 3 applies when goods are, at first sight, classifiable under two or more headings, and gives a fixed order of tests so that one heading is chosen.
+- **GIR 3:** Applies when goods are prima facie classifiable under two or more headings, giving a fixed order of tests so one heading is chosen.
 {% endwhy %}
 
 {% official "MRA Integrated Tariff (HS 2022), General Rules for the Interpretation of the Harmonized System", "Rule 2", "mra-tariff" %}

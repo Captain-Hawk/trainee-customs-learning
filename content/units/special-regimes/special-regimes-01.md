@@ -17,25 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer brings specialized filming equipment into Mauritius under temporary admission for 6 months after furnishing security, and later asks to keep the equipment permanently in Mauritius instead of re-exporting it.
-- **Parties:** At the same port, a freight forwarder attempts to move transhipment cargo out of the customs area without prior authorisation from the Director-General, and a coasting ship arrives after deviating to a foreign port without declaring the deviation in writing.
+- **Transhipment and coasting:** At the same port, a freight forwarder attempts to move transhipment cargo out of the customs area without prior authorisation from the Director-General, and a coasting ship arrives after deviating to a foreign port without declaring the deviation in writing.
 - **Question:** What rules apply to each situation?
 ---answer---
-- **Applying the law:** For the filming equipment, the Director-General may allow temporarily admitted goods to remain in Mauritius on payment of duty, excise duty, taxes, and interest at 0.5 per cent per month or part of the month for the deferred period (s.21(4)); without that approval, failing to re-export or selling the goods is an offence carrying a fine of at least 3 times the underpaid duty, excise duty, and taxes plus seizure and forfeiture (s.21(8)).
-- **Consequence:** For the transhipment cargo, attempting to take goods entered for transit or transhipment out of Customs control without prior authorisation is an offence and the goods are liable to forfeiture (s.110(4)(b)).
-- **Consequence:** For the coasting ship, the master or agent commits an offence by failing to declare the foreign port call or deviation in writing on arrival and is liable on conviction to a fine not exceeding 2 million rupees (s.111(2)).
+- **Answer 1:** For the filming equipment, the Director-General may allow temporarily admitted goods to remain in Mauritius on payment of duty, excise duty, taxes, and interest at 0.5 per cent per month or part of the month for the deferred period (s.21(4)); without that approval, failing to re-export or selling the goods is an offence carrying a fine of at least 3 times the underpaid duty, excise duty, and taxes plus seizure and forfeiture (s.21(8)).
+- **Answer 2:** For the transhipment cargo, attempting to take goods entered for transit or transhipment out of Customs control without prior authorisation is an offence and the goods are liable to forfeiture (s.110(4)(b)).
+- **Answer 3:** For the coasting ship, the master or agent commits an offence by failing to declare the foreign port call or deviation in writing on arrival and is liable on conviction to a fine not exceeding 2 million rupees (s.111(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Temporary admission, inward processing, duty-free/deferred-tax sales, and transit or transhipment suspend or exempt duty only under strict Director-General conditions, security (s.21).
-- **Core principle:** Customs control (s.21, s.21A, s.22, s.110).
-- **Movement:** Coasting vessels and aircraft must not touch at foreign ports or deviate unless forced by unavoidable circumstances (s.21).
-- **Movement:** Must declare any such event in writing on arrival (s.111).
+- **Temporary admission:** The Director-General may allow goods in temporarily for 6 months, extendable up to 3 years for projects, against adequate security (s.21).
+- **Duty-free shops:** Goods for duty-free shops are exempt from duty, and Deferred Duty and Tax Scheme shops defer payment, on prescribed conditions (s.22).
+- **Transit goods:** Goods manifested for transit or transhipment may move without duty once the appropriate entry is passed (s.110).
+- **Coasting vessels:** Coasting ships and aircraft must not touch foreign ports or deviate unless forced, and must declare any deviation in writing (s.111).
 {% endstreetRule %}
 
 {% why %}
-- **s.21(3), statutory duty:** Section 21(3) states the purpose of affixing marks, seals, stamps, perforations, or taking samples: for the purpose of identifying the goods for temporary admission.
-- **s.21(9), statutory duty:** Section 21(9) states the purpose of special temporary admission: for the purpose of processing and re-exporting such goods.
-- For sections 21A, 22, 110, and 111, the Act does not state its purpose.
+- **s.21(3), purpose:** Affixing marks, seals, stamps, perforations, or taking samples is "for the purpose of identifying the goods for temporary admission".
+- **s.21(9), purpose:** Special temporary admission may be authorised "for the purpose of processing and re-exporting such goods".
+- For sections 21A, 22, 110, and 111, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.21", "customs-act.txt" %}

@@ -18,26 +18,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A qualified TradeNet user submits an electronic declaration for an incoming container of agricultural seeds that requires a phytosanitary permit.
-- **Documents:** Before the container is released for home consumption, officers from the Mauritius Police Force arrive at the port warehouse with an authorised warrant to inspect the consignment.
-- **Documents:** The importer asks whether they must submit the phytosanitary permit with the entry, and whether police officers can open and inspect the container on their own.
+- **Police warrant:** Before the container is released for home consumption, officers from the Mauritius Police Force arrive at the port warehouse with an authorised warrant to inspect the consignment.
+- **Question:** The importer asks whether they must submit the phytosanitary permit with the entry, and whether police officers can open and inspect the container on their own.
 ---answer---
-- **Applying the law:** Under Customs Act s.16B(4), even as a qualified TradeNet user, the importer must (unless otherwise authorised) forward the scanned copy of the required phytosanitary permit with the entry so it is saved in the Customs Management System.
-- **Legal outcome:** Under s.25(1)(a), the imported seeds are subject to the control of Customs until removal for home consumption or export, and under s.25(2)(c) when a law enforcement agency (which includes the Mauritius Police Force under s.25(3)) presents an authorised warrant for a consignment in a warehouse or compound under customs control in a customs area, the consignment must be examined, weighed, and secured in the presence of the proper officer.
+- **Answer 1:** Under Customs Act s.16B(4), even as a qualified TradeNet user, the importer must (unless otherwise authorised) forward the scanned copy of the required phytosanitary permit with the entry so it is saved in the Customs Management System.
+- **Answer 2:** Under s.25(1)(a), the imported seeds are subject to the control of Customs until removal for home consumption or export, and under s.25(2)(c) when a law enforcement agency (which includes the Mauritius Police Force under s.25(3)) presents an authorised warrant for a consignment in a warehouse or compound under customs control in a customs area, the consignment must be examined, weighed, and secured in the presence of the proper officer.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** The Director-General may allow electronic submissions (s.16A).
-- **Records and entries:** Advance cargo information through an approved computer system (s.16A), grant paperless-filing facilities to qualified TradeNet users subject to access (s.16A).
-- **Regime:** Permit rules (s.16B), share border information with other agencies (s.16C), administer the Coordinated Border Management Unit (s.16D), keep imported, drawback (s.16A).
-- **Movement:** Export goods under Customs control (s.25), and use risk management to exercise border control (s.25A).
+- **Electronic filing:** The Director-General may allow electronic entries, advance cargo information, and tax payments through an approved computer system (s.16A).
+- **Paperless TradeNet:** Qualified TradeNet users keep documents at business premises but must still forward required permits and allow officer access (s.16B).
+- **Agency cooperation:** The Director-General may share border information with public agencies and administers the Coordinated Border Management Unit (s.16C, s.16D).
+- **Control and risk:** Imported, drawback, and export goods remain under Customs control, and the Director-General uses risk management for border control (s.25, s.25A).
 {% endstreetRule %}
 
 {% why %}
-- **s.16C(1), statutory duty:** Section 16C(1) states that information may be shared for the discharge of a public sector agency's or parastatal body's functions, including for border protection purposes.
-- **s.25A(1), statutory duty:** Section 25A(1) states its purpose: with a view to enforcing customs laws, for the systematic identification of risk and the implementation of necessary measures to limit exposure to risk; s.25A(2) requires risk management to exercise border control.
-- **s.16B, statutory duty:** Section 16B does not state its purpose.
-- **s.16D(1)(b), statutory duty:** Section 16D(1)(b) states that the Coordinated Border Management Unit shall "enforce in a coordinated manner the enactments relating to – (i) the importation, exportation and transit of goods; and (ii) the control of any person in the Customs area, port premises, airport or Freeport zone".
-- **Statutory aim:** For s.16A and s.25, the Act does not state their purpose.
+- **s.16C(1), purpose:** Information may be shared for the discharge of a public sector agency's or parastatal body's functions, including for border protection purposes.
+- **s.16D(1)(b), purpose:** The Coordinated Border Management Unit shall "enforce in a coordinated manner the enactments relating to – (i) the importation, exportation and transit of goods; and (ii) the control of any person in the Customs area, port premises, airport or Freeport zone".
+- **s.25A(1), purpose:** Risk management is applied with a view to enforcing customs laws, for the systematic identification of risk and the implementation of necessary measures to limit exposure to risk; s.25A(2) requires risk management to exercise border control.
+- For s.16A, s.16B, and s.25, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.16A", "customs-act.txt" %}

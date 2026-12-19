@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** An officer inspects a proposed bonded warehouse for wines and spirits.
-- **Key facts:** Its doors open onto a private yard shared with a wine retailer's shop, its windows have 10 mm iron bars spaced 12 cm apart, and the applicant asks whether Customs will supply the warehouse locks.
+- **Inspection findings:** Its doors open onto a private yard shared with a wine retailer's shop, its windows have 10 mm iron bars spaced 12 cm apart, and the applicant asks whether Customs will supply the warehouse locks.
 - **Question:** What defects prevent approval, and whose locks must secure the warehouse?
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.42, no bonded warehouse for wines and spirits may be contiguous to or communicate (even through a private yard) with the premises of a dealer or retailer of wines or spirits.
-- **Legal limit:** Under reg.40(2), warehouse doors must open onto a street or public thoroughfare unless otherwise allowed.
-- **Legal outcome:** Under reg.41(1), window iron bars must be at least 12 mm in diameter or thickness and not more than 10 cm apart (deeply fixed in brick or stonework, with shutters, strong hinges, and a cross-bar).
-- **Legal outcome:** Under reg.44, every approved bonded warehouse must be under the locks of the warehouse proprietor or occupier.
+- **Answer 1:** Under Customs Regulations reg.42, no bonded warehouse for wines and spirits may be contiguous to or communicate (even through a private yard) with the premises of a dealer or retailer of wines or spirits.
+- **Answer 2:** Under reg.40(2), warehouse doors must open onto a street or public thoroughfare unless otherwise allowed.
+- **Answer 3:** Under reg.41(1), window iron bars must be at least 12 mm in diameter or thickness and not more than 10 cm apart (deeply fixed in brick or stonework, with shutters, strong hinges, and a cross-bar).
+- **Answer 4:** Under reg.44, every approved bonded warehouse must be under the locks of the warehouse proprietor or occupier.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** Bonded warehouse appointments may carry conditions (reg.40).
-- **Core principle:** Be limited in number (reg.40), premises must meet strict physical construction standards for windows, doors (reg.40).
-- **Core principle:** Vaults (reg.41), wines and spirits warehouses cannot adjoin or communicate with wine or spirit dealers' premises (reg.42), adjoining (reg.40).
-- **Core principle:** Places need a permanent partition (reg.43), and approved warehouses are kept under the proprietor's or occupier's locks (reg.44).
+- **Appointment conditions:** Bonded warehouse appointments may carry conditions, be limited in number, and require doors opening onto a street (reg.40).
+- **Physical standards:** Premises must meet strict construction standards for windows, ventilation openings, doors, and vaults (reg.41).
+- **Adjoining premises:** Wines and spirits warehouses cannot adjoin dealers' premises, and any adjoining place needs a permanent partition (reg.42, reg.43).
+- **Warehouse locks:** Every approved bonded warehouse must be kept under the locks of the warehouse proprietor or occupier (reg.44).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** The Regulations do not state the purpose of regulations 40, 41, 42, 43, or 44.
+- The Regulations do not state the purpose of regulations 40, 41, 42, 43, or 44.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.40", "customs-regulations.txt" %}

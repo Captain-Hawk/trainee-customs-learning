@@ -17,23 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** Goods were entered for warehousing in an approved bonded warehouse in March 2024 and remain uncleared after 24 months.
-- **Key facts:** The owner asks to sell the goods to a freeport operator and transfer them into another bonded warehouse inside the freeport zone instead of clearing them.
+- **Freeport request:** The owner asks to sell the goods to a freeport operator and transfer them into another bonded warehouse inside the freeport zone instead of clearing them.
 - **Question:** Can the goods be moved to another bonded warehouse, and what action can the Director-General take because the 24-month period has expired?
 ---answer---
-- **Applying the law:** Under Customs Act s.74A, where goods in an approved bonded warehouse are sold or transferred to an operator in a freeport zone, they must be removed from that bonded warehouse and must not enter any other bonded warehouse, whether in or outside a freeport zone.
-- **Time limit:** Under s.76(1)(c), goods entered as from 1 November 2017 (outside the 2 November 2019 to 31 December 2020 window in s.76(2)) may be warehoused for 24 months.
-- **Consequence:** Because they were not cleared within that period, under s.77(1) the Director-General may give 15 days' written notice to the owner and transfer the goods to a customs warehouse or an approved auction warehouse for sale under s.61, and under s.77(2) failing to clear them in time is an offence carrying a fine up to 100,000 rupees.
+- **Answer 1:** Under Customs Act s.74A, where goods in an approved bonded warehouse are sold or transferred to an operator in a freeport zone, they must be removed from that bonded warehouse and must not enter any other bonded warehouse, whether in or outside a freeport zone.
+- **Answer 2:** Under s.76(1)(c), goods entered as from 1 November 2017 (outside the 2 November 2019 to 31 December 2020 window in s.76(2)) may be warehoused for 24 months.
+- **Answer 3:** Because they were not cleared within that period, under s.77(1) the Director-General may give 15 days' written notice to the owner and transfer the goods to a customs warehouse or an approved auction warehouse for sale under s.61, and under s.77(2) failing to clear them in time is an offence carrying a fine up to 100,000 rupees.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Movement:** Warehoused goods may be entered for home consumption, export, or export as ship's stores (s.74), cannot re-enter any (s.74).
-- **Regime:** Bonded warehouse after sale or transfer to a freeport operator (s.74A), must be cleared within the applicable warehousing (s.74).
-- **Core principle:** Period—generally 24 months (s.76)—and may be transferred for auction on 15 days' written notice if overdue (s.77).
+- **Entry purposes:** Warehoused goods may be entered for home consumption, export, or export as ship's stores (s.74).
+- **Freeport transfer:** Goods sold or transferred to a freeport operator must leave the bonded warehouse and cannot enter any other bonded warehouse (s.74A).
+- **Warehousing period:** Goods may be warehoused for the applicable statutory period, generally 24 months from entry (s.76).
+- **Overdue goods:** Uncleared warehoused goods may be transferred for auction on 15 days' written notice, and late clearance is an offence (s.77).
 {% endstreetRule %}
 
 {% why %}
-- **s.77, statutory duty:** Section 77 does not state its purpose.
-- **Statutory aim:** For s.74, s.74A and s.76, the Act does not state their purpose.
+- For sections s.74, s.74A, s.76 and s.77, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.74", "customs-act.txt" %}

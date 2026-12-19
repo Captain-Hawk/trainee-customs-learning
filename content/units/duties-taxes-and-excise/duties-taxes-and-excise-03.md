@@ -19,25 +19,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A statutory corporation imports beverages packed in plastic bottles for home consumption and refuses to pay excise duty, MID levy, and the excise duty on plastic bottles, citing a general duty-exemption clause in its own enabling Act.
-- **Timing:** It also argues that an older customs debt from six years ago is time-barred by limitation law.
-- **Key facts:** Separately, a claimant who won a court order for the return of seized goods demands immediate release while Customs appeals.
+- **Limitation argument:** It also argues that an older customs debt from six years ago is time-barred by limitation law.
+- **Seized goods appeal:** Separately, a claimant who won a court order for the return of seized goods demands immediate release while Customs appeals.
 ---answer---
-- **Applying the law:** Under Excise Act s.3(4), a general exemption from duty or levy in another enactment for a statutory corporation or any other person shall not be construed as an exemption from excise duty or MID levy under the Excise Act.
-- **Calculation:** Excise duty is chargeable under s.3(1), MID levy on Part II First Schedule goods for home consumption under s.3A(1), and excise duty on plastic bottles containing goods for home consumption under s.3AA(1) (H.S.
-- **Legal outcome:** Code 3923.30.10) (s.148).
-- **Calculation:** Under Customs Act s.148(2), no law relating to the limitation of action bars or affects any action or remedy for recovering duty, excise duty, and taxes under customs laws.
-- **Calculation:** For the seized goods, under Customs Act s.149(1), execution of the judgment returning the goods is not stayed pending appeal if the claimant furnishes security to the court's satisfaction for restitution of the goods or payment of their full value if reversed on appeal.
+- **Answer 1:** Under Excise Act s.3(4), a general exemption from duty or levy in another enactment for a statutory corporation or any other person shall not be construed as an exemption from excise duty or MID levy under the Excise Act.
+- **Answer 2:** Excise duty is chargeable under s.3(1), MID levy on Part II First Schedule goods for home consumption under s.3A(1), and excise duty on plastic bottles containing goods for home consumption under s.3AA(1) (H.S. Code 3923.30.10).
+- **Answer 3:** Under Customs Act s.148(2), no law relating to the limitation of action bars or affects any action or remedy for recovering duty, excise duty, and taxes under customs laws.
+- **Answer 4:** For the seized goods, under Customs Act s.149(1), execution of the judgment returning the goods is not stayed pending appeal if the claimant furnishes security to the court's satisfaction for restitution of the goods or payment of their full value if reversed on appeal.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Recovery and forfeiture proceedings run in the Director-General's name with no limitation-of-action bar (Customs Act s.148), while return-of-goods (s.148).
-- **Duty and value:** Judgments are not stayed on appeal if the claimant gives court-approved security for full value (s.149).
-- **Duty and value:** Under the Excise Act, excise duty (s.3), MID levy (s.3A).
-- **Duty and value:** Plastic-bottle excise duty (s.3AA) apply according to the First Schedule (s.148).
+- **Recovery proceedings:** The Director-General institutes proceedings to recover duty, excise duty and taxes, and no limitation law bars them (s.148).
+- **Security on appeal:** A judgment returning goods is not stayed on appeal if the claimant gives security satisfactory to the court (s.149).
+- **Charge to excise duty:** Excise duty is chargeable on excisable goods, and an exemption in another enactment does not exempt anyone from excise duty or MID levy (s.3).
+- **MID levy and plastic bottles:** MID levy applies to Part II goods for home consumption (s.3A), and excise duty applies to plastic bottles containing goods for home consumption (s.3AA).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory silence:** The Acts do not state their purpose for these sections; their direct effect is to ensure customs recovery actions are never time-barred by general limitation statutes, protect the revenue when seized goods are released pending appeal, and establish the core charging provisions for excise duty, MID levy, and plastic bottles containing goods.
+- The Acts do not state their purpose for these sections.
 {% endwhy %}
 
 {% law "Customs Act", "s.148", "customs-act.txt" %}
@@ -52,7 +51,6 @@ for the recovery of duty, excise duty and taxes under the customs laws.
 
 ### What s.148 means
 
-- Are not overridden by general exemptions in other enactments (s.3(4)) (s.148).
 - All legal proceedings to recover duty, excise duty, and taxes or to forfeit goods under customs laws must be brought in the name of the Director-General, subject to s.24A.
 - No general limitation-of-action statute can bar or affect any action or remedy for recovering duty, excise duty, and taxes under customs laws.
 
@@ -172,8 +170,7 @@ Code 3923.30.10 as set out in Part I of the First Schedule; and
 ### What s.3AA means
 
 - Plastic bottles containing goods meant for home consumption are subject to excise duty.
-- The duty is calculated using the taxable base and rate under H.S.
-- Code 3923.30.10 in Part I of the First Schedule and is payable to the Director-General at the time specified in the First Schedule.
+- The duty is calculated using the taxable base and rate under H.S. Code 3923.30.10 in Part I of the First Schedule and is payable to the Director-General at the time specified in the First Schedule.
 
 Officer can:
 - Charge and collect excise duty on plastic bottles containing goods meant for home consumption using the taxable base and rate under H.S. Code 3923.30.10 in Part I of the First Schedule (s.3AA(1)–(2)).
@@ -182,10 +179,10 @@ Officer cannot:
 - Cannot charge excise duty on plastic bottles containing goods not meant for home consumption (s.3AA(1)).
 
 {% limits %}
-- **Authority required:** Under Customs Act s.148(1), recovery and forfeiture proceedings are subject to section 24A and must be instituted in the Director-General's name.
-- **Boundary:** Under Customs Act s.149(1), execution of a judgment returning goods is not stayed pending appeal if the claimant furnishes court-approved security for restitution or full value.
-- **Boundary:** Under Excise Act s.3(3), Part IA exemptions apply only upon fulfilment of their conditions; under s.3(4), general duty or levy exemptions in other enactments do not exempt from excise duty or MID levy.
-- **Boundary:** Under Excise Act s.3A(1) and s.3AA(1), MID levy and plastic-bottle excise duty apply only where the goods are for home consumption.
+- **Recovery proceedings:** Under Customs Act s.148(1), recovery and forfeiture proceedings are subject to section 24A and must be instituted in the Director-General's name.
+- **Appeal security:** Under Customs Act s.149(1), execution of a judgment returning goods is not stayed pending appeal if the claimant furnishes court-approved security for restitution or full value.
+- **Excise exemptions:** Under Excise Act s.3(3), Part IA exemptions apply only upon fulfilment of their conditions; under s.3(4), general duty or levy exemptions in other enactments do not exempt from excise duty or MID levy.
+- **Home consumption scope:** Under Excise Act s.3A(1) and s.3AA(1), MID levy and plastic-bottle excise duty apply only where the goods are for home consumption.
 {% endlimits %}
 
 {% recall %}

@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A local winery receives alcohol on Monday to manufacture fortified fruit wine, but the production manager wants to hold the alcohol and mix it with the fruit wine on Wednesday instead, while also adding an unapproved colouring matter and a preservative other than sulphur dioxide.
-- **Amounts involved:** An officer inspects the plan and is asked when excise duty becomes due and whether these steps are permitted.
+- **Question:** An officer inspects the plan and is asked when excise duty becomes due and whether these steps are permitted.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.36, alcohol or liquor received for manufacturing fortified fruit wine cannot be used on a day other than the day it is received at the factory unless the Director-General gives written authorisation.
-- **Legal outcome:** Under reg.37, no preservative other than sulphur dioxide (up to 450 parts per million) may be used.
-- **Legal limit:** Under reg.38, fortified fruit wine cannot contain any colouring matter not approved by the Permanent Secretary.
-- **Calculation:** Under reg.35(b), excise duty on fortified fruit wine is due at the time of mixing the fruit wine with alcohol.
+- **Alcohol use:** Under Excise Regulations reg.36, alcohol or liquor received for manufacturing fortified fruit wine cannot be used on a day other than the day it is received at the factory unless the Director-General gives written authorisation.
+- **Preservatives:** Under reg.37, no preservative other than sulphur dioxide (up to 450 parts per million) may be used.
+- **Colouring:** Under reg.38, fortified fruit wine cannot contain any colouring matter not approved by the Permanent Secretary.
+- **Duty timing:** Under reg.35(b), excise duty on fortified fruit wine is due at the time of mixing the fruit wine with alcohol.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Wines and fortified wines must stay within strict contaminant (reg.34).
-- **Core principle:** Sulphur dioxide ceilings (reg.34, reg.37), use only Permanent Secretary-approved colouring for fortified wines (reg.38), use received fortification alcohol (reg.34).
-- **Core principle:** On the same day unless authorised in writing (reg.36).
-- **Duty and value:** Pay excise duty at fermentation completion or mixing with alcohol (reg.35).
+- **Chemical limits:** Wine and fortified wine must stay within set lead, copper, arsenic and sulphur dioxide limits, with no other preservative (reg.34, reg.37).
+- **Alcohol use:** Alcohol received for fortifying wine must be used on the day received unless the Director-General authorises otherwise in writing (reg.36).
+- **Colouring:** Fortified wine may contain only colouring matter approved by the Permanent Secretary (reg.38).
+- **Duty timing:** Excise duty is due when fermentation is completed, and on fortified wine when it is mixed with alcohol (reg.35).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 34 to 38.
-- **Statutory aim:** Their direct effect is to set chemical safety limits, additive restrictions, same-day alcohol use controls, and excise duty due points for wine and fortified wine manufacture.
+- **reg.34 to reg.38:** Their direct effect is to set chemical safety limits, additive restrictions, same-day alcohol use controls, and excise duty due points for wine and fortified wine manufacture.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.34", "excise-regulations.txt" %}

@@ -15,24 +15,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer clears a commercial shipment of bottled beverages declared as contained in plant-based bottles for home consumption for the first time, but fails to submit a certificate from the bottle manufacturer or the National Environmental Laboratory.
-- **Documents:** At the same port, another importer brings in an electrical appliance for personal use without any certificate of conformity or energy consumption document, and the Mauritius Standards Bureau cannot examine or test it.
-- **Parties:** An officer decides how to clear both consignments.
+- **Personal-use appliance:** At the same port, another importer brings in an electrical appliance for personal use without any certificate of conformity or energy consumption document, and the Mauritius Standards Bureau cannot examine or test it.
+- **Officer decision:** An officer decides how to clear both consignments.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.99F(3)(a)–(b), where an importer declares excisable goods in plant-based bottles but does not submit the required certificate, the plant-based bottles are deemed to be plastic bottles and the Director-General must clear the goods as excisable goods contained in plastic bottles.
-- **Legal limit:** For the personal-use electrical appliance, under reg.99E(3A)(a) and (b)(ii), the importer must request the Mauritius Standards Bureau to examine or test it prior to clearance, and where it cannot be examined or tested by the Bureau, Customs must clear it under the appropriate Heading and in the subheading attracting the highest rate of excise duty.
+- **Answer 1:** Under Excise Regulations reg.99F(3)(a)–(b), where an importer declares excisable goods in plant-based bottles but does not submit the required certificate, the plant-based bottles are deemed to be plastic bottles and the Director-General must clear the goods as excisable goods contained in plastic bottles.
+- **Answer 2:** For the personal-use electrical appliance, under reg.99E(3A)(a) and (b)(ii), the importer must request the Mauritius Standards Bureau to examine or test it prior to clearance, and where it cannot be examined or tested by the Bureau, Customs must clear it under the appropriate Heading and in the subheading attracting the highest rate of excise duty.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Manufacturers and importers must keep daily excise stamp records with monthly summaries (reg.99D), electrical appliances require manufacturer or (reg.99D).
-- **Core principle:** First Schedule conformity certificates or Mauritius Standards Bureau verification prior to clearance (reg.99E).
-- **Core principle:** Goods declared in plant-based bottles without a qualifying certificate are cleared as plastic bottles—with laboratory FTIR testing (reg.99D).
-- **Core principle:** Security available where accuracy is doubted (reg.99F).
+- **Daily stamp records:** Manufacturers and importers must keep daily excise stamp records by type and colour with a monthly summary (reg.99D).
+- **Appliance conformity certificates:** Importers of electrical appliances must supply a conformity certificate or have the Mauritius Standards Bureau verify the appliance before clearance (reg.99E).
+- **Plant-based bottle certificates:** Plant-based bottles declared without a qualifying certificate are cleared as plastic bottles; doubted certificates allow FTIR testing, with clearance on security (reg.99F).
 {% endstreetRule %}
 
 {% why %}
-- **reg.99D, statutory duty:** Regulation 99D does not state its purpose.
-- **reg.99F(1), statutory duty:** Regulation 99F(1) states that the Director-General shall "clear the goods as excisable goods contained in plastic bottles".
-- **Statutory silence:** For reg.99E, the Regulations do not state their purpose.
+- **reg.99F(3)(b):** The Director-General shall "clear the goods as excisable goods contained in plastic bottles".
+- For reg.99D and reg.99E, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.99D", "excise-regulations.txt" %}

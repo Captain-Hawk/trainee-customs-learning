@@ -17,21 +17,21 @@ sources:
 
 {% floorCase %}
 - **Situation:** In August 2026, a ship's agent discovers an error in the inward manifest 8 working days after the ship berthed at Port Louis and files an amendment.
-- **Timing:** A trainee officer proposes fining the agent under reg.94's general penalty provision because the amendment was made past the 5-working-day window.
+- **Proposed fine:** A trainee officer proposes fining the agent under reg.94's general penalty provision because the amendment was made past the 5-working-day window.
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.94A, the master or agent of an aircraft or ship who does not make all necessary amendments to ensure manifest accuracy within 5 working days after landing or berthing is not liable to pay any penalty to the Director-General for the period starting on 2 February 2022 and ending on 30 June 2028.
-- **Consequence:** Therefore, no penalty applies in August 2026, and reg.94(2)'s general fine of up to 100,000 rupees does not override that transitional exemption.
+- **Answer 1:** Under Customs Regulations reg.94A, the master or agent of an aircraft or ship who does not make all necessary amendments to ensure manifest accuracy within 5 working days after landing or berthing is not liable to pay any penalty to the Director-General for the period starting on 2 February 2022 and ending on 30 June 2028.
+- **Answer 2:** Therefore, no penalty applies in August 2026, and reg.94(2)'s general fine of up to 100,000 rupees does not override that transitional exemption.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Enforcement:** Regulatory securities take the form approved by the Director-General (reg.93), contravening any Customs Regulation without a specific penalty (reg.93).
-- **Enforcement:** Carries a fine up to 100,000 rupees plus possible forfeiture (reg.94).
-- **Enforcement:** Masters or agents face no penalty for late manifest amendments between 2 February 2022 and 30 June 2028 (reg.94A).
+- **Form of security:** Any security required under the Customs Regulations takes the form and manner approved by the Director-General (reg.93).
+- **General penalty:** Contravening any Customs Regulation without a specific penalty carries a fine up to 100,000 rupees plus possible forfeiture (reg.94).
+- **Manifest amendment relief:** Masters or agents face no penalty for late manifest amendments between 2 February 2022 and 30 June 2028 (reg.94A).
 {% endstreetRule %}
 
 {% why %}
-- **reg.94A, statutory duty:** Regulation 94A states that it applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be, shall not be liable, for the period starting on 2 February 2022 and ending on 30 June 2028, to pay any penalty to the Director-General".
-- **Statutory silence:** For reg.93, reg.93A and reg.94, the Regulations do not state their purpose.
+- **reg.94A, purpose:** The relief applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be, shall not be liable, for the period starting on 2 February 2022 and ending on 30 June 2028, to pay any penalty to the Director-General".
+- For reg.93, reg.93A and reg.94, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.93", "customs-regulations.txt" %}
@@ -137,9 +137,9 @@ Officer cannot:
 Repealed: Customs Regulations reg.95 (The Customs Regulations 1947 are repealed).
 
 {% limits %}
-- **Authority required:** Under reg.93, the form and manner of security is controlled by the Director-General's approval.
-- **Boundary:** Under reg.94(2)–(3), the 100,000-rupee fine applies only where no specific penalty is provided, and forfeiture under paragraph (3) requires a court order upon conviction.
-- **Boundary:** Under reg.94A, the penalty exemption for late manifest amendments applies only from 2 February 2022 to 30 June 2028.
+- **Security form approval:** Under reg.93, the form and manner of security is controlled by the Director-General's approval.
+- **Default fine and forfeiture:** Under reg.94(2)–(3), the 100,000-rupee fine applies only where no specific penalty is provided, and forfeiture under paragraph (3) requires a court order upon conviction.
+- **Manifest relief window:** Under reg.94A, the penalty exemption for late manifest amendments applies only from 2 February 2022 to 30 June 2028.
 {% endlimits %}
 
 {% recall %}

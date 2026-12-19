@@ -17,25 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** On 20 January, an excise licensee applies to renew a Part II licence that expired on 31 December, and during an inspection of the licensed premises an officer finds no signboard or under-18 warning notice displayed and sees beer being sold to a 17-year-old customer.
-- **Key facts:** Separately, a factory manufacturer ignores a s.25(1) direction and asks for a fee refund if Customs orders the factory closed.
+- **Factory direction:** Separately, a factory manufacturer ignores a s.25(1) direction and asks for a fee refund if Customs orders the factory closed.
 ---answer---
-- **Applying the law:** Under Excise Act s.11(1)(b), a Part II licence expires on 31 December, and under s.12(2), renewing it more than 14 days after expiry (on 20 January) attracts a 50% surcharge.
-- **Consequence:** Selling beer to a person under 18 and failing to display the required signboard and bold under-18 notice breach s.15(1) and (2), which under s.15(4) is an offence carrying a fine up to 50,000 rupees and imprisonment up to 2 years.
-- **Legal outcome:** For the factory ignoring a s.25(1) direction, s.11(4)(a)–(b) allows the Director-General by written notice to require factory closure and suspend the licence until compliance or licence expiry (whichever is earlier), with no refund of the licence fee for the closure period.
+- **Answer 1:** Under Excise Act s.11(1)(b), a Part II licence expires on 31 December, and under s.12(2), renewing it more than 14 days after expiry (on 20 January) attracts a 50% surcharge.
+- **Answer 2:** Selling beer to a person under 18 and failing to display the required signboard and bold under-18 notice breach s.15(1) and (2), which under s.15(4) is an offence carrying a fine up to 50,000 rupees and imprisonment up to 2 years.
+- **Answer 3:** For the factory ignoring a s.25(1) direction, s.11(4)(a)–(b) allows the Director-General by written notice to require factory closure and suspend the licence until compliance or licence expiry (whichever is earlier), with no refund of the licence fee for the closure period.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Excise licences apply only to the specified premises (s.11).
-- **Core principle:** Expire on 31 December (or the stated date/time for Part III), with non-compliance allowing written factory closure (s.11).
-- **Core principle:** Licence suspension without fee refund (s.11); renewals over 14 days late incur a 50% surcharge (s.12).
-- **Core principle:** Transfers apply only to Parts I–II with a DPP certificate of character (s.13).
+- **Licence validity:** Excise licences cover only the specified premises, expire on 31 December (or stated Part III time), and allow closure without refund for non-compliance (s.11).
+- **Late renewal surcharge:** Renewing a Part I or Part II excise licence more than 14 days after expiry attracts a 50% surcharge (s.12).
+- **Licence transfers:** Only Part I and Part II licences are transferable, requiring fulfilled conditions and a DPP certificate of character (s.13).
+- **Under-18 ban:** Licensees must not sell or allow consumption of alcohol by under-18s and must display required signboards and notices (s.15).
 {% endstreetRule %}
 
 {% why %}
-- **s.12(1), statutory duty:** Section 12(1) states that authority shall "renew a licence specified in Part I or Part II of the Second Schedule – (a) on being satisfied that the prescribed conditions have been fulfilled; and (b) on payment of the licence fee".
-- **s.13(2), statutory duty:** Section 13(2) states that authority shall "amend the licence with respect to the licensee’s name or, as the case may be, the location of the factory or licensed premises".
-- **s.15(1), statutory duty:** Section 15(1) states that licensee shall "sell any liquor, alcoholic products, beer, spirit cooler, fruit wine, fortified fruit wine, wine or fortified wine to, or allow such goods to be consumed at his licensed premises by, any person under the age of 18 years".
-- **Statutory aim:** For s.11, the Act does not state their purpose.
+- For s.11, s.12, s.13 and s.15, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.11", "excise-act.txt" %}
@@ -64,7 +61,6 @@ shall be made in respect of the period during which the factory remained closed.
 
 ### What s.11 means
 
-- And licensees must not sell or allow consumption of alcohol by under-18s and must display required signboards and notices (s.15).
 - An excise licence is valid only for the specific factory or licensed premises named on it, expiring on the date and time specified for Part III licences and on 31 December for all other licences.
 - Licensees may not keep unrelated apparatus or goods in a factory or carry on any other trade on licensed premises.
 - If a manufacturer fails to comply with a s.25(1) or (2) direction, the Director-General may by written notice close the factory and suspend the licence until compliance or expiry without refunding the licence fee.
@@ -179,11 +175,11 @@ Officer cannot:
 - Cannot waive the under-18 prohibition or mandatory signage requirements for a licensee covered by s.15 (s.15(1)–(2)).
 
 {% limits %}
-- **Boundary:** Under s.11(1), licences are valid only for the specified factory or premises and expire on 31 December (or the stated date and time for Part III).
-- **Boundary:** Under s.11(4)(a), factory closure and licence suspension require written notice and last only until compliance with the s.25(1)/(2) direction or licence expiry, whichever is earlier.
-- **Time limit:** Under s.12(2), the 50% renewal surcharge applies only when a licence is renewed more than 14 days after expiry.
-- **Boundary:** Under s.13(1)–(2), only Part I and Part II licences are transferable, and only with prescribed conditions met and a s.10(1)(c) certificate of character.
-- **Time limit:** Under s.15(4), conviction for breaching licensee obligations carries a maximum fine of 50,000 rupees and maximum imprisonment of 2 years.
+- **Premises and expiry:** Under s.11(1), licences are valid only for the specified factory or premises and expire on 31 December (or the stated date and time for Part III).
+- **Factory closure:** Under s.11(4)(a), factory closure and licence suspension require written notice and last only until compliance with the s.25(1)/(2) direction or licence expiry, whichever is earlier.
+- **Renewal surcharge:** Under s.12(2), the 50% renewal surcharge applies only when a licence is renewed more than 14 days after expiry.
+- **Transfer scope:** Under s.13(1)–(2), only Part I and Part II licences are transferable, and only with prescribed conditions met and a s.10(1)(c) certificate of character.
+- **Offence maximums:** Under s.15(4), conviction for breaching licensee obligations carries a maximum fine of 50,000 rupees and maximum imprisonment of 2 years.
 {% endlimits %}
 
 {% recall %}

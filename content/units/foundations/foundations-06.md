@@ -17,16 +17,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** A naval vessel holding a commission from a foreign State arrives at Port Louis carrying commercial cargo laden overseas in addition to its ship's stores.
-- **Parties:** The commanding officer claims diplomatic immunity from Customs inspection and refuses to submit a written account of the cargo or allow a proper officer to board and search the vessel.
+- **Commander refusal:** The commanding officer claims diplomatic immunity from Customs inspection and refuses to submit a written account of the cargo or allow a proper officer to board and search the vessel.
 ---answer---
-- **Applying the law:** Under Customs Act s.165(1), the person in command of any aircraft or ship holding a commission from a foreign State that has on board goods other than aircraft or ship's stores laden in parts beyond the seas must deliver a written account of the quantity, marks, numbers, shippers, and consignees, declare to its truth, and answer questions about those goods.
-- **Legal outcome:** Under s.165(2), any proper officer may board and search the vessel in the same manner as other ships and bring such goods ashore to place them in a customs warehouse.
+- **Answer 1:** Under Customs Act s.165(1), the person in command of any aircraft or ship holding a commission from a foreign State that has on board goods other than aircraft or ship's stores laden in parts beyond the seas must deliver a written account of the quantity, marks, numbers, shippers, and consignees, declare to its truth, and answer questions about those goods.
+- **Answer 2:** Under s.165(2), any proper officer may board and search the vessel in the same manner as other ships and bring such goods ashore to place them in a customs warehouse.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** The Minister makes regulations and amends Schedules with penalties up to 200,000 rupees (s.163).
-- **Movement:** 5 years' imprisonment (s.163), proper officers may board, search, and land non-stores cargo from foreign commissioned aircraft or ships (s.165).
-- **Core principle:** Recovered penalties go into the Consolidated Fund after costs and expenses (s.167).
+- **Ministerial regulations:** The Minister makes regulations and amends Schedules with penalties up to 200,000 rupees and 5 years' imprisonment (s.163).
+- **Foreign commissioned vessels:** Proper officers may board, search, and land non-stores cargo from foreign commissioned aircraft or ships (s.165).
+- **Recovered penalties:** All penalties recovered under the Act go into the Consolidated Fund after deducting costs and expenses (s.167).
 {% endstreetRule %}
 
 {% why %}
@@ -157,10 +157,10 @@ Officer cannot:
 - Cannot retain recovered penalties outside the Consolidated Fund after deducting costs and expenses (s.167).
 
 {% limits %}
-- **Time limit:** Under s.163(2), offences created by Ministerial regulations cannot exceed a fine of 200,000 rupees and imprisonment for 5 years (plus forfeiture of goods).
-- **Authority required:** Under s.163(5)(b), regulations licensing persons transacting business with Customs require the recommendation of the Authority.
-- **Boundary:** Under s.165(1)–(2), boarding, searching, and landing powers over foreign commissioned aircraft or ships apply only where they have on board goods other than aircraft or ship's stores laden in parts beyond the seas.
-- **Boundary:** Under s.167, only costs and expenses may be deducted before paying recovered penalties into the Consolidated Fund.
+- **Regulation penalty cap:** Under s.163(2), offences created by Ministerial regulations cannot exceed a fine of 200,000 rupees and imprisonment for 5 years (plus forfeiture of goods).
+- **Licensing recommendation:** Under s.163(5)(b), regulations licensing persons transacting business with Customs require the recommendation of the Authority.
+- **Foreign vessel scope:** Under s.165(1)–(2), boarding, searching, and landing powers over foreign commissioned aircraft or ships apply only where they have on board goods other than aircraft or ship's stores laden in parts beyond the seas.
+- **Penalty deductions:** Under s.167, only costs and expenses may be deducted before paying recovered penalties into the Consolidated Fund.
 {% endlimits %}
 
 {% recall %}

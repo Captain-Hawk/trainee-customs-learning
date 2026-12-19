@@ -16,19 +16,20 @@ sources:
 
 {% floorCase %}
 - **Situation:** A customs broker requests officer attendance on a Sunday for 2 hours, applies for the annual renewal of an access pass, and requests a ruling on the classification of imported goods.
-- **Amounts involved:** On the same shift, a newly appointed Customs Officer I with 2 years of service reports for duty wearing 2 gold coloured stripes on their shoulder straps.
+- **Officer stripes:** On the same shift, a newly appointed Customs Officer I with 2 years of service reports for duty wearing 2 gold coloured stripes on their shoulder straps.
 - **Question:** What fees apply to the broker's three requests, and is the officer's uniform compliant?
 ---answer---
-- **Applying the law:** Under Customs Regulations SEVENTH SCHEDULE item 2, overtime on any Sunday or public holiday is Rs 550 per hour (Rs 1,100 for 2 hours).
-- **Legal outcome:** Under EIGHTH SCHEDULE item 2, annual renewal of an access pass is Rs 400.
-- **Calculation:** Under NINTH SCHEDULE, a ruling on classification or origin of goods is Rs 1,000.
-- **Time limit:** Under TENTH SCHEDULE item 4(a), a Customs Officer I below 5 years wears dark blue straps with the word "Customs" embroidered thereon and one gold coloured stripe, not 2 gold coloured stripes.
+- **Answer 1:** Under Customs Regulations SEVENTH SCHEDULE item 2, overtime on any Sunday or public holiday is Rs 550 per hour (Rs 1,100 for 2 hours).
+- **Answer 2:** Under EIGHTH SCHEDULE item 2, annual renewal of an access pass is Rs 400.
+- **Answer 3:** Under NINTH SCHEDULE, a ruling on classification or origin of goods is Rs 1,000.
+- **Answer 4:** Under TENTH SCHEDULE item 4(a), a Customs Officer I below 5 years wears dark blue straps with the word "Customs" embroidered thereon and one gold coloured stripe, not 2 gold coloured stripes.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** The Seventh, Eighth, Ninth, and Tenth Schedules to the Customs Regulations fix the hourly rates for overtime (SEVENTH SCHEDULE).
-- **Core principle:** Special attendance (reg.7 and 8), the fees for access passes (reg.8A) and classification or origin rulings (reg.8B).
-- **Core principle:** The prescribed uniform items and rank stripes for male and female Customs Officers (reg.3B).
+- **Overtime rates:** Overtime and special attendance are charged at fixed hourly rates, higher on Sundays and public holidays (Seventh Schedule).
+- **Access pass fees:** Access passes carry fixed fees for issue, annual renewal and replacement (Eighth Schedule).
+- **Ruling fee:** A ruling on classification or origin of goods carries a fixed fee (Ninth Schedule).
+- **Uniform:** Customs officers wear the prescribed uniform items and rank stripes, set separately for male and female officers (Tenth Schedule).
 {% endstreetRule %}
 
 {% why %}
@@ -47,7 +48,7 @@ OVERTIME RATES AND SPECIAL ATTENDANCE RATES
 
 ### What SEVENTH SCHEDULE means
 
-- The Seventh Schedule sets the fixed hourly rupee rates payable for Customs overtime and special attendance under regulations 7 and 8.
+- The Seventh Schedule sets the fixed hourly rupee rates payable for Customs overtime and special attendance under reg.7 and reg.8.
 - Overtime is charged at Rs 450 per hour on weekdays and Rs 550 per hour on Sundays or public holidays, while special attendance is charged at Rs 250 per hour.
 
 | Item | Attendance type | Rate (Rs) |
@@ -74,7 +75,7 @@ EIGHTH SCHEDULE
 
 ### What EIGHTH SCHEDULE means
 
-- The Eighth Schedule fixes the rupee fees payable for Customs access passes under regulation 8A.
+- The Eighth Schedule fixes the rupee fees payable for Customs access passes under reg.8A.
 - An initial issue costs Rs 300, while an annual renewal or a replacement for a lost or damaged pass costs Rs 400.
 
 | Item | Service | Fee (Rs) |
@@ -99,7 +100,7 @@ Ruling on classification or origin of goods 1000
 
 ### What NINTH SCHEDULE means
 
-- The Ninth Schedule fixes the fee payable under regulation 8B for a Customs ruling on the classification or origin of goods.
+- The Ninth Schedule fixes the fee payable under reg.8B for a Customs ruling on the classification or origin of goods.
 - The prescribed fee is Rs 1,000 per ruling.
 
 | Service | Fee (Rs) |
@@ -145,7 +146,7 @@ embroidered thereon embroidered thereon
 
 ### What TENTH SCHEDULE means
 
-- The Tenth Schedule prescribes the eight uniform items for proper officers under regulation 3B, listed separately for Male Customs Officers and Female Customs Officers.
+- The Tenth Schedule prescribes the eight uniform items for proper officers under reg.3B, listed separately for Male Customs Officers and Female Customs Officers.
 - It specifies the exact rank insignia on dark blue "Customs" shoulder straps—ranging from one gold coloured stripe for a Customs Officer I below 5 years up to 4 gold coloured stripes.
 - One star for a Team Leader—as well as the MRA-branded tie or scarf, black belt, tunic, and Director-General-approved cap.
 
@@ -167,10 +168,10 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- **Boundary:** SEVENTH SCHEDULE fixes hourly rates at Rs 450 (weekday), Rs 550 (Sunday or public holiday), and Rs 250 (special attendance).
-- **Boundary:** EIGHTH SCHEDULE fixes access pass fees at Rs 300 (issue) and Rs 400 (annual renewal or replacement for loss or damage).
-- **Boundary:** NINTH SCHEDULE fixes the classification or origin ruling fee at Rs 1,000.
-- **Authority required:** TENTH SCHEDULE item 8 requires the uniform cap to be as approved by the Director-General.
+- **Overtime rates:** SEVENTH SCHEDULE fixes hourly rates at Rs 450 (weekday), Rs 550 (Sunday or public holiday), and Rs 250 (special attendance).
+- **Access pass fees:** EIGHTH SCHEDULE fixes access pass fees at Rs 300 (issue) and Rs 400 (annual renewal or replacement for loss or damage).
+- **Ruling fee:** NINTH SCHEDULE fixes the classification or origin ruling fee at Rs 1,000.
+- **Uniform cap:** TENTH SCHEDULE item 8 requires the uniform cap to be as approved by the Director-General.
 {% endlimits %}
 
 {% recall %}

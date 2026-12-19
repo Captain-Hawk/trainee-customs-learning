@@ -17,26 +17,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** A ship berths at the wharf with three small addressed packages not listed on its manifest, and the shipping agent waits 8 working days before submitting manifest amendments to reconcile discrepancies with the landing account.
-- **Timing:** On the same day, the master of another vessel carrying sporting ammunition applies on Form No. 1 to break bulk before submitting a manifest, while a foreign pleasure boat has remained in Mauritius for 100 days without providing security.
+- **Bulk and pleasure boat:** On the same day, the master of another vessel carrying sporting ammunition applies on Form No. 1 to break bulk before submitting a manifest, while a foreign pleasure boat has remained in Mauritius for 100 days without providing security.
 - **Question:** What rules govern each situation?
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.23(1)–(2), the master must submit an electronic or otherwise acceptable declaration showing all small addressed packages not borne on the manifest.
-- **Legal limit:** Under reg.22(1)(b), manifest amendments must be made not later than 5 working days after berthing; late compliance attracts a penalty of 500 rupees per day (including Saturdays and public holidays) up to 5,000 rupees under reg.22(2), plus a 300-rupee fee per consignment amended under reg.22(5)(a) unless waived for just or reasonable cause under reg.22(5)(b).
-- **Legal limit:** Under reg.24, the Comptroller cannot authorise breaking bulk before report when the ship has arms, ammunition, and allied products on board.
-- **Legal limit:** For the pleasure boat staying more than 90 days in a year, reg.26(2) requires security by office cheque or bank guarantee to cover duty and taxes, and total stay cannot exceed 183 days in a year (unless just or reasonable cause applies under reg.26(4)).
+- **Answer 1:** Under Customs Regulations reg.23(1)–(2), the master must submit an electronic or otherwise acceptable declaration showing all small addressed packages not borne on the manifest.
+- **Answer 2:** Under reg.22(1)(b), manifest amendments must be made not later than 5 working days after berthing; late compliance attracts a penalty of 500 rupees per day (including Saturdays and public holidays) up to 5,000 rupees under reg.22(2), plus a 300-rupee fee per consignment amended under reg.22(5)(a) unless waived for just or reasonable cause under reg.22(5)(b).
+- **Answer 3:** Under reg.24, the Comptroller cannot authorise breaking bulk before report when the ship has arms, ammunition, and allied products on board.
+- **Answer 4:** For the pleasure boat staying more than 90 days in a year, reg.26(2) requires security by office cheque or bank guarantee to cover duty and taxes, and total stay cannot exceed 183 days in a year (unless just or reasonable cause applies under reg.26(4)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Masters and agents must reconcile (reg.22).
-- **Movement:** Amend manifest discrepancies within 5 working days of landing or berthing (300 rupees per amended consignment (reg.22).
-- **Enforcement:** 500 rupees/day late penalty up to 5,000 rupees) and separately declare small addressed packages not on the manifest (reg.22–reg.23).
-- **Movement:** Breaking bulk before report requires Form No. 1 approval (reg.22).
+- **Manifest amendments:** Masters and agents must amend manifest discrepancies within 5 working days (300 rupees per consignment; 500 rupees daily penalty up to 5,000 rupees) (reg.22).
+- **Parcels and early discharge:** Masters declare unmanifested small packages (reg.23); ships may break bulk before report on Form No. 1 unless carrying arms or ammunition (reg.24).
+- **Calling vessels:** Ships or aircraft calling only for bunker, provisions, or stores may be dispensed from making a regulation 20 report on conditions (reg.25).
+- **Pleasure boat stays:** Foreign pleasure boats must declare on Form No. 31, post security beyond 90 days, and leave within 183 days in a year (reg.26).
 {% endstreetRule %}
 
 {% why %}
-- **reg.22(1), statutory duty:** Regulation 22(1) states that it applies "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be".
-- **reg.25, statutory duty:** Regulation 25 states that it applies "for the purpose of taking provisions or stores, may be dispensed with the requirement of making a report or manifest under regulation 20 under such conditions as the Comptroller may determine".
-- **Statutory silence:** For reg.23, reg.24 and reg.26, the Regulations do not state their purpose.
+- **reg.22(1), purpose:** "to ensure the accuracy of the manifest not later than 5 working days after the time the aircraft has landed or the ship is berthed at the wharf, as the case may be".
+- **reg.25, purpose:** Under reg.25, a master "for the purpose of taking provisions or stores, may be dispensed with the requirement of making a report or manifest" under such conditions as the Comptroller may determine (the report is the one required by regulation 20).
+- For regulations 23, 24, and 26, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.22", "customs-regulations.txt" %}
@@ -74,9 +74,6 @@ determine.
 
 ### What reg.22 means
 
-- Is barred if arms or ammunition are on board (reg.24), vessels calling only for bunkers or stores may (reg.22).
-- Be dispensed from reporting (reg.25), and foreign pleasure boats must declare on Form No. 31, post security beyond 90 days (reg.22).
-- Leave within 183 days (reg.26).
 - The master or agent of an arriving aircraft or ship must account for all discrepancies between the manifest and the landing account.
 - Make all necessary manifest amendments within 5 working days after the aircraft lands or the ship berths at the wharf.
 - Missing that 5-working-day deadline triggers a penalty of 500 rupees per day (including Saturdays.
@@ -190,10 +187,10 @@ Officer cannot:
 - Cannot require security under paragraph (2) or realise security under paragraph (3) where the Director-General is satisfied the boat failed to leave at the expiry of 90 or 183 days due to just or reasonable cause (reg.26(4)).
 
 {% limits %}
-- **Time limit:** Under reg.22(1)(b) and (2), manifest amendments must be made within 5 working days of landing or berthing; the late penalty is capped at 5,000 rupees, and under reg.22(4) the recipient may object under s.24A(3) and lodge written representations with the Assessment Review Committee.
-- **Boundary:** Under reg.24, breaking bulk before report cannot be authorised if the ship or aircraft carries arms or ammunition and allied products.
-- **Boundary:** Under reg.25, dispensation from a reg.20 report applies only to an aircraft or ship calling solely for bunker, provisions, or stores.
-- **Authority required:** Under reg.26(2)–(4), pleasure boat stays are capped at 183 days in a year in aggregate, with security required after 90 days, unless just or reasonable cause is shown to the Director-General's satisfaction.
+- **Amendment deadline and cap:** Under reg.22(1)(b) and (2), manifest amendments must be made within 5 working days of landing or berthing; the late penalty is capped at 5,000 rupees, and under reg.22(4) the recipient may object under s.24A(3) and lodge written representations with the Assessment Review Committee.
+- **Arms on board:** Under reg.24, breaking bulk before report cannot be authorised if the ship or aircraft carries arms or ammunition and allied products.
+- **Calling vessel scope:** Under reg.25, dispensation from a reg.20 report applies only to an aircraft or ship calling solely for bunker, provisions, or stores.
+- **Pleasure boat overstay:** Under reg.26(2)–(4), pleasure boat stays are capped at 183 days in a year in aggregate, with security required after 90 days, unless just or reasonable cause is shown to the Director-General's satisfaction.
 {% endlimits %}
 
 {% recall %}

@@ -16,20 +16,20 @@ sources:
 
 {% floorCase %}
 - **Situation:** A delivery truck finishes unloading cargo inside the Customs Area and then parks near a covered cargo shed while the driver lights a cigarette and waits to pick up a paid fare.
-- **Parties:** Meanwhile, another truck leaves the exit gate carrying cleared goods without handing over the Comptroller's required documents to the gate officer, and an importer complains that uncontainerised cargo left on the quay overnight was damaged by rain and wants Customs to compensate him.
+- **Exit gate and quay cargo:** Meanwhile, another truck leaves the exit gate carrying cleared goods without handing over the Comptroller's required documents to the gate officer, and an importer complains that uncontainerised cargo left on the quay overnight was damaged by rain and wants Customs to compensate him.
 - **Question:** What rules apply?
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.86(1)–(3), no vehicle may ply for hire or park in the Customs Area, and after unloading goods every vehicle must immediately proceed outside the Customs Area.
-- **Legal outcome:** Under reg.89(1)–(2), no fire or naked light may be lit on any quay or covered place occupied by goods under Customs control, and no person may smoke in any shed or covered place occupied by goods under Customs control.
-- **Legal outcome:** Under reg.87, goods removed from the Customs Area must be accompanied by the documents required by the Comptroller, which must be handed over to the officer at the exit gate.
-- **Time limit:** Under reg.88(1), Customs incurs no liability for any loss of or damage to goods left on any quay (and under reg.88(2), non-sealed-container goods on the quay may be watched by an officer outside normal working days and hours at the owner's expense).
+- **Answer 1:** Under Customs Regulations reg.86(1)–(3), no vehicle may ply for hire or park in the Customs Area, and after unloading goods every vehicle must immediately proceed outside the Customs Area.
+- **Answer 2:** Under reg.89(1)–(2), no fire or naked light may be lit on any quay or covered place occupied by goods under Customs control, and no person may smoke in any shed or covered place occupied by goods under Customs control.
+- **Answer 3:** Under reg.87, goods removed from the Customs Area must be accompanied by the documents required by the Comptroller, which must be handed over to the officer at the exit gate.
+- **Answer 4:** Under reg.88(1), Customs incurs no liability for any loss of or damage to goods left on any quay (and under reg.88(2), non-sealed-container goods on the quay may be watched by an officer outside normal working days and hours at the owner's expense).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Inside the Customs Area, vehicles may not ply for hire or park (reg.86).
-- **Allowances:** Must leave immediately after loading, unloading, or passenger pick-up/drop-off (reg.86).
-- **Core principle:** Goods leaving must be accompanied by required documents handed to the exit-gate officer (reg.87).
-- **Core principle:** Goods left on a quay are at the owner's risk with no Customs liability (reg.86).
+- **Customs Area vehicles:** Vehicles may not ply for hire or park in the Customs Area and must leave immediately after loading, unloading, or passenger handling (reg.86).
+- **Exit-gate documents:** Goods removed from the Customs Area must travel with required documents handed over to the officer at the exit gate (reg.87).
+- **Goods on quays:** Goods left on a quay carry no Customs liability and may be watched outside normal hours at owner's expense unless Customs-sealed (reg.88).
+- **Fire and smoking ban:** Fires and naked lights are prohibited on quays or covered places, and smoking is prohibited in sheds holding goods under Customs control (reg.89).
 {% endstreetRule %}
 
 {% why %}
@@ -46,8 +46,6 @@ may be, every vehicle shall immediately proceed outside the Customs Area.
 
 ### What reg.86 means
 
-- May be watched outside normal hours at the owner's expense unless in a Customs-sealed container (reg.88).
-- Fires, naked lights, and smoking are prohibited around goods under Customs control (reg.89).
 - Vehicles are strictly restricted inside the Customs Area: they cannot ply for hire and they cannot park there.
 - As soon as a vehicle finishes picking up or dropping off passengers, or loading or unloading goods, it must immediately leave the Customs Area.
 
@@ -117,8 +115,8 @@ Officer cannot:
 - Cannot permit any fire, naked light, or smoking in any shed or covered place occupied by goods under Customs control (reg.89(1)–(2)).
 
 {% limits %}
-- **Time limit:** Under reg.88(2), officer watching of quay goods outside normal working days and hours at the owner's expense does not apply to goods in a container under Customs seal.
-- **Boundary:** Under reg.89(1), the fire/naked-light prohibition applies on any quay or covered place occupied by goods under Customs control; under reg.89(2), the smoking prohibition applies in any shed or covered place occupied by goods under Customs control.
+- **Sealed-container exclusion:** Under reg.88(2), officer watching of quay goods outside normal working days and hours at the owner's expense does not apply to goods in a container under Customs seal.
+- **Fire and smoking scope:** Under reg.89(1), the fire/naked-light prohibition applies on any quay or covered place occupied by goods under Customs control; under reg.89(2), the smoking prohibition applies in any shed or covered place occupied by goods under Customs control.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

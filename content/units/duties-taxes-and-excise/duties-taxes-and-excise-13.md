@@ -17,22 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** To detect unlicensed retail sales of spirits, an officer offers to buy a bottle of spirits at a suspect shop and photographs the seized bottles as evidence.
-- **Amounts involved:** Separately, a licensed importer submits a refund claim 2 years after paying excess excise duty, receives a written refusal from the Director-General, and wants to know the deadline to object and whether an upheld refund carries interest.
+- **Refund claim:** Separately, a licensed importer submits a refund claim 2 years after paying excess excise duty, receives a written refusal from the Director-General, and wants to know the deadline to object and whether an upheld refund carries interest.
 ---answer---
-- **Applying the law:** Under Excise Act s.38A, nothing in the Act renders an officer's act unlawful when, in discharging functions to detect an offence under the Act, the officer offers to buy tobacco products, spirits, alcoholic products, wine, ale, or beer.
-- **Legal outcome:** Under s.38B, section 158B of the Customs Act (photograph, video, or other image of goods as evidence) applies to excisable goods with necessary modifications.
-- **Time limit:** For the refund claim, s.52(1) allows applying within 3 years of payment (provided the amount is not less than the Fifth Schedule minimum under s.52(3)); upon written refusal under s.52(4), the claimant has 28 days to object under s.52(5)(a), the independent objection directorate must determine it within 4 months or it is deemed allowed under s.52(6)(b)–(c), and any refund carries tax-free interest at the Bank of Mauritius Key Rate under s.52(9).
+- **Answer 1:** Under Excise Act s.38A, nothing in the Act renders an officer's act unlawful when, in discharging functions to detect an offence under the Act, the officer offers to buy tobacco products, spirits, alcoholic products, wine, ale, or beer.
+- **Answer 2:** Under s.38B, section 158B of the Customs Act (photograph, video, or other image of goods as evidence) applies to excisable goods with necessary modifications.
+- **Answer 3:** For the refund claim, s.52(1) allows applying within 3 years of payment (provided the amount is not less than the Fifth Schedule minimum under s.52(3)); upon written refusal under s.52(4), the claimant has 28 days to object under s.52(5)(a), the independent objection directorate must determine it within 4 months or it is deemed allowed under s.52(6)(b)–(c), and any refund carries tax-free interest at the Bank of Mauritius Key Rate under s.52(9).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Enforcement:** Officers lawfully offering to buy tobacco or alcoholic products to detect an Excise Act offence are protected (s.38A).
-- **Core principle:** Customs Act s.158B image-evidence rules apply to excisable goods (s.38B).
-- **Duty and value:** Excess excise duty refunds may be claimed within 3 years (above the Fifth Schedule minimum) with 28-day objection, 4-month determination (s.38A).
-- **Duty and value:** Tax-free Key Rate interest (s.52).
+- **Test purchases:** An officer who offers to buy tobacco or alcoholic products to detect an Excise Act offence acts lawfully (s.38A).
+- **Image evidence:** The Customs Act section 158B rules on image evidence apply to excisable goods with necessary modifications (s.38B).
+- **Refund claims:** Excess excise duty refunds may be claimed within 3 years of payment, and objections are due within 28 days (s.52).
+- **Refund decision:** An objection is determined within 4 months, and any refund carries tax-free Key Rate interest (s.52).
 {% endstreetRule %}
 
 {% why %}
-- **s.38A, statutory duty:** Section 38A states its purpose: in the discharge of an officer's functions for the detection of an offence under the Act.
+- **s.38A, purpose:** It applies in the discharge of an officer's functions for the detection of an offence under the Act.
 - For sections 38B and 52, the Act does not state its purpose; their direct effect is to extend Customs Act image-evidence admissibility to excisable goods and provide a structured refund and objection procedure for overpaid excise duty.
 {% endwhy %}
 
@@ -164,9 +164,9 @@ Officer cannot:
 - Cannot withhold tax-free Bank of Mauritius Key Rate interest on a refund granted under s.52 (s.52(9)).
 
 {% limits %}
-- **Boundary:** Under s.38A, protection for test purchases applies only to an officer acting in the discharge of functions to detect an Excise Act offence, for tobacco products, spirits, alcoholic products, wine, ale, or beer.
-- **Time limit:** Under s.52(1) and (3), excise refund applications must be made within 3 years of payment and cannot be made for amounts below the Fifth Schedule threshold.
-- **Time limit:** Under s.52(5)–(7), objections must be filed within 28 days, determined within 4 months (or considered allowed), and appealed to the Tribunal within 28 days.
+- **Test purchases:** Under s.38A, protection for test purchases applies only to an officer acting in the discharge of functions to detect an Excise Act offence, for tobacco products, spirits, alcoholic products, wine, ale, or beer.
+- **Refund application:** Under s.52(1) and (3), excise refund applications must be made within 3 years of payment and cannot be made for amounts below the Fifth Schedule threshold.
+- **Objection and appeal:** Under s.52(5)–(7), objections must be filed within 28 days, determined within 4 months (or considered allowed), and appealed to the Tribunal within 28 days.
 {% endlimits %}
 
 {% recall %}

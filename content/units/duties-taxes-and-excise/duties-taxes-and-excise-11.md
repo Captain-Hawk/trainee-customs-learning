@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** Acting on reasonable suspicion that a van is carrying illicitly distilled alcohol, an excise officer stops and searches the vehicle, finds unmarked spirit containers, arrests the driver without a warrant, searches the driver, and seizes both the van and the alcohol.
-- **Parties:** The officer asks how long the driver may be held before referral to the Police, when a notice of seizure must be served, and what to do if the seized alcohol is suspected to be injurious to health.
+- **Officer's questions:** The officer asks how long the driver may be held before referral to the Police, when a notice of seizure must be served, and what to do if the seized alcohol is suspected to be injurious to health.
 ---answer---
-- **Applying the law:** Under Excise Act s.32(1), an officer may stop and search any vehicle upon reasonable suspicion of evidence of an offence under the Act (failing to stop or permit search is an offence under s.32(2)).
-- **Consequence:** Under s.33(1)–(3), an officer may arrest without warrant a person reasonably suspected of having committed or being about to commit an offence, search the arrested person without warrant, and must refer the person to the Police as soon as practicable and at any rate within 24 hours of arrest.
-- **Time limit:** Under s.34(1)–(2), the officer may seize the excisable goods and vehicle, and the Director-General must serve a notice of seizure stating the reasons within 21 days of seizure.
-- **Legal outcome:** If the Director-General reasonably suspects the seized excisable goods contain a substance that renders or is likely to render them injurious to health, s.34(5) allows causing the goods to be destroyed.
+- **Answer 1:** Under Excise Act s.32(1), an officer may stop and search any vehicle upon reasonable suspicion of evidence of an offence under the Act (failing to stop or permit search is an offence under s.32(2)).
+- **Answer 2:** Under s.33(1)–(3), an officer may arrest without warrant a person reasonably suspected of having committed or being about to commit an offence, search the arrested person without warrant, and must refer the person to the Police as soon as practicable and at any rate within 24 hours of arrest.
+- **Answer 3:** Under s.34(1)–(2), the officer may seize the excisable goods and vehicle, and the Director-General must serve a notice of seizure stating the reasons within 21 days of seizure.
+- **Answer 4:** If the Director-General reasonably suspects the seized excisable goods contain a substance that renders or is likely to render them injurious to health, s.34(5) allows causing the goods to be destroyed.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Officer powers:** The Director-General may issue a prescribed search warrant on reasonable suspicion (s.30), with officers entitled to police (s.30).
-- **Officer powers:** Other assistance (s.31); officers may on reasonable suspicion stop and search vehicles (s.32), arrest (s.30).
-- **Officer powers:** Search suspects without warrant provided they refer them to Police within 24 hours (s.33).
-- **Core principle:** Seize suspect goods, apparatus, or vehicles with a 21-day notice of seizure stating reasons (s.34).
+- **Search warrants:** On reasonable suspicion of an offence, the Director-General may issue a prescribed search warrant (s.30), with officers entitled to police and other assistance (s.31).
+- **Vehicle searches:** An officer may stop and search any vehicle upon reasonable suspicion to ascertain whether it contains evidence of an offence (s.32).
+- **Warrantless arrest:** An officer may arrest and search suspects without warrant on reasonable suspicion, referring them to Police within 24 hours (s.33).
+- **Seizure and notice:** Officers may seize suspect goods, apparatus, or vehicles and must serve a notice of seizure stating reasons within 21 days (s.34).
 {% endstreetRule %}
 
 {% why %}
-- **s.32(1), statutory duty:** Section 32(1) states its purpose: ascertaining whether a vehicle contains any evidence of the commission of an offence under the Act.
-- For sections 30, 31, 33, and 34, the Act does not state its purpose; their direct effect is to equip officers with warrant-based premises search, vehicle stop-and-search, warrantless arrest/search, and seizure/disposal powers.
+- **s.32(1), purpose:** "for the purpose of ascertaining whether it contains any evidence of the commission of an offence under this Act".
+- For sections 30, 31, 33, and 34, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.30", "excise-act.txt" %}
@@ -169,11 +169,11 @@ Officer cannot:
 - Cannot sell wasting non-perishable goods that are the subject matter of criminal proceedings without the consent of the person (s.34(4)(a)(ii)(A)).
 
 {% limits %}
-- **Authority required:** Under s.30, s.32(1), s.33(1), and s.34(1), warrant issue, vehicle search, arrest, and seizure each require reasonable suspicion of an Excise Act offence.
-- **Time limit:** Under s.33(3), every arrested person must be referred to the Police as soon as practicable and at any rate within 24 hours.
-- **Time limit:** Under s.34(2), the notice of seizure stating reasons must be served within 21 days of seizure.
-- **Time limit:** Under s.34(3), the claimant has 1 month to give written notice of claim and 3 months from that notice to enter a court action.
-- **Authority required:** Under s.34(4)(a)(ii)(A), selling wasting (non-perishable) goods in criminal proceedings requires the person's consent.
+- **Reasonable suspicion threshold:** Under s.30, s.32(1), s.33(1), and s.34(1), warrant issue, vehicle search, arrest, and seizure each require reasonable suspicion of an Excise Act offence.
+- **Police referral deadline:** Under s.33(3), every arrested person must be referred to the Police as soon as practicable and at any rate within 24 hours.
+- **Seizure notice deadline:** Under s.34(2), the notice of seizure stating reasons must be served within 21 days of seizure.
+- **Claimant challenge deadlines:** Under s.34(3), the claimant has 1 month to give written notice of claim and 3 months from that notice to enter a court action.
+- **Wasting goods consent:** Under s.34(4)(a)(ii)(A), selling wasting (non-perishable) goods in criminal proceedings requires the person's consent.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

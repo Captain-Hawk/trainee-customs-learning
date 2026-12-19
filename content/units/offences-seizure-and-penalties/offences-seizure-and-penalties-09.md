@@ -20,22 +20,22 @@ sources:
 - **Situation:** During an inspection, officers find a still together with wash on unlicensed premises, and a licensed operator who had his licence revoked with immediate effect refuses to surrender the licence within 7 days and tears down the revocation notice posted on the premises.
 - **Question:** What evidentiary rules, offences, and penalties apply?
 ---answer---
-- **Applying the law:** Under Excise Act s.47(c), the presence of a still together with wash on any premises is evidence of unlawful distillation of excisable goods unless the contrary is proved.
-- **Consequence:** Tearing down a revocation notice affixed under s.49(2)(c) is an offence under s.45(2)(g), and failing to surrender a revoked licence within 7 days of notification is an offence under s.49(7)–(8).
-- **Consequence:** Where no specific penalty is provided, s.48(1) imposes a fine up to 50,000 rupees and up to 2 years' imprisonment, plus payment of any excise duty, customs duty, VAT, and licence fee due (s.48(2)).
-- **Time limit:** If the licensee wishes to contest an immediate revocation, he has 14 days to submit written reasons for reinstatement (s.49(4)).
+- **Answer 1:** Under Excise Act s.47(c), the presence of a still together with wash on any premises is evidence of unlawful distillation of excisable goods unless the contrary is proved.
+- **Answer 2:** Tearing down a revocation notice affixed under s.49(2)(c) is an offence under s.45(2)(g), and failing to surrender a revoked licence within 7 days of notification is an offence under s.49(7)–(8).
+- **Answer 3:** Where no specific penalty is provided, s.48(1) imposes a fine up to 50,000 rupees and up to 2 years' imprisonment, plus payment of any excise duty, customs duty, VAT, and licence fee due (s.48(2)).
+- **Answer 4:** If the licensee wishes to contest an immediate revocation, he has 14 days to submit written reasons for reinstatement (s.49(4)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Excise Act s.45 covers unauthorized entry to locked factories, false declarations, non-payment, and notice removal (s.45).
-- **Core principle:** Claimants must prove a seizure was illegal (s.46).
-- **Core principle:** S.47 sets evidentiary rules for alcoholometers, factory goods, stills with wash, and Director-General certificates (s.45).
-- **Core principle:** Default penalties are up to 50,000 rupees and 2 years plus unpaid duties/fees (s.48).
+- **Offences:** Unauthorised entry to locked factories, false declarations, non-payment and removing notices are offences (s.45).
+- **Seizure and evidence:** A claimant must prove a seizure was illegal (s.46), and alcoholometers, stills with wash and factory goods are subject to special evidence rules (s.47).
+- **Default penalty:** Offences with no set penalty carry up to 50,000 rupees fine, 2 years' prison and unpaid duties and fees (s.48).
+- **Licence action:** The licensing authority may suspend, revoke or cancel a licence, and the licensee has 14 days to give written reasons (s.49).
 {% endstreetRule %}
 
 {% why %}
-- **s.49(2), statutory duty:** Section 49(2) states that authority shall "affix a notice of the revocation or cancellation in a conspicuous place of the licensed premises during a period of 14 days as from the date of the revocation or cancellation".
-- **Statutory aim:** For s.45, s.46, s.47, s.48 and s.50, the Act does not state their purpose.
+- **s.49(2):** The authority shall "affix a notice of the revocation or cancellation in a conspicuous place of the licensed premises during a period of 14 days as from the date of the revocation or cancellation".
+- **No stated purpose:** For s.45, s.46, s.47, s.48 and s.50, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.45", "excise-act.txt" %}

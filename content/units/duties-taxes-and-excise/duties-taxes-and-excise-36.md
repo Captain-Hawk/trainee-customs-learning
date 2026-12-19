@@ -15,21 +15,19 @@ sources:
 - **Situation:** A local manufacturer removes an ad valorem excisable beverage from its factory under section 4(2) and asks whether it can deduct a 10% trade discount from the selling price before calculating excise duty, while a second importer brings in bulk spirits for local bottling and asks whether excise duty is payable at importation or after bottling.
 - **Question:** How does the First Schedule answer both questions?
 ---answer---
-- **Applying the law:** Under paragraph (5)(b)(iii) of the First Schedule, when determining the ad valorem selling price of locally manufactured excisable goods, it is assumed that no discount, rebate, or allowance is granted, so the 10% trade discount cannot be deducted (First Schedule, para (5)(b)(iii)).
-- **Calculation:** For the bulk spirits imported for bottling, paragraph (5)(c) provides that excise duty is payable after bottling at the time the goods are removed from the factory for home consumption, at the rate applicable to the goods imported in bulk (First Schedule, para (5)(c)).
+- **Answer 1:** Under paragraph (5)(b)(iii) of the First Schedule, when determining the ad valorem selling price of locally manufactured excisable goods, it is assumed that no discount, rebate, or allowance is granted, so the 10% trade discount cannot be deducted (First Schedule, para (5)(b)(iii)).
+- **Answer 2:** For the bulk spirits imported for bottling, paragraph (5)(c) provides that excise duty is payable after bottling at the time the goods are removed from the factory for home consumption, at the rate applicable to the goods imported in bulk (First Schedule, para (5)(c)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Read every First Schedule rate row from left to right—Column 1 links the product to its Customs Tariff (FIRST SCHEDULE).
-- **Core principle:** Act heading and H.S (FIRST SCHEDULE).
-- **Core principle:** code, Column 2 describes the goods, Column 3 gives the statistical unit, Column 4 sets the taxable base (FIRST SCHEDULE).
-- **Core principle:** Column 5 gives the rate—and always look up the current rate directly in `sources/pdf/ExciseAct1994.pdf` (FIRST SCHEDULE).
+- **Five-column tariff layout:** Read every Part I rate row left to right from Column 1 heading and H.S. code through Column 5 excise duty rate (FIRST SCHEDULE).
+- **Taxable base rules:** Column 4 sets the taxable base using Customs Act valuation for imports or arm's-length manufacturer price with no discounts (FIRST SCHEDULE).
+- **Current rate lookup:** Always verify the current excise duty rate for excisable goods directly in `sources/pdf/ExciseAct1994.pdf` and check red-text notes (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** The First Schedule opens with the phrase "For the purposes of this Schedule –" to define how heading numbers, H.S.
-- **Statutory aim:** codes, value at importation, absolute alcohol, and ad valorem taxable bases are interpreted across the rate tables.
-- **Statutory aim:** The Act does not otherwise state a separate policy purpose for the Schedule.
+- **FIRST SCHEDULE, purpose:** Opens with "For the purposes of this Schedule –" to define heading numbers, H.S. codes, value at importation, absolute alcohol, and ad valorem taxable bases.
+- The Act does not otherwise state a separate policy purpose for the Schedule.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}

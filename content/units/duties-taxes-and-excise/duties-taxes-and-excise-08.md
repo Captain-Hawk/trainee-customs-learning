@@ -17,19 +17,19 @@ sources:
 
 {% floorCase %}
 - **Situation:** During an inspection of a licensed distillery, an officer discovers that the licensee has relocated a distillation tank without written authorisation, is storing wash at an unapproved off-site warehouse, and plans to transfer alcohol from the distillery to another premises without prescribed transfer documents.
-- **Parties:** The officer also wants to take a free sample of the manufactured spirit for laboratory analysis.
+- **Sampling request:** The officer also wants to take a free sample of the manufactured spirit for laboratory analysis.
 ---answer---
-- **Applying the law:** Relocating factory apparatus other than a cask without the Director-General's written authorisation violates Excise Act s.17(b).
-- **Legal outcome:** Storing wash anywhere other than a factory where wash may be used in manufacturing excisable goods violates s.18(b).
-- **Legal outcome:** Transferring alcohol from a distillery to another place in Mauritius without prescribed supporting documents violates s.19(2)(b).
-- **Legal outcome:** Under s.20(1), the Director-General (or a person authorised by the Permanent Secretary) may take a reasonable quantity of any excisable goods other than leaf tobacco, free of charge, as a sample for analysis or control from any person found in possession of the goods.
+- **Answer 1:** Relocating factory apparatus other than a cask without the Director-General's written authorisation violates Excise Act s.17(b).
+- **Answer 2:** Storing wash anywhere other than a factory where wash may be used in manufacturing excisable goods violates s.18(b).
+- **Answer 3:** Transferring alcohol from a distillery to another place in Mauritius without prescribed supporting documents violates s.19(2)(b).
+- **Answer 4:** Under s.20(1), the Director-General (or a person authorised by the Permanent Secretary) may take a reasonable quantity of any excisable goods other than leaf tobacco, free of charge, as a sample for analysis or control from any person found in possession of the goods.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Excisable goods other than leaf tobacco may be manufactured only in a factory by a prescribed or Director-General-approved process (s.16).
-- **Core principle:** Factory alterations or moving non-cask apparatus require written authorisation (s.17).
-- **Core principle:** Molasses, sugar cane juice, and wash may be possessed only at permitted sites (s.18).
-- **Core principle:** Stills require a licence and transfers of molasses, wash, stills, or distillery alcohol require prescribed documents (s.19).
+- **Factory manufacture:** Excisable goods other than leaf tobacco may be manufactured only in a factory by a prescribed or approved process (s.16).
+- **Factory alterations:** Altering a factory or moving non-cask apparatus requires written authorisation (s.17), and molasses, cane juice, and wash require permitted sites (s.18).
+- **Stills and transfers:** Possessing or using a still requires a licence, and transferring molasses, wash, stills, or distillery alcohol requires prescribed documents (s.19).
+- **Free sampling:** Officers may take a reasonable quantity of excisable goods other than leaf tobacco free of charge for analysis or control (s.20).
 {% endstreetRule %}
 
 {% why %}
@@ -48,7 +48,6 @@ prescribed, in accordance with a process approved by the Director-General.
 
 ### What s.16 means
 
-- And officers may take reasonable free samples for analysis or control (s.20).
 - No one may manufacture excisable goods (other than leaf tobacco) outside a licensed factory.
 - The manufacturing must follow either a prescribed process or, where none is prescribed, a process approved by the Director-General.
 
@@ -153,11 +152,11 @@ Officer cannot:
 - Cannot take an unreasonable quantity or take leaf tobacco as a free sample, or authorise experimental leaf tobacco removal in packages exceeding 5 kilogrammes or without the Tobacco Board's recommendation (s.20(1), (3)).
 
 {% limits %}
-- **Boundary:** Under s.16, the factory and approved-process requirement excludes leaf tobacco.
-- **Boundary:** Under s.17(b), casks are excluded from the prohibition on moving factory apparatus without written authorisation.
-- **Authority required:** Under s.18, molasses and sugar cane juice are permitted at a distillery, sugar factory premises, or Director-General-approved storage place, and wash at a factory where it may be used in manufacture.
-- **Boundary:** Under s.20(1), free sampling is limited to a reasonable quantity of excisable goods other than leaf tobacco, and only for analysis or control.
-- **Boundary:** Under s.20(3), experimental leaf tobacco removals require Tobacco Board recommendation and are limited to packages not exceeding 5 kilogrammes.
+- **Leaf tobacco exclusion:** Under s.16, the factory and approved-process requirement excludes leaf tobacco.
+- **Cask exception:** Under s.17(b), casks are excluded from the prohibition on moving factory apparatus without written authorisation.
+- **Permitted storage sites:** Under s.18, molasses and sugar cane juice are permitted at a distillery, sugar factory premises, or Director-General-approved storage place, and wash at a factory where it may be used in manufacture.
+- **Free sampling scope:** Under s.20(1), free sampling is limited to a reasonable quantity of excisable goods other than leaf tobacco, and only for analysis or control.
+- **Experimental tobacco cap:** Under s.20(3), experimental leaf tobacco removals require Tobacco Board recommendation and are limited to packages not exceeding 5 kilogrammes.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

@@ -17,18 +17,19 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed manufacturer of medicinal tinctures wants to remove alcohol from the factory storeroom to manufacture a new herbal tincture and then deliver the finished bottles to pharmacies.
-- **Key facts:** The manufacturer has not yet obtained prior approval from the Permanent Secretary, and the bottles have no certificate from the Chief Government Analyst.
-- **Parties:** An officer is asked whether the manufacture and delivery can proceed.
+- **Missing approvals:** The manufacturer has not yet obtained prior approval from the Permanent Secretary, and the bottles have no certificate from the Chief Government Analyst.
+- **Question:** An officer is asked whether the manufacture and delivery can proceed.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.31, alcohol in the factory storeroom may only be removed for the manufacture of medicinal tinctures or drugs.
-- **Legal limit:** Under reg.32(a) and (b), manufacture is prohibited unless it takes place under the direct supervision of a pharmacist and has been previously approved by the Permanent Secretary.
-- **Legal limit:** Furthermore, under reg.33(1), removal requires sealed vessels labelled with the manufacturer's name and the supervising pharmacist's name and signature, and under reg.33(2), the Director-General cannot allow delivery without a certificate from the Chief Government Analyst confirming the product cannot be used as a substitute for rum or local rum.
+- **Answer:** Under Excise Regulations reg.31, alcohol in the factory storeroom may only be removed for the manufacture of medicinal tinctures or drugs.
+- **Pharmacist and approval:** Under reg.32(a) and (b), manufacture is prohibited unless it takes place under the direct supervision of a pharmacist and has been previously approved by the Permanent Secretary.
+- **Sealing and certificate:** Furthermore, under reg.33(1), removal requires sealed vessels labelled with the manufacturer's name and the supervising pharmacist's name and signature, and under reg.33(2), the Director-General cannot allow delivery without a certificate from the Chief Government Analyst confirming the product cannot be used as a substitute for rum or local rum.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Manufacturers must keep approved records of raw materials, production (reg.30).
-- **Regime:** Warehouse movements (reg.30) plus an annual auditor-certified stocktaking (reg.30A), while medicinal tinctures or drugs require Permanent Secretary approval (reg.30).
-- **Core principle:** Direct pharmacist supervision, sealed signed labels, and a Chief Government Analyst non-substitute certificate before delivery (reg.31–33).
+- **Manufacturer records:** Manufacturers must keep records of raw materials, goods made and warehouse deposits and removals in the form the Director-General approves (reg.30).
+- **Annual stocktaking:** Every manufacturer must stocktake once a year and submit an auditor-certified stock statement to the Director-General (reg.30A).
+- **Tincture manufacture:** Medicinal tinctures and drugs need direct pharmacist supervision and prior Permanent Secretary approval (reg.32), and store-room alcohol may leave only for this use (reg.31).
+- **Delivery:** Removal needs sealed, labelled vessels, and delivery needs a Chief Government Analyst certificate that the product cannot substitute for rum (reg.33).
 {% endstreetRule %}
 
 {% why %}

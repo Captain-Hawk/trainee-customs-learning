@@ -17,25 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A distiller receives a transferred still and makes the required declaration under regulation 63(3)(b), but no seals have been affixed to the still yet.
-- **Documents:** Two weeks after receiving a licence to possess another still, the distiller still has not stamped it as directed by the Director-General, and a farmer arrives to remove wash residue from the distillery's wash vats for manure without giving prior written notice.
-- **Parties:** An officer inspects the distillery.
+- **Stamping and wash residue:** Two weeks after receiving a licence to possess another still, the distiller still has not stamped it as directed by the Director-General, and a farmer arrives to remove wash residue from the distillery's wash vats for manure without giving prior written notice.
+- **Officer review:** An officer inspects the distillery.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.64(1) and reg.65(1), the Director-General cannot register a person in possession of a still unless seals have been affixed to the still.
-- **Time limit:** Under reg.66, a person licensed or authorised to possess a still must have the required stamp or impression marked, stamped, or affixed within 7 days of issue of the licence or authorisation, so two weeks is overdue.
-- **Legal outcome:** Under reg.67, anyone wishing to remove residue of wash from a distillery's wash vats for manure or another lawful purpose must first give prior written notice to the Director-General stating the quantity required.
+- **Answer 1:** Under Excise Regulations reg.64(1) and reg.65(1), the Director-General cannot register a person in possession of a still unless seals have been affixed to the still.
+- **Answer 2:** Under reg.66, a person licensed or authorised to possess a still must have the required stamp or impression marked, stamped, or affixed within 7 days of issue of the licence or authorisation, so two weeks is overdue.
+- **Answer 3:** Under reg.67, anyone wishing to remove residue of wash from a distillery's wash vats for manure or another lawful purpose must first give prior written notice to the Director-General stating the quantity required.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** A person in possession of a still cannot be registered until seals are affixed (reg.64–65), must stamp the (reg.64).
-- **Core principle:** Still within 7 days of authorisation (reg.66), must give prior written notice before removing molasses or wash residue (reg.67).
-- **Core principle:** Must equip distilleries, storerooms, and transparent discharge boxes with fastenings for both Customs and manufacturer locks (reg.68).
+- **Still registration and seals:** A person in possession of a still cannot be registered until seals are affixed to the still (reg.64, reg.65).
+- **Stamping deadline:** A person authorised to possess a still must mark or stamp it as directed within 7 days (reg.66).
+- **Molasses and wash removal:** Removing molasses or wash residue for manure or another lawful purpose requires prior written notice stating the quantity (reg.67).
+- **Dual-lock fastenings:** Distilleries, storerooms, and transparent discharge boxes must have proper fastenings for both Customs and manufacturer locks (reg.68).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Their direct effect is to control still registration, sealing, and identification, require prior notice for molasses and wash residue removals, and enforce physical dual-lock security in distilleries.
-- **reg.65(2), statutory duty:** Regulation 65(2) states that the Director-General shall "affix seals to the still".
-- **reg.67, statutory duty:** Regulation 67 states that it applies "for the purpose of using them as manure or in the manufacture of manure or for any other lawful purpose shall give a prior notice, in writing, to the Director-General stating the quantity of molasses or residue of wash required".
-- **Statutory silence:** For reg.64, reg.66 and reg.68, the Regulations do not state their purpose.
+- **reg.65(2):** The Director-General shall "affix seals to the still".
+- **reg.67, purpose:** Applies "for the purpose of using them as manure or in the manufacture of manure or for any other lawful purpose".
+- For reg.64, reg.66 and reg.68, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.64", "excise-regulations.txt" %}

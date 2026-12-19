@@ -18,26 +18,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** An outgoing passenger at the airport makes no currency declaration, but a proper officer reasonably suspects that the passenger is carrying more than 500,000 rupees in foreign banknotes linked to money laundering.
-- **Documents:** The passenger refuses to make a declaration when required by the officer.
-- **Parties:** On the same shift, an importer asks whether a small personal consignment of non-commercial goods in a passenger's luggage can be suspended under Part VIA for alleged trademark infringement.
+- **Refusal to declare:** The passenger refuses to make a declaration when required by the officer.
+- **Luggage question:** On the same shift, an importer asks whether a small personal consignment of non-commercial goods in a passenger's luggage can be suspended under Part VIA for alleged trademark infringement.
 ---answer---
-- **Applying the law:** Under Customs Act s.131A(1A)(b), where a person does not declare and the proper officer reasonably suspects the amount exceeds 500,000 rupees or may involve money laundering, the officer must require a declaration.
-- **Legal outcome:** Because the passenger refuses, the officer may question the passenger and inspect travel documents (s.131A(2)) and detain and search the passenger under s.132 (s.131A(3)(a)); if money laundering is reasonably suspected, the officer must forthwith inform the FIU, Police, Financial Crimes Commission, or Counterterrorism Unit and detain the currency for investigation (s.131A(4)(a)–(b)).
-- **Legal outcome:** For the passenger's luggage, Part VIA does not apply to small quantities of non-commercial goods intended for personal use in a passenger's luggage (s.66DA(1)(a)).
+- **Answer 1:** Under Customs Act s.131A(1A)(b), where a person does not declare and the proper officer reasonably suspects the amount exceeds 500,000 rupees or may involve money laundering, the officer must require a declaration.
+- **Detention and referral:** Because the passenger refuses, the officer may question the passenger and inspect travel documents (s.131A(2)) and detain and search the passenger under s.132 (s.131A(3)(a)); if money laundering is reasonably suspected, the officer must forthwith inform the FIU, Police, Financial Crimes Commission, or Counterterrorism Unit and detain the currency for investigation (s.131A(4)(a)–(b)).
+- **Answer 2:** For the passenger's luggage, Part VIA does not apply to small quantities of non-commercial goods intended for personal use in a passenger's luggage (s.66DA(1)(a)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** IP suspensions expire after 10 working days (3 working days for refrigerated goods) unless legal proceedings are notified (s.66C).
-- **Core principle:** With exemptions for personal luggage and pre-notice authentic goods (s.66C–s.66E).
-- **Duty and value:** Cross-border movements of currency, bearer instruments, precious stones/metals, or high-value goods over 500,000 rupees require declaration (s.66C).
-- **Enforcement:** Trigger detention powers (s.131A), while selected prohibited goods carry an administrative penalty up to 100,000 rupees and possible re-export (s.156A).
+- **Suspension duration:** IP suspensions expire after 10 working days (3 working days for refrigerated goods) unless legal proceedings are notified in writing (s.66C).
+- **IP exclusions:** Parties may inspect or sample suspended goods, while personal luggage and pre-notice authentic goods are excluded from Part VIA (s.66D, s.66DA).
+- **Currency declarations:** Cross-border movements of currency, bearer instruments, precious stones, metals, or high-value goods over 500,000 rupees require declaration and allow detention (s.131A).
+- **Selected prohibitions:** Importing selected prohibited goods carries a written penalty up to 100,000 rupees and possible re-export with tax refund (s.156A).
 {% endstreetRule %}
 
 {% why %}
-- **s.66C, statutory duty:** Section 66C does not state its purpose.
-- **s.131A(3), statutory duty:** Section 131A(3) states that it applies "so as to allow for an investigation to be carried out by the Director-General".
-- **s.156A, statutory duty:** Section 156A does not state its purpose.
-- **Statutory aim:** For s.66D, s.66DA and s.66E, the Act does not state their purpose.
+- **s.131A(4)(b), purpose:** "so as to allow for an investigation to be carried out by the Director-General".
+- For s.66C, s.66D, s.66DA, s.66E, and s.156A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.66C", "customs-act.txt" %}
@@ -444,7 +442,7 @@ Officer cannot:
 - **Time limit:** Under s.66C(1)–(2), suspended goods must be released after 10 working days (3 working days for refrigerated goods) if no written notice of legal proceedings is received, subject to a single extension of up to 10 working days in appropriate cases.
 - **Time limit:** Under s.66DA(1)–(2), Part VIA does not apply to small non-commercial personal quantities in luggage or small consignments, or to pre-notice authentic goods; if the right holder does not respond to an authenticity request within 5 working days, the goods must be cleared.
 - **Boundary:** Under s.131A(1), the mandatory cross-border declaration threshold is more than 500,000 rupees (or prescribed amount/foreign currency equivalent under s.7 of the Customs Tariff Act).
-- **Time limit:** Under s.131A(5), the fine on conviction is at least 20% of the whole amount subject matter of the offence, not exceeding 5 million rupees, plus imprisonment up to 5 years.
+- **Conviction penalty:** Under s.131A(5), the fine on conviction is at least 20% of the whole amount subject matter of the offence, not exceeding 5 million rupees, plus imprisonment up to 5 years.
 - **Boundary:** Under s.156A(1) and (4), the penalty for selected prohibited goods cannot exceed 100,000 rupees, and the importer may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
 - **Where the law is silent:** The law is silent on this: how long the Director-General's investigation under s.131A(4)(b) may last before remitting detained assets to the relevant investigatory body.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).

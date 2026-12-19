@@ -17,26 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** Officers receive reasonable suspicion that a van leaving the port premises carries restricted goods, and they also suspect an unlicensed private warehouse in town holds undeclared imports.
-- **Parties:** Inside the customs examination hall, a displayed sign prohibits electronic communication devices, yet a visitor refuses an officer's direction to stop using his mobile phone.
+- **Phone refusal:** Inside the customs examination hall, a displayed sign prohibits electronic communication devices, yet a visitor refuses an officer's direction to stop using his mobile phone.
 - **Question:** What powers apply to the van, the visitor, and the warehouse?
 ---answer---
-- **Applying the law:** An officer may, upon reasonable suspicion, stop and search the van within the port premises (s.133(1)) or outside the customs area (s.134(1)); failure to stop or permit the search is an offence (s.133(2), s.134(2)).
-- **Consequence:** Because a prohibition sign is displayed under s.134A(2), a proper officer may direct the visitor to stop using the phone, and refusal is an offence carrying a fine up to 100,000 rupees (s.134A(3)–(4)).
-- **Consequence:** For the unlicensed private warehouse, the Director-General must issue a search warrant in the Second Schedule form on reasonable suspicion of an offence (s.135(1)); only licensed premises may be searched without a warrant (s.135(2)).
+- **Answer 1:** An officer may, upon reasonable suspicion, stop and search the van within the port premises (s.133(1)) or outside the customs area (s.134(1)); failure to stop or permit the search is an offence (s.133(2), s.134(2)).
+- **Answer 2:** Because a prohibition sign is displayed under s.134A(2), a proper officer may direct the visitor to stop using the phone, and refusal is an offence carrying a fine up to 100,000 rupees (s.134A(3)–(4)).
+- **Answer 3:** For the unlicensed private warehouse, the Director-General must issue a search warrant in the Second Schedule form on reasonable suspicion of an offence (s.135(1)); only licensed premises may be searched without a warrant (s.135(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Officer powers:** Officers may stop and search vehicles on reasonable suspicion inside or outside a customs area (s.133–s.134), direct persons (s.133).
-- **Core principle:** To stop using electronic communication devices where a prohibition sign is displayed (s.134A).
-- **Officer powers:** Search premises under a Director-General's warrant—or without a warrant for licensed premises—with police or other assistance (s.135–s.136).
+- **Vehicle stops:** Officers may stop and search vehicles on reasonable suspicion inside or outside a customs area for dutiable or prohibited goods (s.133, s.134).
+- **Electronic devices:** Where a prohibition sign is displayed, a proper officer may direct any person to stop using an electronic communication device (s.134A).
+- **Premises searches:** Officers may search premises under a Director-General's warrant—or without a warrant for licensed premises—with police or other assistance (s.135, s.136).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Sections 133(1) and 134(1) state their purpose: for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained in the vehicle.
-- **s.133(1), statutory duty:** Section 133(1) states that it applies "for the purpose of ascertaining whether any dutiable goods, or any prohibits or restricted imports or exports, are contained therein".
-- **s.134(1), statutory duty:** Section 134(1) states that it applies "for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained therein".
-- **s.134A(1), statutory duty:** Section 134A(1) states that the Director-General shall "display a sign indicating that the use of any electronic communication device is prohibited".
-- **Statutory aim:** For s.135 and s.136, the Act does not state their purpose.
+- **s.133(1), purpose:** "for the purpose of ascertaining whether any dutiable goods, or any prohibits or restricted imports or exports, are contained therein".
+- **s.134(1), purpose:** "for the purpose of ascertaining whether any dutiable goods, or any prohibited or restricted imports or exports, are contained therein".
+- **s.134A(2):** The Director-General shall "display a sign indicating that the use of any electronic communication device is prohibited".
+- For s.135 and s.136, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.133", "customs-act.txt" %}

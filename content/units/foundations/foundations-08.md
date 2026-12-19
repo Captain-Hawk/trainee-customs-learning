@@ -17,22 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** On a Friday at 15.30 hours, a shipping agent submits Form No. 1 requesting customs officers to supervise container unloading at the port that evening without making any deposit.
-- **Timing:** The agent claims that because the airport operates 24 hours a day, port attendance requests can be lodged at any time on weekdays.
+- **Agent argument:** The agent claims that because the airport operates 24 hours a day, port attendance requests can be lodged at any time on weekdays.
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.4(a), 24-hour day-and-night availability applies at an airport for passenger clearance and loading and unloading of cargo, whereas port loading and unloading hours under reg.4(b)(ii) run from 07.00 to 10.00 hours and 11.00 to 15.00 hours on Mondays to Fridays.
-- **Time limit:** Under reg.5(2) and (4), an application for out-of-hours attendance on Form No. 1 must be made on a weekday before 15.00 hours (or Saturday before noon), specify the period required, and be accompanied by a deposit determined to cover all charges and expenses.
+- **Answer 1:** Under Customs Regulations reg.4(a), 24-hour day-and-night availability applies at an airport for passenger clearance and loading and unloading of cargo, whereas port loading and unloading hours under reg.4(b)(ii) run from 07.00 to 10.00 hours and 11.00 to 15.00 hours on Mondays to Fridays.
+- **Answer 2:** Under reg.5(2) and (4), an application for out-of-hours attendance on Form No. 1 must be made on a weekday before 15.00 hours (or Saturday before noon), specify the period required, and be accompanied by a deposit determined to cover all charges and expenses.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** The Customs flag is a square blue flag with bold white "MAURITIUS Customs" lettering (reg.3), officers wear the (reg.3).
-- **Core principle:** Tenth Schedule uniform (reg.3B), normal public attendance follows the reg.4 schedule (reg.3).
-- **Core principle:** Out-of-hours or special attendance requires Form No. 1, a deposit (reg.3).
-- **Core principle:** Filing before 15.00 hours on weekdays or noon on Saturdays (reg.5).
+- **Customs flag:** The Customs flag is a square blue flag printed with bold white "MAURITIUS Customs" lettering (reg.3).
+- **Officer uniform:** Every proper officer must wear the prescribed uniform on duty (reg.3B).
+- **Public attendance hours:** Standard public attendance at airports, ports, and offices follows the prescribed weekday and Saturday schedule (reg.4).
+- **Out-of-hours requests:** Out-of-hours or special attendance requires Form No. 1, a deposit, and filing before 15.00 hours weekdays or noon Saturdays (reg.5).
 {% endstreetRule %}
 
 {% why %}
-- **reg.5(3), statutory duty:** Regulation 5(3) states that The Comptroller shall "determine what is to be deemed special attendance".
-- **Statutory silence:** For reg.3, reg.3A, reg.3B and reg.4, the Regulations do not state their purpose.
+- **reg.5(3), purpose:** The Comptroller shall "determine what is to be deemed special attendance".
+- For reg.3, reg.3A, reg.3B and reg.4, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.3", "customs-regulations.txt" %}
@@ -195,9 +195,9 @@ Officer cannot:
 - Cannot accept an out-of-hours or special attendance application that is not made on Form No. 1 with the required deposit, does not specify the period required, or is lodged after 15.00 hours on a weekday or after noon on a Saturday (reg.5(2), (4)).
 
 {% limits %}
-- **Authority required:** Under reg.4(b), standard attendance hours apply only on days other than public holidays unless otherwise authorised by the Director-General.
-- **Time limit:** Under reg.5(2) and (4), overtime and special attendance requests must be made on Form No. 1, accompanied by a deposit, before 15.00 hours on weekdays and before noon on Saturdays.
-- **Authority required:** Under reg.5(3), what counts as "special attendance" is determined by the Comptroller (Director-General).
+- **Public holiday hours:** Under reg.4(b), standard attendance hours apply only on days other than public holidays unless otherwise authorised by the Director-General.
+- **Form No. 1 deadlines:** Under reg.5(2) and (4), overtime and special attendance requests must be made on Form No. 1, accompanied by a deposit, before 15.00 hours on weekdays and before noon on Saturdays.
+- **Special attendance scope:** Under reg.5(3), what counts as "special attendance" is determined by the Comptroller (Director-General).
 {% endlimits %}
 
 {% recall %}

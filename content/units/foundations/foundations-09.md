@@ -17,16 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A port operator books an officer for 2 hours of overtime on a Sunday morning and also books after-hours attendance for a weekday night, which the operator cancels by email at 01.00 hours.
-- **Timing:** The operator disputes paying more than 2 hours for the Sunday work and argues that no charge should apply after 01.00 hours on the cancelled weekday booking.
+- **Operator dispute:** The operator disputes paying more than 2 hours for the Sunday work and argues that no charge should apply after 01.00 hours on the cancelled weekday booking.
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.7(2), overtime fees for work performed on any Sunday or public holiday are payable at a minimum rate equivalent to the charge for four hours, so the 2-hour Sunday shift must be charged at the 4-hour minimum.
-- **Time limit:** Under reg.6, where an after-hours application is cancelled, the charge is made up to the time of receipt of the cancellation notice only if received before midnight; because the notice arrived after midnight (01.00 hours), the charge runs up to 07.00 hours.
+- **Answer 1:** Under Customs Regulations reg.7(2), overtime fees for work performed on any Sunday or public holiday are payable at a minimum rate equivalent to the charge for four hours, so the 2-hour Sunday shift must be charged at the 4-hour minimum.
+- **Answer 2:** Under reg.6, where an after-hours application is cancelled, the charge is made up to the time of receipt of the cancellation notice only if received before midnight; because the notice arrived after midnight (01.00 hours), the charge runs up to 07.00 hours.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Cancelled overtime notices received before midnight stop charges at receipt, otherwise charges run to 07.00 hours (reg.6).
-- **Core principle:** Sunday and public holiday overtime carries a 4-hour minimum (reg.7(2)) (reg.6).
-- **Core principle:** And overtime, special attendance, access pass, and ruling fees follow the Seventh, Eighth, and Ninth Schedules (reg.7–reg.8B).
+- **Overtime cancellation:** A cancellation notice received before midnight stops charges at receipt, otherwise charges run to 07.00 hours (reg.6).
+- **Holiday minimum:** Overtime work performed on any Sunday or public holiday carries a minimum charge of four hours (reg.7).
+- **Attendance fee:** Special attendance during working hours is paid for each officer at the specified rate (reg.8).
+- **Pass and ruling fees:** Fees for access passes and for rulings on goods are paid at the rates specified in the Schedules (reg.8A, reg.8B).
 {% endstreetRule %}
 
 {% why %}
@@ -127,9 +128,9 @@ Officer cannot:
 - Cannot charge a fee for a classification or origin ruling other than the rate specified in the Ninth Schedule (reg.8B).
 
 {% limits %}
-- **Boundary:** Under reg.6, stopping an overtime charge at the time of cancellation applies only if the cancellation notice is received before midnight.
-- **Time limit:** Under reg.7(2), Sunday and public holiday overtime covers midnight to midnight and carries a minimum charge of four hours.
-- **Boundary:** Under reg.7, reg.8, reg.8A, and reg.8B, all fees are strictly bound to the rates in the Seventh, Eighth, and Ninth Schedules respectively.
+- **Midnight cancellation cutoff:** Under reg.6, stopping an overtime charge at the time of cancellation applies only if the cancellation notice is received before midnight.
+- **Sunday holiday minimum:** Under reg.7(2), Sunday and public holiday overtime covers midnight to midnight and carries a minimum charge of four hours.
+- **Scheduled fee rates:** Under reg.7, reg.8, reg.8A, and reg.8B, all fees are strictly bound to the rates in the Seventh, Eighth, and Ninth Schedules respectively.
 {% endlimits %}
 
 {% recall %}

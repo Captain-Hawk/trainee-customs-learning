@@ -18,25 +18,25 @@ sources:
 {% floorCase %}
 - **Situation:** During clearance of a shipment of specialised machinery, the Director-General finds it necessary to delay the final determination of value under section 19, and authorises written delivery after the importer pays declared duties, furnishes a bank guarantee for the difference, and provides samples.
 - **Timing:** The importer fails to submit the requested sales contracts and bank transfers within 28 days.
-- **Parties:** Separately, a trade association asks an officer to disclose the valuation details of that shipment, and the importer applies for a written classification ruling on a different product that is already the subject of an appeal before the Tribunal.
+- **Disclosure and ruling:** Separately, a trade association asks an officer to disclose the valuation details of that shipment, and the importer applies for a written classification ruling on a different product that is already the subject of an appeal before the Tribunal.
 ---answer---
-- **Applying the law:** Because the importer failed to submit the required documents within 28 days of authorisation under Customs Act s.19(2B), the value on which the difference was computed is deemed to be the final determination, the bank guarantee is realised, and the Director-General must notify the importer in writing (s.19(2F)(a)–(c)).
-- **Legal limit:** The officer cannot disclose the valuation matter to the trade association because s.19A(1) prohibits communicating any matter relating to valuation except for administering customs or Revenue Laws, judicial proceedings, or Minister-authorised government functions.
-- **Legal outcome:** The Director-General must refuse to give a ruling on the product under Tribunal appeal because s.19B(3A) bars giving a ruling on an issue that is the subject of an objection, Assessment Review Committee representations, or a Tribunal, Supreme Court, or Privy Council appeal.
+- **Answer 1:** Because the importer failed to submit the required documents within 28 days of authorisation under Customs Act s.19(2B), the value on which the difference was computed is deemed to be the final determination, the bank guarantee is realised, and the Director-General must notify the importer in writing (s.19(2F)(a)–(c)).
+- **Answer 2:** The officer cannot disclose the valuation matter to the trade association because s.19A(1) prohibits communicating any matter relating to valuation except for administering customs or Revenue Laws, judicial proceedings, or Minister-authorised government functions.
+- **Answer 3:** The Director-General must refuse to give a ruling on the product under Tribunal appeal because s.19B(3A) bars giving a ruling on an issue that is the subject of an objection, Assessment Review Committee representations, or a Tribunal, Supreme Court, or Privy Council appeal.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** When earlier methods fail, use computed value (s.18E) then fall back (s.18F, never using prohibited bases like minimum (s.18E).
-- **Duty and value:** Or domestic-market prices); under s.19 delayed valuation releases require payment, security, samples (s.18E).
-- **Duty and value:** 28-day document submission, valuation matters are strictly confidential (s.19A).
-- **Core principle:** Advance rulings on classification or origin are binding for 3 years (s.19B).
+- **Computed value:** When earlier methods fail, officers use computed value, then a fall-back method that never uses minimum or domestic-market prices (s.18E, s.18F).
+- **Delayed valuation:** Goods may be delivered before final valuation only after declared duties are paid, security is given, and documents follow within 28 days (s.19).
+- **Valuation secrecy:** Officers must not communicate any matter relating to goods valuation except for permitted statutory or judicial purposes (s.19A).
+- **Binding rulings:** Written Director-General rulings on classification or origin of goods remain valid and binding for 3 years (s.19B).
 {% endstreetRule %}
 
 {% why %}
-- **s.19(1), statutory duty:** Section 19(1) states that the importer shall "pay duty, excise duty and taxes, if any, on the values so determined".
-- **s.19A, statutory duty:** Section 19A does not state its purpose.
-- **s.19B(8), statutory duty:** Section 19B(8) states that The Director-General shall "post a notice on the website of the Authority to the effect that a ruling which he has previously published shall cease to be binding with effect from a date which shall not be earlier than the date of the notice".
-- **Statutory aim:** For s.18E and s.18F, the Act does not state their purpose.
+- **s.19(1):** The importer shall "pay duty, excise duty and taxes, if any, on the values so determined".
+- **s.19A:** The Act does not state its purpose.
+- **s.19B(8):** The Director-General shall "post a notice on the website of the Authority to the effect that a ruling which he has previously published shall cease to be binding with effect from a date which shall not be earlier than the date of the notice".
+- For sections 18E and 18F, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.18E", "customs-act.txt" %}

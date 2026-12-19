@@ -19,24 +19,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** A ship arrives carrying containerised cargo and a consignment of sporting firearms in its hold, and the master submits an inward manifest without declaring where the firearms are kept or producing the clearance certificate from the last port of call.
-- **Timing:** Meanwhile, a consignee of another container fails to produce a complete and certified list of the goods in the container, and a separate batch of landed goods has sat unclaimed for 3 months.
+- **Container and unclaimed goods:** Meanwhile, a consignee of another container fails to produce a complete and certified list of the goods in the container, and a separate batch of landed goods has sat unclaimed for 3 months.
 - **Question:** How should Customs handle each issue?
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.20(2), the master or agent must produce the certificate of registration and the clearance certificate from the last port of call when submitting the report or manifest, and under reg.20(5) the master must make a written declaration of any arms, ammunition, explosives, and allied products on board and indicate where they are kept.
-- **Legal outcome:** Under reg.21, because the consignee failed to produce a complete and certified list of the containerised goods, the Comptroller may refuse to accept any entry for those goods.
-- **Time limit:** For the goods unclaimed for more than 2 months since landing, Customs Act s.61(1) allows the Director-General to sell them by public auction or public tender (using the Customs e-auction system for public tender under s.61(2A)) after giving public notice.
+- **Answer 1:** Under Customs Regulations reg.20(2), the master or agent must produce the certificate of registration and the clearance certificate from the last port of call when submitting the report or manifest, and under reg.20(5) the master must make a written declaration of any arms, ammunition, explosives, and allied products on board and indicate where they are kept.
+- **Answer 2:** Under reg.21, because the consignee failed to produce a complete and certified list of the containerised goods, the Comptroller may refuse to accept any entry for those goods.
+- **Answer 3:** For the goods unclaimed for more than 2 months since landing, Customs Act s.61(1) allows the Director-General to sell them by public auction or public tender (using the Customs e-auction system for public tender under s.61(2A)) after giving public notice.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Landed goods unclaimed or unremoved for 2 months may be sold by public auction or tender after public (s.61).
-- **Core principle:** Notice (or sold/destroyed immediately if perishable), with proceeds applied in a fixed statutory order (s.61).
-- **Regime:** Goods under Customs control may only be transferred under Customs seal, in an approved bonded vehicle under Customs (s.61).
-- **Core principle:** Lock/seal, under officer escort, or under an electronic seal with the Eleventh Schedule fee (reg.14A–reg.14B), while inward manifests (s.61).
+- **Unclaimed goods:** Landed goods unclaimed for 2 months may be sold by auction or tender after notice, or sold or destroyed forthwith if perishable (s.61).
+- **Sealed transfers:** Goods under Customs control must move in Customs-sealed containers, approved bonded vehicles, under officer escort (reg.14A), or under an electronic seal with fee (reg.14B).
+- **Inward cargo reports:** Masters must file manifests on prescribed forms with vessel certificates and a written declaration locating any arms, ammunition, or explosives on board (reg.20).
+- **Containerised goods:** The Comptroller may refuse any entry for containerised goods if the consignee fails to produce a complete certified list (reg.21).
 {% endstreetRule %}
 
 {% why %}
-- **reg.20(5), statutory duty:** Regulation 20(5) states that the master shall "make a written declaration to the Comptroller and indicate the place where the goods are kept".
-- **Statutory aim:** For s.61, reg.14A, reg.14B and reg.21, the Act does not state their purpose.
+- The Act and Regulations do not state their purpose for section 61 or regulations 14A, 14B, 20, or 21.
 {% endwhy %}
 
 {% law "Customs Act", "s.61", "customs-act.txt" %}
@@ -119,8 +118,6 @@ goods for the purposes of sale under this section.
 
 ### What s.61 means
 
-- Must use prescribed forms, attach vessel certificates, declare arms in writing (s.61).
-- Container consignees must supply certified lists or face entry refusal (reg.20–reg.21).
 - If landed goods are not claimed or removed within 2 months of landing (or fall under s.69(2) or s.77(1)), the Director-General may sell them by public auction or public tender after giving public notice, with public.
 - Tender bids submitted electronically through the Customs e-auction system unless exceptional circumstances apply.
 - Sale proceeds pay duty, excise duty and taxes, penalties and charges, and freight and other charges, with any remaining balance paid into the Consolidated Fund and claimable by an entitled person within 1 year of the sale.
@@ -247,10 +244,10 @@ Officer cannot:
 - Cannot refuse an entry under this regulation where the consignee has produced a complete and certified list of the goods consigned to them in the container (reg.21).
 
 {% limits %}
-- **Time limit:** Under s.61(1), ordinary sale of unclaimed landed goods applies after 2 months from landing and requires public notice.
-- **Time limit:** Under s.61(5)(b), a person entitled to the balance of sale proceeds paid into the Consolidated Fund must apply for a refund not later than one year after the day of the sale.
-- **Boundary:** Under s.61(8)(d), a person dissatisfied with a written claim notice for rent or charges under s.61(8)(c) may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
-- **Boundary:** Under reg.14A(1)–(2), transfer of section 25 goods under Customs control is restricted to Customs-sealed containers, NTA-licensed and Comptroller-approved bonded vehicles under Customs lock/seal, or officer escort (unless otherwise directed), or an electronic seal under reg.14B.
+- **Unclaimed sale notice:** Under s.61(1), ordinary sale of unclaimed landed goods applies after 2 months from landing and requires public notice.
+- **Proceeds refund deadline:** Under s.61(5)(b), a person entitled to the balance of sale proceeds paid into the Consolidated Fund must apply for a refund not later than one year after the day of the sale.
+- **Charges objection right:** Under s.61(8)(d), a person dissatisfied with a written claim notice for rent or charges under s.61(8)(c) may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
+- **Controlled transfer methods:** Under reg.14A(1)–(2), transfer of section 25 goods under Customs control is restricted to Customs-sealed containers, NTA-licensed and Comptroller-approved bonded vehicles under Customs lock/seal, or officer escort (unless otherwise directed), or an electronic seal under reg.14B.
 {% endlimits %}
 
 {% recall %}

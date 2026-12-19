@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A distiller-bottler completes denaturing a cask of alcohol in the distillery storeroom but forgets to add the word "Denatured" before "alcohol" on both ends of the cask.
-- **Parties:** The same distiller-bottler plans to deliver 60 per cent ABV alcohol to a domestic buyer and also stores newly received alcohol at its bottling premises in the original sealed drums without Director-General authorisation.
-- **Parties:** An officer inspects the premises.
+- **Domestic delivery and storage:** The same distiller-bottler plans to deliver 60 per cent ABV alcohol to a domestic buyer and also stores newly received alcohol at its bottling premises in the original sealed drums without Director-General authorisation.
+- **Officer inspection:** An officer inspects the premises.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.83(3), once denaturing in a cask is completed, the word "Denatured" must immediately be marked legibly at each end of the cask before the word "alcohol".
-- **Legal limit:** Under reg.85(2), no person may deliver alcohol of more than 55 per cent ABV from a distiller-bottler premises except for purposes of export, so domestic delivery at 60 per cent ABV is prohibited.
-- **Legal limit:** Under reg.86(2), alcohol received at a bottling premises must be transferred to a vat or cask unless the Director-General authorises storage in its original sealed containers.
+- **Answer 1:** Under Excise Regulations reg.83(3), once denaturing in a cask is completed, the word "Denatured" must immediately be marked legibly at each end of the cask before the word "alcohol".
+- **Answer 2:** Under reg.85(2), no person may deliver alcohol of more than 55 per cent ABV from a distiller-bottler premises except for purposes of export, so domestic delivery at 60 per cent ABV is prohibited.
+- **Answer 3:** Under reg.86(2), alcohol received at a bottling premises must be transferred to a vat or cask unless the Director-General authorises storage in its original sealed containers.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Alcohol for denaturing must be kept separated from potable spirits with casks marked at both ends (reg.83).
-- **Core principle:** Updated with "Denatured" upon completion (reg.83), distiller-bottlers must keep denatured and separate factory registers (reg.83).
-- **Core principle:** May not deliver over 55% ABV locally (reg.84–85).
-- **Core principle:** Bottling premises must source alcohol only from distiller-bottlers, transfer it to vats unless authorised (reg.83).
+- **Denaturing separation:** Alcohol for denaturing must be kept apart from potable spirits, with casks marked at both ends and marked "Denatured" once denaturing ends (reg.83).
+- **Registers and strength cap:** Distiller-bottlers must keep denatured and factory registers and may not deliver alcohol over 55% ABV locally (reg.84, reg.85).
+- **Alcohol sourcing:** Bottling premises must obtain alcohol only from distiller-bottlers and transfer it to vats or casks unless authorised (reg.86).
+- **Compounded spirits density:** Compounded spirits made, sold or stored by distiller-bottlers, or local rum manufacturers, must have a density less than water (reg.87).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 83 to 87.
-- **Statutory aim:** Their direct effect is to separate denatured from potable spirits, mandate distiller-bottler record-keeping and domestic strength caps, and regulate alcohol sourcing, storage, and density at bottling premises.
+- **reg.83 to reg.87:** They separate denatured from potable spirits, mandate distiller-bottler record-keeping and domestic strength caps, and regulate alcohol sourcing, storage, and density at bottling premises.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.83", "excise-regulations.txt" %}
@@ -53,7 +53,6 @@ immediately be marked in a legible manner at each end of the cask before the wor
 
 ### What reg.83 means
 
-- Ensure compounded spirits have a density less than water (reg.86–87).
 - Alcohol intended for denaturing must be stored in a vat or cask in the distillery storeroom, separated from spirits meant for human consumption as directed by the Director-General.
 - If stored in a cask, both ends must be legibly marked with the litre contents, the distiller-bottler's name, and the word "alcohol"; as soon as denaturing is finished, the word "Denatured" must immediately be marked before "alcohol" at each end.
 

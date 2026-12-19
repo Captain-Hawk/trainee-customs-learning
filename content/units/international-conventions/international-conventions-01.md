@@ -13,17 +13,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** [PLACEHOLDER: Short real-world scenario for International conventions.
-- **Amounts involved:** Describe a practical situation a trainee customs officer might encounter on duty.]
+- **Question:** Describe a practical situation a trainee customs officer might encounter on duty.]
 ---answer---
-- **Applying the law:** [PLACEHOLDER: Suggested response explaining the correct operational steps and legal basis.] ([PLACEHOLDER: Act s.M1]).
+- **Answer:** [PLACEHOLDER: Suggested response explaining the correct operational steps and legal basis.] ([PLACEHOLDER: Act s.M1]).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** [PLACEHOLDER: One plain-language sentence summarising the core rule for International conventions.] ([PLACEHOLDER: Act s.M1]).
+- **Convention rule:** [PLACEHOLDER: One plain-language sentence summarising the core rule for International conventions.] ([PLACEHOLDER: Act s.M1]).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** [PLACEHOLDER: Brief explanation of why this legal provision exists and what risk or policy objective it addresses.]
+- **Convention purpose:** [PLACEHOLDER: Brief explanation of why this legal provision exists and what risk or policy objective it addresses.]
 {% endwhy %}
 
 {% standard "[PLACEHOLDER: WCO / WTO instrument and standard reference]" %}

@@ -17,18 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A proper officer at the port inspects a consignment of imported goods valued at 750,000 rupees and suspects that the items are prohibited imports under another enactment.
-- **Parties:** The importer protests that Customs has no authority to hold up clearance while waiting for another ministry to respond, and asks how long the goods can be kept and whether Customs can also demand proof of how the purchase was funded.
+- **Importer challenge:** The importer protests that Customs has no authority to hold up clearance while waiting for another ministry to respond, and asks how long the goods can be kept and whether Customs can also demand proof of how the purchase was funded.
 ---answer---
-- **Applying the law:** Under Customs Act s.25C(1), where a proper officer suspects that prohibited goods have been imported, the officer must detain the goods and consult the Forensic Science Laboratory, the Mauritius Police Force, the Ministry responsible for the subject of commerce, or another relevant Government agency to confirm whether they are prohibited.
-- **Time limit:** The consulted agency must respond within 30 days from the date of the request (s.25C(2)), and if it does not respond within that period, the Director-General may clear the goods (s.25C(3)).
-- **Legal outcome:** In addition, because the goods are valued at at least 500,000 rupees, the Director-General must, on a risk management basis, require the importer to substantiate details of the source of funds used to purchase them (s.16AA).
+- **Answer 1:** Under Customs Act s.25C(1), where a proper officer suspects that prohibited goods have been imported, the officer must detain the goods and consult the Forensic Science Laboratory, the Mauritius Police Force, the Ministry responsible for the subject of commerce, or another relevant Government agency to confirm whether they are prohibited.
+- **Response deadline:** The consulted agency must respond within 30 days from the date of the request (s.25C(2)), and if it does not respond within that period, the Director-General may clear the goods (s.25C(3)).
+- **Answer 2:** In addition, because the goods are valued at at least 500,000 rupees, the Director-General must, on a risk management basis, require the importer to substantiate details of the source of funds used to purchase them (s.16AA).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Officer powers:** Officers must detain suspected prohibited imports (s.16AA).
-- **Core principle:** Consult the relevant Government agency for a 30-day confirmation (s.25C), while the Director-General requires source-of-funds substantiation on a (s.16AA).
-- **Core principle:** Risk management basis for imports of at least 500,000 rupees (s.16AA).
-- **Movement:** Goods prohibited by regulations, statutory categories, or breaches of export conditions are prohibited imports or exports under the Act (s.62–s.64).
+- **Source of funds:** The Director-General requires importers of goods worth at least 500,000 rupees to substantiate their purchase funds on a risk-management basis (s.16AA).
+- **Suspected prohibitions:** Proper officers must detain suspected prohibited imports and consult the relevant Government agency for a 30-day confirmation (s.25C).
+- **Prohibited goods:** The Minister may prohibit imports or exports by regulations, and base coin, falsely marked articles, and restricted exports are prohibited (s.62, s.63, s.64).
 {% endstreetRule %}
 
 {% why %}

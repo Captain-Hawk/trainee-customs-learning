@@ -20,14 +20,15 @@ sources:
 - **Situation:** An importer brings in a second-hand motor vehicle that has been used for 48 months and asks how its value is calculated under the fall back method in section 18F.
 - **Amounts involved:** On a separate shipment of new equipment, the importer financed the purchase under a written loan agreement at the prevailing market interest rate, with the interest charge shown separately on the invoice, and asks whether that interest is included in customs value.
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.10F(c), a second-hand motor vehicle valued under section 18F is based on its FOB value when new, reduced by 9 per cent for the first month of use and 1 per cent for each subsequent month, up to a maximum reduction of 50 per cent; after 48 months (9% + 47% = 56%), the reduction is capped at 50 per cent (reg.10F(c)(i)–(ii)).
-- **Calculation:** Under reg.10G, the interest charges are not regarded as part of customs value provided they are distinguished from the price paid or payable, the financing arrangement is in writing, the importer can demonstrate the goods are actually sold at the declared price, and the interest rate does not exceed the prevailing rate in the country and at the time the finance was provided (reg.10G(a)–(d)).
+- **Answer 1:** Under Customs Regulations reg.10F(c), a second-hand motor vehicle valued under section 18F is based on its FOB value when new, reduced by 9 per cent for the first month of use and 1 per cent for each subsequent month, up to a maximum reduction of 50 per cent; after 48 months (9% + 47% = 56%), the reduction is capped at 50 per cent (reg.10F(c)(i)–(ii)).
+- **Answer 2:** Under reg.10G, the interest charges are not regarded as part of customs value provided they are distinguished from the price paid or payable, the financing arrangement is in writing, the importer can demonstrate the goods are actually sold at the declared price, and the interest rate does not exceed the prevailing rate in the country and at the time the finance was provided (reg.10G(a)–(d)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Deductive value uses the greatest-aggregate-quantity arm's-length unit price less Mauritian sales expenses within 90 days (reg.10D), computed value (reg.10D).
-- **Movement:** Sums production, packing, transport, insurance, and usual profit (reg.10E), used machinery/aircraft/ships/vehicles follow capped FOB depreciation tables under s.18F (reg.10F).
-- **Duty and value:** Qualifying written financing interest is excluded from value (reg.10G).
+- **Deductive pricing:** Deductive value uses the greatest-aggregate-quantity arm's-length unit price within 90 days less Mauritian sales expenses (reg.10D).
+- **Computed sum:** Computed value sums materials, processing, packing, transport, insurance, and usual export-country profit and general expenses (reg.10E).
+- **Used-goods depreciation:** Used machinery, aircraft, ships, and second-hand vehicles follow capped depreciation reductions off their new FOB value (reg.10F).
+- **Financing interest:** Qualifying interest charges under a financing arrangement made in writing are excluded from customs value (reg.10G).
 {% endstreetRule %}
 
 {% why %}

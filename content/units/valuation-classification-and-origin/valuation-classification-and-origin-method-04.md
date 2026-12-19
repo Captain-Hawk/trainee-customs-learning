@@ -23,21 +23,21 @@ sources:
 - **Parties:** Another officer thinks it belongs in heading 39.26 with other articles of plastics.
 - **Question:** How do you decide?
 ---answer---
-- **Applying the law:** Apply GIR 1: classify by the terms of the headings and the Section and Chapter Notes, not by titles.
-- **Legal limit:** MRA's published case on this tent found that Note 1(h) to Section XI excludes fabric coated with plastics on both sides, and Note 1 to Chapter 63 limits sub-Chapter I to made up articles of textile fabric, so heading 63.06 cannot apply (General Interpretative Rules 1 and 6 (HS 2022)).
-- **Legal outcome:** Then apply GIR 6 to reach the subheading.
-- **Legal outcome:** MRA classified it under 3926.90.90 using GIRs 1 and 6 (MRA case, disassembled tent).
-- **Legal outcome:** In the MRA Integrated Tariff of 1 October 2026 that line is split, and the tent falls under 3926.90.99 (Other).
+- **Answer 1:** Apply GIR 1: classify by the terms of the headings and the Section and Chapter Notes, not by titles.
+- **Answer 2:** MRA's published case on this tent found that Note 1(h) to Section XI excludes fabric coated with plastics on both sides, and Note 1 to Chapter 63 limits sub-Chapter I to made up articles of textile fabric, so heading 63.06 cannot apply (General Interpretative Rules 1 and 6 (HS 2022)).
+- **Answer 3:** Then apply GIR 6 to reach the subheading.
+- **Answer 4:** MRA classified it under 3926.90.90 using GIRs 1 and 6 (MRA case, disassembled tent).
+- **Answer 5:** In the MRA Integrated Tariff of 1 October 2026 that line is split, and the tent falls under 3926.90.99 (Other).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Classify by the words of the headings and the Notes, never by the titles (General Interpretative Rules 1 and 6 (HS 2022)).
-- **Core principle:** When one heading fits, use GIR 6 to go down to the subheading (General Interpretative Rules 1 and 6 (HS 2022)).
+- **Headings and Notes:** Classify by the words of the headings and the Notes, never by the titles (General Interpretative Rules 1 and 6 (HS 2022)).
+- **Subheading step:** When one heading fits, apply GIR 6 to go down to the subheading (General Interpretative Rules 1 and 6 (HS 2022)).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** GIR 1 says that titles are for ease of reference only.
-- **Statutory aim:** For legal purposes, the answer comes from the terms of the headings and the Section and Chapter Notes.
+- **GIR 1:** Titles are provided for ease of reference only.
+- **Legal test:** Classification is determined according to the terms of the headings and the Section and Chapter Notes.
 {% endwhy %}
 
 {% official "MRA Integrated Tariff (HS 2022), General Rules for the Interpretation of the Harmonized System", "Rule 1", "mra-tariff" %}

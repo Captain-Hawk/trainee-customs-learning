@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A distiller-bottler wants to export a consignment of matured local rum in unsealed cardboard boxes without wiring, and also applies for a certificate of age for imported matured rum that has been further matured in Mauritius for only 8 months.
-- **Timing:** Separately, the same distiller-bottler asks to denature 80 litres of alcohol at a time.
-- **Parties:** An officer reviews all three requests.
+- **Denaturing batch:** Separately, the same distiller-bottler asks to denature 80 litres of alcohol at a time.
+- **Officer review:** An officer reviews all three requests.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.80(a)–(b), every export package of matured local rum must be wired and sealed and legibly marked on the outside with the number of bottles, total contents in litres, and the owner's name.
-- **Time limit:** Under reg.80A(1)(b), a certificate of age for imported matured rum requires further maturation in Mauritius for at least one year, so 8 months does not qualify.
-- **Legal outcome:** Under reg.82, the Director-General may only authorise a distiller-bottler in writing to denature alcohol in quantities of not less than 100 litres at a time, so 80 litres is below the minimum.
+- **Answer 1:** Under Excise Regulations reg.80(a)–(b), every export package of matured local rum must be wired and sealed and legibly marked on the outside with the number of bottles, total contents in litres, and the owner's name.
+- **Answer 2:** Under reg.80A(1)(b), a certificate of age for imported matured rum requires further maturation in Mauritius for at least one year, so 8 months does not qualify.
+- **Answer 3:** Under reg.82, the Director-General may only authorise a distiller-bottler in writing to denature alcohol in quantities of not less than 100 litres at a time, so 80 litres is below the minimum.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Matured rum must contain no preservatives, meet strict heavy-metal caps, carry tamper-evident seals and required warning labels (reg.79).
-- **Movement:** Be wired, sealed, and marked for export (reg.80), while age certificates require local maturation or at least 1 (reg.79).
-- **Core principle:** Year of further maturation for imported matured rum (reg.80A).
-- **Core principle:** Denaturing must follow Eleventh Schedule formulas in batches of at least 100 litres with written authorisation (reg.81–82).
+- **Purity and bottling:** Matured rum must contain no preservatives, stay within heavy-metal limits, and carry tamper-evident seals and required warning labels (reg.79).
+- **Export packaging:** Every export package of matured rum must be wired, sealed, and legibly marked with bottle count, litre contents, and owner (reg.80).
+- **Age certificates:** Certificates of age cover locally matured rum or imported matured rum further matured in Mauritius for at least 1 year (reg.80A).
+- **Denaturing standards:** Denatured alcohol must follow the prescribed formulas and be authorised in writing in batches of at least 100 litres (reg.81, reg.82).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 79 to 82.
-- **Statutory aim:** Their direct effect is to enforce matured rum purity, tamper-evident packaging, export security, age certification, and denatured alcohol standards and minimum batch sizes.
+- **reg.79 to reg.82:** They enforce matured rum purity, tamper-evident packaging, export security, age certification, and denatured alcohol standards and minimum batch sizes.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.79", "excise-regulations.txt" %}

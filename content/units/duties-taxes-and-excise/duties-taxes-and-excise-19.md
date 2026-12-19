@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A manufacturer removes excisable goods from a factory free of excise duty under an approved form, but 10 days pass without the manufacturer producing the recipient's signed acknowledgement to the Director-General.
-- **Parties:** Meanwhile, during a quarterly stocktaking at the same factory, an officer finds a 1.8 per cent deficit in alcohol put to be matured.
-- **Amounts involved:** The manufacturer asks whether full excise duty is now payable on the removed goods and whether the maturation deficit can be disregarded.
+- **Stocktaking:** Meanwhile, during a quarterly stocktaking at the same factory, an officer finds a 1.8 per cent deficit in alcohol put to be matured.
+- **Question:** The manufacturer asks whether full excise duty is now payable on the removed goods and whether the maturation deficit can be disregarded.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.26(1)(c), the manufacturer must produce the recipient's acknowledgement within 7 days of removal, and under reg.26(2), failure to comply makes the manufacturer liable for the full rate of excise duty payable on the goods.
-- **Time limit:** For the stocktaking deficit, under reg.29(2)(a), the Director-General may disregard a manufacturing deficit up to the actual deficit or 2 per cent for alcohol put to be matured, whichever is lesser, so a 1.8 per cent actual deficit falls within that 2 per cent ceiling.
+- **Answer 1:** Under Excise Regulations reg.26(1)(c), the manufacturer must produce the recipient's acknowledgement within 7 days of removal, and under reg.26(2), failure to comply makes the manufacturer liable for the full rate of excise duty payable on the goods.
+- **Answer 2:** For the stocktaking deficit, under reg.29(2)(a), the Director-General may disregard a manufacturing deficit up to the actual deficit or 2 per cent for alcohol put to be matured, whichever is lesser, so a 1.8 per cent actual deficit falls within that 2 per cent ceiling.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Duty-free or reduced-rate removals from a factory must carry a customs declaration or approved form (reg.25).
-- **Duty and value:** Have a recipient acknowledgement returned within 7 days or full duty applies (reg.26), while licensed premises must stay (reg.25).
-- **Core principle:** Closed to alcohol sales and non-staff outside opening time (reg.27–28).
-- **Core principle:** Factory stocktakings occur quarterly with capped manufacturing deficit allowances (reg.29).
+- **Distinctive marks:** The Director-General may require export or duty-free excisable goods to bear a distinctive approved mark (reg.25).
+- **Duty-free removals:** Goods removed duty-free from a factory need a signed acknowledgement produced within 7 days, or full excise duty is payable (reg.26).
+- **Opening time:** Licensed premises must stay closed outside opening time, and only the licensee, agent or servant may remain inside (reg.27, reg.28).
+- **Stocktaking:** The Director-General arranges a stocktaking of factory excisable goods every quarter and may disregard capped manufacturing deficits (reg.29).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Their direct effect is to control duty-free and export removals, enforce licensed premises opening hours, and set stocktaking intervals and allowable manufacturing deficits.
-- **reg.29, statutory duty:** Regulation 29 does not state its purpose.
-- **Statutory silence:** For reg.25, reg.26, reg.27 and reg.28, the Regulations do not state their purpose.
+- **reg.25 to reg.29:** Their direct effect is to control duty-free and export removals, enforce licensed premises opening hours, and set stocktaking intervals and allowable manufacturing deficits.
+- **reg.29:** The regulation does not state its purpose.
+- **reg.25 to reg.28:** The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.25", "excise-regulations.txt" %}
@@ -101,8 +101,7 @@ licensed premises open until 9 p.m. everyday.
 
 - Premises holding a licence listed in column 1 of the Second Schedule may only open and remain open during official opening time.
 - Two exceptions apply: a licensee may still keep the premises open for another lawful trade or business conducted there under another enactment.
-- Holders of licences under items 1, 2, 3, 4, and 7 of the Second Schedule may stay open until 9 p.m.
-- daily from 23 December through 4 January.
+- Holders of licences under items 1, 2, 3, 4, and 7 of the Second Schedule may stay open until 9 p.m. daily from 23 December through 4 January.
 
 Officer can:
 - Enforce opening-time restrictions on premises licensed under column 1 of the Second Schedule (reg.27(1)).
@@ -164,8 +163,7 @@ lesser;
 
 - The Director-General must arrange a stocktaking of excisable goods in a factory every quarter.
 - Except that a different period may be determined for maturing alcohol, alcohol in wooden casks for golden rum, bottled water, goods packed in plastic bottles, and sugar sweetened products.
-- At stocktaking, the Director-General may disregard a manufacturing deficit up to the lesser of the actual deficit or 2 per cent for maturing alcohol, 1.5 per cent for golden rum alcohol in wooden casks, 1 per.
-- Cent for other excisable products, or another percentage determined by the Director-General.
+- At stocktaking, the Director-General may disregard a manufacturing deficit up to the lesser of the actual deficit or 2 per cent for maturing alcohol, 1.5 per cent for golden rum alcohol in wooden casks, 1 per cent for other excisable products, or another percentage determined by the Director-General.
 
 Officer can:
 - Conduct factory stocktakings every quarter, or over another period determined by the Director-General for the listed categories (reg.29(1)).
@@ -175,10 +173,10 @@ Officer cannot:
 - Cannot disregard a manufacturing deficit above the actual deficit or the applicable percentage cap (2 per cent, 1.5 per cent, or 1 per cent, whichever is lesser) unless the Director-General determines another percentage (reg.29(2)).
 
 {% limits %}
-- **Time limit:** Under reg.26(1)(c) and (2), the manufacturer must produce the recipient's acknowledgement within 7 days of removal or become liable for the full rate of excise duty.
-- **Boundary:** Under reg.27(2)–(3), opening-time restrictions do not prevent carrying on another lawful trade or business, and specified Second Schedule licensees (items 1, 2, 3, 4, and 7) may stay open until 9 p.m. from 23 December to 4 January.
-- **Boundary:** Under reg.28(2), only the licensee, agent, or servant may be or remain in licensed premises outside opening time.
-- **Authority required:** Under reg.29(2), disregarded manufacturing deficits are capped at the lesser of the actual deficit or 2% (maturing alcohol), 1.5% (wooden cask golden rum alcohol), 1% (other excisable products), or another percentage determined by the Director-General.
+- **Acknowledgement:** Under reg.26(1)(c) and (2), the manufacturer must produce the recipient's acknowledgement within 7 days of removal or become liable for the full rate of excise duty.
+- **Opening time:** Under reg.27(2)–(3), opening-time restrictions do not prevent carrying on another lawful trade or business, and specified Second Schedule licensees (items 1, 2, 3, 4, and 7) may stay open until 9 p.m. from 23 December to 4 January.
+- **Persons on premises:** Under reg.28(2), only the licensee, agent, or servant may be or remain in licensed premises outside opening time.
+- **Deficit allowance:** Under reg.29(2), disregarded manufacturing deficits are capped at the lesser of the actual deficit or 2% (maturing alcohol), 1.5% (wooden cask golden rum alcohol), 1% (other excisable products), or another percentage determined by the Director-General.
 {% endlimits %}
 
 {% recall %}

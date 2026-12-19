@@ -17,23 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** A freeport operator's stored goods suffer water damage from a roof leak, and the operator applies for revaluation to reduce the duties payable.
-- **Timing:** When an authorised Customs officer visits the operator's premises during business hours to examine the goods and inspect the hard-copy TradeNet declarations and supporting documents from 4 years ago, the operator says it threw the paper copies away after filing electronically and blocks the officer from entering the warehouse.
+- **Officer visit:** When an authorised Customs officer visits the operator's premises during business hours to examine the goods and inspect the hard-copy TradeNet declarations and supporting documents from 4 years ago, the operator says it threw the paper copies away after filing electronically and blocks the officer from entering the warehouse.
 - **Question:** What rules apply?
 ---answer---
-- **Applying the law:** For the damaged goods, the Director-General may, on application and at the certificate holder's expense, reassess the value of deteriorated, lost, or destroyed goods, and if satisfied the owner is not responsible, duty, excise duty, and VAT are reassessed accordingly (s.18(1)–(2)).
-- **Consequence:** For the discarded paper records, although a TradeNet user does not submit hard copies to Customs when filing electronically, it must keep a hard copy of the electronic declaration in an approved form together with the specified documents at its business premises and make them available on demand (s.19(2)(b)); moreover, all records and specified documents must be kept for at least 5 years after transaction completion or until export or home-consumption removal, whichever is later (s.20(4)), and failing to keep or make them available is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment (s.20(5)).
-- **Consequence:** Finally, the holder must permit inspection of records and access to premises at all reasonable times (s.21), and obstructing a duly authorised Customs officer is an offence carrying a fine up to 500,000 rupees and up to 5 years' imprisonment (s.22(1)(d), (2)).
+- **Answer 1:** For the damaged goods, the Director-General may, on application and at the certificate holder's expense, reassess the value of deteriorated, lost, or destroyed goods, and if satisfied the owner is not responsible, duty, excise duty, and VAT are reassessed accordingly (s.18(1)–(2)).
+- **Answer 2:** For the discarded paper records, although a TradeNet user does not submit hard copies to Customs when filing electronically, it must keep a hard copy of the electronic declaration in an approved form together with the specified documents at its business premises and make them available on demand (s.19(2)(b)); moreover, all records and specified documents must be kept for at least 5 years after transaction completion or until export or home-consumption removal, whichever is later (s.20(4)), and failing to keep or make them available is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment (s.20(5)).
+- **Answer 3:** Finally, the holder must permit inspection of records and access to premises at all reasonable times (s.21), and obstructing a duly authorised Customs officer is an offence carrying a fine up to 500,000 rupees and up to 5 years' imprisonment (s.22(1)(d), (2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** The Director-General may reassess damaged or lost freeport goods at the holder's expense if the owner is not (s.18).
-- **Regime:** At fault (s.18), and freeport entries go electronically through TradeNet while hard copies (s.18).
-- **Movement:** Specified documents must be kept on-site for at least 5 years or until export/home consumption (s.19, s.20).
-- **Core principle:** Certificate holders must permit reasonable-time inspection of records and premises (s.21).
+- **Damaged goods:** The Director-General may reassess duty on deteriorated, lost, or destroyed freeport goods at the holder's expense if the owner is not responsible (s.18).
+- **Electronic entries:** Freeport entries go electronically through TradeNet, and the user keeps a hard copy and the specified documents at its business premises (s.19).
+- **Record keeping:** Records and specified documents must be kept for at least 5 years or until export or home consumption, whichever is later (s.20).
+- **Inspection and offences:** Holders must permit inspection of records and premises at reasonable times, and obstruction carries up to 500,000 rupees and 5 years' imprisonment (s.21, s.22).
 {% endstreetRule %}
 
 {% why %}
-- **s.21, statutory duty:** Section 21 states the purpose of access to the premises of a certificate holder: for the purpose of examining any goods.
+- **s.21, purpose:** Access to the premises of a certificate holder is allowed "for the purpose of examining any goods".
 - For sections 18, 19, 20, and 22, the Act does not state its purpose.
 {% endwhy %}
 

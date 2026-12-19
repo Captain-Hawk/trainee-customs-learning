@@ -17,23 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** An officer takes a sample of compounded spirits from a premises outside the regulation 73 procedure, seals it into a single bottle without issuing a receipt, and sends it to the Chief Government Analyst.
-- **Amounts involved:** Separately, a distillery receives a report showing a vat of alcohol contains 0.15 grammes of furfuraldehyde per hectolitre of absolute alcohol, and the distiller asks if the officer can still authorise its use for local rum.
+- **Furfuraldehyde report:** Separately, a distillery receives a report showing a vat of alcohol contains 0.15 grammes of furfuraldehyde per hectolitre of absolute alcohol, and the distiller asks if the officer can still authorise its use for local rum.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.74(a)–(c), when taking a sample otherwise than under reg.73, the officer must issue a receipt showing the approximate amount, divide the sample into three parts (unless the quantity secured is insufficient) placed in clean, dry, dated, and officer-signed bottles, and seal all three—forwarding one to the Chief Government Analyst, delivering one to the person sampled, and keeping one.
-- **Legal limit:** For the vat report, under reg.75, where the Chief Government Analyst reports furfuraldehyde higher than one-tenth of a gramme per hectolitre of absolute alcohol, the officer must not authorise any alcohol in that vat or cask to be used in manufacturing rum, local rum, or compounded spirits.
+- **Answer 1:** Under Excise Regulations reg.74(a)–(c), when taking a sample otherwise than under reg.73, the officer must issue a receipt showing the approximate amount, divide the sample into three parts (unless the quantity secured is insufficient) placed in clean, dry, dated, and officer-signed bottles, and seal all three—forwarding one to the Chief Government Analyst, delivering one to the person sampled, and keeping one.
+- **Answer 2:** For the vat report, under reg.75, where the Chief Government Analyst reports furfuraldehyde higher than one-tenth of a gramme per hectolitre of absolute alcohol, the officer must not authorise any alcohol in that vat or cask to be used in manufacturing rum, local rum, or compounded spirits.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Non-reg.73 spirit samples must be receipted, split into three labelled sealed bottles (analyst, holder, officer) (reg.74), excess furfuraldehyde (reg.74).
-- **Core principle:** Bars vat use for rum (reg.75) and triggers written notice (reg.74).
-- **Core principle:** Court production of the holder's sample (reg.76), while matured rum alcohol must be stored as directed (reg.74).
-- **Core principle:** Bottling returns submitted immediately after bottling (reg.77–78).
+- **Three-bottle sampling:** A sample taken outside regulation 73 must be receipted and split into three sealed bottles for the analyst, sampled person and officer (reg.74).
+- **Vat rejection:** When analysis shows excess furfuraldehyde, an officer must not authorise that vat or cask for rum or compounded spirits (reg.75).
+- **Written notice and court:** Written notice of an excess in a reg.74 sample must go to the sampled person, who must produce their bottle in court (reg.76).
+- **Matured rum accounting:** Alcohol for maturation must be stored where directed, and bottling returns must be submitted immediately after bottling (reg.77, reg.78).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Their direct effect is to establish chain-of-custody sampling procedures, block excess-furfuraldehyde alcohol from rum production, and control matured rum storage and bottling accounting.
-- **reg.76(1), statutory duty:** Regulation 76(1) states that the Director-General shall "give notice thereof in writing to the person from whom the sample was taken".
-- **Statutory silence:** For reg.74, reg.75, reg.77 and reg.78, the Regulations do not state their purpose.
+- **reg.76(1):** The Director-General shall "give notice thereof in writing to the person from whom the sample was taken".
+- For reg.74, reg.75, reg.77 and reg.78, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.74", "excise-regulations.txt" %}

@@ -17,24 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** A freeport company that received a freeport certificate in 2016 for manufacturing activities asks whether its certificate remains valid after the deletion of item 3(12) of the Second Schedule, and whether it can apply to build and manage its own infrastructural facilities as a private freeport developer.
-- **Key facts:** Separately, a defence lawyer argues that a Magistrate lacks jurisdiction to impose the full 500,000-rupee fine under the Freeport Act.
+- **Magistrate's jurisdiction:** Separately, a defence lawyer argues that a Magistrate lacks jurisdiction to impose the full 500,000-rupee fine under the Freeport Act.
 - **Question:** What do sections 23 to 26 provide?
 ---answer---
-- **Applying the law:** For the manufacturing company, a freeport certificate issued before 14 June 2018 for a manufacturing activity remains valid provided the company continues to carry out the same manufacturing activity, pays the appropriate Third Schedule annual fee, and complies with Economic Development Board terms and conditions (s.24A(1)(b)).
-- **Legal outcome:** Furthermore, that company may, on application to the Economic Development Board, be authorised to build, develop, and manage its own infrastructural facilities as a private freeport developer while continuing the same manufacturing activity (s.24A(1A)).
-- **Consequence:** As for the Magistrate's jurisdiction, notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try any offence under the Freeport Act or its regulations and may impose any penalty provided by the Act (s.23(1)).
+- **Answer 1:** For the manufacturing company, a freeport certificate issued before 14 June 2018 for a manufacturing activity remains valid provided the company continues to carry out the same manufacturing activity, pays the appropriate Third Schedule annual fee, and complies with Economic Development Board terms and conditions (s.24A(1)(b)).
+- **Answer 2:** Furthermore, that company may, on application to the Economic Development Board, be authorised to build, develop, and manage its own infrastructural facilities as a private freeport developer while continuing the same manufacturing activity (s.24A(1A)).
+- **Answer 3:** As for the Magistrate's jurisdiction, notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try any offence under the Freeport Act or its regulations and may impose any penalty provided by the Act (s.23(1)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** Magistrates have full jurisdiction to try Freeport Act offences (s.23).
-- **Enforcement:** Impose any penalty under the Act, while specified offences may be prosecuted before a Judge without a jury (s.23).
-- **Core principle:** The Intermediate Court, or a District Court at the DPP's discretion (s.23).
-- **Officer powers:** The Minister makes regulations and amends Schedules on Board recommendation (s.24), pre-14 June 2018 manufacturing certificates remain valid (s.23).
+- **Magistrate jurisdiction:** A Magistrate may try offences under the Freeport Act and may impose any penalty the Act provides (s.23).
+- **Higher courts:** Specified offences may be prosecuted before a Judge without a jury, the Intermediate Court, or a District Court, at the DPP's discretion (s.23).
+- **Regulations:** The Minister may make regulations and amend the Schedules on the recommendation of the Economic Development Board (s.24).
+- **Manufacturing certificates:** A manufacturing certificate issued before 14 June 2018 remains valid if the company continues the same manufacturing activity (s.24A).
 {% endstreetRule %}
 
 {% why %}
-- **s.26, statutory duty:** Section 26 does not state its purpose.
-- **Statutory aim:** For s.23, s.24, s.24A and s.25, the Act does not state their purpose.
+- For s.23, s.24, s.24A, s.25 and s.26, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.23", "freeport-act.txt" %}

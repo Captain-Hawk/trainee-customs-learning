@@ -13,21 +13,21 @@ sources:
 
 {% floorCase %}
 - **Situation:** A Mauritian company exports an excisable machine without claiming drawback, has it repaired abroad, and re-imports it 14 months later.
-- **Parties:** Separately, a registered importer clears a sugar-sweetened beverage containing 3.5 grammes of sugar per 100 millilitres under item 91.
+- **Low-sugar beverage:** Separately, a registered importer clears a sugar-sweetened beverage containing 3.5 grammes of sugar per 100 millilitres under item 91.
 - **Question:** How is excise duty assessed on each consignment?
 ---answer---
-- **Applying the law:** Under Part IA, Sub-Part A, item 77, articles re-imported after repairs within 2 years of export on proof they were sent from Mauritius are charged excise duty on the value of the repairs at the rate of excise duty chargeable on the articles (First Schedule, Part IA, Sub-Part A, item 77).
-- **Calculation:** Under item 91, a sugar-sweetened product with total sugar content not exceeding 4 grammes per 100 millilitres qualifies for a 0% rate of excise duty when imported by a registered importer (First Schedule, Part IA, Sub-Part A, item 91).
+- **Answer 1:** Under Part IA, Sub-Part A, item 77, articles re-imported after repairs within 2 years of export on proof they were sent from Mauritius are charged excise duty on the value of the repairs at the rate of excise duty chargeable on the articles (First Schedule, Part IA, Sub-Part A, item 77).
+- **Answer 2:** Under item 91, a sugar-sweetened product with total sugar content not exceeding 4 grammes per 100 millilitres qualifies for a 0% rate of excise duty when imported by a registered importer (First Schedule, Part IA, Sub-Part A, item 91).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Items 37 to 103 of Part IA Sub-Part A cover sectoral vehicle concessions, re-imported goods, agricultural chemicals, low-sugar products (FIRST SCHEDULE).
-- **Duty and value:** Plastic-bottle exemptions—check the exact item conditions and any linked Customs Tariff Act item numbers before clearing at 0% (FIRST SCHEDULE).
+- **Sectoral and goods concessions:** Items 37 to 103 of Part IA Sub-Part A cover sectoral vehicle concessions, re-imported goods, agricultural chemicals, low-sugar products, and plastic-bottle exemptions (FIRST SCHEDULE).
+- **Item conditions verification:** Check the exact description of goods, statutory conditions, and any linked Customs Tariff Act items before clearing at 0% excise duty (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Part IA of the First Schedule implements section 3(3) of the Excise Act by listing the specific bodies, organisations, and persons entitled to concessional excise duty rates upon satisfying the prescribed conditions.
-- **Statutory aim:** The Schedule does not state any additional policy rationale.
+- **FIRST SCHEDULE:** Part IA implements section 3(3) of the Excise Act by listing the specific bodies, organisations, and persons entitled to concessional excise duty rates upon satisfying the prescribed conditions.
+- The Schedule does not state any additional policy rationale.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}

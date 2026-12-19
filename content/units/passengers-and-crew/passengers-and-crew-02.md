@@ -13,26 +13,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A family lands from Paris.
-- **Key facts:** The father, 35, travels on a Mauritian passport and carries a new tablet and gifts worth Rs 28,000 in total.
-- **Key facts:** The mother, 34, travels on a French passport and carries gifts worth Rs 20,000.
-- **Amounts involved:** Their daughter, 8, on a Mauritian passport, carries a toy worth Rs 5,000.
-- **Key facts:** All three carry their own clothes and toiletries.
+- **Mauritian adult:** The father, 35, travels on a Mauritian passport and carries a new tablet and gifts worth Rs 28,000 in total.
+- **Foreign adult:** The mother, 34, travels on a French passport and carries gifts worth Rs 20,000.
+- **Child passenger:** Their daughter, 8, on a Mauritian passport, carries a toy worth Rs 5,000.
+- **Personal effects:** All three carry their own clothes and toiletries.
 - **Question:** Which goods are within the allowance?
 ---answer---
-- **Applying the law:** A passenger aged 12 or over on a Mauritian passport may bring other goods up to a total value of Rs 30,000 for duty purposes, so the father's Rs 28,000 is within it (item E10).
-- **Time limit:** A passenger on a non-Mauritian passport, or under 12, has Rs 15,000 (item E10): the daughter's Rs 5,000 is within it, but the mother's Rs 20,000 is above it, so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
-- **Legal outcome:** Their own clothes and personal effects for their own use are a separate exemption under item E8(1).
+- **Answer:** A passenger aged 12 or over on a Mauritian passport may bring other goods up to a total value of Rs 30,000 for duty purposes, so the father's Rs 28,000 is within it (item E10).
+- **Lower allowance:** A passenger on a non-Mauritian passport, or under 12, has Rs 15,000 (item E10): the daughter's Rs 5,000 is within it, but the mother's Rs 20,000 is above it, so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
+- **Separate exemption:** Their own clothes and personal effects for their own use are a separate exemption under item E8(1).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Other goods are duty-free up to a total value of Rs 30,000 for a passenger aged 12 or (item E10).
-- **Core principle:** Over on a Mauritian passport, and Rs 15,000 for anyone under 12 or on a non-Mauritian passport (item E10).
-- **Allowances:** Tobacco, wines and spirits, arms and ammunition, and goods for sale are never in this allowance (item E10).
-- **Allowances:** Clothes, personal effects and work tools for the passenger's own use are a separate exemption (item E8(1)) (item E10).
+- **Mauritian adults:** Passengers aged 12 or over on a Mauritian passport may import other accompanied goods duty-free up to Rs 30,000 (item E10).
+- **Other passengers:** Passengers under 12 or travelling on a non-Mauritian passport have a duty-free value limit of Rs 15,000 (item E10).
+- **Excluded goods:** Arms and ammunition, tobacco in any form, wines and spirits, and merchandise for sale are excluded from this allowance (item E10).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** The Customs Tariff Act does not state the purpose of item E10.
+- The Customs Tariff Act does not state the purpose of item E10.
 {% endwhy %}
 
 {% law "Customs Tariff Act", "item E10", "customs-tariff-act-part-ii.txt" %}
@@ -61,6 +60,7 @@ form, wines and spirits and merchandise for sale.
 - A passenger may bring other goods duty-free up to a total value for duty purposes of Rs 30,000, or Rs 15,000 if the passenger is under 12 or travels on a non-Mauritian passport.
 - The allowance does not cover arms and ammunition, tobacco in any form, wines and spirits, or merchandise for sale.
 - It does not cover unaccompanied luggage.
+- Clothes, personal effects and work tools for the passenger's own use are a separate exemption outside this allowance (see item E8(1)).
 
 Officer can:
 - Allow other goods up to Rs 30,000 (Mauritian passport, 12 or over) or Rs 15,000 (under 12, or non-Mauritian passport) duty-free (item E10).

@@ -17,27 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer clears a consignment of 10 cartons of electronics and discovers at the warehouse—after removing the packages from Customs control—that one carton has 150 rupees' worth of missing accessories.
-- **Parties:** Meanwhile, for a separate shipment, the importer presents an invoice that omits the exporter's signed certification and buying commission, and asks whether Customs can require a deposit for a proper invoice.
+- **Incomplete invoice:** Meanwhile, for a separate shipment, the importer presents an invoice that omits the exporter's signed certification and buying commission, and asks whether Customs can require a deposit for a proper invoice.
 - **Question:** Can the importer obtain a duty refund for the missing accessories, and what can Customs do about the unsatisfactory invoice?
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.16(3), no refund of duty or excise duty is allowed unless the shortage in a package has been verified by an officer prior to removal of the package from Customs control, and no refund claim is considered where the amount is less than 200 rupees on any one consignment—so the claim fails on both grounds (and reg.16(2) also requires the import manifest to be amended first).
-- **Calculation:** Under reg.13(1), an invoice must specify buying and selling commissions and contain a signed certification from the exporter; under reg.13(5), whenever an invoice is considered unsatisfactory, the Comptroller may require the importer to make a deposit for the production of the necessary invoice, which is refunded after duty adjustment once produced (reg.13(6)) or paid into the Consolidated Fund if not produced (reg.13(7)).
+- **Answer 1:** Under Customs Regulations reg.16(3), no refund of duty or excise duty is allowed unless the shortage in a package has been verified by an officer prior to removal of the package from Customs control, and no refund claim is considered where the amount is less than 200 rupees on any one consignment—so the claim fails on both grounds (and reg.16(2) also requires the import manifest to be amended first).
+- **Answer 2:** Under reg.13(1), an invoice must specify buying and selling commissions and contain a signed certification from the exporter; under reg.13(5), whenever an invoice is considered unsatisfactory, the Comptroller may require the importer to make a deposit for the production of the necessary invoice, which is refunded after duty adjustment once produced (reg.13(6)) or paid into the Consolidated Fund if not produced (reg.13(7)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Overtime is billed in whole-hour units paid into the Consolidated Fund (reg.9), invoices must list full cost particulars (reg.9).
-- **Core principle:** Carry the exporter's signed certification or face a deposit requirement (reg.13), unclaimed temporary-admission deposits lapse after 6 months (reg.9).
-- **Records and entries:** (reg.14), provisional-entry deposits go to the Consolidated Fund if not perfected in time (reg.15).
-- **Duty and value:** Missing-goods refunds require officer verification before removal, manifest amendment, and at least 200 rupees in duty (reg.16).
+- **Overtime units:** Overtime is calculated in one-hour units and charges are paid into the Consolidated Fund (reg.9).
+- **Invoice particulars:** Invoices must list full cost particulars with the exporter's signed certification or face a deposit requirement (reg.13).
+- **Unclaimed deposits:** Unclaimed temporary-admission deposits lapse after 6 months, and unperfected provisional-entry deposits go to the Consolidated Fund (reg.14, reg.15).
+- **Missing-goods refunds:** Refunds require officer verification before removal, manifest amendment, and at least 200 rupees in duty (reg.16).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Their direct effect is to set how overtime charges are rounded and accounted for, specify mandatory invoice particulars and deposits for unsatisfactory invoices, govern unclaimed temporary-admission deposits, detail provisional-entry documentation and refunds, and establish strict proof and threshold rules for missing-goods duty refunds.
-- **reg.9(2), statutory duty:** Regulation 9(2) states that it applies "for the purpose of calculating overtime shall be one hour, and any portion of one hour, shall count as a complete unit".
-- **reg.13, statutory duty:** Regulation 13 does not state its purpose.
-- **reg.15(1), statutory duty:** Regulation 15(1) states that the importer shall "produce such documentary evidence including bank drafts, copies of orders, copies of confirmation of order, catalogues, price lists and other documents as may be in his possession in support of such provisional bill of entry and the amount of estimated duty together with such sum as may be required as deposit under section 39 of the Act".
-- **reg.16(4), statutory duty:** Regulation 16(4) states that the importer shall "be assumed to be the one short landed".
-- **Statutory silence:** For reg.14, the Regulations do not state their purpose.
+- **reg.9(2), purpose:** The unit of time "for the purpose of calculating overtime shall be one hour, and any portion of one hour, shall count as a complete unit".
+- **reg.15(1):** Under reg.15(1), the importer must "produce such documentary evidence including bank drafts, copies of orders, copies of confirmation of order, catalogues, price lists and other documents as may be in his possession in support of such provisional bill of entry and the amount of estimated duty together with such sum as may be required as deposit under section 39 of the Act".
+- **reg.16(4):** An unidentifiable short-landed package involving the least duty shall "be assumed to be the one short landed".
+- For regulations reg.13 and reg.14, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.9", "customs-regulations.txt" %}

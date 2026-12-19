@@ -17,25 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A third party freeport developer wants to provide warehousing facilities inside a freeport zone to an enterprise for duty-free storage of goods entered after 1 October 2018, and asks how long those goods can stay stored before clearance.
-- **Amounts involved:** At the same time, the developer has not yet fenced the zone or secured the entry and exit points to the Director-General's satisfaction, and asks whether the Excise Act applies to goods manufactured inside the zone that will later be entered for local consumption.
+- **Fencing and Excise Act:** At the same time, the developer has not yet fenced the zone or secured the entry and exit points to the Director-General's satisfaction, and asks whether the Excise Act applies to goods manufactured inside the zone that will later be entered for local consumption.
 - **Question:** What applies?
 ---answer---
-- **Applying the law:** First, nothing in the Freeport Act affects the customs laws or the Ports Act (s.3(1)), and while the Excise Act does not apply to goods manufactured or produced in a freeport zone, it does apply once those goods are entered for consumption in Mauritius (s.3(2)).
-- **Legal outcome:** Second, the freeport developer must properly enclose, maintain, and guard the freeport zone and determine appropriate entry and exit points to the satisfaction of the Director-General (s.5).
-- **Legal limit:** Third, providing warehousing facilities to an enterprise for duty-free storage requires authorisation from the Economic Development Board in consultation with the Director-General (s.7(3)(a)(i)(A)); goods entered on or after 1 October 2018 may be stored for a maximum period of 24 months (s.7(3)(aa)(ii)), though the Director-General in consultation with the Economic Development Board may extend that period by up to 72 months except for goods stored in a bonded warehouse (s.7(3)(aab)), and the place provided is deemed a bonded warehouse (s.7(3)(bb)(i)).
+- **Answer 1:** First, nothing in the Freeport Act affects the customs laws or the Ports Act (s.3(1)), and while the Excise Act does not apply to goods manufactured or produced in a freeport zone, it does apply once those goods are entered for consumption in Mauritius (s.3(2)).
+- **Answer 2:** Second, the freeport developer must properly enclose, maintain, and guard the freeport zone and determine appropriate entry and exit points to the satisfaction of the Director-General (s.5).
+- **Answer 3:** Third, providing warehousing facilities to an enterprise for duty-free storage requires authorisation from the Economic Development Board in consultation with the Director-General (s.7(3)(a)(i)(A)); goods entered on or after 1 October 2018 may be stored for a maximum period of 24 months (s.7(3)(aa)(ii)), though the Director-General in consultation with the Economic Development Board may extend that period by up to 72 months except for goods stored in a bonded warehouse (s.7(3)(aab)), and the place provided is deemed a bonded warehouse (s.7(3)(bb)(i)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** The Freeport Act leaves the customs laws and Ports Act intact (s.3).
-- **Duty and value:** Exempts freeport-made goods from the Excise Act only until entered for consumption in Mauritius (s.3).
-- **Regime:** Freeport zones are delimited in the First Schedule, must be enclosed and guarded to the Director-General's satisfaction (s.3).
-- **Officer powers:** May host only Second Schedule or Board-authorised activities subject to strict storage time limits (s.4, s.5, s.6, s.7).
+- **Other laws:** The Freeport Act leaves the customs laws and Ports Act intact and exempts freeport-made goods from the Excise Act until entered for consumption (s.3).
+- **Zone security:** Freeport zones are the land areas the Act lists, and the developer must properly enclose, maintain, and guard each zone (s.4, s.5).
+- **Undeveloped land:** Where a freeport developer breaches its lease obligations, the lessor may take back undeveloped land in consultation with the Economic Development Board (s.6).
+- **Authorised activities:** Only listed or Board-authorised activities may run in freeport zones, with storage limited to 24 months, extendable by up to 72 months (s.7).
 {% endstreetRule %}
 
 {% why %}
-- **s.5, statutory duty:** Section 5 states that it applies "to ensure that the freeport zone allocated to him is properly enclosed and the enclosure is properly maintained and guarded".
-- **s.7(3), statutory duty:** Section 7(3) states that it applies "for the purpose of holding local exhibitions, trade fairs and other events".
-- **Statutory aim:** For s.3, s.4 and s.6, the Act does not state their purpose.
+- **s.5:** The developer must take measures "to ensure that the freeport zone allocated to him is properly enclosed and the enclosure is properly maintained and guarded".
+- **s.7(3), purpose:** Renting space to an enterprise may be authorised "for the purpose of holding local exhibitions, trade fairs and other events".
+- For sections 3, 4 and 6, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.3", "freeport-act.txt" %}
@@ -79,7 +79,7 @@ of any area, to be, or to be removed from, a freeport zone.
 
 ### What s.4 means
 
-- The legal boundaries of Mauritius's freeport zones are the land areas specified in the First Schedule to the Act.
+- The First Schedule to the Act specifies the land areas that are the legal boundaries of Mauritius's freeport zones.
 - The Minister may amend the First Schedule by regulations, on the recommendation of the Economic Development Board, to add an area to or remove an area from a freeport zone.
 
 Officer can:

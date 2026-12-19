@@ -17,21 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A newly appointed proper officer arrives at the airport arrivals hall for an afternoon shift wearing plain clothes because their uniform shirt is being repaired, without having asked the Director-General for permission.
-- **Documents:** During the shift, a traveller disputes whether an unaccompanied parcel counts as "cargo" and whether the officer can administer an oath on a customs declaration.
+- **Traveller dispute:** During the shift, a traveller disputes whether an unaccompanied parcel counts as "cargo" and whether the officer can administer an oath on a customs declaration.
 ---answer---
-- **Applying the law:** Under Customs Act s.4A, every proper officer must wear the prescribed uniform whilst on duty unless otherwise authorised by the Director-General, so wearing plain clothes without authorisation is not permitted.
-- **Time limit:** Under s.2, "cargo" includes all goods imported or exported in any aircraft or ship other than required stores and bona fide personal accompanied baggage, so an unaccompanied parcel falls within cargo, and under the definition of "owner" paragraph (a) in s.2, the importer or consignee counts as owner of those goods.
-- **Legal outcome:** Under s.4, it is the Director-General who is entitled to administer any oath required by law in any matter relating to Customs.
+- **Answer 1:** Under Customs Act s.4A, every proper officer must wear the prescribed uniform whilst on duty unless otherwise authorised by the Director-General, so wearing plain clothes without authorisation is not permitted.
+- **Answer 2:** Under s.2, "cargo" includes all goods imported or exported in any aircraft or ship other than required stores and bona fide personal accompanied baggage, so an unaccompanied parcel falls within cargo, and under the definition of "owner" paragraph (a) in s.2, the importer or consignee counts as owner of those goods.
+- **Answer 3:** Under s.4, it is the Director-General who is entitled to administer any oath required by law in any matter relating to Customs.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Read every operational term in the Customs Act through its statutory definition in s.2, remember that only the (s.1).
-- **Duty and value:** Director-General administers statutory oaths under s.4, and wear the prescribed uniform on duty unless the Director-General authorises otherwise (s.4A).
+- **Statutory definitions:** Every term in the Customs Act must be read through its meaning in the interpretation section (s.2).
+- **Administering oaths:** Only the Director-General is entitled to administer any oath required by law in Customs matters (s.4).
+- **Prescribed uniform:** Every proper officer must wear the prescribed uniform on duty unless the Director-General authorises otherwise (s.4A).
 {% endstreetRule %}
 
 {% why %}
-- **s.4, statutory duty:** Section 4 states that The Director-General shall "be entitled to administer any oath required by law in any matter relating to Customs".
-- **Statutory aim:** For s.1, s.2 and s.4A, the Act does not state their purpose.
+- **s.4, purpose:** The Director-General shall "be entitled to administer any oath required by law in any matter relating to Customs".
+- For s.1, s.2 and s.4A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.1", "customs-act.txt" %}
@@ -480,10 +481,10 @@ Officer cannot:
 - Cannot work on duty out of the prescribed uniform unless otherwise authorised by the Director-General (s.4A).
 
 {% limits %}
-- **Authority required:** Under s.2, "proper officer" is limited to an officer instructed by the Director-General to carry out a specific provision of customs laws or another enactment.
-- **Boundary:** Under s.2, "passenger" excludes the master and members of the crew of an aircraft or ship, and "vehicle" excludes aircraft and ships.
-- **Authority required:** Under s.4, the entitlement to administer an oath applies to oaths required by law in matters relating to Customs and is vested in the Director-General.
-- **Authority required:** Under s.4A, wearing the prescribed uniform while on duty is mandatory unless the Director-General authorises otherwise.
+- **Proper officer scope:** Under s.2, "proper officer" is limited to an officer instructed by the Director-General to carry out a specific provision of customs laws or another enactment.
+- **Passenger and vehicle scope:** Under s.2, "passenger" excludes the master and members of the crew of an aircraft or ship, and "vehicle" excludes aircraft and ships.
+- **Oath authority:** Under s.4, the entitlement to administer an oath applies to oaths required by law in matters relating to Customs and is vested in the Director-General.
+- **Uniform requirement:** Under s.4A, wearing the prescribed uniform while on duty is mandatory unless the Director-General authorises otherwise.
 {% endlimits %}
 
 {% recall %}

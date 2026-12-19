@@ -13,22 +13,21 @@ sources:
 
 {% floorCase %}
 - **Situation:** A returning Mauritian citizen arrives to settle permanently in Mauritius and clears a motor vehicle valued at Rs 2,000,000 under Part IA Sub-Part A item 3.
-- **Timing:** At the same time, an arriving adult passenger aged 22 declares 250 grammes of cigarettes, 1 litre of spirits, and 2 litres of wine for personal use under item 10.
+- **Passenger allowance:** At the same time, an arriving adult passenger aged 22 declares 250 grammes of cigarettes, 1 litre of spirits, and 2 litres of wine for personal use under item 10.
 - **Question:** What excise duty applies to each?
 ---answer---
-- **Applying the law:** Under Part IA, Sub-Part A, item 3, the returning citizen pays 15% on the first Rs 1.5 million of the motor vehicle's value and the Part I rate on the remaining Rs 500,000 difference, provided all declaration, residence, and shipment or clearance conditions are satisfied (First Schedule, Part IA, Sub-Part A, item 3).
-- **Time limit:** Under item 10, the passenger pays 0 per cent excise duty on the declared personal-use allowances because the quantities fall within subparagraph (a) (250 grammes tobacco, 1 litre spirits, and 2 litres wine) (First Schedule, Part IA, Sub-Part A, item 10).
+- **Answer 1:** Under Part IA, Sub-Part A, item 3, the returning citizen pays 15% on the first Rs 1.5 million of the motor vehicle's value and the Part I rate on the remaining Rs 500,000 difference, provided all declaration, residence, and shipment or clearance conditions are satisfied (First Schedule, Part IA, Sub-Part A, item 3).
+- **Answer 2:** Under item 10, the passenger pays 0 per cent excise duty on the declared personal-use allowances because the quantities fall within subparagraph (a) (250 grammes tobacco, 1 litre spirits, and 2 litres wine) (First Schedule, Part IA, Sub-Part A, item 10).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Part IA Sub-Part A grants conditional excise duty concessions—most at 0%—to specified persons and organisations (FIRST SCHEDULE).
-- **Core principle:** Verify both the claimant's eligibility (FIRST SCHEDULE).
-- **Core principle:** Every statutory condition (such as frequency limits, engine caps, or total-loss replacement rules) before applying the concessional rate (FIRST SCHEDULE).
+- **Standing duty concessions:** Part IA Sub-Part A grants conditional excise duty concessions—mostly 0%—on excisable goods to specified bodies, organisations, and persons (FIRST SCHEDULE).
+- **Statutory conditions check:** Officers must verify both claimant eligibility and every goods description and statutory condition before applying the concessional excise rate (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **s.3(3), statutory duty:** Section 3(3) of the Excise Act provides that the goods described in Part IA of the First Schedule are, on fulfilment of any conditions laid down in that Part, chargeable with excise duty at the concessional rates specified there.
-- **Statutory aim:** The Schedule itself does not state a separate policy rationale.
+- **s.3(3):** Goods described in Part IA of the First Schedule are, on fulfilment of any conditions laid down in that Part, chargeable with excise duty at the concessional rates specified there.
+- The Schedule itself does not state a separate policy rationale.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}

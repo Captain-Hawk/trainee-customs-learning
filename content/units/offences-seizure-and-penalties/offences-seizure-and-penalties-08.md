@@ -17,19 +17,19 @@ sources:
 
 {% floorCase %}
 - **Situation:** Officers arrive at licensed factory premises under section 29 and request entry, but the people inside delay opening the gate for an unreasonable period.
-- **Parties:** Once inside, officers discover tampered flowmeters, spirits exceeding 50% alcohol by volume held without the Director-General's written authorisation, and excisable goods received for a specific industrial purpose being sold to the public.
+- **Findings inside:** Once inside, officers discover tampered flowmeters, spirits exceeding 50% alcohol by volume held without the Director-General's written authorisation, and excisable goods received for a specific industrial purpose being sold to the public.
 - **Question:** What Excise Act offences apply?
 ---answer---
-- **Applying the law:** Because access to s.29 premises was not granted within a reasonable time of the request, every person found on the premises is deemed to have obstructed the officers (Excise Act s.44(2), s.44(1)).
-- **Consequence:** Tampering with a flowmeter used or approved by the Director-General without lawful authority and possessing spirits of more than 50% alcohol by volume without written authorisation are both offences under s.40(1)(h) and (k), carrying a fine up to 100,000 rupees and imprisonment for not less than 18 months and not more than 3 years (s.40(1)).
-- **Consequence:** Selling excisable goods received for a specific purpose to persons for whom they were not destined is an offence under s.42.
+- **Answer 1:** Because access to s.29 premises was not granted within a reasonable time of the request, every person found on the premises is deemed to have obstructed the officers (Excise Act s.44(2), s.44(1)).
+- **Answer 2:** Tampering with a flowmeter used or approved by the Director-General without lawful authority and possessing spirits of more than 50% alcohol by volume without written authorisation are both offences under s.40(1)(h) and (k), carrying a fine up to 100,000 rupees and imprisonment for not less than 18 months and not more than 3 years (s.40(1)).
+- **Answer 3:** Selling excisable goods received for a specific purpose to persons for whom they were not destined is an offence under s.42.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Unlawful excise dealings—including unlicensed manufacture, forged stamps, tampered flowmeters/CCTV (s.40).
-- **Enforcement:** Unauthorised high-strength spirits—and unlawful possession of illicit excisable goods or apparatus carry up to 100,000 rupees fine (s.40).
-- **Core principle:** 18 months to 3 years' imprisonment (s.40–s.41).
-- **Core principle:** Misuse of conditional excisable goods (s.42), officer or third-party collusion (s.43).
+- **Unlawful dealings:** Manufacturing without a licence, forging stamps, or tampering with flowmeters or CCTV is an offence (s.40).
+- **Penalties:** Unlawful dealings and possession of excisable goods or apparatus carry up to 100,000 rupees fine and 18 months to 3 years' prison (s.40, s.41).
+- **Misuse and collusion:** Misusing conditional excisable goods is an offence (s.42), as is collusion by an officer or third party (s.43).
+- **Obstruction:** Anyone found on section 29 premises is deemed to have obstructed officers if access is not given within a reasonable time (s.44).
 {% endstreetRule %}
 
 {% why %}

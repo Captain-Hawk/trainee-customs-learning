@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed liquor retailer buys local rum directly from a distillery instead of a wholesale dealer, and stores bottles of compounded spirits measured at 35 per cent ABV in a back room adjoining the licensed shop.
-- **Parties:** Separately, a food-flavouring company applies to the Director-General for non-denatured alcohol without explaining why denatured alcohol cannot be used.
-- **Parties:** An officer reviews both matters.
+- **Special-purpose alcohol:** Separately, a food-flavouring company applies to the Director-General for non-denatured alcohol without explaining why denatured alcohol cannot be used.
+- **Officer review:** An officer reviews both matters.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.96, a licensed retailer of liquor, rum, local rum, and compounded spirits may only obtain those products from a wholesale dealer.
-- **Legal limit:** Under reg.97, no person licensed to sell rum, local rum, or compounded spirits may sell, store, or have on licensed premises or in any adjoining room any rum, local rum, or compounded spirits of less than 37 per cent ABV, so 35 per cent ABV in an adjoining room is prohibited.
-- **Legal limit:** For the food-flavouring company, reg.95(1)(d) and (2)(a) require the application to state why denatured alcohol cannot be used and require the Director-General to be satisfied that denatured alcohol cannot be used before granting the application.
+- **Answer 1:** Under Excise Regulations reg.96, a licensed retailer of liquor, rum, local rum, and compounded spirits may only obtain those products from a wholesale dealer.
+- **Answer 2:** Under reg.97, no person licensed to sell rum, local rum, or compounded spirits may sell, store, or have on licensed premises or in any adjoining room any rum, local rum, or compounded spirits of less than 37 per cent ABV, so 35 per cent ABV in an adjoining room is prohibited.
+- **Answer 3:** For the food-flavouring company, reg.95(1)(d) and (2)(a) require the application to state why denatured alcohol cannot be used and require the Director-General to be satisfied that denatured alcohol cannot be used before granting the application.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Imported-liquor bottlers may bottle for others if labels name the importer/purchaser (reg.93).
-- **Core principle:** May blend different types under Director-General conditions (reg.93–94), special-purpose alcohol requires an application proving denatured alcohol cannot be used (reg.93).
-- **Core principle:** The product cannot substitute for rum (reg.95).
-- **Core principle:** Retailers must source only from wholesalers and never hold rum or compounded spirits under 37% ABV (reg.96–97).
+- **Contract bottling and blending:** Imported-liquor bottlers may bottle for others if labels name the importer or purchaser, and may blend types under Director-General conditions (reg.93, reg.94).
+- **Special-purpose alcohol:** Applicants for unspecified-purpose alcohol must prove denatured alcohol cannot be used and the finished product cannot substitute for rum (reg.95).
+- **Retail sourcing:** Licensed retailers of liquor, rum, local rum, and compounded spirits must obtain those products exclusively from a wholesale dealer (reg.96).
+- **Minimum retail strength:** Licensed retailers must not sell, store, or hold rum, local rum, or compounded spirits under 37% ABV on premises or adjoining rooms (reg.97).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 93 to 97.
-- **Statutory aim:** Their direct effect is to regulate contract bottling and blending of imported liquor, control non-standard alcohol applications, and enforce retail supply-chain and minimum alcoholic strength rules.
+- **Effect of regulations 93–97:** They regulate contract bottling and blending of imported liquor, control non-standard alcohol applications, and enforce retail supply-chain and minimum alcoholic strength rules.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.93", "excise-regulations.txt" %}

@@ -17,21 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A distillery manager wants to remove 150 litres of alcohol from the storeroom in an unmarked drum without written authorisation, and also plans to draw alcohol from a vat for rum manufacture immediately after sending a sample to the Chief Government Analyst, before any certificate on furfuraldehyde content is given.
-- **Parties:** An officer inspects the distillery's operations and daily register.
+- **Officer inspection:** An officer inspects the distillery's operations and daily register.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.71, alcohol cannot be removed from a storeroom except in vessels containing at least 200 litres each, legibly marked with the contents in litres and the manufacturer's name, unless the Director-General gives written authorisation.
-- **Legal limit:** Under reg.73(1) and (3), once a sample is taken from a vat or cask for analysis by the Chief Government Analyst, no person may remove alcohol from or add alcohol to that vat or cask unless a certificate is given by the manufacturer certifying that the alcohol does not contain more than one-tenth of a gramme of furfuraldehyde per hectolitre of absolute alcohol.
+- **Answer 1:** Under Excise Regulations reg.71, alcohol cannot be removed from a storeroom except in vessels containing at least 200 litres each, legibly marked with the contents in litres and the manufacturer's name, unless the Director-General gives written authorisation.
+- **Answer 2:** Under reg.73(1) and (3), once a sample is taken from a vat or cask for analysis by the Chief Government Analyst, no person may remove alcohol from or add alcohol to that vat or cask unless a certificate is given by the manufacturer certifying that the alcohol does not contain more than one-tenth of a gramme of furfuraldehyde per hectolitre of absolute alcohol.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Distillers must keep a daily signed storeroom register (reg.69), run distilled alcohol directly through a gauged flowmeter unless (reg.69).
-- **Movement:** Dispensed (reg.70), remove storeroom alcohol only in marked vessels of at least 200 litres unless authorised (reg.71), export (reg.69).
-- **Core principle:** Alcohol only with written authorisation (reg.72), and sample vats for furfuraldehyde before using alcohol for rum or compounded spirits (reg.73).
+- **Daily storeroom register:** Every manufacturer must keep a daily signed register of alcohol and feints deposited in or removed from the storeroom (reg.69).
+- **Gauged flowmeter:** All distilled alcohol must run directly through a gauged and marked flowmeter into storeroom butts unless the Director-General dispenses it (reg.70).
+- **Removals and exports:** Storeroom alcohol requires marked vessels of at least 200 litres, and exporting alcohol requires written authorisation from the Director-General (reg.71, reg.72).
+- **Furfuraldehyde testing:** Before using vat alcohol for rum or compounded spirits, manufacturers must send a sample for analysis and certify furfuraldehyde limits (reg.73).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 69 to 73.
-- **Statutory aim:** Their direct effect is to track distillery alcohol volumes daily, meter distillation, control storeroom removals and exports, and prevent high-furfuraldehyde alcohol from entering rum or compounded spirits production.
+- **Effect of regulations 69–73:** They track distillery alcohol volumes daily, meter distillation, control storeroom removals and exports, and prevent high-furfuraldehyde alcohol from entering rum or compounded spirits production.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.69", "excise-regulations.txt" %}

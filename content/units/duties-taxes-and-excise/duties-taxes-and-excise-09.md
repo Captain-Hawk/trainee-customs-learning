@@ -17,25 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** Following a risk-based stocktaking at a local excise factory, the Director-General finds a deficit between raw material inputs, excise seals issued, and duty paid, and issues a written notice claiming unpaid excise duty plus 40% penalty and 0.5% monthly interest payable within 28 days.
-- **Timing:** The manufacturer also admits it discarded business records from 4 years ago and has not furnished a security bond with a surety.
+- **Records and bond:** The manufacturer also admits it discarded business records from 4 years ago and has not furnished a security bond with a surety.
 ---answer---
-- **Applying the law:** Under Excise Act s.21A(1)–(2), the Director-General uses risk management to control excisable goods at the border and in Mauritius, and under s.22(1) and (3) may conduct a stocktaking at any time and issue a written notice claiming unpaid excise duty based on inputs, measurement, excise seals, or other circumstances, with up to 50% penalty and 0.5% monthly interest payable within 28 days (the manufacturer has 28 days to object under s.22(5)(a)).
-- **Time limit:** Discarding records after 4 years breaches s.24(2), which requires keeping all records and business documents for 5 years after completion of the transaction.
-- **Consequence:** Failing to furnish a security bond with one sufficient surety breaches s.23(1) and is an offence under s.23(4).
+- **Answer 1:** Under Excise Act s.21A(1)–(2), the Director-General uses risk management to control excisable goods at the border and in Mauritius, and under s.22(1) and (3) may conduct a stocktaking at any time and issue a written notice claiming unpaid excise duty based on inputs, measurement, excise seals, or other circumstances, with up to 50% penalty and 0.5% monthly interest payable within 28 days (the manufacturer has 28 days to object under s.22(5)(a)).
+- **Answer 2:** Discarding records after 4 years breaches s.24(2), which requires keeping all records and business documents for 5 years after completion of the transaction.
+- **Answer 3:** Failing to furnish a security bond with one sufficient surety breaches s.23(1) and is an offence under s.23(4).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Distiller-bottler goods are controlled like imported goods (s.21); risk management governs excise controls at the border and inland (s.21A).
-- **Enforcement:** Stocktaking deficits and input/seal discrepancies allow a 28-day written demand with up to 50% penalty and 0.5% monthly interest (s.22).
-- **Core principle:** Manufacturers must furnish a bond with one sufficient surety (s.23).
-- **Core principle:** And full written records in English or French must be kept for 5 years (s.24).
+- **Control and risk management:** Distiller-bottler goods are controlled like imported goods (s.21), and risk management governs excise controls at the border and in Mauritius (s.21A).
+- **Stocktaking deficits:** Unpaid excise duty from stocktaking or input and seal discrepancies allows a 28-day demand with up to 50% penalty and 0.5% interest (s.22).
+- **Security bond:** Every manufacturer must furnish a security bond with one sufficient surety to ensure payment of excise duty (s.23).
+- **Business records:** Every person must keep full written transaction records in English or French and retain all business documents for 5 years (s.24).
 {% endstreetRule %}
 
 {% why %}
-- **s.21, statutory duty:** Section 21 states that it applies "for the purpose of control, be dealt with in the same manner as imported goods of the like nature".
-- **s.21A(1), statutory duty:** Section 21A(1) states that it applies "for the purpose of enforcing control on excisable goods imported or manufactured locally, use risk management for the systematic identification of risk and the implementation of necessary measures to limit exposure to such risk".
-- **s.23(3), statutory duty:** Section 23(3) states that the Director-General shall "ensure that the goods are exported in such manner as he may direct".
-- **Statutory aim:** For s.22 and s.24, the Act does not state their purpose.
+- **s.21, purpose:** "for the purpose of control".
+- **s.21A(1), purpose:** "for the purpose of enforcing control on excisable goods imported or manufactured locally".
+- **s.23(1), purpose:** "for the purposes of ensuring the payment of any excise duty payable on excisable goods manufactured in Mauritius".
+- For s.22 and s.24, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.21", "excise-act.txt" %}
@@ -212,10 +212,10 @@ Officer cannot:
 - Cannot require transaction records under s.24(1)(a) to be kept in a language other than English or French (s.24(1)(a)).
 
 {% limits %}
-- **Time limit:** Under s.22(3), penalty on unpaid excise duty cannot exceed 50% and interest is 0.5% per month or part of a month; payment is due within 28 days of the written notice.
-- **Time limit:** Under s.22(5)–(7), objections must be made within 28 days, determined by the objection directorate within 4 months (or considered allowed), and appealed to the Tribunal within 28 days.
-- **Boundary:** Under s.23(1)–(2), security must be in the form of a bond with one sufficient surety.
-- **Time limit:** Under s.24(1)–(2), transaction records must be written in English or French and kept for 5 years after completion of the transaction.
+- **Deficit demand caps:** Under s.22(3), penalty on unpaid excise duty cannot exceed 50% and interest is 0.5% per month or part of a month; payment is due within 28 days of the written notice.
+- **Objection deadlines:** Under s.22(5)–(7), objections must be made within 28 days, determined by the objection directorate within 4 months (or considered allowed), and appealed to the Tribunal within 28 days.
+- **Bond requirement:** Under s.23(1)–(2), security must be in the form of a bond with one sufficient surety.
+- **Record retention:** Under s.24(1)–(2), transaction records must be written in English or French and kept for 5 years after completion of the transaction.
 {% endlimits %}
 
 {% recall %}

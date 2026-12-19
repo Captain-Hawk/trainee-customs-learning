@@ -17,27 +17,27 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer validates a bill of entry for commercial goods that require a Ministry clearance.
-- **Parties:** The clearance has not yet arrived, and a customs officer also has reasonable suspicion about the consignment's contents.
-- **Timing:** Meanwhile, the Director-General receives information that the same importer under-declared an earlier shipment 2 years ago and demands all invoices and bank drafts for the past 3 years.
-- **Timing:** The importer asks whether the goods can be inspected before clearance, whether Customs can hand them over to the Ministry without clearance, and whether the 2-year-old records must be produced.
+- **Pending clearance:** The clearance has not yet arrived, and a customs officer also has reasonable suspicion about the consignment's contents.
+- **Prior shipment:** Meanwhile, the Director-General receives information that the same importer under-declared an earlier shipment 2 years ago and demands all invoices and bank drafts for the past 3 years.
+- **Importer's question:** The importer asks whether the goods can be inspected before clearance, whether Customs can hand them over to the Ministry without clearance, and whether the 2-year-old records must be produced.
 ---answer---
-- **Applying the law:** Under Customs Act s.25B(6), any officer may, upon reasonable suspicion, carry out an inspection prior to clearance or release of the goods from customs control.
-- **Legal limit:** Under s.25B(3)(a)(i) and (b), where a Government agency clearance has not been received, the Director-General may release the goods by handing them over in the customs area to the relevant Government agency under that agency's seal for onward clearance (or hand over samples under s.25B(3)(a)(ii) if they cannot be sealed).
-- **Time limit:** Under s.17(1)(a) and (b), because the Director-General received information of under-declaration, the importer must immediately produce and hand over all books, invoices, and documents—and permit inspection and copying of bank drafts and related records—for any goods imported within the immediately preceding 3 years.
+- **Answer 1:** Under Customs Act s.25B(6), any officer may, upon reasonable suspicion, carry out an inspection prior to clearance or release of the goods from customs control.
+- **Answer 2:** Under s.25B(3)(a)(i) and (b), where a Government agency clearance has not been received, the Director-General may release the goods by handing them over in the customs area to the relevant Government agency under that agency's seal for onward clearance (or hand over samples under s.25B(3)(a)(ii) if they cannot be sealed).
+- **Answer 3:** Under s.17(1)(a) and (b), because the Director-General received information of under-declaration, the importer must immediately produce and hand over all books, invoices, and documents—and permit inspection and copying of bank drafts and related records—for any goods imported within the immediately preceding 3 years.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Records and entries:** Manifested dutiable goods are chargeable unless proved not landed (s.13), entry documents are retained by the trader except permits (s.11).
-- **Core principle:** Third Schedule documents sent electronically (s.16), the Director-General can demand 3 years of records on suspicion of irregularity (s.17).
-- **Core principle:** Clearance runs through the Customs Management System on a risk-management basis with 3-year post-control audit (s.25B).
+- **Manifested goods:** Dutiable goods shown on an import manifest are chargeable unless proved not landed in Mauritius (s.13).
+- **Entry documents:** Traders keep commercial entry documents, while permits and other prescribed documents are sent electronically (s.16).
+- **Document demand:** On suspicion of irregularity, the Director-General may demand books, invoices, and documents from the preceding 3 years (s.17).
+- **Risk-based clearance:** Goods are cleared through the Customs Management System on a risk-management basis with 3-year post-control audit (s.25B).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Their direct effect is to govern tare allowances, duty liability on manifested goods, document submission and retention at entry, compulsory document production when smuggling or under-declaration is suspected, and the clearance, agency handover, inspection, and post-control audit of goods.
-- **s.16(1), statutory duty:** Section 16(1) states that The Director-General shall "save the scanned or electronic document in the Customs Management System operated by the Customs Department of the Authority".
-- **s.17(1), statutory duty:** Section 17(1) states that exporter shall "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from, all books or documents of any kind including price lists, bank drafts, orders, letters of credit, invoices, wherein any entry or memorandum appears, in any way, to relate to any such goods".
-- **s.25B(3), statutory duty:** Section 25B(3) states that it applies "for the purpose of verification, testing or analysis and the goods may, on submission of the clearance from the relevant Government agency, be cleared from customs control".
-- **Statutory aim:** For s.11 and s.13, the Act does not state their purpose.
+- **s.16(2)(c):** The Director-General must "save the scanned or electronic document in the Customs Management System operated by the Customs Department of the Authority".
+- **s.17(1)(b):** An importer or exporter must "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from, all books or documents of any kind including price lists, bank drafts, orders, letters of credit, invoices, wherein any entry or memorandum appears, in any way, to relate to any such goods".
+- **s.25B(3), purpose:** Samples may be handed over "for the purpose of verification, testing or analysis and the goods may, on submission of the clearance from the relevant Government agency, be cleared from customs control".
+- For sections s.11 and s.13, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.11", "customs-act.txt" %}

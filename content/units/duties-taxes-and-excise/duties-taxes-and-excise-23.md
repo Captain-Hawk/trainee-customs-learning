@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed manufacturer of spirit vinegar receives a consignment of alcohol on Tuesday morning and plans to mix it with other ingredients on Thursday in ungauged plastic tanks.
-- **Parties:** At a nearby cosmetics plant, a manufacturer mixes alcohol with fragrance oils without written authorisation from the Director-General.
-- **Parties:** An officer inspects both sites to check compliance.
+- **Cosmetics site:** At a nearby cosmetics plant, a manufacturer mixes alcohol with fragrance oils without written authorisation from the Director-General.
+- **Inspection:** An officer inspects both sites to check compliance.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.48(1), mixing alcohol, fruit wine, or wine for spirit vinegar or vinegar on a day other than the day of receipt is prohibited unless the Director-General gives written authorisation (reg.48(1)(a)) and the mixing takes place in vats or casks previously gauged by the Mauritius Standards Bureau or another competent body (reg.48(1)(b)).
-- **Legal outcome:** Under reg.48(2), the vinegar manufacturer must also keep records and blending reports of alcohol purchased, used, and quantity obtained.
-- **Legal outcome:** At the cosmetics plant, mixing alcohol with other ingredients without the Director-General's written authorisation violates reg.45.
+- **Vinegar mixing:** Under Excise Regulations reg.48(1), mixing alcohol, fruit wine, or wine for spirit vinegar or vinegar on a day other than the day of receipt is prohibited unless the Director-General gives written authorisation (reg.48(1)(a)) and the mixing takes place in vats or casks previously gauged by the Mauritius Standards Bureau or another competent body (reg.48(1)(b)).
+- **Vinegar records:** Under reg.48(2), the vinegar manufacturer must also keep records and blending reports of alcohol purchased, used, and quantity obtained.
+- **Cosmetics mixing:** At the cosmetics plant, mixing alcohol with other ingredients without the Director-General's written authorisation violates reg.45.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Cider or perry cannot be labelled "Sparkling" unless carbonated to the Director-General's satisfaction (reg.44), mixing alcohol for perfumed (reg.44).
-- **Core principle:** Spirits or cosmetics requires written authorisation (reg.45).
-- **Core principle:** Mixing alcohol for vinegar on a later day requires both written authorisation (reg.44).
-- **Core principle:** Previously gauged vats or casks, with mandatory blending records for both industries (reg.46, reg.48).
+- **Sparkling label:** Cider or perry may be labelled "Sparkling" only if carbonated to the Director-General's satisfaction (reg.44).
+- **Perfumed spirits and cosmetics:** Mixing alcohol for perfumed spirits or cosmetics needs the Director-General's written authorisation (reg.45).
+- **Vinegar mixing:** Mixing alcohol for vinegar on a day after receipt needs written authorisation and previously gauged vats or casks (reg.48).
+- **Blending records:** Perfumed-spirits, cosmetics and vinegar manufacturers must keep records and blending reports of alcohol purchased, used and obtained (reg.46, reg.48).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 44 to 48.
-- **Statutory aim:** Their direct effect is to control sparkling labels, alcohol mixing authorisations, gauged vessels, and blending records for perfumed spirits, cosmetics, and vinegar.
+- **reg.44 to reg.48:** Their direct effect is to control sparkling labels, alcohol mixing authorisations, gauged vessels, and blending records for perfumed spirits, cosmetics, and vinegar.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.44", "excise-regulations.txt" %}

@@ -17,25 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A female passenger arrives at the airport and is questioned by a male officer about whether she is carrying dutiable or prohibited goods.
-- **Parties:** The officer scans her passport into the Customs Management System, then forms reasonable cause to believe she is concealing prohibited goods about her person.
-- **Timing:** He wants to detain her for 36 hours and conduct a personal search himself.
+- **Passport scan:** The officer scans her passport into the Customs Management System, then forms reasonable cause to believe she is concealing prohibited goods about her person.
+- **Proposed detention:** He wants to detain her for 36 hours and conduct a personal search himself.
 - **Question:** Can he do this?
 ---answer---
-- **Applying the law:** The officer may question her about dutiable, other, or prohibited goods and inspect and scan her passport into the Customs Management System (s.131(1)–(2)).
-- **Legal limit:** On reasonable cause to believe she is unlawfully carrying prohibited goods, an officer may detain and search her (s.132(1)), including by x-ray scanning or imaging equipment (s.132(3)).
-- **Legal limit:** However, a female cannot be searched except by a female officer (s.132(2)), and every detained person must be referred to the Police or released as soon as practicable and in any event not later than 24 hours from the commencement of detention (s.132(1B)).
+- **Answer:** The officer may question her about dutiable, other, or prohibited goods and inspect and scan her passport into the Customs Management System (s.131(1)–(2)).
+- **Detention and search:** On reasonable cause to believe she is unlawfully carrying prohibited goods, an officer may detain and search her (s.132(1)), including by x-ray scanning or imaging equipment (s.132(3)).
+- **Limits on search:** However, a female cannot be searched except by a female officer (s.132(2)), and every detained person must be referred to the Police or released as soon as practicable and in any event not later than 24 hours from the commencement of detention (s.132(1B)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Movement:** Officers may board, search, and seal aircraft or ships within Mauritius (s.128), patrol (s.128).
-- **Core principle:** Moor along coasts (s.129–s.130), question arriving or departing travellers and scan travel documents (s.131).
-- **Officer powers:** Detain and search suspected persons for up to 24 hours, with female searches by female officers only (s.128).
-- **Core principle:** Magistrate orders required for internal medical examinations (s.132).
+- **Boarding and sealing:** Proper officers may board, search, and seal any aircraft or ship within Mauritius, its territorial waters, and air space (s.128).
+- **Coast patrols:** Officers in duty may patrol coasts and beaches freely, and haul or moor Customs service boats there as necessary (s.129, s.130).
+- **Traveller questioning:** Officers may question arriving or departing travellers about dutiable or prohibited goods and scan their travel documents into the system (s.131).
+- **Person searches:** Officers may detain and search suspected persons for up to 24 hours, with female searches by female officers and Magistrate orders for internal exams (s.132).
 {% endstreetRule %}
 
 {% why %}
-- **s.128(2), statutory duty:** Section 128(2) states that the master shall "provide suitable accommodation and suitable and sufficient food for that officer".
-- **Statutory aim:** For s.129, s.130, s.131 and s.132, the Act does not state their purpose.
+- **s.128(2):** The master shall "provide suitable accommodation and suitable and sufficient food for that officer".
+- For s.129, s.130, s.131, and s.132, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.128", "customs-act.txt" %}
@@ -200,7 +200,7 @@ Officer cannot:
 - Cannot compel an internal medical examination where a Magistrate has not made an order on an information on oath from a proper officer (s.132(5)(a)).
 
 {% limits %}
-- **Time limit:** Under s.128(1), boarding, search, and securing powers apply within the borders of Mauritius, including its territorial waters and air space.
+- **Geographic scope:** Under s.128(1), boarding, search, and securing powers apply within the borders of Mauritius, including its territorial waters and air space.
 - **Authority required:** Under s.128(5), tampering with an officer's fastening, mark, lock, or seal is prohibited without the Director-General's authority while the goods remain subject to Customs control.
 - **Boundary:** Under s.132(1), detention and search require reasonable cause to believe the person is unlawfully carrying goods under Customs control or prohibited goods (or fall under s.131A(4)).
 - **Time limit:** Under s.132(1B), detention must end by referral to the Police or release as soon as practicable and not later than 24 hours from commencement.

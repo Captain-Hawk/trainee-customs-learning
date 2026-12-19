@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A tobacco manufacturer wants to dispose of leftover tobacco dust by selling it as garden compost without seeking written authorisation from the Director-General, and also removes leaf tobacco from a tobacco warehouse without attaching a copy of the removal application.
-- **Key facts:** Elsewhere, a craft brewer imports flat uncarbonated beer in bulk, carbonates it, and removes a 30-litre keg from the factory.
-- **Parties:** An officer checks both operations.
+- **Craft brewer:** Elsewhere, a craft brewer imports flat uncarbonated beer in bulk, carbonates it, and removes a 30-litre keg from the factory.
+- **Officer review:** An officer checks both operations.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.55, no person may dispose of tobacco waste or dust left over after manufacture except with the Director-General's written authorisation and subject to any conditions imposed.
-- **Legal limit:** Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco unless authorised by the Director-General, and a copy of the removal application must accompany the leaf tobacco when removed.
-- **Legal outcome:** For the brewer, adding carbon dioxide to flat uncarbonated beer imported in bulk is deemed manufacturing beer under reg.57(e), and removing 30 litres violates reg.58, which prohibits removing beer or shandy from a factory in any quantity less than 45 litres.
+- **Answer 1:** Under Excise Regulations reg.55, no person may dispose of tobacco waste or dust left over after manufacture except with the Director-General's written authorisation and subject to any conditions imposed.
+- **Answer 2:** Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco unless authorised by the Director-General, and a copy of the removal application must accompany the leaf tobacco when removed.
+- **Answer 3:** For the brewer, adding carbon dioxide to flat uncarbonated beer imported in bulk is deemed manufacturing beer under reg.57(e), and removing 30 litres violates reg.58, which prohibits removing beer or shandy from a factory in any quantity less than 45 litres.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** Removing leaf tobacco from a warehouse requires an approved application, Director-General authorisation (reg.54).
-- **Core principle:** An accompanying copy (reg.54), disposing of tobacco waste requires written authorisation (reg.55), tobacco packets must show Mauritius manufacture (reg.54).
-- **Core principle:** (reg.56), beer manufacture covers steeping, fermenting, and carbonating bulk flat beer (reg.57).
-- **Core principle:** Beer or shandy cannot leave a factory in quantities under 45 litres (reg.58).
+- **Leaf tobacco removal:** Removing leaf tobacco from a tobacco warehouse requires an approved application, Director-General authorisation, and an accompanying application copy (reg.54).
+- **Waste and origin marks:** Disposing of tobacco waste requires written authorisation, and every tobacco packet and package must indicate Mauritius manufacture (reg.55, reg.56).
+- **Beer manufacture:** Steeping malt or hops, fermenting agricultural products, or carbonating bulk flat beer is deemed manufacturing beer (reg.57).
+- **Minimum beer removal:** No person may remove beer or shandy from a factory in any quantity less than 45 litres (reg.58).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 54 to 58.
-- **Statutory aim:** Their direct effect is to control leaf tobacco removals and waste disposal, mandate Mauritius origin marking on tobacco packets, define beer manufacture, and set a 45-litre minimum removal volume for beer and shandy.
+- **Effect of regulations 54–58:** They control leaf tobacco removals and waste disposal, mandate Mauritius origin marking on tobacco packets, define beer manufacture, and set a 45-litre minimum removal volume for beer and shandy.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.54", "excise-regulations.txt" %}

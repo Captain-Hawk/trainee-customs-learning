@@ -19,25 +19,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer returns 10 days after passing a perfect entry to reclaim samples taken earlier by an officer for official testing.
-- **Amounts involved:** Elsewhere, a departing visitor presents goods bought at a Deferred Duty and Tax Scheme shop where the visitor paid taxes upfront, seeking a refund of 250 rupees in total taxes before administrative charges.
-- **Timing:** Meanwhile, the shop operator has not submitted its monthly return 22 days after month-end.
+- **Visitor refund:** Elsewhere, a departing visitor presents goods bought at a Deferred Duty and Tax Scheme shop where the visitor paid taxes upfront, seeking a refund of 250 rupees in total taxes before administrative charges.
+- **Shop return:** Meanwhile, the shop operator has not submitted its monthly return 22 days after month-end.
 - **Question:** What do the regulations require?
 ---answer---
-- **Applying the law:** Because the importer did not claim the official samples within one week after the date of passing the perfect entry, the samples may be disposed of in such manner as the Comptroller deems fit (reg.77(1)–(2)).
-- **Calculation:** For the visitor's refund claim, no refund of duty, excise duty, and taxes may be made where the amount otherwise refundable before deducting administrative charges is less than 300 rupees in the aggregate (reg.90(8)).
-- **Time limit:** For the shop operator, every operator must submit the monthly return and pay the duty, excise duty, and taxes payable not later than 20 days after the end of every month (reg.90(10)), so the operator is overdue.
+- **Answer 1:** Because the importer did not claim the official samples within one week after the date of passing the perfect entry, the samples may be disposed of in such manner as the Comptroller deems fit (reg.77(1)–(2)).
+- **Answer 2:** For the visitor's refund claim, no refund of duty, excise duty, and taxes may be made where the amount otherwise refundable before deducting administrative charges is less than 300 rupees in the aggregate (reg.90(8)).
+- **Answer 3:** For the shop operator, every operator must submit the monthly return and pay the duty, excise duty, and taxes payable not later than 20 days after the end of every month (reg.90(10)), so the operator is overdue.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Records and entries:** Official samples must be returned if claimed within one week of passing the perfect entry or may be (reg.77).
-- **Duty and value:** Disposed of (reg.77); Deferred Duty and Tax Scheme shops (reg.77).
-- **Duty and value:** Duty-free shops operate under strict approval, bond, monthly return, annual audited stocktaking, and eligible-buyer rules (reg.90, reg.90A).
-- **Regime:** Sections 1 and 2 of the Freeport Act establish its short title and core statutory definitions (Freeport Act s.1, s.2).
+- **Claiming samples:** Official samples may be disposed of if the importer does not claim them within one week of passing the perfect entry (reg.77).
+- **Deferred-tax shops:** Deferred Duty and Tax Scheme shops require approval, a bond, monthly returns within 20 days, annual audited stocktaking, and eligible buyers (reg.90).
+- **Tax-free sales:** Duty-free shops may sell free of duty only to passengers, crew, other duty-free shops, and Deferred Duty and Tax Scheme shops (reg.90A).
+- **Freeport definitions:** The Freeport Act establishes its short title and defines freeport developer, freeport operator, and freeport zone (Freeport Act s.1, s.2).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Customs Regulations reg.77, reg.90, and reg.90A do not state an overarching purpose, though reg.90(16) requires the approved person to promote tax-free shopping in Mauritius, including the Voucher Scheme.
-- **Statutory silence:** For Freeport Act s.1 and s.2, the Act does not state its purpose.
+- **reg.90(16):** The approved person shall "promote tax-free shopping in Mauritius, including the Voucher Scheme, through communication and marketing strategies".
+- For reg.77, reg.90A, and Freeport Act s.1 and s.2, the law does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.77", "customs-regulations.txt" %}

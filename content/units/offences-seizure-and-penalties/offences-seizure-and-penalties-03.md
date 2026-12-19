@@ -17,18 +17,18 @@ sources:
 
 {% floorCase %}
 - **Situation:** An officer catches a person attempting to smuggle prohibited goods through the port and arrests him without a warrant using reasonable force.
-- **Parties:** Separately, an importer presents commercial invoices written in French for a consignment under Customs control and refuses to provide further proof of valuation.
+- **Foreign invoices:** Separately, an importer presents commercial invoices written in French for a consignment under Customs control and refuses to provide further proof of valuation.
 - **Question:** What are the officer's and Director-General's powers and obligations?
 ---answer---
-- **Applying the law:** An officer may arrest without warrant a person reasonably believed to be involved in smuggling or importing prohibited goods, using reasonable force (s.137(1)(a)–(b), (4)), and must refer the arrested person to the police as soon as practicable and within 24 hours, where the police record the referral in the occurrence book (s.137(2)–(3)).
-- **Calculation:** For the French invoices, the Director-General may require an English translation at the owner's expense by an approved translator (s.140), impound the documents while giving a certified copy on application (s.138(1)), and detain the goods or require further proof of ownership, description, value, or duty rate, refusing delivery if proof is not given (s.139).
+- **Answer 1:** An officer may arrest without warrant a person reasonably believed to be involved in smuggling or importing prohibited goods, using reasonable force (s.137(1)(a)–(b), (4)), and must refer the arrested person to the police as soon as practicable and within 24 hours, where the police record the referral in the occurrence book (s.137(2)–(3)).
+- **Answer 2:** For the French invoices, the Director-General may require an English translation at the owner's expense by an approved translator (s.140), impound the documents while giving a certified copy on application (s.138(1)), and detain the goods or require further proof of ownership, description, value, or duty rate, refusing delivery if proof is not given (s.139).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Officer powers:** Officers may arrest without warrant for listed serious customs offences using reasonable force (s.137).
-- **Core principle:** Must refer the person to the police within 24 hours (s.137).
-- **Records and entries:** The Director-General may impound documents (s.138), require further proof of proper entry (s.139), require English translations at the (s.137).
-- **Core principle:** Owner's expense (s.140), and take samples of goods under Customs control (s.141).
+- **Warrantless arrest:** Officers may arrest without warrant for listed serious customs offences using reasonable force and must refer the person to police within 24 hours (s.137).
+- **Impounding documents:** The Director-General may impound documents presented with an entry and must supply a certified copy on application (s.138).
+- **Proof and translation:** The Director-General may detain goods for further proof of proper entry and require English translations of foreign documents at the owner's expense (s.139, s.140).
+- **Customs samples:** The Director-General may take, utilise, and dispose of samples of any goods under Customs control in the prescribed manner (s.141).
 {% endstreetRule %}
 
 {% why %}

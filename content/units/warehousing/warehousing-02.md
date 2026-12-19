@@ -17,25 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** During a stock check at a private approved bonded warehouse, a proper officer demands production of 40 cartons of imported liquor shown in the Customs Management System.
-- **Parties:** The proprietor cannot produce the cartons, has not recorded any release in the warehouse computer system, and says the cartons were moved out by staff without Director-General authority.
+- **Missing cartons:** The proprietor cannot produce the cartons, has not recorded any release in the warehouse computer system, and says the cartons were moved out by staff without Director-General authority.
 - **Question:** Who must pay the duty, excise duty, and taxes, and what record-keeping duties were breached?
 ---answer---
-- **Applying the law:** Under Customs Act s.72(d), the proprietor or occupier must pay the duty, excise duty, and taxes due on all warehoused goods removed without authority of the Director-General and on all warehoused goods not produced to the officer on demand, unless otherwise accounted for to the Director-General's satisfaction.
-- **Legal outcome:** Under s.71A(1) and (2), upon release of goods by the Director-General the proprietor must forthwith record the release in the computer system and reconcile the warehouse computer records of removals and balances with the Customs Management System; under s.71A(3), any proper officer must have online access to those computerised records at all times.
+- **Answer 1:** Under Customs Act s.72(d), the proprietor or occupier must pay the duty, excise duty, and taxes due on all warehoused goods removed without authority of the Director-General and on all warehoused goods not produced to the officer on demand, unless otherwise accounted for to the Director-General's satisfaction.
+- **Answer 2:** Under s.71A(1) and (2), upon release of goods by the Director-General the proprietor must forthwith record the release in the computer system and reconcile the warehouse computer records of removals and balances with the Customs Management System; under s.71A(3), any proper officer must have online access to those computerised records at all times.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** Every approved warehouse proprietor (except the Mauritius Ports Authority (s.70).
-- **Core principle:** The State Trading Corporation) must give a bond before warehousing goods (s.70), keep computerised accounts of receipts (s.70).
-- **Core principle:** Releases reconciled with the Customs Management System with continuous online officer access (s.71, s.71A).
-- **Duty and value:** Stack goods for examination, supply scales/labour, and pay duty on unauthorised removals or missing stock (s.72).
+- **Warehouse bond:** Every approved warehouse proprietor except the Mauritius Ports Authority and State Trading Corporation must give a bond before warehousing goods (s.70).
+- **Stock accounts:** Proprietors must keep computerised accounts of receipts and releases reconciled with the Customs Management System with online officer access (s.71, s.71A).
+- **Proprietor duties:** Proprietors must stack goods for examination, supply scales and labour, and pay duty on unauthorised removals or missing stock (s.72).
 {% endstreetRule %}
 
 {% why %}
-- **s.70, statutory duty:** Section 70 states that the bond is given for the payment of the full duty, excise duty, and taxes due on any goods warehoused therein or for export.
-- **s.72(a), statutory duty:** Section 72(a) states that stacking and arrangement must provide reasonable access for the purpose of examination of the packages.
-- **s.71(1), statutory duty:** Section 71(1) states that the proper officer shall "enter the outcome of the verification in the Customs Management System operated by the Customs Department of the Authority".
-- **s.71A(3), statutory duty:** Section 71A(3) states that proper officer shall "at all times have online access to the computerised records of the goods in the bonded warehouse, kept and maintained by the proprietor or occupier".
+- **s.70, purpose:** The bond is given "for the payment of the full duty, excise duty and taxes due on any goods which may, at any time, be warehoused therein or for export".
+- **s.72(a), purpose:** Goods must be stacked and arranged so reasonable access is provided "for the purpose of examination of the packages".
+- **s.71(1)(c):** Where verification is carried out, the proper officer must "enter the outcome of the verification in the Customs Management System operated by the Customs Department of the Authority".
+- **s.71A(3):** Any proper officer shall "at all times have online access to the computerised records of the goods in the bonded warehouse, kept and maintained by the proprietor or occupier".
 {% endwhy %}
 
 {% law "Customs Act", "s.70", "customs-act.txt" %}

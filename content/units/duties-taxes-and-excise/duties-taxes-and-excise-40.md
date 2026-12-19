@@ -12,26 +12,23 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A returning Mauritian Ambassador applies under Part IA Sub-Part B item 18 for 100 per cent excise duty exemption on a 3-year-old 1,950 c.c.
-- **Timing:** motor car purchased in the country of posting, while a Senior Investigator at the Financial Crimes Commission with 6 years' service in that grade applies under item 28 for a 2-year-old 1,500 c.c.
-- **Key facts:** motor car.
+- **Situation:** A returning Mauritian Ambassador applies under Part IA Sub-Part B item 18 for 100 per cent excise duty exemption on a 3-year-old 1,950 c.c. motor car purchased in the country of posting, while a Senior Investigator at the Financial Crimes Commission with 6 years' service in that grade applies under item 28 for a 2-year-old 1,500 c.c. motor car.
 - **Question:** What approval or concession applies to each?
 ---answer---
-- **Applying the law:** Under Part IA, Sub-Part B, item 18(1), the Ambassador may receive 100 per cent of the excise duty payable on a motor car up to 4 years old not exceeding 2,000 c.c (FIRST SCHEDULE).
-- **Legal outcome:** or 180 kW purchased in the country of posting, granted once only and subject to the approval of the High-Powered Committee (First Schedule, Part IA, Sub-Part B, item 18).
-- **Time limit:** Under item 28(a), the Senior Investigator with at least 5 years' service in that grade qualifies for 70 per cent of the excise duty payable on a motor car not more than 4 years old with an engine capacity not exceeding 1,600 c.c., granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 28).
+- **Ambassador's car:** Under Part IA, Sub-Part B, item 18(1), the Ambassador may receive 100 per cent of the excise duty payable on a motor car up to 4 years old not exceeding 2,000 c.c. or 180 kW purchased in the country of posting, granted once only and subject to the approval of the High-Powered Committee (First Schedule, Part IA, Sub-Part B, item 18).
+- **Investigator's car:** Under item 28(a), the Senior Investigator with at least 5 years' service in that grade qualifies for 70 per cent of the excise duty payable on a motor car not more than 4 years old with an engine capacity not exceeding 1,600 c.c., granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 28).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Items 16 to 30 of Part IA Sub-Part B cover contract executive officers, returning Ambassadors, Roman Catholic (FIRST SCHEDULE).
-- **Core principle:** Hindu Education Authority primary-school staff, Financial Crimes Commission officers (FIRST SCHEDULE).
-- **Core principle:** The Director of the Institute for Judicial and Legal Studies—check the exact grade, service threshold (FIRST SCHEDULE).
-- **Core principle:** 4-year car age limit before applying the concession (FIRST SCHEDULE).
+- **Contract officers and Ambassadors:** Responsible and Accounting Officers and returning Ambassadors receive a 100% concession on excisable goods, namely the duty on a motor car (First Schedule).
+- **Primary school staff:** Roman Catholic and Hindu Education Authority primary school staff qualify for the concession on excisable goods, at rates set by post (First Schedule).
+- **Commission and Institute:** Financial Crimes Commission officers and the Institute for Judicial and Legal Studies Director get a 70 or 100% concession on excisable goods (First Schedule).
+- **Checks before applying:** Check the exact grade, service threshold and 4-year car age limit before applying the concession to excisable goods (First Schedule).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** These entries extend the Sub-Part B motor-vehicle concession framework to specified contract executives, diplomatic postings, aided primary-school authorities, the Financial Crimes Commission, and the Institute for Judicial and Legal Studies.
-- **Statutory aim:** The Schedule does not state a separate policy rationale.
+- **First Schedule:** These entries extend the Sub-Part B motor-vehicle concession framework to specified contract executives, diplomatic postings, aided primary-school authorities, the Financial Crimes Commission, and the Institute for Judicial and Legal Studies.
+- **Stated purpose:** The Schedule does not state a separate policy rationale.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}

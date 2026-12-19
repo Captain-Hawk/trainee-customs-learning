@@ -17,22 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A batch of warehoused goods has deteriorated so much that the Director-General is satisfied it is no longer worth the duty, excise duty, and taxes payable.
-- **Parties:** The owner asks whether destroying the goods will also cancel the outstanding warehouse rent, and separately an officer asks what categories of goods are deposited in a customs warehouse.
+- **Owner's question:** The owner asks whether destroying the goods will also cancel the outstanding warehouse rent, and separately an officer asks what categories of goods are deposited in a customs warehouse.
 ---answer---
-- **Applying the law:** Under Customs Act s.83(1), the Director-General may cause warehoused goods not worth the duty, excise duty, and taxes to be destroyed after giving the owner one month's written notice, and may remit the duty, excise duty, and taxes.
-- **Legal outcome:** However, under s.83(2), destruction does not affect the owner's liability to pay any rent or other charges due on the goods.
-- **Legal outcome:** Under s.86, a customs warehouse holds abandoned goods (other than those under Mauritius Ports Authority control), seized goods pending investigation or decision, forfeited goods until disposal, passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General.
+- **Answer 1:** Under Customs Act s.83(1), the Director-General may cause warehoused goods not worth the duty, excise duty, and taxes to be destroyed after giving the owner one month's written notice, and may remit the duty, excise duty, and taxes.
+- **Answer 2:** However, under s.83(2), destruction does not affect the owner's liability to pay any rent or other charges due on the goods.
+- **Answer 3:** Under s.86, a customs warehouse holds abandoned goods (other than those under Mauritius Ports Authority control), seized goods pending investigation or decision, forfeited goods until disposal, passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** The Director-General may destroy warehoused goods not worth the duty after one month's written notice without cancelling rent (s.83).
-- **Core principle:** Liability (s.83), goods entered for warehousing then entered for clearance before physical storage are constructively warehoused (s.84).
-- **Core principle:** Customs warehouses appointed by Gazette notice hold abandoned, seized, forfeited, and passengers' dutiable goods subject to prescribed rent (s.85–s.87).
+- **Destruction of goods:** Warehoused goods not worth the duty may be destroyed after one month's written notice without cancelling rent liability (s.83).
+- **Constructive warehousing:** Goods entered for warehousing then entered for clearance before physical storage are deemed constructively warehoused (s.84).
+- **Customs warehouses:** Appointed by Gazette notice, customs warehouses hold abandoned, seized, forfeited, and passengers' dutiable goods subject to prescribed rent (s.85–s.87).
 {% endstreetRule %}
 
 {% why %}
-- **s.87, statutory duty:** Section 87 states that rent may be charged where goods are deposited in a customs warehouse or other approved place for the security of the duty, excise duty, and taxes thereon, or until regulations relating to the import have been complied with.
-- For sections 83, 84, 85, and 86, the Act does not state their purpose.
+- **s.87, purpose:** Rent may be charged where goods are deposited "for the security of the duty, excise duty and taxes thereon, or until regulations relating to the import have been complied with".
+- For sections s.83, s.84, s.85 and s.86, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.83", "customs-act.txt" %}

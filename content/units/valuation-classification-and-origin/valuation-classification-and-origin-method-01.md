@@ -27,21 +27,20 @@ sources:
 - **Key facts:** The figures are made up for practice.
 - **Question:** What is the customs value?
 ---answer---
-- **Applying the law:** Method 1 (transaction value) applies, because the sale is between unrelated persons and every addition can be worked out (s.18(1), reg.10A(2), reg.10A(4)).
-- **Calculation:** Start from the price paid, Rs 100,000, and add the selling commission Rs 3,000 (reg.10A(1)(a)(i)), the cartons Rs 1,000 (reg.10A(1)(a)(i)), the freight Rs 8,000 (reg.10A(1)(a)(iv)), the insurance Rs 1,000 (reg.10A(1)(a)(i)) and the royalty Rs 5,000 (reg.10A(1)(a)(iii)).
-- **Legal outcome:** Do not add the buying commission, because reg.10A(1)(a)(i) excludes buying commissions.
-- **Calculation:** Customs value: Rs 118,000 (reg.10).
+- **Answer 1:** Method 1 (transaction value) applies, because the sale is between unrelated persons and every addition can be worked out (s.18(1), reg.10A(2), reg.10A(4)).
+- **Answer 2:** Start from the price paid, Rs 100,000, and add the selling commission Rs 3,000 (reg.10A(1)(a)(i)), the cartons Rs 1,000 (reg.10A(1)(a)(i)), the freight Rs 8,000 (reg.10A(1)(a)(iv)), the insurance Rs 1,000 (reg.10A(1)(a)(i)) and the royalty Rs 5,000 (reg.10A(1)(a)(iii)).
+- **Answer 3:** Do not add the buying commission, because reg.10A(1)(a)(i) excludes buying commissions.
+- **Answer 4:** Customs value: Rs 118,000 (reg.10).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Always try Method 1 first: the price paid, plus the costs the law lists, minus the costs the (reg.10).
-- **Core principle:** Law lets you take out (reg.10).
-- **Core principle:** Move down the ladder only when Method 1 cannot be used, one step at a time (reg.10).
+- **Method 1 first:** Always try transaction value first: the price paid or payable, plus listed costs, minus allowed post-import deductions (s.18A, reg.10A).
+- **Valuation ladder:** Move down the valuation ladder one step at a time only when Method 1 cannot be used (s.18).
 {% endstreetRule %}
 
 {% why %}
-- **International basis:** The Regulations say that a question on section 18 may be interpreted in accordance with the WTO Agreement and its publications (reg.10(1)).
-- **International basis:** The Agreement's preamble states the need for a fair, uniform and neutral system for valuing goods that rules out arbitrary or fictitious customs values.
+- **reg.10(1):** Questions on section 18 may be interpreted in accordance with the WTO Agreement and its publications.
+- **WTO preamble:** The Agreement's preamble states the need for a fair, uniform and neutral system for valuing goods that rules out arbitrary or fictitious customs values.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.10", "customs-regulations.txt" %}

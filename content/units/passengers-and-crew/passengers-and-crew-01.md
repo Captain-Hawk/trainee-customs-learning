@@ -16,26 +16,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** A 45-year-old passenger lands from Dubai with 2 litres of whisky, 2 litres of wine and 200 grammes of cigarettes.
-- **Timing:** Her 17-year-old son carries 1 litre of gin.
-- **Key facts:** Both walk towards the green channel.
+- **Minor passenger:** Her 17-year-old son carries 1 litre of gin.
+- **Channel choice:** Both walk towards the green channel.
 - **Question:** What does the law allow them?
 ---answer---
-- **Applying the law:** A passenger aged 18 or over gets one of two options: option (a) is 250 grammes of tobacco, 1 litre of spirits and 2 litres of wine, ale or beer; option (b) is 250 grammes of tobacco plus either 2 litres of spirits or 4 litres of wine, ale or beer (item E8(2)).
-- **Time limit:** Her cigarettes are within the 250 grammes (item E8).
-- **Legal outcome:** Her alcohol fits neither option in full: under option (a) 1 litre of whisky is above the allowance, and under option (b) the 2 litres of wine are above it (item E8).
-- **Calculation:** Duty and VAT are payable on the quantity above the allowance (item E8(2)), so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
-- **Legal outcome:** Her son is under 18, so the alcohol and tobacco allowance does not apply to him at all (item E8(2)).
+- **Answer:** A passenger aged 18 or over gets one of two options: option (a) is 250 grammes of tobacco, 1 litre of spirits and 2 litres of wine, ale or beer; option (b) is 250 grammes of tobacco plus either 2 litres of spirits or 4 litres of wine, ale or beer (item E8(2)).
+- **Cigarettes:** Her cigarettes are within the 250 grammes (item E8).
+- **Alcohol excess:** Her alcohol fits neither option in full: under option (a) 1 litre of whisky is above the allowance, and under option (b) the 2 litres of wine are above it (item E8).
+- **Duty and green channel:** Duty and VAT are payable on the quantity above the allowance (item E8(2)), so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
+- **Under-18 passenger:** Her son is under 18, so the alcohol and tobacco allowance does not apply to him at all (item E8(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Allowances:** Only passengers aged 18 or over get the alcohol and tobacco allowance (item E8).
-- **Core principle:** Only one option: 250 g tobacco + 1 litre spirits + 2 litres wine, ale or beer, or (item E8).
-- **Core principle:** 250 g tobacco + 2 litres spirits, or 250 g tobacco + 4 litres wine, ale or beer (item E8).
-- **Duty and value:** Anything above it pays duty and VAT (item E8(2)) (item E8).
+- **Adult allowance:** Only passengers aged 18 or over get the personal-use alcohol and tobacco allowance (item E8).
+- **Two options:** Choose 250 g tobacco with 1 litre spirits and 2 litres wine, ale or beer, or 2 litres spirits, or 4 litres wine (item E8).
+- **Excess quantities:** Any quantity purchased or imported above the allowance attracts duty and value added tax (item E8).
+- **Rodrigues travel:** Passengers between Mauritius and Rodrigues get the same duty-free shop quantities, with value added tax payable (item E96).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** The Customs Tariff Act does not state the purpose of items E8 and E96.
+- The Customs Tariff Act does not state the purpose of items E8 and E96.
 {% endwhy %}
 
 {% law "Customs Tariff Act", "item E8", "customs-tariff-act-part-ii.txt" %}
@@ -134,7 +134,7 @@ Officer cannot:
 - **Boundary:** Under item E8(2), the allowance is for personal use and only for a passenger aged 18 or over.
 - **Boundary:** Under item E8(2), one option only applies to a passenger; the two options are not added together.
 - **Boundary:** Under item E8(2), duty and VAT are payable on quantities above the allowance, even when bought at a duty-free shop.
-- **Time limit:** Under item E96, VAT is payable on inter-island duty-free purchases even within the allowance.
+- **Inter-island VAT:** Under item E96, VAT is payable on inter-island duty-free purchases even within the allowance.
 - **Boundary:** Item E8 names no allowance for perfume or toilet water, and item E10's exclusions do not name perfume either.
 {% endlimits %}
 

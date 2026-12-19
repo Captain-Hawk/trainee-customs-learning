@@ -17,23 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A beverage producer buys still cider in bulk and adds carbon dioxide to make sparkling cider, while also blending cider with perry in unmarked storage vats.
-- **Amounts involved:** The producer argues that because no fermentation took place on site, no manufacturing occurred and no excise duty is due yet.
-- **Parties:** An officer inspects the premises and checks the wine casks being prepared for removal.
+- **Producer's argument:** The producer argues that because no fermentation took place on site, no manufacturing occurred and no excise duty is due yet.
+- **Inspection:** An officer inspects the premises and checks the wine casks being prepared for removal.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.42(c) and (e), blending cider and perry and adding carbon dioxide to cider to make sparkling cider are both deemed to be manufacturing cider or perry.
-- **Calculation:** Under reg.43, excise duty on cider, perry, and other alcoholic beverages is due at the time any process specified in reg.42 takes place.
-- **Legal outcome:** For wine storage and removal, reg.40(a)–(b) requires vats or casks to be serially numbered and kept in a place and manner approved by the Director-General, and reg.39 requires removed containers or casks to be marked at each end with the manufacturer's name, a serial number, and the quantity.
+- **Cider and perry:** Under Excise Regulations reg.42(c) and (e), blending cider and perry and adding carbon dioxide to cider to make sparkling cider are both deemed to be manufacturing cider or perry.
+- **Duty timing:** Under reg.43, excise duty on cider, perry, and other alcoholic beverages is due at the time any process specified in reg.42 takes place.
+- **Wine vats and containers:** For wine storage and removal, reg.40(a)–(b) requires vats or casks to be serially numbered and kept in a place and manner approved by the Director-General, and reg.39 requires removed containers or casks to be marked at each end with the manufacturer's name, a serial number, and the quantity.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Wine containers leaving a factory must be marked at each end (reg.39), wine vats must be serially numbered (reg.39).
-- **Core principle:** Stored as approved (reg.40), unfortified wines must be free of listed toxic substances (reg.41).
-- **Duty and value:** Any fermentation, blending, treatment, or carbonation of cider or perry counts as manufacture triggering excise duty immediately (reg.42–43).
+- **Wine containers:** Every container or cask of wine leaving a factory must be marked at each end with the maker's name, serial number and quantity (reg.39).
+- **Wine vats:** Vats and casks must be serially numbered and kept in a place and manner the Director-General approves (reg.40).
+- **Banned substances:** Wine must not contain the listed metals, gamboge or dyes (reg.41).
+- **Cider and perry:** Blending cider or perry, or adding carbon dioxide for sparkling cider, is manufacture, and duty is due when it happens (reg.42, reg.43).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 39 to 43.
-- **Statutory aim:** Their direct effect is to enforce traceability of wine containers and vats, ban specified hazardous substances in wine, and define what constitutes manufacture and the duty due point for cider, perry, and other alcoholic beverages.
+- **reg.39 to reg.43:** Their direct effect is to enforce traceability of wine containers and vats, ban specified hazardous substances in wine, and define what constitutes manufacture and the duty due point for cider, perry, and other alcoholic beverages.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.39", "excise-regulations.txt" %}

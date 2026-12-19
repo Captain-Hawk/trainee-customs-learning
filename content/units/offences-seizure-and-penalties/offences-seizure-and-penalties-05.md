@@ -17,25 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** Officers discover dutiable goods concealed inside a false compartment welded into a commercial van whose owner knowingly permitted the van to be used for conveying the smuggled consignment.
-- **Key facts:** The owner challenges the seizure as illegal and asks a judge to release the goods on bond.
+- **Owner challenge:** The owner challenges the seizure as illegal and asks a judge to release the goods on bond.
 - **Question:** Who bears the burden of proof, what can be seized, and what security is required?
 ---answer---
-- **Applying the law:** An officer may seize the concealed dutiable goods and smuggled goods (s.151(1)(b), (g)), which are liable to forfeiture (s.151(2)), together with the packages containing them (s.153(1)).
-- **Legal outcome:** Because the owner knowingly permitted the van to be used in conveying the goods, the van may be seized under s.152; and because the van was specially adapted to conceal goods, it may also be seized and is liable to forfeiture under s.153(2).
-- **Legal outcome:** In any proceedings alleging the seizure was illegal, the burden of proof lies on the person making that allegation (s.147).
-- **Calculation:** A judge may order delivery of seized goods only if the Director-General does not object, on a bond with at least one adequate surety for double the value of the goods (s.146(1)–(2)).
+- **Answer 1:** An officer may seize the concealed dutiable goods and smuggled goods (s.151(1)(b), (g)), which are liable to forfeiture (s.151(2)), together with the packages containing them (s.153(1)).
+- **Transport seizure:** Because the owner knowingly permitted the van to be used in conveying the goods, the van may be seized under s.152; and because the van was specially adapted to conceal goods, it may also be seized and is liable to forfeiture under s.153(2).
+- **Answer 2:** In any proceedings alleging the seizure was illegal, the burden of proof lies on the person making that allegation (s.147).
+- **Answer 3:** A judge may order delivery of seized goods only if the Director-General does not object, on a bond with at least one adequate surety for double the value of the goods (s.146(1)–(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** A judge may release seized goods only if the Director-General does not object (s.146).
-- **Duty and value:** Security is given for double their value (s.146).
-- **Core principle:** The person challenging a seizure bears the burden of proving it illegal (s.147).
-- **Core principle:** And officers may seize goods across 18 statutory grounds (s.151), any knowingly used conveyance (s.152), packages (s.146).
+- **Release on bond:** A judge may release seized goods only if the Director-General does not object and security is given for double their value (s.146).
+- **Burden of proof:** In any proceedings challenging a seizure, the person alleging illegality bears the burden of proving the seizure was illegal (s.147).
+- **Seizable goods:** Officers may seize goods across 18 statutory grounds, and all goods seized under s.151(1) are liable to forfeiture (s.151).
+- **Transport and packages:** Seizure extends to knowingly used conveyances, packages containing seized goods, and any transport or container adapted for concealing goods (s.152, s.153).
 {% endstreetRule %}
 
 {% why %}
-- **s.153(2), statutory duty:** Section 153(2) states that it applies "for the purpose of concealing goods, that ship, aircraft, vehicle or container may be seized and shall be liable to forfeiture".
-- **Statutory aim:** For s.146, s.147, s.151 and s.152, the Act does not state their purpose.
+- **s.153(2), purpose:** "for the purpose of concealing goods, that ship, aircraft, vehicle or container may be seized and shall be liable to forfeiture".
+- For s.146, s.147, s.151, and s.152, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.146", "customs-act.txt" %}

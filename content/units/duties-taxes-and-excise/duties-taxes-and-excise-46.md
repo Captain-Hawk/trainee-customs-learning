@@ -16,20 +16,17 @@ sources:
 - **Situation:** During a review of an older export-alcohol file, a trainee sees a reference to the Ninth Schedule Barbet test grading (Grade A versus Grade B) and the Tenth Schedule under regulation 72, and asks whether those chemical limits and Schedules are still in force on 1 October 2026.
 - **Question:** What were the Ninth Schedule specifications, and what is the current status of both Schedules?
 ---answer---
-- **Applying the law:** Under the former Ninth Schedule (regulation 72), alcohol for export had to contain not less than 94 volumes of absolute alcohol per 100 volumes at 20 degrees Celsius (item 1), meet Barbet test times of not less than 3 minutes for Grade A or less than 3 minutes but not less than 30 seconds for Grade B (item 2), and stay within limits of 10 mg total acids, 2 mg mineral acid, and 5 mg dry matter per litre (items 3–5) while remaining limpid when diluted with an equal volume of water (item 6).
-- **Legal outcome:** However, the Ninth Schedule was revoked by GN 152 of 2016, reg. 9 (w.e.f.
-- **Legal outcome:** 16 July 2016), and the Tenth Schedule (regulation 72) was revoked by GN 266 of 2022, reg. 11 (w.e.f.
-- **Legal outcome:** 16 July 2016) (NINTH SCHEDULE).
+- **Former Ninth Schedule:** Under the former Ninth Schedule (regulation 72), alcohol for export had to contain not less than 94 volumes of absolute alcohol per 100 volumes at 20 degrees Celsius (item 1), meet Barbet test times of not less than 3 minutes for Grade A or less than 3 minutes but not less than 30 seconds for Grade B (item 2), and stay within limits of 10 mg total acids, 2 mg mineral acid, and 5 mg dry matter per litre (items 3–5) while remaining limpid when diluted with an equal volume of water (item 6).
+- **Revocation:** However, the Ninth Schedule was revoked by GN 152 of 2016, reg. 9 (w.e.f. 16 July 2016), and the Tenth Schedule (regulation 72) was revoked by GN 266 of 2022, reg. 11 (w.e.f. 16 July 2016).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Both the Ninth Schedule (formerly setting 6 chemical (NINTH SCHEDULE).
-- **Movement:** Purity requirements for alcohol for export, revoked by GN 152 of 2016, reg. 9) (NINTH SCHEDULE).
-- **Duty and value:** The Tenth Schedule (regulation 72, revoked by GN 266 of 2022, reg. 11) are revoked in the current Excise Regulations (NINTH SCHEDULE).
+- **Ninth Schedule:** The Ninth Schedule, which set 6 quality and purity requirements for alcohol for export, was revoked by GN 152 of 2016 (Ninth Schedule).
+- **Revoked standards:** Officers must not apply the revoked export-alcohol requirements, which survive only in a statutory footnote (Ninth Schedule).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Knowing both the exact text of the former Ninth Schedule export-alcohol specifications and the revocation history of the Ninth and Tenth Schedules prevents officers from applying revoked standards while enabling them to understand historical records and cross-references.
+- **Ninth and Tenth Schedules:** Knowing both the exact text of the former Ninth Schedule export-alcohol specifications and the revocation history of the Ninth and Tenth Schedules prevents officers from applying revoked standards while enabling them to understand historical records and cross-references.
 {% endwhy %}
 
 {% law "Excise Regulations", "NINTH SCHEDULE", "excise-regulations.txt" %}
@@ -64,8 +61,7 @@ acid) per litre of alcohol.
 
 - The Ninth Schedule formerly prescribed six technical quality and purity requirements for alcohol for export under regulation 72, covering minimum alcoholic strength (94 volumes per 100 at 20 degrees Celsius), Barbet test grading (Grade A.
 - Grade B), maximum total acids, mineral acid, and dry matter per litre, and limpidity upon equal-volume dilution with water.
-- In the consolidated Excise Regulations, the Ninth Schedule is marked revoked by GN 152 of 2016 (reg.
-- 9, w.e.f. 16 July 2016), with the text preserved only in the statutory footnote.
+- In the consolidated Excise Regulations, the Ninth Schedule is marked revoked by GN 152 of 2016 (reg. 9, w.e.f. 16 July 2016), with the text preserved only in the statutory footnote.
 
 Officer can:
 - Recognise the revoked status of the Ninth Schedule (GN 152 of 2016) and interpret historical export-alcohol test records that reference its six former criteria (NINTH SCHEDULE, items 1–6).
@@ -80,7 +76,7 @@ TENTH SCHEDULE
 
 ### What TENTH SCHEDULE means
 
-- The Tenth Schedule (Regulation 72) appears in the consolidated Excise Regulations only as a heading because it was revoked by GN 266 of 2022, regulation 11 (with effect from 16 July 2016).
+- The Tenth Schedule (Regulation 72) appears in the consolidated Excise Regulations only as a heading because it was revoked by GN 266 of 2022, regulation 11 (reg. 11, with effect from 16 July 2016).
 - It contains no operative provisions.
 
 Officer can:

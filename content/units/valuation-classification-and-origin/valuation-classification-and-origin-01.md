@@ -20,15 +20,15 @@ sources:
 - **Timing:** No identical goods have been exported to Mauritius at or substantially at the same time, though similar valves from the same country of production were exported by a different producer.
 - **Parties:** The importer also asks whether the computed method can be used before the deductive method if similar-goods valuation fails.
 ---answer---
-- **Applying the law:** Under Customs Act s.18(2), valuation methods must be applied in sequential order: identical goods (s.18B), then similar goods (s.18C), then deductive (s.18D), then computed (s.18E).
-- **Legal outcome:** Because no identical goods are available, the officer moves to similar goods under s.18C(1); under s.18C(3), goods produced by a different person in the same country must be taken into consideration where no similar goods are produced by the same producer.
-- **Legal outcome:** If similar-goods valuation also fails, the importer may by notice in writing to the Director-General opt to reverse the sequence of the deductive method (s.18D) and the computed method (s.18E) under s.18(3).
+- **Answer 1:** Under Customs Act s.18(2), valuation methods must be applied in sequential order: identical goods (s.18B), then similar goods (s.18C), then deductive (s.18D), then computed (s.18E).
+- **Answer 2:** Because no identical goods are available, the officer moves to similar goods under s.18C(1); under s.18C(3), goods produced by a different person in the same country must be taken into consideration where no similar goods are produced by the same producer.
+- **Answer 3:** If similar-goods valuation also fails, the importer may by notice in writing to the Director-General opt to reverse the sequence of the deductive method (s.18D) and the computed method (s.18E) under s.18(3).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Ad valorem customs value starts with the transaction value (s.18A).
-- **Core principle:** Moves strictly in sequence through identical goods (s.18B), similar goods (s.18C), deductive (s.18D), computed (s.18E).
-- **Core principle:** Fall back (s.18F), with only the deductive and computed order reversible by the importer's written notice (s.18(3)) (s.18).
+- **Primary method:** Ad valorem customs duty uses the transaction value of the goods when prescribed conditions are satisfied (s.18, s.18A).
+- **Sequential order:** Where transaction value fails, officers move sequentially through identical goods, similar goods, deductive, computed, and fall back methods (s.18, s.18B, s.18C, s.18D).
+- **Order reversal:** Only the importer may opt by written notice to the Director-General to reverse the deductive and computed sequence (s.18).
 {% endstreetRule %}
 
 {% why %}

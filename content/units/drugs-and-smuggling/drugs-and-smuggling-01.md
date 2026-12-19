@@ -14,24 +14,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** The Director-General suspects that a consignment of dutiable goods being imported into Mauritius may result in the commission of an offence under customs laws.
-- **Documents:** To identify the persons involved, the Director-General authorises the seizure of the goods and their replacement by other goods for entry and clearance.
-- **Key facts:** After the consignment is collected, a person is charged with smuggling goods valued at more than 1,500 rupees and argues that replacing the goods provides a defence.
+- **Controlled delivery:** To identify the persons involved, the Director-General authorises the seizure of the goods and their replacement by other goods for entry and clearance.
+- **Smuggling charge:** After the consignment is collected, a person is charged with smuggling goods valued at more than 1,500 rupees and argues that replacing the goods provides a defence.
 ---answer---
-- **Applying the law:** Under Customs Act s.142A(1)(b), the Director-General may authorise the seizure of suspected dutiable goods and their replacement by other goods for entry and clearance in order to identify the persons involved in the commission of the offence.
-- **Consequence:** Under s.142A(2), the exercise of this power under subsection (1)(b) is not a defence to any person charged with an offence under customs laws.
-- **Consequence:** Under s.156(1)(a) and (2)(a)(ii) and (b), smuggling goods valued at more than 1,500 rupees is an offence carrying a fine of 3 times the duty, excise duty and taxes on those goods or 200,000 rupees, whichever is higher, imprisonment for up to 8 years, and liability of the goods to forfeiture.
+- **Answer:** Under Customs Act s.142A(1)(b), the Director-General may authorise the seizure of suspected dutiable goods and their replacement by other goods for entry and clearance in order to identify the persons involved in the commission of the offence.
+- **No defence:** Under s.142A(2), the exercise of this power under subsection (1)(b) is not a defence to any person charged with an offence under customs laws.
+- **Smuggling penalty:** Under s.156(1)(a) and (2)(a)(ii) and (b), smuggling goods valued at more than 1,500 rupees is an offence carrying a fine of 3 times the duty, excise duty and taxes on those goods or 200,000 rupees, whichever is higher, imprisonment for up to 8 years, and liability of the goods to forfeiture.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** The Director-General may authorise controlled delivery of suspected dutiable goods—either in the same state or after seizure (s.142A).
-- **Core principle:** Replacement—to identify the persons involved, without giving a charged person a defence (s.142A).
-- **Core principle:** Smuggling goods, importing prohibited or restricted goods, or unlawfully conveying or possessing unpaid, unaccounted-for, smuggled, prohibited, or restricted (s.142A).
-- **Enforcement:** Goods is an offence punishable by a fine, up to 8 years' imprisonment, and forfeiture of the goods (s.156).
+- **Controlled delivery:** The Director-General may authorise entry of suspected dutiable goods—in the same state or after seizure and replacement—to identify offenders (s.142A).
+- **No defence:** Seizing and replacing suspected dutiable goods under controlled delivery gives no defence to a person charged with a customs offence (s.142A).
+- **Smuggling offences:** Smuggling, importing prohibited or restricted goods, or unlawfully possessing unpaid or unaccounted goods carries a fine, up to 8 years' imprisonment, and forfeiture (s.156).
 {% endstreetRule %}
 
 {% why %}
-- **s.142A(1), statutory duty:** Section 142A(1) states that it applies "for the purpose of identifying the persons involved in the commission of the offence, authorise the – (a) entry and clearance of the goods in the same state; or (b) seizure of the goods and their replacement by other goods for the purpose of entry and clearance".
-- **Statutory aim:** For s.156, the Act does not state their purpose.
+- **s.142A(1), purpose:** "for the purpose of identifying the persons involved in the commission of the offence".
+- For s.156, the Act does not state its purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.142A", "customs-act.txt" %}

@@ -17,27 +17,27 @@ sources:
 
 {% floorCase %}
 - **Situation:** During an annual stocktaking in a freeport zone, a freeport developer discovers that a quantity of imported electronics is missing and cannot be accounted for, and also learns that a freeport operator inside the zone is breaching the Freeport Act.
-- **Parties:** Meanwhile, a customs officer authorised in writing by the Director-General wants to stop and search a delivery van leaving the zone, and a certificate holder removes goods from the zone for display at an exhibition without intending to sell them.
+- **Search and exhibition:** Meanwhile, a customs officer authorised in writing by the Director-General wants to stop and search a delivery van leaving the zone, and a certificate holder removes goods from the zone for display at an exhibition without intending to sell them.
 - **Question:** What rules apply?
 ---answer---
-- **Applying the law:** The freeport developer is responsible and accountable to the Director-General for goods entering and leaving the zone and is liable for any duty, excise duty, and VAT on goods missing or not properly accounted for (s.14(4)(a), (c)); upon submitting the auditor-certified annual stock statement, the developer must pay duty, excise duty, and VAT on the missing goods at the same time (s.14(5)(b)).
-- **Legal outcome:** For the non-compliant freeport operator, the developer must immediately report the breach in writing to both the Director-General and the Chief Executive Officer (s.14(3)).
-- **Legal outcome:** The authorised officer has full power to stop and search any person or vehicle entering or leaving a freeport zone at any time (s.15(2)(c)).
-- **Calculation:** Finally, goods removed for display at exhibitions and not intended for sale are entered free of duty, excise duty, and VAT (s.17(2)).
+- **Answer 1:** The freeport developer is responsible and accountable to the Director-General for goods entering and leaving the zone and is liable for any duty, excise duty, and VAT on goods missing or not properly accounted for (s.14(4)(a), (c)); upon submitting the auditor-certified annual stock statement, the developer must pay duty, excise duty, and VAT on the missing goods at the same time (s.14(5)(b)).
+- **Answer 2:** For the non-compliant freeport operator, the developer must immediately report the breach in writing to both the Director-General and the Chief Executive Officer (s.14(3)).
+- **Answer 3:** The authorised officer has full power to stop and search any person or vehicle entering or leaving a freeport zone at any time (s.15(2)(c)).
+- **Answer 4:** Finally, goods removed for display at exhibitions and not intended for sale are entered free of duty, excise duty, and VAT (s.17(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Certificate holders ceasing or transferring business must notify both the Chief Executive Officer (s.13).
-- **Core principle:** Director-General and return their certificate within 15 days (s.13).
-- **Regime:** Freeport developers are accountable for zone activities, annual audited stocktakings, missing-goods taxes, warehouse management systems (s.13).
-- **Core principle:** CCTV with online Director-General access, while authorised officers may control access and stop (s.13).
+- **Cessation notice:** A holder ceasing or transferring business must notify the Chief Executive Officer and Director-General and return its certificate within 15 days (s.13).
+- **Developer duties:** A freeport developer controls the zone's activities and goods and is liable for duty and VAT on goods missing or not accounted for (s.14).
+- **Zone control:** Each zone needs CCTV and a warehouse management system, and authorised officers may issue passes and stop and search people or vehicles (s.15).
+- **Goods in and out:** Goods imported for freeport use or export enter duty-free, but goods removed from the zone pay duty and VAT unless exported (s.16, s.17).
 {% endstreetRule %}
 
 {% why %}
-- **s.15(1)(c), statutory duty:** Section 15(1)(c) states the purpose of CCTV, electronic systems, and online Director-General access: for control purposes.
-- **s.16(2), statutory duty:** Section 16(2) states that it applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone".
-- **s.17(1), statutory duty:** Section 17(1) states that it applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone shall be entered on payment of duty, excise duty and value added tax".
-- **Statutory aim:** For s.13 and s.14, the Act does not state their purpose.
+- **s.15(1)(c), purpose:** The CCTV, electronic systems, and online Director-General access are required "For control purposes".
+- **s.16(2A), purpose:** The subsection applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone".
+- **s.17(1), purpose:** The subsection applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone shall be entered on payment of duty, excise duty and value added tax".
+- For s.13 and s.14, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.13", "freeport-act.txt" %}

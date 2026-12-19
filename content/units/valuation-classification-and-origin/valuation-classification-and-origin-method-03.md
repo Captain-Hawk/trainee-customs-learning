@@ -20,20 +20,20 @@ sources:
 - **Key facts:** A colleague says the first four digits are enough because every country uses the same code.
 - **Key facts:** You need to explain what each part of the code means, and which part is Mauritius's own, before you check the line in the MRA Integrated Tariff.
 ---answer---
-- **Applying the law:** The first two digits (95) are the chapter, the first four (95.03) are the heading and the first six (9503.00) are the subheading, which come from the Harmonized System, HS 2022 version (MRA Integrated Tariff, 1 October 2026).
-- **Legal outcome:** The last two digits (30) are the Mauritius national line (Harmonized System (HS 2022) code structure).
-- **Legal outcome:** MRA classified a stuffed toy owl under 9503.00.30 in its published case (MRA case, stuffed toy animal with blanket).
-- **Calculation:** Four digits are not enough, because the duty rates sit on the full 8-digit line (Harmonized System (HS 2022) code structure).
+- **Answer 1:** The first two digits (95) are the chapter, the first four (95.03) are the heading and the first six (9503.00) are the subheading, which come from the Harmonized System, HS 2022 version (MRA Integrated Tariff, 1 October 2026).
+- **Answer 2:** The last two digits (30) are the Mauritius national line (Harmonized System (HS 2022) code structure).
+- **Answer 3:** MRA classified a stuffed toy owl under 9503.00.30 in its published case (MRA case, stuffed toy animal with blanket).
+- **Answer 4:** Four digits are not enough, because the duty rates sit on the full 8-digit line (Harmonized System (HS 2022) code structure).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Read an HS code from left to right: chapter, heading, subheading, then the Mauritius line (Harmonized System (HS 2022) code structure).
-- **Core principle:** The first six digits are the international HS; the last two are Mauritius's own (Harmonized System (HS 2022) code structure).
+- **Code structure:** Read an HS code from left to right: chapter, heading, subheading, then the Mauritius national line (Harmonized System (HS 2022) code structure).
+- **National digits:** The first six digits are the international HS, and the last two digits are Mauritius's own (MRA Integrated Tariff as at 1 October 2026).
 {% endstreetRule %}
 
 {% why %}
-- **International basis:** The Harmonized System gives every trading country the same first six digits for the same goods.
-- **Statutory aim:** Mauritius's Integrated Tariff uses the HS 2022 version and adds its own digits to set its rates.
+- **HS standard:** The Harmonized System gives every trading country the same first six digits for the same goods.
+- **Mauritius tariff:** Mauritius's Integrated Tariff uses the HS 2022 version and adds its own digits to set its rates.
 {% endwhy %}
 
 ### An HS code, piece by piece

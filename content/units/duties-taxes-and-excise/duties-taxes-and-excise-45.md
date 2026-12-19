@@ -17,19 +17,18 @@ sources:
 - **Situation:** A company applies for the transfer of an existing Part II liquor licence to both a new transferee and new premises, while an event organiser applies for a Part III occasional liquor licence for a two-day festival.
 - **Question:** Which Schedule form must each applicant submit, and which officials must sign the official-use section of the Part III form?
 ---answer---
-- **Applying the law:** The Part II licence transfer requires the Sixth Schedule, Part B form (Regulation 4), completing sections 1–6 including both section 4 (Particulars of Transferee) and section 5 (Particulars of New Premises), signed by both the licence holder and the transferee.
-- **Legal outcome:** The Part III occasional licence requires the Seventh Schedule form (Regulation 5), whose "FOR OFFICIAL USE ONLY" section requires both the Report of the Commissioner of Police and the Decision of the Director-General.
+- **Part II transfer:** The Part II licence transfer requires the Sixth Schedule, Part B form (Regulation 4), completing sections 1–6 including both section 4 (Particulars of Transferee) and section 5 (Particulars of New Premises), signed by both the licence holder and the transferee.
+- **Part III form:** The Part III occasional licence requires the Seventh Schedule form (Regulation 5), whose "FOR OFFICIAL USE ONLY" section requires both the Report of the Commissioner of Police and the Decision of the Director-General.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** The Fifth Schedule (Regulation 3) contained the statutory licence bond form (repealed by GN 266 of 2022, reg. (FIFTH SCHEDULE).
-- **Core principle:** 9 w.e.f. 3 October 2022) (FIFTH SCHEDULE).
-- **Core principle:** The Sixth Schedule (Regulation 4) sets out Part A (issue) and Part B (transfer) application forms for Part II licences (FIFTH SCHEDULE).
-- **Core principle:** And the Seventh Schedule (Regulation 5) sets out the application form for Part III occasional and restaurant-extension licences (FIFTH SCHEDULE).
+- **Licence bond:** The Fifth Schedule held the bond form a licence applicant had to subscribe, repealed by GN 266 of 2022 from 3 October 2022 (Fifth Schedule).
+- **Part II forms:** The Sixth Schedule sets the Part A (issue) and Part B (transfer) application forms for Part II licences (Sixth Schedule).
+- **Part III form:** The Seventh Schedule sets the application form for occasional and restaurant-extension licences (Seventh Schedule).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Standardised application forms under regulations 4 and 5 ensure the Director-General receives uniform applicant, premises, transferee, compliance-history, and police-report details before deciding on Part II and Part III excise licences, while the historical Fifth Schedule bond form shows the former surety structure under regulation 3.
+- **Fifth to Seventh Schedules:** Standardised application forms under regulations 4 and 5 ensure the Director-General receives uniform applicant, premises, transferee, compliance-history, and police-report details before deciding on Part II and Part III excise licences, while the historical Fifth Schedule bond form shows the former surety structure under regulation 3.
 {% endwhy %}
 
 {% law "Excise Regulations", "FIFTH SCHEDULE", "excise-regulations.txt" %}

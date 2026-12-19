@@ -17,17 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A defendant charged with an offence under the Excise Regulations argues before a District Magistrate that the Magistrate lacks jurisdiction to impose the full statutory penalty.
-- **Amounts involved:** In a separate matter, an importer clears a vehicle on 25 June 2025 that had been shipped on 1 June 2025 and asks whether the pre-6 June 2025 excise duty rates still apply.
+- **Vehicle clearance:** In a separate matter, an importer clears a vehicle on 25 June 2025 that had been shipped on 1 June 2025 and asks whether the pre-6 June 2025 excise duty rates still apply.
 ---answer---
-- **Applying the law:** Under Excise Act s.55(1), notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try an offence under the Excise Act or any regulations made under it and may impose any penalty provided by the Act.
-- **Legal outcome:** Under s.57A(3B), the pre-6 June 2025 rates in Part I of the First Schedule continue to apply to specified vehicles if shipped before 6 June 2025 (s.57A(3B)(b)) and cleared from Customs on or before 30 June 2025 (s.57A(3B)(d)), so the pre-6 June 2025 rate applies.
+- **Answer 1:** Under Excise Act s.55(1), notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try an offence under the Excise Act or any regulations made under it and may impose any penalty provided by the Act.
+- **Answer 2:** Under s.57A(3B), the pre-6 June 2025 rates in Part I of the First Schedule continue to apply to specified vehicles if shipped before 6 June 2025 (s.57A(3B)(b)) and cleared from Customs on or before 30 June 2025 (s.57A(3B)(d)), so the pre-6 June 2025 rate applies.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** Magistrates may try Excise Act and Excise Regulations offences (s.55).
-- **Enforcement:** Impose any penalty under the Act (s.55), the Act applies to the Island of Mauritius unless extended by (s.55).
-- **Core principle:** Regulations (s.56), the Minister may make regulations with penalties up to 50,000 rupees and 2 years' imprisonment (s.57).
-- **Core principle:** S.57A preserves specific licence and vehicle-rate transitions (s.55).
+- **Magistrate jurisdiction:** A Magistrate may try offences under the Excise Act or its regulations and impose any penalty the Act provides (s.55).
+- **Island scope:** The Act applies to the Island of Mauritius unless the Minister extends it to another island by regulations (s.56).
+- **Excise regulations:** The Minister may make regulations with penalties up to 50,000 rupees and 2 years' imprisonment (s.57).
+- **Transitional rules:** Existing licences and vehicle excise rates are preserved through specific transitional provisions (s.57A).
 {% endstreetRule %}
 
 {% why %}
@@ -169,10 +169,10 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- **Boundary:** Under s.55(2), choosing whether to prosecute Fourth Schedule MRA Act 2004 offences before a Judge without a jury, the Intermediate Court, or a District Court is at the discretion of the Director of Public Prosecutions.
-- **Boundary:** Under s.56(1)–(2), the Excise Act applies to the Island of Mauritius unless extended to another island of the State of Mauritius by Ministerial regulations.
-- **Time limit:** Under s.57(3), offences created by Excise Regulations are capped at a 50,000-rupee fine, 2 years' imprisonment, and forfeiture of the excisable goods.
-- **Boundary:** Under s.57A(3B), pre-6 June 2025 vehicle excise rates apply only if cleared from Customs on or before 30 June 2025.
+- **Prosecution forum:** Under s.55(2), choosing whether to prosecute Fourth Schedule MRA Act 2004 offences before a Judge without a jury, the Intermediate Court, or a District Court is at the discretion of the Director of Public Prosecutions.
+- **Island scope:** Under s.56(1)–(2), the Excise Act applies to the Island of Mauritius unless extended to another island of the State of Mauritius by Ministerial regulations.
+- **Penalty cap:** Under s.57(3), offences created by Excise Regulations are capped at a 50,000-rupee fine, 2 years' imprisonment, and forfeiture of the excisable goods.
+- **Vehicle rate cutoff:** Under s.57A(3B), pre-6 June 2025 vehicle excise rates apply only if cleared from Customs on or before 30 June 2025.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

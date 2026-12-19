@@ -17,25 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** During a port inspection, officers find a ship with a disguised bulkhead adapted for smuggling goods and discover that a customs broker submitted a false invoice through the computer system to evade duty.
-- **Parties:** A crew member also sells goods on board the ship in port without written authorisation from the Director-General.
+- **Onboard sales:** A crew member also sells goods on board the ship in port without written authorisation from the Director-General.
 - **Question:** Which offences apply to the ship owner, the broker, and the crew member?
 ---answer---
-- **Applying the law:** The ship owner commits an offence under s.154(1)(f) (secret or disguised place adapted for concealing goods), carrying a fine up to 2 million rupees, and the ship may be detained until the penalty is paid or Court-approved security is given (s.154(1)).
-- **Consequence:** The broker—explicitly included in "Every person" under s.158(5)(a)—commits offences under s.158(1)(a) (evading duty) and s.158(3)(a)–(c) (presenting a non-genuine invoice or false entry/document, including computer-produced statements under s.158(4)), and on conviction under s.158(3) is liable to a fine up to 200,000 rupees (s.158(5)(b)).
-- **Consequence:** The crew member commits an offence under s.158(2) by selling goods on board a ship in port without the Director-General's prior written authorisation.
+- **Answer 1:** The ship owner commits an offence under s.154(1)(f) (secret or disguised place adapted for concealing goods), carrying a fine up to 2 million rupees, and the ship may be detained until the penalty is paid or Court-approved security is given (s.154(1)).
+- **Answer 2:** The broker—explicitly included in "Every person" under s.158(5)(a)—commits offences under s.158(1)(a) (evading duty) and s.158(3)(a)–(c) (presenting a non-genuine invoice or false entry/document, including computer-produced statements under s.158(4)), and on conviction under s.158(3) is liable to a fine up to 200,000 rupees (s.158(5)(b)).
+- **Answer 3:** The crew member commits an offence under s.158(2) by selling goods on board a ship in port without the Director-General's prior written authorisation.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Movement:** Ship and aircraft owners face fines up to 2 million rupees (s.154).
-- **Core principle:** Vessel detention for smuggling, concealment, or neglect by responsible officers (s.154).
-- **Core principle:** Officer or police collusion carries up to 5 years' imprisonment (s.155).
-- **Core principle:** Shooting at Customs vessels, drones, or officers carries penal servitude (s.157).
+- **Vessel owner penalties:** Ship and aircraft owners face fines up to 2 million rupees and vessel detention for smuggling, concealment, or responsible-officer neglect (s.154).
+- **Collusion and shooting:** Officer or police collusion carries up to 5 years' imprisonment, while shooting at Customs vessels, drones, or officers carries penal servitude (s.155, s.157).
+- **Customs offences:** Evading duty, false entries or invoices, broker offences, and unauthorised onboard sales in port are statutory customs offences (s.158).
+- **Computer evidence:** Statements in computer-produced documents are admissible as evidence in legal proceedings once prescribed conditions are satisfied (s.158A).
 {% endstreetRule %}
 
 {% why %}
-- **s.154(1), statutory duty:** Section 154(1) states that it applies "for the purpose of concealing goods or having any hole, pipe or other device adapted for the purpose of smuggling goods".
-- **s.155, statutory duty:** Section 155 states that it applies "for the purpose of seizing or causing the seizure of any aircraft or ship or goods and the police officer obtaining any reward for such seizure".
-- **Statutory aim:** For s.157, s.158 and s.158A, the Act does not state their purpose.
+- **s.154(1)(f), purpose:** "for the purpose of concealing goods or having any hole, pipe or other device adapted for the purpose of smuggling goods".
+- **s.155(b), purpose:** "for the purpose of seizing or causing the seizure of any aircraft or ship or goods and the police officer obtaining any reward for such seizure".
+- For s.157, s.158, and s.158A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.154", "customs-act.txt" %}

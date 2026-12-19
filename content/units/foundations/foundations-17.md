@@ -15,13 +15,13 @@ sources:
 - **Situation:** During an excise licence review, an officer checks two legacy licences held on 31 December 2010: a "Retailer of liquor and alcoholic products (Boarding House)" licence and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence.
 - **Question:** Under what licence categories are those two licences renewed on or after 1 January 2011?
 ---answer---
-- **Applying the law:** Under Excise Act THIRD SCHEDULE (serving section 57A(1)), a "Retailer of liquor and alcoholic products (Boarding House)" licence held on 31 December 2010 is renewed on or after 1 January 2011 as "Retailer of liquor and alcoholic products - Hotel/Guest House", and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence is renewed as "Retailer of liquor and alcoholic products - Restaurant".
+- **Answer:** Under Excise Act THIRD SCHEDULE (serving section 57A(1)), a "Retailer of liquor and alcoholic products (Boarding House)" licence held on 31 December 2010 is renewed on or after 1 January 2011 as "Retailer of liquor and alcoholic products - Hotel/Guest House", and a "Retailer of liquor and alcoholic products (Airport or Port refreshment room)" licence is renewed as "Retailer of liquor and alcoholic products - Restaurant".
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** The Third Schedule to the Excise Act (serving section 57A(1)) maps 12 legacy liquor (THIRD SCHEDULE).
-- **Core principle:** Alcoholic-product retail licence categories held on 31 December 2010 to their corresponding renewed licence categories on or after (THIRD SCHEDULE).
-- **Core principle:** 1 January 2011 (THIRD SCHEDULE).
+- **Conversion table:** The schedule maps 12 legacy retail liquor licence categories to their renewed categories under section 57A(1) (Third Schedule).
+- **Licence dates:** A licence held on 31 December 2010 renews in its mapped category on or after 1 January 2011 (Third Schedule).
+- **Hotel licences:** Hotel and Boarding House retail licences both renew as Hotel/Guest House licences (Third Schedule).
 {% endstreetRule %}
 
 {% why %}
@@ -78,7 +78,7 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- **Boundary:** The mapping applies to licences held on 31 December 2010 upon renewal on or after 1 January 2011 under section 57A(1).
+- **Mapping scope:** The mapping applies to licences held on 31 December 2010 upon renewal on or after 1 January 2011 under section 57A(1).
 {% endlimits %}
 
 {% recall %}

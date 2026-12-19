@@ -15,18 +15,19 @@ sources:
 - **Situation:** A distiller-bottler holding a Part I licence asks whether its Rs 120,000 yearly licence authorises it to sell 150 litres of matured alcohol at its factory to another distiller-bottler, while a restaurant operator asks what fee applies to extend its liquor sales outside prescribed hours for a private banquet.
 - **Question:** What does the Second Schedule authorise in each case?
 ---answer---
-- **Applying the law:** Under the Second Schedule, Part I (Distiller-bottler, Column 3, item (4)(a)), a distiller-bottler may sell alcohol and liquor at its factory to another distiller-bottler only in containers of not less than 200 litres, so a 150-litre container is not authorised.
-- **Time limit:** For the restaurant operator, under the Second Schedule, Part III (Retailer of liquor and alcoholic products (Restaurant) (Extension) (on)), the licence fee is Rs 2,000 to sell by retail outside prescribed hours for consumption on the premises.
+- **Distiller-bottler sale:** Under the Second Schedule, Part I (Distiller-bottler, Column 3, item (4)(a)), a distiller-bottler may sell alcohol and liquor at its factory to another distiller-bottler only in containers of not less than 200 litres, so a 150-litre container is not authorised.
+- **Restaurant extension:** For the restaurant operator, under the Second Schedule, Part III (Retailer of liquor and alcoholic products (Restaurant) (Extension) (on)), the licence fee is Rs 2,000 to sell by retail outside prescribed hours for consumption on the premises.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** The Second Schedule fixes the yearly or event-based licence fee (SECOND SCHEDULE).
-- **Core principle:** The exact scope of business authorised for every Part I manufacturing/importing/shipchandler licence, Part II wholesale and retail licence (SECOND SCHEDULE).
-- **Core principle:** Part III occasional or restaurant extension licence (SECOND SCHEDULE).
+- **Licence fees:** Every excise licence carries a fixed yearly or event-based fee (Second Schedule).
+- **Part I licences:** Manufacturing, importing and shipchandler licences in Part I each state the exact business they authorise (Second Schedule).
+- **Part II licences:** Wholesale and retail licences in Part II each state exactly what the holder may sell (Second Schedule).
+- **Part III licences:** Part III occasional and restaurant-extension licences each carry their own fee and authorised activity (Second Schedule).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** The Second Schedule gives effect to sections 2, 9, 10, 11, 12, 13, 14, and 51 of the Excise Act by setting out the statutory licence types, fees, and authorised activities.
+- **Second Schedule, purpose:** It gives effect to sections 2, 9, 10, 11, 12, 13, 14, and 51 of the Excise Act by setting out the statutory licence types, fees, and authorised activities.
 {% endwhy %}
 
 {% law "Excise Act", "SECOND SCHEDULE", "excise-act.txt" %}

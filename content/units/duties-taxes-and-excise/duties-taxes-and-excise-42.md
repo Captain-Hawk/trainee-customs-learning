@@ -16,22 +16,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A recycler claims a quarterly refund under s.52A(1) after recycling 1,000 kg of waste plastic bottles into reusable goods in Q2, having already recycled 500 kg in Q1 and received Rs 15,000 in Q1 refunds.
-- **Key facts:** Separately, a tyre retreader claims a refund under s.52B(1) for 40 locally retreaded tyres.
+- **Tyre claim:** Separately, a tyre retreader claims a refund under s.52B(1) for 40 locally retreaded tyres.
 - **Question:** What rates and formula apply to each claim?
 ---answer---
-- **Applying the law:** Under the Fourth Schedule [Section 52A(1)], the formula is `A = (R x Q) - P` with `R = Rs 30 per kg` for waste plastic bottles recycled into reusable goods, `Q = 1,500 kg` (cumulative Q1 + Q2), and `P = Rs 15,000` already refunded, giving `A = (30 x 1,500) - 15,000 = Rs 30,000`.
-- **Legal outcome:** Under the Sixth Schedule [Section 52B(1)], the rate `R` for any tyre retreaded locally is `Rs 25` per tyre under item (B).
+- **Plastic refund:** Under the Fourth Schedule [Section 52A(1)], the formula is `A = (R x Q) - P` with `R = Rs 30 per kg` for waste plastic bottles recycled into reusable goods, `Q = 1,500 kg` (cumulative Q1 + Q2), and `P = Rs 15,000` already refunded, giving `A = (30 x 1,500) - 15,000 = Rs 30,000`.
+- **Tyre refund:** Under the Sixth Schedule [Section 52B(1)], the rate `R` for any tyre retreaded locally is `Rs 25` per tyre under item (B).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** The Fourth and Sixth Schedules set the cumulative quarterly refund formula `A = (R x Q) - P` (FOURTH SCHEDULE).
-- **Core principle:** For waste plastic bottles/flakes (Rs 15/kg exported, Rs 30/kg recycled) (FOURTH SCHEDULE).
-- **Core principle:** Waste tyres (Rs 2,000/tonne exported or recycled, Rs 25/tyre retreaded locally) (FOURTH SCHEDULE).
-- **Duty and value:** The Fifth Schedule sets the Rs 250 excise duty refund amount (FOURTH SCHEDULE).
+- **Plastic refunds:** The plastic refund is `A = (R x Q) - P`, with Rs 15/kg for bottles and flakes exported and Rs 30/kg recycled (Fourth Schedule).
+- **Waste tyre refunds:** Waste tyres earn Rs 2,000 per tonne exported or recycled and Rs 25 per tyre retreaded locally (Sixth Schedule).
+- **Excise duty refund:** The excise duty refund amount fixed under the Act is Rs 250 (Fifth Schedule).
+- **Electric vehicles:** The Seventh Schedule lists the HS codes of eligible electric motor cars and goods vehicles (Seventh Schedule).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** These four Schedules supply the exact mathematical formulas, statutory refund rates, monetary threshold, and HS code classifications required to administer refunds and electric vehicle schemes under sections 52(3), 52A(1), 52B(1), and 52C(1) of the Excise Act.
+- **Fourth to Seventh Schedules:** These four Schedules supply the exact mathematical formulas, statutory refund rates, monetary threshold, and HS code classifications required to administer refunds and electric vehicle schemes under sections 52(3), 52A(1), 52B(1), and 52C(1) of the Excise Act.
 {% endwhy %}
 
 {% law "Excise Act", "FOURTH SCHEDULE", "excise-act.txt" %}
@@ -67,7 +67,6 @@ P is the amount already refunded by the Director-General in that calendar year.
 
 ### What FOURTH SCHEDULE means
 
-- And the Seventh Schedule lists eligible electric motor car and goods vehicle HS codes (FOURTH SCHEDULE).
 - The Fourth Schedule prescribes the quarterly refund calculation `A = (R x Q) - P` for waste plastic bottles and plastic flakes under s.52A(1).
 - Because `Q` aggregates the current quarter's quantity with all previous quarters in the same calendar year and `P` subtracts amounts already refunded by the Director-General in that year, the formula reconciles cumulative annual quantities automatically.
 

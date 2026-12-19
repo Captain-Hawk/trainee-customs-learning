@@ -17,24 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** A cargo ship arriving from Reunion Island submits its inward manifest 2 hours before arrival and begins breaking bulk before the Director-General has allowed it.
-- **Timing:** On the same day, a foreign pleasure boat enters Mauritius and its owner later decides to extend its stay by three weeks without notifying Customs.
+- **Pleasure boat stay:** On the same day, a foreign pleasure boat enters Mauritius and its owner later decides to extend its stay by three weeks without notifying Customs.
 - **Question:** What rules apply to each vessel, and what penalty applies to the late cargo report?
 ---answer---
-- **Applying the law:** Under Customs Act s.49(1)(a)(i), a ship arriving from Reunion Island must deliver its inward manifest not later than 5 hours before arrival, and under s.49(2)(a) every report must be made before bulk is broken unless otherwise especially allowed by the Director-General.
-- **Consequence:** For failing to comply with s.49(1), the person is liable under s.49(3) to a penalty of 500 rupees for each day of non-compliance (including Saturdays and public holidays), up to a maximum of 5,000 rupees, claimed by written notice under s.49(4).
-- **Legal outcome:** For the foreign pleasure boat, s.48(1) requires a written declaration in prescribed form on the purpose and duration of stay, and s.48(2) requires immediate notification to the Director-General of any change in the content of that declaration.
+- **Answer 1:** Under Customs Act s.49(1)(a)(i), a ship arriving from Reunion Island must deliver its inward manifest not later than 5 hours before arrival, and under s.49(2)(a) every report must be made before bulk is broken unless otherwise especially allowed by the Director-General.
+- **Answer 2:** For failing to comply with s.49(1), the person is liable under s.49(3) to a penalty of 500 rupees for each day of non-compliance (including Saturdays and public holidays), up to a maximum of 5,000 rupees, claimed by written notice under s.49(4).
+- **Answer 3:** For the foreign pleasure boat, s.48(1) requires a written declaration in prescribed form on the purpose and duration of stay, and s.48(2) requires immediate notification to the Director-General of any change in the content of that declaration.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Movement:** Every arriving ship or aircraft must submit a full inward manifest within strict pre-arrival or post-loading deadlines (s.48).
-- **Enforcement:** Before breaking bulk, or face a daily penalty of 500 rupees capped at 5,000 rupees (s.49).
-- **Core principle:** Foreign pleasure boats must declare their purpose and stay (s.48).
-- **Regime:** Report changes immediately (s.48), transit vessels with no Mauritius cargo must deposit their loading-port manifest until outward clearance (s.48).
+- **Inward manifest:** Arriving ships and aircraft must deliver a full inward manifest before breaking bulk, or face 500 rupees daily penalty up to 5,000 rupees (s.49).
+- **Foreign pleasure boats:** Owners or masters of foreign pleasure boats must declare their purpose and stay in writing and notify changes immediately (s.48).
+- **Transit and wrecked vessels:** Transit vessels with no Mauritius cargo deposit their loading-port manifest until outward clearance (s.50); wrecked ships report cargo as far as possible (s.51).
+- **Registered tonnage:** A ship's tonnage for Customs Act purposes is the tonnage specified in its certificate of registry (s.52).
 {% endstreetRule %}
 
 {% why %}
-- **s.49, statutory duty:** Section 49 does not state its purpose.
-- **Statutory aim:** For s.48, s.50, s.51 and s.52, the Act does not state their purpose.
+- The Act does not state its purpose for sections 48, 49, 50, 51, or 52.
 {% endwhy %}
 
 {% law "Customs Act", "s.48", "customs-act.txt" %}
@@ -53,8 +52,6 @@ may be payable in respect of the boat or any cargo or stores in the boat.
 
 ### What s.48 means
 
-- (s.50), wrecked ships must still report cargo as far as possible (s.51).
-- Ship tonnage follows the certificate of registry (s.52).
 - When a foreign pleasure boat enters Mauritius, its owner or master must give the Director-General a written declaration in the prescribed form stating why the boat is in Mauritius and how long it will stay.
 - If anything in that declaration changes, the owner or master must notify the Director-General immediately.
 - Making this declaration does not affect any duty, excise duty, or taxes payable on the boat, its cargo, or its stores.
@@ -198,10 +195,10 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- **Authority required:** Under s.49(2)(b), post-submission amendment of a cargo report is limited to obvious errors permitted by the Director-General.
-- **Boundary:** Under s.49(3), the daily penalty of 500 rupees for non-compliance with s.49(1) is capped at a total of 5,000 rupees, and under s.49(5) the recipient may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
-- **Boundary:** Under s.50(2), a loading-port manifest deposited by a transit vessel with no Mauritius cargo must be returned to the master on outward clearance.
-- **Boundary:** Under s.51, a wrecked ship's manifest must be delivered only so far as it may be possible for the master, owner, or agent to do so.
+- **Manifest amendments:** Under s.49(2)(b), post-submission amendment of a cargo report is limited to obvious errors permitted by the Director-General.
+- **Penalty cap and appeal:** Under s.49(3), the daily penalty of 500 rupees for non-compliance with s.49(1) is capped at a total of 5,000 rupees, and under s.49(5) the recipient may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
+- **Transit manifest return:** Under s.50(2), a loading-port manifest deposited by a transit vessel with no Mauritius cargo must be returned to the master on outward clearance.
+- **Wrecked ship limit:** Under s.51, a wrecked ship's manifest must be delivered only so far as it may be possible for the master, owner, or agent to do so.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

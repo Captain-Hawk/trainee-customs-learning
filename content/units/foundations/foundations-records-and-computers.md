@@ -15,22 +15,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** During an audit-based control in respect of an entry of goods, a proper officer requires an importer to produce books, records, invoices, and bank statements relating to those goods at a specified time and place, and to give access to a computer used in connection with those documents.
-- **Parties:** The importer asks whether the officer can retain the documents and whether the importer must assist with operating the computer.
+- **Importer questions:** The importer asks whether the officer can retain the documents and whether the importer must assist with operating the computer.
 ---answer---
-- **Applying the law:** Under Customs Act s.127A(1)(a)(ii), the Director-General may retain any specified record or document for a period not exceeding 2 months, or take copies or extracts.
-- **Legal outcome:** Under s.127A(1)(b), the importer must give all reasonable assistance and answer all proper questions orally or in writing.
-- **Legal outcome:** Under s.127B(c) and (d), the Director-General may at any reasonable time require any person operating or concerned with operating the computer to give necessary assistance, and require any person in possession of decryption information to grant access to it.
+- **Answer 1:** Under Customs Act s.127A(1)(a)(ii), the Director-General may retain any specified record or document for a period not exceeding 2 months, or take copies or extracts.
+- **Answer 2:** Under s.127A(1)(b), the importer must give all reasonable assistance and answer all proper questions orally or in writing.
+- **Answer 3:** Under s.127B(c) and (d), the Director-General may at any reasonable time require any person operating or concerned with operating the computer to give necessary assistance, and require any person in possession of decryption information to grant access to it.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Officer powers:** Officers may examine goods at the owner's risk and expense (s.127), require production (s.127).
-- **Records and entries:** Up to 2 months' retention of records relating to an entry of goods (s.127A).
-- **Core principle:** Access computers and decryption information at any reasonable time for the purposes of s.127A (s.127B).
+- **Examination of goods:** Officers may examine goods subject to Customs control, at the owner's risk and expense (s.127).
+- **Record production:** An officer may require production of records relating to an entry of goods (s.127A).
+- **Record retention:** The Director-General may retain specified records for up to 2 months (s.127A).
+- **Computer access:** Officers may access computers and decryption information at any reasonable time for the purposes of section 127A (s.127B).
 {% endstreetRule %}
 
 {% why %}
-- **s.127A(1), statutory duty:** Section 127A(1) states that it applies "For the purpose of enforcing customs laws, including through audit-based control".
-- **Statutory aim:** For s.127 and s.127B, the Act does not state their purpose.
+- **s.127A(1), purpose:** The section applies "For the purpose of enforcing customs laws, including through audit-based control".
+- **s.127, s.127B:** The Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.127", "customs-act.txt" %}
@@ -170,11 +171,11 @@ Officer cannot:
 - Cannot access computers or electronic devices under s.127B outside a reasonable time or for purposes other than s.127A (s.127B).
 
 {% limits %}
-- **Boundary:** Under s.127(1) and (2), examination is limited to goods subject to the control of Customs, and is at the risk and expense of the owner.
-- **Boundary:** Under s.127A(1)(a)(i), documents required must relate to the entry of goods and be in the possession, custody, or under the control of the importer or exporter.
-- **Authority required:** Under s.127A(1)(a)(ii), retention of any record or document by the Director-General must not exceed 2 months.
-- **Time limit:** Under s.127A(1A)(b), any amount claimed by notice must be paid not later than 28 days from the date of the notice; under s.127A(1B), a dissatisfied person may object under section 24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
-- **Boundary:** Under s.127B, access to computers and electronic devices must be exercised for the purposes of section 127A and at any reasonable time.
+- **Goods under control:** Under s.127(1) and (2), examination is limited to goods subject to the control of Customs, and is at the risk and expense of the owner.
+- **Documents required:** Under s.127A(1)(a)(i), documents required must relate to the entry of goods and be in the possession, custody, or under the control of the importer or exporter.
+- **Retention limit:** Under s.127A(1)(a)(ii), retention of any record or document by the Director-General must not exceed 2 months.
+- **Payment and appeal:** Under s.127A(1A)(b), any amount claimed by notice must be paid not later than 28 days from the date of the notice; under s.127A(1B), a dissatisfied person may object under section 24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
+- **Computer access:** Under s.127B, access to computers and electronic devices must be exercised for the purposes of section 127A and at any reasonable time.
 - **Where the law is silent:** The law is silent on this: how notice of the specified time and place under s.127A(1)(a) must be served.
 {% endlimits %}
 

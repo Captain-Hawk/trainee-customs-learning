@@ -17,26 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A trademark owner submits a written application to the Director-General requesting suspension of clearance for incoming goods suspected of infringing its registered mark, along with ownership evidence, prima facie infringement grounds, and a description of the goods.
-- **Key facts:** However, the applicant refuses to furnish any security to cover potential loss or expenses.
-- **Key facts:** Meanwhile, a cargo ship calling at Port Louis carries manifested prohibited goods consigned to a foreign port that are neither landed nor transhipped.
+- **Missing security:** However, the applicant refuses to furnish any security to cover potential loss or expenses.
+- **Transit cargo:** Meanwhile, a cargo ship calling at Port Louis carries manifested prohibited goods consigned to a foreign port that are neither landed nor transhipped.
 ---answer---
-- **Applying the law:** Under Customs Act s.66B(1), the Director-General must grant or reject the IP application within 7 days of receipt and notify the applicant in writing.
-- **Legal outcome:** Because the applicant failed to furnish adequate security as required by s.66A(4), the Director-General must reject the application under s.66B(2).
-- **Legal limit:** Separately, under s.65, the prohibited goods on board the calling ship are not deemed unlawfully imported into Mauritius because they are consigned to a place outside Mauritius, specified on the manifest, and not landed or transhipped without authority.
+- **Answer 1:** Under Customs Act s.66B(1), the Director-General must grant or reject the IP application within 7 days of receipt and notify the applicant in writing.
+- **Mandatory rejection:** Because the applicant failed to furnish adequate security as required by s.66A(4), the Director-General must reject the application under s.66B(2).
+- **Answer 2:** Separately, under s.65, the prohibited goods on board the calling ship are not deemed unlawfully imported into Mauritius because they are consigned to a place outside Mauritius, specified on the manifest, and not landed or transhipped without authority.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Movement:** Prohibited goods on a calling ship or aircraft consigned abroad are not unlawfully imported if manifested (s.65).
-- **Core principle:** Not landed or transhipped without authority (s.65), while restricted imports brought in contrary to conditions are deemed prohibited imports (s.66).
-- **Core principle:** For IP infringement, the Director-General may act on a right holder's application (decided within 7 days) or on (s.65).
-- **Core principle:** Own initiative for 21 working days, and must give public notice of either decision (s.66A–s.66BA).
+- **Transit cargo:** Manifested prohibited goods on a calling ship or aircraft consigned abroad are not unlawfully imported unless landed or transhipped without authority (s.65).
+- **Restricted imports:** Goods imported contrary to any statutory condition or restriction under an import enactment are deemed prohibited imports (s.66).
+- **IP suspension:** The Director-General may suspend clearance on a right holder's application or on own initiative for 21 working days (s.66A).
+- **Decision and notice:** The Director-General must decide an IP application within 7 days and give public notice of granted applications or own-initiative actions (s.66B, s.66BA).
 {% endstreetRule %}
 
 {% why %}
-- **s.66A, statutory duty:** Section 66A does not state its purpose.
-- **s.66B(1), statutory duty:** Section 66B(1) states that the Director-General shall "within 7 days of the date of receipt of the application – (a) grant or reject the application; and (b) notify the applicant in writing of his decision".
-- **s.66BA, statutory duty:** Section 66BA does not state its purpose.
-- **Statutory aim:** For s.65 and s.66, the Act does not state their purpose.
+- **s.66B(1):** The Director-General shall "within 7 days of the date of receipt of the application – (a) grant or reject the application; and (b) notify the applicant in writing of his decision".
+- For s.65, s.66, s.66A, and s.66BA, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.65", "customs-act.txt" %}

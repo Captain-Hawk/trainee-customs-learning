@@ -17,24 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A spirit vinegar producer uses alcohol at 88 per cent alcohol by volume and adds caramel colouring along with 60 parts per million of sulphur dioxide.
-- **Key facts:** Meanwhile, a cigarette manufacturer seeks to return damaged cigarettes to its factory for reconditioning, but the cigarettes have been removed from their original retail packets and placed into loose bulk cartons.
-- **Parties:** An officer reviews both situations.
+- **Cigarette returns:** Meanwhile, a cigarette manufacturer seeks to return damaged cigarettes to its factory for reconditioning, but the cigarettes have been removed from their original retail packets and placed into loose bulk cartons.
+- **Officer review:** An officer reviews both situations.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.51, alcohol used to manufacture spirit vinegar must not be of an alcoholic strength of less than 92 per cent alcohol by volume, so 88 per cent alcohol is prohibited.
-- **Legal outcome:** Under reg.49(1)(a) and (2), caramel colouring and sulphur dioxide up to 70 parts per million are permitted in spirit vinegar.
-- **Legal limit:** For the cigarettes, reg.53(1) allows return to a factory for reconditioning only with the Director-General's written authorisation, and reg.53(2) prohibits returning tobacco products unless they are in the original and immediate containers in which they are sold by retail, so loose bulk cartons cannot be returned.
+- **Answer 1:** Under Excise Regulations reg.51, alcohol used to manufacture spirit vinegar must not be of an alcoholic strength of less than 92 per cent alcohol by volume, so 88 per cent alcohol is prohibited.
+- **Answer 2:** Under reg.49(1)(a) and (2), caramel colouring and sulphur dioxide up to 70 parts per million are permitted in spirit vinegar.
+- **Answer 3:** For the cigarettes, reg.53(1) allows return to a factory for reconditioning only with the Director-General's written authorisation, and reg.53(2) prohibits returning tobacco products unless they are in the original and immediate containers in which they are sold by retail, so loose bulk cartons cannot be returned.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Vinegar and spirit vinegar may use only caramel colouring (reg.49).
-- **Core principle:** Up to 70 ppm sulphur dioxide within strict heavy-metal ceilings, with spirit vinegar requiring at least 92% ABV (reg.49).
-- **Core principle:** Alcohol diluted to 10% ABV (reg.49).
-- **Core principle:** Acetous liquid of at least 7 degrees acetic acid (reg.49–51), while leaf tobacco from NAPRO must be stored (reg.49).
+- **Additives and metals:** Vinegar and spirit vinegar may contain only caramel colouring, strict heavy-metal limits, and up to 70 ppm sulphur dioxide (reg.49).
+- **Strength and acidity:** Alcohol or wine must be diluted to 10% ABV, and acetous liquid must have at least 7 degrees of acetic acid (reg.50).
+- **Minimum spirit strength:** Alcohol used to manufacture spirit vinegar must have an alcoholic strength of at least 92% ABV (reg.51).
+- **Tobacco storage and returns:** NAPRO leaf tobacco must stay in an excise warehouse, and returned tobacco products need written authorisation and original retail containers (reg.52, reg.53).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 49 to 53.
-- **Statutory aim:** Their direct effect is to set chemical and strength standards for vinegar and spirit vinegar, require excise warehouse storage for leaf tobacco, and control returns of tobacco products for reconditioning.
+- **Effect of regulations 49–53:** They set chemical and strength standards for vinegar and spirit vinegar, require excise warehouse storage for leaf tobacco, and control returns of tobacco products for reconditioning.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.49", "excise-regulations.txt" %}
@@ -50,7 +50,6 @@ seventy parts per million, in the manufacture of vinegar or spirit vinegar.
 
 ### What reg.49 means
 
-- In an excise warehouse (reg.52) and returned tobacco products require written authorisation and original retail containers (reg.53).
 - Vinegar and spirit vinegar may not contain any colouring matter other than caramel, and must stay within upper limits of 2 ppm lead, 20 ppm copper, and 1 ppm arsenic.
 - Only sulphur dioxide may be used as a preservative, up to a maximum of 70 parts per million.
 

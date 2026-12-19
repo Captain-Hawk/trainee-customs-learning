@@ -21,15 +21,16 @@ sources:
 - **Situation:** An importer declares industrial machinery from a related foreign supplier and lists a separate charge on the invoice for post-importation installation and technical assistance in Mauritius, while also paying a buying commission to an agent and a trademark royalty to the supplier.
 - **Amounts involved:** The officer checks whether the transaction value under section 18A can be accepted and how each cost must be treated; if transaction value fails and two qualifying identical-goods transaction values exist at different prices, the officer must decide which one to use.
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.10A(2)(a) and (3), transaction value may be accepted only if the transaction is at arm's length as if between unrelated persons.
-- **Legal outcome:** If accepted, buying commissions are excluded from additions under reg.10A(1)(a)(i), trademark royalties must be added under reg.10A(1)(a)(iii), and post-importation installation and technical assistance costs are deducted if distinguished from the price paid or payable under reg.10A(1)(b).
-- **Legal limit:** If transaction value cannot be used and more than one qualifying transaction value of identical goods exists, reg.10B(4) requires using the lowest of those transaction values.
+- **Answer 1:** Under Customs Regulations reg.10A(2)(a) and (3), transaction value may be accepted only if the transaction is at arm's length as if between unrelated persons.
+- **Answer 2:** If accepted, buying commissions are excluded from additions under reg.10A(1)(a)(i), trademark royalties must be added under reg.10A(1)(a)(iii), and post-importation installation and technical assistance costs are deducted if distinguished from the price paid or payable under reg.10A(1)(b).
+- **Answer 3:** If transaction value cannot be used and more than one qualifying transaction value of identical goods exists, reg.10B(4) requires using the lowest of those transaction values.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Duty and value:** The Director-General determines disputed classification or origin from available information (s.20), WTO valuation texts guide interpretation (reg.10), transaction (s.20).
-- **Duty and value:** Value requires arm's-length pricing plus listed additions and post-import deductions (reg.10A).
-- **Duty and value:** Identical or similar goods use the lowest qualifying adjusted transaction value (reg.10B, reg.10C).
+- **Disputed goods:** The Director-General determines disputed classification or origin and duty payable from available information (s.20).
+- **WTO guidance:** Valuation interpretation questions under section 18 may be interpreted using the WTO Agreement and publications (reg.10).
+- **Transaction adjustments:** Transaction value requires an arm's-length sale, adding listed charges and deducting distinguished post-importation costs (reg.10A).
+- **Identical and similar:** Identical or similar goods use the lowest qualifying transaction value adjusted for commercial level and quantity (reg.10B, reg.10C).
 {% endstreetRule %}
 
 {% why %}

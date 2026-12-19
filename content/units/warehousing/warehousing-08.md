@@ -19,22 +19,20 @@ sources:
 - **Situation:** A bonded warehouse proprietor fails to submit an auditor-certified annual stocktaking statement on time, leaves duty-paid goods inside the bonded warehouse, and allows an importer to open packages to inspect goods without an officer present.
 - **Question:** What rules have been breached, and what penalty applies to the late stocktaking statement?
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.45(2)(a)–(b), the proprietor must carry out a physical stocktaking within 3 months after every 12-month period and submit an auditor-certified statement within 1 month after the end of the month in which stocktaking occurred; failing to submit the statement carries a penalty of 5,000 rupees per day up to 50,000 rupees under reg.45(2)(d)(i) (and paying that penalty for 2 consecutive years allows revocation under reg.45(2)(e)).
-- **Calculation:** Under reg.46(1), no duty-paid goods may remain in a bonded warehouse.
-- **Legal limit:** Under reg.47(1), it is unlawful to open any package or examine any goods in a bonded warehouse except with the Comptroller's authorisation and in the presence of an officer.
+- **Answer 1:** Under Customs Regulations reg.45(2)(a)–(b), the proprietor must carry out a physical stocktaking within 3 months after every 12-month period and submit an auditor-certified statement within 1 month after the end of the month in which stocktaking occurred; failing to submit the statement carries a penalty of 5,000 rupees per day up to 50,000 rupees under reg.45(2)(d)(i) (and paying that penalty for 2 consecutive years allows revocation under reg.45(2)(e)).
+- **Answer 2:** Under reg.46(1), no duty-paid goods may remain in a bonded warehouse.
+- **Answer 3:** Under reg.47(1), it is unlawful to open any package or examine any goods in a bonded warehouse except with the Comptroller's authorisation and in the presence of an officer.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Regime:** Bonded warehouse proprietors must provide officer facilities, keep directed records, conduct annual auditor-certified stocktaking (reg.45).
-- **Duty and value:** Pay duty on shortages (reg.45), record entries instantly in an approved computer system synced with Customs with online (reg.45).
-- **Duty and value:** Access (reg.45A), keep duty-paid and unapproved goods out (reg.46, reg.48).
-- **Core principle:** Never allow packages to be opened or examined without authorisation and an officer present (reg.47).
+- **Proprietor obligations:** Proprietors must provide officer facilities, keep directed records, conduct annual auditor-certified stocktaking, and pay duty on shortages (reg.45).
+- **Computerised records:** Entries and balances must be recorded instantly in an approved computer system synced with Customs with online access (reg.45A).
+- **Prohibited storage:** Duty-paid goods, unpacked duty-free goods, and unapproved or unauthorised dangerous goods must not be kept in bonded warehouses (reg.46, reg.48).
+- **Package examination:** Opening any package or examining goods in a bonded warehouse requires Comptroller authorisation and an officer present (reg.47).
 {% endstreetRule %}
 
 {% why %}
-- **reg.45, statutory duty:** Regulation 45 does not state its purpose.
-- **reg.45A, statutory duty:** Regulation 45A does not state its purpose.
-- **Statutory silence:** For reg.46, reg.47 and reg.48, the Regulations do not state their purpose.
+- For regulations reg.45, reg.45A, reg.46, reg.47 and reg.48, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.45", "customs-regulations.txt" %}

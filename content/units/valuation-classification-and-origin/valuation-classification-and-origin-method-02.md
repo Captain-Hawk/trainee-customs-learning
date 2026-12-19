@@ -34,14 +34,14 @@ sources:
 - **Key facts:** The figures are made up for practice.
 - **Question:** How is the car valued?
 ---answer---
-- **Applying the law:** The car is valued under the fall back method, because Methods 1 to 5 cannot be used (s.18F(1)).
-- **Time limit:** For a second-hand motor vehicle, reg.10F(c) bases the value on the FOB value when new, reduced by 9 per cent for the first month of use (reg.10F(c)(i)) and one per cent for each later month (reg.10F(c)(ii)), up to 50 per cent.
-- **Time limit:** For 24 months the reduction is 9 + 23 = 32 per cent, so the value is 68 per cent of Rs 800,000, which is Rs 544,000 (reg.10F).
+- **Answer 1:** The car is valued under the fall back method, because Methods 1 to 5 cannot be used (s.18F(1)).
+- **Answer 2:** For a second-hand motor vehicle, reg.10F(c) bases the value on the FOB value when new, reduced by 9 per cent for the first month of use (reg.10F(c)(i)) and one per cent for each later month (reg.10F(c)(ii)), up to 50 per cent.
+- **Answer 3:** For 24 months the reduction is 9 + 23 = 32 per cent, so the value is 68 per cent of Rs 800,000, which is Rs 544,000 (reg.10F).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** When Method 1 fails, step down one method at a time: identical goods, similar goods, deductive, computed, then fall back (reg.10F).
-- **Movement:** Used machinery, used aircraft and ships, and second-hand cars are valued under fall back with fixed reductions for age (reg.10F).
+- **Methods 2 to 6:** When Method 1 fails, step down sequentially: identical goods, similar goods, deductive, computed, then fall back (s.18B, s.18C, s.18D, s.18E, s.18F).
+- **Used-goods reductions:** Used machinery, used aircraft and ships, and second-hand motor vehicles are valued under fall back with capped age reductions (reg.10F).
 {% endstreetRule %}
 
 {% why %}

@@ -17,19 +17,19 @@ sources:
 
 {% floorCase %}
 - **Situation:** A cargo vessel arriving from abroad enters Mauritian territorial waters and is signalled by a Customs vessel flying the proper ensign, but the master continues toward a coastal bay outside a designated port without stress of weather or any other reasonable cause.
-- **Parties:** Once the vessel is redirected to the port's boarding station, a shipping agent attempts to climb aboard ahead of the proper officer, alongside the Port Pilot and a health officer.
+- **Boarding attempt:** Once the vessel is redirected to the port's boarding station, a shipping agent attempts to climb aboard ahead of the proper officer, alongside the Port Pilot and a health officer.
 ---answer---
-- **Applying the law:** Under Customs Act s.45, the master had to bring the ship to for boarding when signalled by a Customs vessel flying the proper ensign.
-- **Legal limit:** Under s.44(1), the master may not permit a ship from parts beyond the seas to enter any place in Mauritius other than a port unless from stress of weather or other reasonable cause.
-- **Legal outcome:** Under s.46(1), the master must bring the ship to the appointed boarding station and provide means to facilitate boarding.
-- **Legal limit:** Under s.47, only the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry may board before the proper officer—so the shipping agent cannot board first.
+- **Answer 1:** Under Customs Act s.45, the master had to bring the ship to for boarding when signalled by a Customs vessel flying the proper ensign.
+- **Answer 2:** Under s.44(1), the master may not permit a ship from parts beyond the seas to enter any place in Mauritius other than a port unless from stress of weather or other reasonable cause.
+- **Answer 3:** Under s.46(1), the master must bring the ship to the appointed boarding station and provide means to facilitate boarding.
+- **Answer 4:** Under s.47, only the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry may board before the proper officer—so the shipping agent cannot board first.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Ships from abroad must enter only at a port (unless weather, reasonable cause, or pleasure-boat authorisation applies), bring (s.32).
-- **Core principle:** To when signalled or at the boarding station (s.32).
-- **Officer powers:** Allow only the Port Pilot or health officials to board before the proper officer (s.44–s.47).
-- **Core principle:** Bona fide personal luggage of passengers, master (s.32).
+- **Personal luggage:** Bona fide personal luggage of passengers, master, and crew may be imported or exported without entry, subject to prescribed conditions (s.32).
+- **Port entry:** Ships from abroad must enter only at a port unless weather, reasonable cause, or pleasure-boat authorisation applies (s.44).
+- **Bringing to:** Arriving ships must bring to when signalled by a Customs or Government vessel (s.45) and at the appointed boarding station (s.46).
+- **Unauthorised boarding:** Only the Port Pilot or authorised Ministry of Health officials may board an arriving ship or aircraft before the proper officer (s.47).
 {% endstreetRule %}
 
 {% why %}
@@ -46,7 +46,6 @@ conditions, be imported or exported without entry having been made.
 
 ### What s.32 means
 
-- Crew may be imported or exported without a formal entry, subject to prescribed conditions (s.32).
 - Genuine personal goods carried as luggage by passengers, the master, or crew of an aircraft or ship do not require a formal import or export entry under sections 30 and 31.
 - However, this exemption is subject to any conditions prescribed in the regulations.
 
@@ -141,11 +140,11 @@ Officer cannot:
 - Cannot prevent the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry from boarding before the proper officer (s.47).
 
 {% limits %}
-- **Boundary:** Under s.32, exemption from entry applies only to bona fide personal goods that are luggage of passengers, master, and crew, and is subject to any prescribed conditions.
-- **Authority required:** Under s.44(1), entering a place other than a port is permitted only from stress of weather or other reasonable cause, or for pleasure boats authorised by the Director-General subject to s.48 (s.44(2)).
-- **Time limit:** Under s.45, the duty to bring to applies within territorial waters when approached, hailed, or signalled by a Customs or Government vessel flying the proper ensign.
-- **Boundary:** Under s.46(2), boarding on a risk management basis is subject to the master and every crew member having complied with regulation 62 of the Customs Regulations 1989.
-- **Boundary:** Under s.47, the prohibition on boarding before the proper officer does not apply to the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry.
+- **Luggage exemption:** Under s.32, exemption from entry applies only to bona fide personal goods that are luggage of passengers, master, and crew, and is subject to any prescribed conditions.
+- **Non-port entry:** Under s.44(1), entering a place other than a port is permitted only from stress of weather or other reasonable cause, or for pleasure boats authorised by the Director-General subject to s.48 (s.44(2)).
+- **Signalling scope:** Under s.45, the duty to bring to applies within territorial waters when approached, hailed, or signalled by a Customs or Government vessel flying the proper ensign.
+- **Risk-based boarding:** Under s.46(2), boarding on a risk management basis is subject to the master and every crew member having complied with regulation 62 of the Customs Regulations 1989.
+- **Boarding exceptions:** Under s.47, the prohibition on boarding before the proper officer does not apply to the Port Pilot, an officer from the Ministry responsible for health, or a person duly authorised by that Ministry.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

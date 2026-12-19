@@ -16,17 +16,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** Laboratory analysis of a batch of bottled local rum stored at a distillery shows 0.8 parts per million of lead and an unapproved synthetic colouring agent.
-- **Parties:** The distiller argues that the lead level is below 1 part per million and that colouring matter needs only the Director-General's verbal approval rather than the Permanent Secretary's approval.
+- **Distiller argument:** The distiller argues that the lead level is below 1 part per million and that colouring matter needs only the Director-General's verbal approval rather than the Permanent Secretary's approval.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.102(2)(a), no person may sell or store rum, local rum, or compounded spirits containing lead exceeding five-tenths of a part per million (0.5 ppm), so 0.8 ppm exceeds the statutory limit and cannot be sold or stored.
-- **Legal outcome:** Under reg.103, subject to reg.49(1)(a), no excisable goods may contain any colouring matter that has not been approved by the Permanent Secretary (of Health), so verbal approval from the Director-General is not valid.
+- **Answer 1:** Under Excise Regulations reg.102(2)(a), no person may sell or store rum, local rum, or compounded spirits containing lead exceeding five-tenths of a part per million (0.5 ppm), so 0.8 ppm exceeds the statutory limit and cannot be sold or stored.
+- **Answer 2:** Under reg.103, subject to reg.49(1)(a), no excisable goods may contain any colouring matter that has not been approved by the Permanent Secretary (of Health), so verbal approval from the Director-General is not valid.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** No preservative may be used in manufacturing rum, local rum, or compounded spirits (reg.102).
-- **Core principle:** Stored or sold batches must not exceed 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic (reg.102).
-- **Core principle:** Excisable goods may only use colouring matter approved by the Permanent Secretary (reg.103).
-- **Duty and value:** And the Excise Regulations 1994 took effect on 18 June 1994 (reg.105).
+- **Preservative ban:** No preservative may be used in manufacturing rum, local rum, or compounded spirits (reg.102).
+- **Metal limits:** Stored or sold batches must not exceed 0.5 ppm lead, 2 ppm copper, or 0.2 ppm arsenic (reg.102).
+- **Colouring matter:** Excisable goods may only contain colouring matter approved by the Permanent Secretary (reg.103).
+- **Commencement:** The Minister made the Excise Regulations 1994, which came into operation on 18 June 1994 (reg.105).
 {% endstreetRule %}
 
 {% why %}
@@ -89,9 +89,9 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- **Boundary:** Under reg.102(1), the preservative ban applies to the manufacture of rum, local rum, or compounded spirits.
-- **Boundary:** Under reg.102(2), the upper limits for selling or storing rum, local rum, or compounded spirits are 0.5 ppm lead, 2 ppm copper, and 0.2 ppm arsenic.
-- **Boundary:** Under reg.103, the ban on unapproved colouring matter is subject to regulation 49(1)(a) and requires approval by the Permanent Secretary.
+- **Preservative ban:** Under reg.102(1), the preservative ban applies to the manufacture of rum, local rum, or compounded spirits.
+- **Metal limits:** Under reg.102(2), the upper limits for selling or storing rum, local rum, or compounded spirits are 0.5 ppm lead, 2 ppm copper, and 0.2 ppm arsenic.
+- **Colouring approval:** Under reg.103, the ban on unapproved colouring matter is subject to regulation 49(1)(a) and requires approval by the Permanent Secretary.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

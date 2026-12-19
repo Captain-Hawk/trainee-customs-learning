@@ -17,23 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** The master of a fishing vessel bound for the high seas applies to ship bonded spirits and cigarettes as ship's stores free of duty, excise duty, and taxes, in a quantity far exceeding what the crew would normally need for the trip.
-- **Timing:** Two days after departing, engine trouble forces the vessel back to Port Louis, where officers find a large unexplained deficiency in the stores.
+- **Return to port:** Two days after departing, engine trouble forces the vessel back to Port Louis, where officers find a large unexplained deficiency in the stores.
 ---answer---
-- **Applying the law:** Under Customs Act s.100(1)(a) and s.102, the Director-General may allow only such stores as appear necessary for the voyage and may restrict the duty-free quantity from a bonded warehouse to what is fair and reasonable in the circumstances.
-- **Consequence:** Under s.100(3), because the fishing vessel returned to Mauritius due to unforeseen circumstances with a deficiency in stores exceeding what the Director-General considers reasonable, the master commits an offence liable on conviction to a fine up to 100,000 rupees (if the excess deficiency does not exceed 1,500 rupees) or the higher of 3 times the duty, excise duty, and taxes or 200,000 rupees (if it exceeds 1,500 rupees).
+- **Answer 1:** Under Customs Act s.100(1)(a) and s.102, the Director-General may allow only such stores as appear necessary for the voyage and may restrict the duty-free quantity from a bonded warehouse to what is fair and reasonable in the circumstances.
+- **Answer 2:** Under s.100(3), because the fishing vessel returned to Mauritius due to unforeseen circumstances with a deficiency in stores exceeding what the Director-General considers reasonable, the master commits an offence liable on conviction to a fine up to 100,000 rupees (if the excess deficiency does not exceed 1,500 rupees) or the higher of 3 times the duty, excise duty, and taxes or 200,000 rupees (if it exceeds 1,500 rupees).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Movement:** Ship's stores may only be used by passengers and crew for the service of the vessel or aircraft (s.98).
-- **Core principle:** Cannot be unshipped without permission (s.98), surplus stores may be entered or warehoused with Director-General authorisation (s.99).
-- **Duty and value:** Bonded stores shipped on application are free of import duty (s.98).
-- **Duty and value:** Taxes but remain subject to export duty and quantity restrictions (s.100–s.102).
+- **Use of stores:** Ship's stores may only be used by passengers and crew for the service of the vessel, and cannot be unshipped without permission (s.98).
+- **Surplus stores:** With Director-General authorisation, surplus stores may be entered as merchandise or warehoused for future use (s.99).
+- **Shipping stores:** The master must apply to ship stores, and the Director-General may allow only what the voyage needs (s.100).
+- **Duty-free stores:** Bonded stores leave free of duty and taxes but still pay export duty, and the quantity may be restricted (s.101, s.102).
 {% endstreetRule %}
 
 {% why %}
-- **s.100, statutory duty:** Section 100 does not state its purpose.
-- **s.102, statutory duty:** Section 102 states that it applies "for the purpose of the application, the Director-General may restrict the amount to be taken free of duty, excise duty and taxes to such quantity as he shall consider fair and reasonable in the circumstances".
-- **Statutory aim:** For s.98, s.99 and s.101, the Act does not state their purpose.
+- **s.100:** The section does not state its purpose.
+- **s.102, purpose:** The section applies "for the purpose of the application, the Director-General may restrict the amount to be taken free of duty, excise duty and taxes to such quantity as he shall consider fair and reasonable in the circumstances".
+- **s.98, s.99, s.101:** The Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.98", "customs-act.txt" %}
@@ -166,11 +166,11 @@ Officer cannot:
 - Cannot allow duty-free bonded stores above the restricted quantity set by the Director-General (s.102).
 
 {% limits %}
-- **Authority required:** Under s.98, ship's stores may only be used by passengers and crew for the service of the aircraft or ship, and cannot be unshipped without the Director-General's permission.
-- **Boundary:** Under s.100(1)(b), goods are not deemed to be stores unless duly shipped as stores and duly listed in the prescribed form.
-- **Authority required:** Under s.100(3), an offence for a stores deficiency on forced return arises only where the deficiency exceeds what the Director-General considers reasonable.
-- **Boundary:** Under s.101(2), duty-free export of bonded stores does not exempt them from any export duty prescribed in the Customs Tariff Act.
-- **Authority required:** Under s.102, the Director-General may restrict duty-free bonded stores to a fair and reasonable quantity where the application exceeds normal requirements.
+- **Use of stores:** Under s.98, ship's stores may only be used by passengers and crew for the service of the aircraft or ship, and cannot be unshipped without the Director-General's permission.
+- **Stores list:** Under s.100(1)(b), goods are not deemed to be stores unless duly shipped as stores and duly listed in the prescribed form.
+- **Stores deficiency:** Under s.100(3), an offence for a stores deficiency on forced return arises only where the deficiency exceeds what the Director-General considers reasonable.
+- **Export duty:** Under s.101(2), duty-free export of bonded stores does not exempt them from any export duty prescribed in the Customs Tariff Act.
+- **Quantity restriction:** Under s.102, the Director-General may restrict duty-free bonded stores to a fair and reasonable quantity where the application exceeds normal requirements.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

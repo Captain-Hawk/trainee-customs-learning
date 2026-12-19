@@ -17,23 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** During an inspection of a retail supermarket, an officer finds bottles of spirits listed in the Twelfth Schedule on sale without excise stamps.
-- **Key facts:** The store owner claims they were bought from a local supplier and should not be seized.
-- **Amounts involved:** Meanwhile, a local brewer applies for excise stamps 30 days before manufacturing and fails to return 500 stamps accounted as spoiled during the last four calendar quarters.
-- **Parties:** An officer checks the rules.
+- **Store claim:** The store owner claims they were bought from a local supplier and should not be seized.
+- **Brewer stamp shortfall:** Meanwhile, a local brewer applies for excise stamps 30 days before manufacturing and fails to return 500 stamps accounted as spoiled during the last four calendar quarters.
+- **Officer check:** An officer checks the rules.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.99B(1), no person may in the course of business sell or transfer Twelfth Schedule excisable goods unless affixed with an excise stamp issued under reg.99C(3), and under reg.99B(3), unstamped Twelfth Schedule goods (outside reg.99A(3) exemptions) are presumed manufactured or imported without payment of duty, excise duty, and taxes unless the contrary is proved, and are liable to seizure and forfeiture.
-- **Time limit:** For the brewer, reg.99C(1) requires applying for excise stamps not later than 60 days prior to manufacture or importation, and under reg.99C(5)(b), spoiled or damaged stamps not returned to the Director-General are deemed used and attract duty, excise duty, and taxes at the highest rate over the last 4 calendar quarters (subject to a possible up to 1 per cent allowance under reg.99C(5)(d)).
+- **Answer 1:** Under Excise Regulations reg.99B(1), no person may in the course of business sell or transfer Twelfth Schedule excisable goods unless affixed with an excise stamp issued under reg.99C(3), and under reg.99B(3), unstamped Twelfth Schedule goods (outside reg.99A(3) exemptions) are presumed manufactured or imported without payment of duty, excise duty, and taxes unless the contrary is proved, and are liable to seizure and forfeiture.
+- **Answer 2:** For the brewer, reg.99C(1) requires applying for excise stamps not later than 60 days prior to manufacture or importation, and under reg.99C(5)(b), spoiled or damaged stamps not returned to the Director-General are deemed used and attract duty, excise duty, and taxes at the highest rate over the last 4 calendar quarters (subject to a possible up to 1 per cent allowance under reg.99C(5)(d)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Consumers may only buy rum or compounded spirits from licensed retailers (reg.98), retailers face strict age-18, disorderly-person, adjoining-room (reg.98).
-- **Duty and value:** Health bans (reg.99), Twelfth Schedule goods must bear MRA excise stamps unless exempt or else face seizure and forfeiture (reg.99A–99B).
-- **Duty and value:** Manufacturers or importers must apply 60 days ahead and return spoiled stamps or pay highest-rate duty at quarterly stocktaking (reg.99C).
+- **Consumer retail purchases:** Non-licensees may only buy rum, local rum or compounded spirits from a licensed retailer (reg.98).
+- **Retailer conduct bans:** Licensed retailers must not sell to under-18s, admit disorderly persons, allow spirits in adjoining access rooms or employ people with infectious disease (reg.99).
+- **Mandatory excise stamps:** Excisable goods on the stamp list must bear MRA excise stamps unless exempt, or face presumed non-payment, seizure and forfeiture (reg.99A, reg.99B).
+- **Stamp applications and stocktaking:** Manufacturers and importers must apply for stamps 60 days ahead and return spoiled stamps or pay highest-rate duty (reg.99C).
 {% endstreetRule %}
 
 {% why %}
-- **reg.99C, statutory duty:** Regulation 99C does not state its purpose.
-- **Statutory silence:** For reg.98, reg.99, reg.99A and reg.99B, the Regulations do not state their purpose.
+- The Regulations do not state their purpose for regulations 98 to 99C.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.98", "excise-regulations.txt" %}

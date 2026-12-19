@@ -17,17 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A company wishes to register as a holder of a still under section 19 of the Excise Act and also plans to transfer a consignment of excisable goods from one facility to another where no customs declaration has been lodged.
-- **Parties:** During a road check, an officer stops the delivery vehicle and asks what paperwork must accompany the transfer and whether security can be required for possessing and using the still.
+- **Road check:** During a road check, an officer stops the delivery vehicle and asks what paperwork must accompany the transfer and whether security can be required for possessing and using the still.
 ---answer---
-- **Applying the law:** Under Excise Regulations reg.10, for the purpose of Excise Act s.19(1), registration of a holder of a still or transfer of excisable goods must follow the procedures and conditions determined by the Director-General, which expressly include furnishing a security for the possession and use of a still.
-- **Legal outcome:** Under reg.11 (implementing s.19(2)), every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration, or—where there is no customs declaration—by a form approved by the Director-General and duly filled in by both the transferor and the transferee.
+- **Answer 1:** Under Excise Regulations reg.10, for the purpose of Excise Act s.19(1), registration of a holder of a still or transfer of excisable goods must follow the procedures and conditions determined by the Director-General, which expressly include furnishing a security for the possession and use of a still.
+- **Answer 2:** Under reg.11 (implementing s.19(2)), every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration, or—where there is no customs declaration—by a form approved by the Director-General and duly filled in by both the transferor and the transferee.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Registration as a holder of a still and transfers of excisable goods under s.19 follow Director-General-determined procedures (reg.10).
-- **Core principle:** Conditions, including security for possessing and using a still (reg.10).
-- **Records and entries:** Every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration or a (reg.10).
-- **Core principle:** Director-General-approved form duly filled in by both transferor and transferee (reg.11).
+- **Still holder registration:** Registering a holder of a still under section 19 of the Excise Act follows procedures the Director-General determines (reg.10).
+- **Security for a still:** Those conditions may include security for possessing and using a still (reg.10).
+- **Transfer papers:** Every transfer of excisable goods must be accompanied by a copy of the relevant customs declaration (reg.11).
+- **Transfer form:** Where there is no customs declaration, a Director-General-approved form filled in by transferor and transferee must accompany the goods (reg.11).
 {% endstreetRule %}
 
 {% why %}
@@ -82,8 +82,8 @@ Repealed — Excise Regulations reg.13 (revoked by GN 01 of 2010).
 Repealed — Excise Regulations reg.14 (revoked by GN 01 of 2010).
 
 {% limits %}
-- **Authority required:** Under reg.10, registration of a still holder and s.19 transfers must comply with the procedures and conditions determined by the Director-General, including security for possessing and using a still.
-- **Authority required:** Under reg.11, where no customs declaration exists, the accompanying form must be approved by the Director-General and duly filled in by both the transferor and the transferee.
+- **Still registration:** Under reg.10, registration of a still holder and s.19 transfers must comply with the procedures and conditions determined by the Director-General, including security for possessing and using a still.
+- **Transfer form:** Under reg.11, where no customs declaration exists, the accompanying form must be approved by the Director-General and duly filled in by both the transferor and the transferee.
 {% endlimits %}
 
 {% recall %}

@@ -17,23 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** An exporter brings cases of rum to the wharf at 16:00 hours for shipment that evening without an excise permit, asking for a delivery permit before the export entry has been passed.
-- **Amounts involved:** Meanwhile, a crew member on a ship berthed in Port Louis asks to take his daily allowance of 150 cc of spirits ashore without paying duty.
+- **Crew allowance:** Meanwhile, a crew member on a ship berthed in Port Louis asks to take his daily allowance of 150 cc of spirits ashore without paying duty.
 ---answer---
-- **Applying the law:** Under Customs Regulations reg.60(1)–(2), the exporter must pass an export bill of entry on Single Goods Declaration Form No. 36, and no permit for the delivery of goods for export may be given before an export entry has been passed.
-- **Time limit:** Under reg.61(2)–(3), rum or other spirits for export must be placed on the wharf not later than 15.30 hours for immediate examination and must be accompanied by the relative export entry with the excise permit produced to the proper officer.
-- **Calculation:** For the crew member, under reg.63(1) and (3), the daily allowance of 150 cc of spirits is only for consumption on board while in Mauritius, and none of those goods may be landed without payment of the appropriate duty, excise duty, and taxes.
+- **Answer 1:** Under Customs Regulations reg.60(1)–(2), the exporter must pass an export bill of entry on Single Goods Declaration Form No. 36, and no permit for the delivery of goods for export may be given before an export entry has been passed.
+- **Answer 2:** Under reg.61(2)–(3), rum or other spirits for export must be placed on the wharf not later than 15.30 hours for immediate examination and must be accompanied by the relative export entry with the excise permit produced to the proper officer.
+- **Answer 3:** For the crew member, under reg.63(1) and (3), the daily allowance of 150 cc of spirits is only for consumption on board while in Mauritius, and none of those goods may be landed without payment of the appropriate duty, excise duty, and taxes.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Movement:** Export entries use Single Goods Declaration Form No. 36 and no export delivery permit may issue beforehand (reg.60).
-- **Movement:** Rum and spirits for export must reach the wharf or airport by 15.30 hours under officer escort (reg.60).
-- **Core principle:** Seal/watch at the exporter's expense (reg.61).
-- **Duty and value:** Masters and crew disclose stores electronically and may retain fixed daily on-board allowances that cannot be landed duty-free (reg.62–reg.63).
+- **Export entries:** An exporter must pass an export bill of entry on Form No. 36, and no delivery permit may issue before it (reg.60).
+- **Spirits export:** Rum and spirits for export must reach the wharf or airport by 15.30 hours, escorted and sealed or watched at the exporter's expense (reg.61).
+- **Crew stores:** The master and crew disclose stores on prescribed forms, and may retain only fixed daily allowances on board (reg.62, reg.63).
+- **Bonded stores:** Stores need an application on Form No. 19 and a Form No. 36 bill of entry before shipment (reg.64).
 {% endstreetRule %}
 
 {% why %}
-- **reg.60(1), statutory duty:** Regulation 60(1) states that exporter shall "pass an export bill of entry in accordance with the Single Goods Declaration Form No.36 as specified in the First Schedule".
-- **Statutory silence:** For reg.61, reg.62, reg.63 and reg.64, the Regulations do not state their purpose.
+- **reg.60(1):** It requires that the exporter shall "pass an export bill of entry in accordance with the Single Goods Declaration Form No.36 as specified in the First Schedule".
+- **reg.61, reg.62, reg.63, reg.64:** The Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.60", "customs-regulations.txt" %}
@@ -47,7 +47,6 @@ been passed.
 
 ### What reg.60 means
 
-- And bonded stores require Form No. 19 plus a Form No. 36 entry before shipment (reg.64).
 - Every exporter must pass an export bill of entry using Single Goods Declaration Form No. 36 from the First Schedule.
 - Officers cannot issue a delivery permit for export goods until that export entry has been passed.
 
@@ -85,8 +84,7 @@ exporter.
 
 ### What reg.61 means
 
-- Exporters of rum or other spirits must give sufficient notice for officer attendance, place the goods at the wharf or airport by 15.30 hours on the day of shipment for immediate examination.
-- Produce both the export entry and the excise permit.
+- Exporters of rum or other spirits must give sufficient notice for officer attendance, place the goods at the wharf or airport by 15.30 hours on the day of shipment for immediate examination, and produce both the export entry and the excise permit.
 - After examination, a proper officer accompanies the spirits to the aircraft or ship at the exporter's expense, and after loading the spirits may be sealed on board or watched on board at the exporter's expense until departure.
 - If the spirits cannot be shipped that day, they must be placed in a Customs Warehouse or another specified place (where an officer may watch them outside at the exporter's expense).
 
@@ -115,8 +113,7 @@ in Mauritius for a period during which officers are on duty at the airport.
 
 ### What reg.62 means
 
-- The master and every crew member making a stores disclosure under s.97(3) of the Act must use Form No. 24A or IMO FAL Forms 3, 4, 5, and 6 (Forms Nos.
-- 40–43 of the First Schedule), submitted electronically or in another manner acceptable to the Director-General.
+- The master and every crew member making a stores disclosure under s.97(3) of the Act must use Form No. 24A or IMO FAL Forms 3, 4, 5, and 6 (Forms Nos. 40–43 of the First Schedule), submitted electronically or in another manner acceptable to the Director-General.
 - No disclosure under paragraph (1) is required if an aircraft only stays in Mauritius during a period when officers are on duty at the airport.
 
 Officer can:
@@ -145,8 +142,7 @@ member of the crew without payment of the appropriate duty, excise duty and taxe
 
 ### What reg.63 means
 
-- While an aircraft or ship is in Mauritius, the master and each crew member who is victualled on board.
-- Stays on board may retain fixed daily quantities from stores already on board for their own consumption on board: 30 gms of tobacco/cigars/cigarettes, 150 cc of spirits, 300 cc of wine, and 500 cc of ale or beer.
+- While an aircraft or ship is in Mauritius, the master and each crew member who is victualled and stays on board may retain fixed daily quantities from stores already on board for their own consumption on board: 30 gms of tobacco/cigars/cigarettes, 150 cc of spirits, 300 cc of wine, and 500 cc of ale or beer.
 - None of these goods may be landed without paying the appropriate duty, excise duty, and taxes.
 
 Officer can:
@@ -180,11 +176,11 @@ Officer cannot:
 - Cannot allow stores to be shipped before a Single Goods Declaration Form No. 36 bill of entry has been passed (reg.64(3)).
 
 {% limits %}
-- **Boundary:** Under reg.60(2), no permit for delivery of goods for export may be given before an export entry is passed.
-- **Time limit:** Under reg.61(2), rum or other spirits for export must be placed on the wharf or at the airport not later than 15.30 hours on the day of shipment.
-- **Boundary:** Under reg.62(2), no stores disclosure under reg.62(1) is required when an aircraft remains in Mauritius only during a period when officers are on duty at the airport.
-- **Boundary:** Under reg.63(2)–(3), daily crew allowances apply only to stores already on board and crew victualled and remaining on board, and may not be landed without paying duty, excise duty, and taxes.
-- **Boundary:** Under reg.64(3), a Single Goods Declaration Form No. 36 bill of entry must be passed prior to the shipment of any stores.
+- **Delivery permit:** Under reg.60(2), no permit for delivery of goods for export may be given before an export entry is passed.
+- **Spirits deadline:** Under reg.61(2), rum or other spirits for export must be placed on the wharf or at the airport not later than 15.30 hours on the day of shipment.
+- **Disclosure exemption:** Under reg.62(2), no stores disclosure under reg.62(1) is required when an aircraft remains in Mauritius only during a period when officers are on duty at the airport.
+- **Allowance limits:** Under reg.63(2)–(3), daily crew allowances apply only to stores already on board and crew victualled and remaining on board, and may not be landed without paying duty, excise duty, and taxes.
+- **Shipment entry:** Under reg.64(3), a Single Goods Declaration Form No. 36 bill of entry must be passed prior to the shipment of any stores.
 - **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 

@@ -17,26 +17,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** Officers seize 500 identical cartons of suspected undeclared goods.
-- **Parties:** A proper officer opens and tests a proportion of the cartons and sends a sample to the Forensic Science Laboratory.
-- **Timing:** The importer receives written notice of the seizure 10 days later and wants to challenge both the laboratory report and the seizure itself.
+- **Proportional sample:** A proper officer opens and tests a proportion of the cartons and sends a sample to the Forensic Science Laboratory.
+- **Importer challenge:** The importer receives written notice of the seizure 10 days later and wants to challenge both the laboratory report and the seizure itself.
 - **Question:** What deadlines and rules govern the testing, claim, and valuation?
 ---answer---
-- **Applying the law:** Under s.141A(1)–(3), testing a proportion of seized cartons creates a presumption for unopened packages of the same consignment, and the proper officer must request analysis by the Forensic Science Laboratory or an accredited body as soon as possible.
-- **Time limit:** The importer may request a second analysis in writing within 14 days of being informed of the report, must cause it to be analysed under the proper officer's supervision within 30 days of the request at the importer's cost (s.141A(4)).
-- **Time limit:** To avoid deemed condemnation and sale under s.144, the importer must give written notice claiming the goods within one month of seizure or service of the notice (served within 21 days under s.143(1)) and enter a court action within 3 months of that notice (s.143(2)).
-- **Calculation:** Value is the value at the time of seizure (s.145(1)).
+- **Answer:** Under s.141A(1)–(3), testing a proportion of seized cartons creates a presumption for unopened packages of the same consignment, and the proper officer must request analysis by the Forensic Science Laboratory or an accredited body as soon as possible.
+- **Second analysis:** The importer may request a second analysis in writing within 14 days of being informed of the report, must cause it to be analysed under the proper officer's supervision within 30 days of the request at the importer's cost (s.141A(4)).
+- **Claim and court action:** To avoid deemed condemnation and sale under s.144, the importer must give written notice claiming the goods within one month of seizure or service of the notice (served within 21 days under s.143(1)) and enter a court action within 3 months of that notice (s.143(2)).
+- **Valuation rule:** Value is the value at the time of seizure (s.145(1)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Proportional testing of seized consignments creates a rebuttable presumption with a 14-day/30-day counter-analysis right (s.141A).
-- **Core principle:** Hovering ships failing to depart within 24 hours may be boarded and brought into port (s.142).
-- **Core principle:** Seizure notices must be served within 21 days (s.141A).
-- **Core principle:** Claims made within 1 month plus court action within 3 months (s.143).
+- **Proportional testing:** Testing a proportion of seized goods creates a presumption for unopened packages, with a 14-day/30-day counter-analysis right (s.141A).
+- **Hovering ships:** Officers may order hovering ships in territorial waters to depart, and board and bring them into port after 24 hours (s.142).
+- **Seizure notices:** Written seizure notices must be served within 21 days, and claimants have 1 month to claim and 3 months to sue (s.143).
+- **Disposal and valuation:** Condemned goods are sold by auction or tender unless directed otherwise, and seized goods are valued at seizure regardless of destruction damage (s.144, s.145).
 {% endstreetRule %}
 
 {% why %}
-- **s.141A(3), statutory duty:** Section 141A(3) states that it applies "for the purpose of determining the nature, identity, quantity, quality and weight of the goods".
-- **Statutory aim:** For s.142, s.143, s.144 and s.145, the Act does not state their purpose.
+- **s.141A(5)(b), purpose:** "for the purpose of determining the nature, identity, quantity, quality and weight of the goods".
+- For s.142, s.143, s.144, and s.145, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.141A", "customs-act.txt" %}

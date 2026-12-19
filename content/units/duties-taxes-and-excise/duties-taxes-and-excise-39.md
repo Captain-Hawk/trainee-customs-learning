@@ -12,25 +12,21 @@ sources:
 ---
 
 {% floorCase %}
-- **Situation:** A civil service officer holding a substantive appointment in a grade listed in Annex II of Volume 1 of the PRB Report 2026—who has not opted for the monthly car allowance—applies for a first-time concession on a 2-year-old 1,350 c.c.
-- **Key facts:** motor car under Part IA Sub-Part B item 5(a)(1)(a).
+- **Situation:** A civil service officer holding a substantive appointment in a grade listed in Annex II of Volume 1 of the PRB Report 2026—who has not opted for the monthly car allowance—applies for a first-time concession on a 2-year-old 1,350 c.c. motor car under Part IA Sub-Part B item 5(a)(1)(a).
 - **Question:** What amount of concession applies, and how often may it be granted?
 ---answer---
-- **Applying the law:** Under Part IA, Sub-Part B, item 5(a)(1)(a), the officer qualifies for a concession of 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher, on a motor car not more than 4 years old with an engine capacity not exceeding 1,400 c.c (FIRST SCHEDULE).
-- **Legal outcome:** or 150 kW (First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a)).
-- **Time limit:** This concession is granted not more than once in every 7 years, with replacement permitted where the Director-General is satisfied that the car is damaged in an accident and is a total loss (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
+- **Answer 1:** Under Part IA, Sub-Part B, item 5(a)(1)(a), the officer qualifies for a concession of 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher, on a motor car not more than 4 years old with an engine capacity not exceeding 1,400 c.c. or 150 kW (First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a)).
+- **Answer 2:** This concession is granted not more than once in every 7 years, with replacement permitted where the Director-General is satisfied that the car is damaged in an accident and is a total loss (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Part IA Sub-Part B expresses concessions as an "AMOUNT OF CONCESSION" (a percentage or rupee cap off the (FIRST SCHEDULE).
-- **Duty and value:** Excise duty payable) rather than a net rate (FIRST SCHEDULE).
-- **Movement:** Verify PRB Report 2026 eligibility, non-election of the monthly car allowance, vehicle age, engine cap (FIRST SCHEDULE).
-- **Core principle:** Renewal interval before approving clearance (FIRST SCHEDULE).
+- **Amount-based concessions:** Part IA Sub-Part B grants excise concessions on excisable goods imported or manufactured in Mauritius as a percentage or rupee cap (FIRST SCHEDULE).
+- **PRB eligibility checks:** Before approving concessions on imported motor vehicles, verify PRB Report 2026 eligibility, non-election of car allowance, age, engine cap, and renewal interval (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Statutory aim:** Sub-Part B opens by defining "PRB Report 2003", "PRB Report 2008", "PRB Report 2013", and "PRB Report 2026" so that public-sector motor-vehicle concessions can be tied directly to Pay Research Bureau salary and grading structures.
-- **Statutory aim:** No other statutory purpose is stated in the Schedule.
+- **FIRST SCHEDULE:** Sub-Part B opens by defining "PRB Report 2003", "PRB Report 2008", "PRB Report 2013", and "PRB Report 2026" so that public-sector motor-vehicle concessions can be tied directly to Pay Research Bureau salary and grading structures.
+- No other statutory purpose is stated in the Schedule.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}

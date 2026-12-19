@@ -17,17 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed customs house broker whose authorisation was suspended in writing by the Director-General for failing to renew their 250,000-rupee bond arrives at the port clearance counter to lodge a bill of entry for a client.
-- **Parties:** The broker argues that they are only finishing an existing shipment and that no written exception is needed.
+- **Broker objection:** The broker argues that they are only finishing an existing shipment and that no written exception is needed.
 ---answer---
-- **Applying the law:** Under Customs Act s.118(2) and s.119(4)(d), a broker must maintain a bond of 250,000 rupees, and failure to execute or renew the bond is a ground for the Director-General to suspend or revoke their authority in writing.
-- **Legal limit:** Under s.119(5A), while an authorisation is suspended, the agent or broker must not carry out their duties during the suspension period.
-- **Calculation:** Only the Director-General may authorise them to continue carrying out any duty on determined terms and conditions under s.119(5B).
+- **Answer 1:** Under Customs Act s.118(2) and s.119(4)(d), a broker must maintain a bond of 250,000 rupees, and failure to execute or renew the bond is a ground for the Director-General to suspend or revoke their authority in writing.
+- **Answer 2:** Under s.119(5A), while an authorisation is suspended, the agent or broker must not carry out their duties during the suspension period.
+- **Answer 3:** Only the Director-General may authorise them to continue carrying out any duty on determined terms and conditions under s.119(5B).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Core principle:** Agents and brokers need written Director-General authorisation (s.117), adequate bonds—250,000 rupees for brokers (s.117).
-- **Core principle:** At least 1 million rupees for freight forwarding agents (s.118)—and must not operate during suspension or after revocation (s.117).
-- **Core principle:** Unless the Director-General specifically authorises them to continue (s.119).
+- **Written authorisation:** Agents and brokers need written Director-General authorisation to enter or clear aircraft, ships, goods, or manifested baggage (s.117).
+- **Required bonds:** Brokers must execute a 250,000-rupee bond, and freight forwarding agents a bond of at least one million rupees (s.118).
+- **Suspension and revocation:** Suspended or revoked agents and brokers must not carry out duties unless the Director-General authorises them to continue (s.119).
 {% endstreetRule %}
 
 {% why %}
@@ -193,10 +193,10 @@ Officer cannot:
 - Cannot approve or levy agent fee rates for consolidated cargo other than the prescribed rates (s.119B).
 
 {% limits %}
-- **Boundary:** Under s.117, agent or broker authorisation does not extend to accompanied non-manifested personal baggage of air or sea travellers.
-- **Boundary:** Under s.119(5), revocation takes effect only where a written notice specifying the reason or reasons is given to the person, to their clerk, or at their usual place of abode or business.
-- **Authority required:** Under s.119(5A) and (5B), a suspended agent or broker cannot carry out duties during suspension unless the Director-General authorises continuation on determined terms and conditions.
-- **Boundary:** Under s.119(6), Part XIV "agents or brokers" excludes shipping or aircraft agents entering or clearing the aircraft or ship, or their principals, in discharging their duties as agents or proxies.
+- **Baggage exclusion:** Under s.117, agent or broker authorisation does not extend to accompanied non-manifested personal baggage of air or sea travellers.
+- **Revocation notice:** Under s.119(5), revocation takes effect only where a written notice specifying the reason or reasons is given to the person, to their clerk, or at their usual place of abode or business.
+- **Suspension restriction:** Under s.119(5A) and (5B), a suspended agent or broker cannot carry out duties during suspension unless the Director-General authorises continuation on determined terms and conditions.
+- **Shipping agent exclusion:** Under s.119(6), Part XIV "agents or brokers" excludes shipping or aircraft agents entering or clearing the aircraft or ship, or their principals, in discharging their duties as agents or proxies.
 {% endlimits %}
 
 {% recall %}
