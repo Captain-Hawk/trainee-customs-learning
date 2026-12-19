@@ -103,15 +103,37 @@ function isDefinitionSection(act, section, cleanedLines) {
 
 function renderDefinitionLaw(act, section, cleanedLines) {
   const instSlug = slugifyId(act);
+  // Also split lines after "; " when followed by an opening quote of any style
+  const splitLines = [];
+  for (const l of cleanedLines) {
+    const parts = l.split(/(?<=;)\s+(?=[“"'‘])/);
+    for (const p of parts) {
+      if (p.trim()) splitLines.push(p.trim());
+    }
+  }
+
   const preamble = [];
   const defs = [];
   const postamble = [];
   let current = null;
   let inPost = false;
 
-  for (const line of cleanedLines) {
-    const m = line.match(DEF_START_RE);
-    if (!inPost && m && /^(?:means|includes|has the same meaning|shall|refers|—|–|-|,|\()/i.test(m[3].trim())) {
+  const defCueRe = /^(?:means|includes|has the same meaning|shall|refers|—|–|-|,|\(|in relation|in respect)/i;
+  const pairedRe = /^([“"'‘]\s*([^”"'’]+?)\s*[”"'’]\s+and\s+[“"'‘]\s*([^”"'’]+?)\s*[”"'’][-,]?)\s*(.*)$/i;
+
+  for (const line of splitLines) {
+    const pm = !inPost ? line.match(pairedRe) : null;
+    const m = !inPost && !pm ? line.match(DEF_START_RE) : null;
+
+    if (pm && defCueRe.test(pm[4].trim())) {
+      if (current) defs.push(current);
+      current = {
+        quotedTerm: pm[1],
+        bareTerm: pm[2].trim(),
+        letter: (pm[2].trim()[0] || "#").toUpperCase(),
+        restLines: pm[4] ? [pm[4]] : []
+      };
+    } else if (m && defCueRe.test(m[3].trim())) {
       if (current) defs.push(current);
       const quotedTerm = m[1];
       const bareTerm = m[2].trim();

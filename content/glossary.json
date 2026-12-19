@@ -114,7 +114,7 @@
     "instrument": "Customs Act",
     "section": "s.2",
     "unitId": "foundations-01",
-    "definition": "“airport\" means such airport as may be prescribed; “approved place of loading\" and \" approved place of unloading\" means a place approved by the Director-General to be a place where goods may be loaded or unloaded, as the case may be;"
+    "definition": "“airport\" means such airport as may be prescribed;"
   },
   {
     "id": "def-customs-regulations-airport",
@@ -219,6 +219,32 @@
     "section": "s.2",
     "unitId": "foundations-12",
     "definition": "“ apparatus ” means any instrument, appliance, vessel, utensil, equipment or machinery used or designed or adapted for the manufacture of excisable goods and includes any part of an apparatus;"
+  },
+  {
+    "id": "def-customs-act-approved-place-of-loading",
+    "term": "approved place of loading",
+    "forms": [
+      "approved place of loading",
+      "approved place of loadings"
+    ],
+    "letter": "A",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“approved place of loading\" and \" approved place of unloading\" means a place approved by the Director-General to be a place where goods may be loaded or unloaded, as the case may be;"
+  },
+  {
+    "id": "def-customs-act-approved-place-of-unloading",
+    "term": "approved place of unloading",
+    "forms": [
+      "approved place of unloading",
+      "approved place of unloadings"
+    ],
+    "letter": "A",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“approved place of loading\" and \" approved place of unloading\" means a place approved by the Director-General to be a place where goods may be loaded or unloaded, as the case may be;"
   },
   {
     "id": "def-customs-act-assessment-review-committee",
@@ -1144,6 +1170,19 @@
     "definition": "“ entry ” means a declaration made by a manufacturer in such manner and in such form as may be approved by the Director-General for the purposes of section 4;"
   },
   {
+    "id": "def-excise-act-excisable-goods",
+    "term": "excisable goods",
+    "forms": [
+      "excisable goods",
+      "excisable good"
+    ],
+    "letter": "E",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ excisable goods ” means goods specified in the First Schedule;"
+  },
+  {
     "id": "def-customs-act-excise-duty",
     "term": "excise duty",
     "forms": [
@@ -1167,7 +1206,7 @@
     "instrument": "Excise Act",
     "section": "s.2",
     "unitId": "foundations-12",
-    "definition": "“ excise duty ” – (a) means the excise duty specified in section 3; and (b) includes any penalty or interest; “ excisable goods ” means goods specified in the First Schedule;"
+    "definition": "“ excise duty ” – (a) means the excise duty specified in section 3; and (b) includes any penalty or interest;"
   },
   {
     "id": "def-excise-act-excise-seal",
@@ -1960,7 +1999,7 @@
     "instrument": "Customs Act",
     "section": "s.2",
     "unitId": "foundations-01",
-    "definition": "“Minister\" means the Minister to whom responsibility for the subject of finance is assigned;"
+    "definition": "“Minister\" means the Minister to whom responsibility for the subject of finance is assigned; “name\", in re spect of any aircraft or ship, includes the registration mark of the aircraft or ship;"
   },
   {
     "id": "def-excise-act-minister",
@@ -2014,19 +2053,6 @@
     "definition": "“MS” means the Mauritius Standard under the Mauritius Standards Bur eau Act;"
   },
   {
-    "id": "def-customs-act-name",
-    "term": "name",
-    "forms": [
-      "name",
-      "names"
-    ],
-    "letter": "N",
-    "instrument": "Customs Act",
-    "section": "s.2",
-    "unitId": "foundations-01",
-    "definition": "“name\", in re spect of any aircraft or ship, includes the registration mark of the aircraft or ship;"
-  },
-  {
     "id": "def-excise-regulations-national-electronic-licensing-system",
     "term": "National Electronic Licensing System",
     "forms": [
@@ -2037,7 +2063,7 @@
     "instrument": "Excise Regulations",
     "section": "reg.2",
     "unitId": "foundations-14",
-    "definition": "“National Electronic Licensing System” means the National Electronic Licensing System referred to in section 27A of the Economic Development Board Act 2017; “opening time” in relation to a licence specified in column 1 of the Second Schedule, means, subject to regulation 27(3), the days and hours specified in the corresponding item of column 2 of that Schedule;"
+    "definition": "“National Electronic Licensing System” means the National Electronic Licensing System referred to in section 27A of the Economic Development Board Act 2017;"
   },
   {
     "id": "def-excise-act-new-motor-vehicle",
@@ -2116,6 +2142,19 @@
     "section": "s.2",
     "unitId": "foundations-12",
     "definition": "“ officer ” has the same meaning as in the Mauritius Revenue Act ;"
+  },
+  {
+    "id": "def-excise-regulations-opening-time",
+    "term": "opening time",
+    "forms": [
+      "opening time",
+      "opening times"
+    ],
+    "letter": "O",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“opening time” in relation to a licence specified in column 1 of the Second Schedule, means, subject to regulation 27(3), the days and hours specified in the corresponding item of column 2 of that Schedule;"
   },
   {
     "id": "def-customs-act-outward-processing",
@@ -2365,19 +2404,6 @@
     "definition": "“port premises” has the same meaning as in the Ports Act;"
   },
   {
-    "id": "def-customs-act-pr-ohibited-goods",
-    "term": "pr ohibited goods",
-    "forms": [
-      "pr ohibited goods",
-      "pr ohibited good"
-    ],
-    "letter": "P",
-    "instrument": "Customs Act",
-    "section": "s.2",
-    "unitId": "foundations-01",
-    "definition": "“pr ohibited goods\"- (a) means any goods, the import or export of which is prohibited by law; (b) includes any restricted goods;"
-  },
-  {
     "id": "def-excise-regulations-preservative",
     "term": "preservative",
     "forms": [
@@ -2401,7 +2427,7 @@
     "instrument": "Customs Act",
     "section": "s.2",
     "unitId": "foundations-01",
-    "definition": "\"produce\" means to grow, to manufacture or to mine;"
+    "definition": "\"produce\" means to grow, to manufacture or to mine; “pr ohibited goods\"- (a) means any goods, the import or export of which is prohibited by law; (b) includes any restricted goods;"
   },
   {
     "id": "def-customs-act-proper-officer",

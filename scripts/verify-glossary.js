@@ -52,11 +52,24 @@ function main() {
       console.error(`FAIL [verify-glossary] Definition mismatch in sources/text for ${entry.id} ("${entry.term}")`);
       failures++;
     }
+
+    // Fail if definition text contains another quoted term after "; " followed by means/includes/has the same meaning
+    const afterSemi = defNorm.split(/;\s+/);
+    for (let k = 1; k < afterSemi.length; k++) {
+      if (/^[“"'‘][^”"'’]+[”"'’]\s+(?:means|includes|has the same meaning)\b/i.test(afterSemi[k])) {
+        console.error(
+          `FAIL [verify-glossary] Merged definition detected inside ${entry.id} ("${entry.term}"): "${afterSemi[k].slice(0, 80)}"`
+        );
+        failures++;
+      }
+    }
   }
 
-  // 2. Check all 4 instruments have entries
+  // 2. Check all 4 instruments have entries and print count per instrument
+  const instCounts = [];
   for (const inst of Object.keys(INST_FILES)) {
     const cnt = glossary.filter((g) => g.instrument === inst).length;
+    instCounts.push(`${inst}: ${cnt}`);
     if (cnt === 0) {
       console.error(`FAIL [verify-glossary] No glossary entries found for ${inst}`);
       failures++;
@@ -116,7 +129,7 @@ function main() {
   }
 
   console.log(
-    `verify-glossary passed (${glossary.length} definitions verified verbatim, ${termLinkCount} unit term links verified, ${defRowTotal} rendered definition rows).`
+    `verify-glossary passed (${glossary.length} definitions [${instCounts.join(", ")}] verified verbatim, ${termLinkCount} unit term links verified, ${defRowTotal} rendered definition rows).`
   );
 }
 

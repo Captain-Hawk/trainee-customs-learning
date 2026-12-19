@@ -71,33 +71,47 @@ function buildForms(term) {
 }
 
 function extractDefinitions(lines, start, end, meta, unitId) {
-  const slice = lines
+  const rawSlice = lines
     .slice(start - 1, end)
     .filter((line) => !/^\s*\d+(?:\s+\d+)*\s*$/.test(line))
     .map((line) => line.replace(/ ,/g, ",").trim())
     .filter(Boolean);
 
-  // Match lines starting with an opening quote (“ " ' ‘) followed by term and closing quote (” " ' ’)
-  const defStartRe = /^[“"'‘]\s*([^”"'’]+?)\s*[”"'’]\s*(.*)$/;
+  // Also split lines after "; " when followed by an opening quote of any style
+  const slice = [];
+  for (const line of rawSlice) {
+    const parts = line.split(/(?<=;)\s+(?=[“"'‘])/);
+    for (const p of parts) {
+      if (p.trim()) slice.push(p.trim());
+    }
+  }
+
+  // Match single or paired quoted terms at line start:
+  // e.g. “approved place of loading” and “approved place of unloading” means ...
+  const pairedRe = /^[“"'‘]\s*([^”"'’]+?)\s*[”"'’]\s+and\s+[“"'‘]\s*([^”"'’]+?)\s*[”"'’][-,]?\s*(.*)$/i;
+  const singleRe = /^[“"'‘]\s*([^”"'’]+?)\s*[”"'’][-,]?\s*(.*)$/;
+  const defCueRe = /^(?:means|includes|has the same meaning|shall|refers|—|–|-|,|\(|in relation|in respect)/i;
+
   const defs = [];
   let current = null;
 
   for (const line of slice) {
-    const m = line.match(defStartRe);
-    if (m && /^(?:means|includes|has the same meaning|shall|refers|—|–|-|,|\()/i.test(m[2].trim())) {
+    const pm = line.match(pairedRe);
+    const sm = !pm ? line.match(singleRe) : null;
+
+    if (pm && defCueRe.test(pm[3].trim())) {
       if (current) defs.push(current);
-      const term = m[1].trim();
       current = {
-        id: `def-${meta.instSlug}-${slugify(term)}`,
-        term,
-        letter: (term[0] || "#").toUpperCase(),
-        instrument: meta.instrument,
-        section: meta.section,
-        unitId,
+        terms: [pm[1].trim(), pm[2].trim()],
+        rawLines: [line]
+      };
+    } else if (sm && defCueRe.test(sm[2].trim())) {
+      if (current) defs.push(current);
+      current = {
+        terms: [sm[1].trim()],
         rawLines: [line]
       };
     } else if (current) {
-      // Stop if we hit a new subsection like "(2) ..." that is not part of a definition
       if (/^\(2\)/.test(line)) {
         defs.push(current);
         current = null;
@@ -108,25 +122,29 @@ function extractDefinitions(lines, start, end, meta, unitId) {
   }
   if (current) defs.push(current);
 
-  // Deduplicate IDs within same instrument if any
   const seenIds = new Map();
-  return defs.map((d) => {
-    let id = d.id;
-    const count = seenIds.get(id) || 0;
-    seenIds.set(id, count + 1);
-    if (count > 0) id = `${id}-${count + 1}`;
+  const out = [];
+  for (const d of defs) {
     const definition = d.rawLines.join(" ").replace(/ ,/g, ",").replace(/\s+/g, " ").trim();
-    return {
-      id,
-      term: d.term,
-      forms: buildForms(d.term),
-      letter: /[A-Z]/.test(d.letter) ? d.letter : "#",
-      instrument: d.instrument,
-      section: d.section,
-      unitId: d.unitId,
-      definition
-    };
-  });
+    for (const term of d.terms) {
+      let id = `def-${meta.instSlug}-${slugify(term)}`;
+      const count = seenIds.get(id) || 0;
+      seenIds.set(id, count + 1);
+      if (count > 0) id = `${id}-${count + 1}`;
+      const letter = (term[0] || "#").toUpperCase();
+      out.push({
+        id,
+        term,
+        forms: buildForms(term),
+        letter: /[A-Z]/.test(letter) ? letter : "#",
+        instrument: meta.instrument,
+        section: meta.section,
+        unitId,
+        definition
+      });
+    }
+  }
+  return out;
 }
 
 function main() {
@@ -151,7 +169,6 @@ function main() {
     allEntries.push(...entries);
   }
 
-  // Sort alphabetically by term, then instrument
   allEntries.sort((a, b) => {
     const t = a.term.toLowerCase().localeCompare(b.term.toLowerCase());
     if (t !== 0) return t;
