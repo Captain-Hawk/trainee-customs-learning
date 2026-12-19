@@ -50,34 +50,67 @@ function getSectionRange(rows, instrument, section) {
   return { start, end, unitId: instRows[idx].unit_id };
 }
 
-function buildForms(term) {
-  const t = term.trim();
-  const forms = new Set([t]);
-  const lower = t.toLowerCase();
-  if (!lower.endsWith("s")) {
-    if (lower.endsWith("y") && !/[aeiou]y$/.test(lower)) {
-      forms.add(t.slice(0, -1) + "ies");
-    } else if (/(?:s|x|z|ch|sh)$/.test(lower)) {
-      forms.add(t + "es");
-    } else {
-      forms.add(t + "s");
+function fixStraySpaces(term, actWordSet) {
+  const words = term.split(/\s+/);
+  if (words.length < 2) return term;
+  const out = [];
+  let i = 0;
+  while (i < words.length) {
+    if (i + 1 < words.length) {
+      const joined = (words[i] + words[i + 1]).toLowerCase();
+      if (actWordSet.has(joined) && (!actWordSet.has(words[i].toLowerCase()) || words[i].length <= 2)) {
+        out.push(words[i] + words[i + 1]);
+        i += 2;
+        continue;
+      }
     }
-  } else if (lower.endsWith("ies")) {
-    forms.add(t.slice(0, -3) + "y");
-  } else if (lower.length > 3) {
-    forms.add(t.slice(0, -1));
+    out.push(words[i]);
+    i++;
+  }
+  return out.join(" ");
+}
+
+function buildForms(term, actWordSet) {
+  const t = term.trim();
+  const norm = fixStraySpaces(t, actWordSet);
+  const forms = new Set([t, norm]);
+  for (const base of [t, norm]) {
+    const lower = base.toLowerCase();
+    if (!lower.endsWith("s")) {
+      if (lower.endsWith("y") && !/[aeiou]y$/.test(lower)) {
+        forms.add(base.slice(0, -1) + "ies");
+      } else if (/(?:s|x|z|ch|sh)$/.test(lower)) {
+        forms.add(base + "es");
+      } else {
+        forms.add(base + "s");
+      }
+    } else if (lower.endsWith("ies")) {
+      forms.add(base.slice(0, -3) + "y");
+    } else if (lower.length > 3) {
+      forms.add(base.slice(0, -1));
+    }
   }
   return [...forms];
 }
 
-function extractDefinitions(lines, start, end, meta, unitId) {
+function isDefinitionCue(rest, nextLine) {
+  const r = String(rest || "").trim();
+  if (/^(?:means|includes|include|has the same meaning|shall|refers|—|–|-|,|\(|in relation|in respect)/i.test(r)) {
+    return true;
+  }
+  if (r === "" && nextLine) {
+    return /^(?:\(a\)|means|includes|include|has the same meaning|—|–|-)/i.test(nextLine.trim());
+  }
+  return false;
+}
+
+function extractDefinitions(lines, start, end, meta, unitId, actWordSet) {
   const rawSlice = lines
     .slice(start - 1, end)
     .filter((line) => !/^\s*\d+(?:\s+\d+)*\s*$/.test(line))
     .map((line) => line.replace(/ ,/g, ",").trim())
     .filter(Boolean);
 
-  // Also split lines after "; " when followed by an opening quote of any style
   const slice = [];
   for (const line of rawSlice) {
     const parts = line.split(/(?<=;)\s+(?=[“"'‘])/);
@@ -86,26 +119,26 @@ function extractDefinitions(lines, start, end, meta, unitId) {
     }
   }
 
-  // Match single or paired quoted terms at line start:
-  // e.g. “approved place of loading” and “approved place of unloading” means ...
-  const pairedRe = /^[“"'‘]\s*([^”"'’]+?)\s*[”"'’]\s+and\s+[“"'‘]\s*([^”"'’]+?)\s*[”"'’][-,]?\s*(.*)$/i;
-  const singleRe = /^[“"'‘]\s*([^”"'’]+?)\s*[”"'’][-,]?\s*(.*)$/;
-  const defCueRe = /^(?:means|includes|has the same meaning|shall|refers|—|–|-|,|\(|in relation|in respect)/i;
+  const pairedRe = /^[“"'‘]\s*([^”"'’]+?)\s*[”"'’]\s+and\s+[“"'‘]\s*([^”"'’]+?)\s*[”"'’]\s*[-–—,]?\s*(.*)$/i;
+  const singleRe = /^[“"'‘]\s*([^”"'’]+?)\s*[”"'’]\s*([-–—,]?)\s*(.*)$/;
 
   const defs = [];
   let current = null;
 
-  for (const line of slice) {
+  for (let i = 0; i < slice.length; i++) {
+    const line = slice[i];
+    const nextLine = i + 1 < slice.length ? slice[i + 1] : "";
+
     const pm = line.match(pairedRe);
     const sm = !pm ? line.match(singleRe) : null;
 
-    if (pm && defCueRe.test(pm[3].trim())) {
+    if (pm) {
       if (current) defs.push(current);
       current = {
         terms: [pm[1].trim(), pm[2].trim()],
         rawLines: [line]
       };
-    } else if (sm && defCueRe.test(sm[2].trim())) {
+    } else if (sm) {
       if (current) defs.push(current);
       current = {
         terms: [sm[1].trim()],
@@ -127,15 +160,16 @@ function extractDefinitions(lines, start, end, meta, unitId) {
   for (const d of defs) {
     const definition = d.rawLines.join(" ").replace(/ ,/g, ",").replace(/\s+/g, " ").trim();
     for (const term of d.terms) {
-      let id = `def-${meta.instSlug}-${slugify(term)}`;
+      const normTerm = fixStraySpaces(term, actWordSet);
+      let id = `def-${meta.instSlug}-${slugify(normTerm)}`;
       const count = seenIds.get(id) || 0;
       seenIds.set(id, count + 1);
       if (count > 0) id = `${id}-${count + 1}`;
-      const letter = (term[0] || "#").toUpperCase();
+      const letter = (normTerm[0] || "#").toUpperCase();
       out.push({
         id,
         term,
-        forms: buildForms(term),
+        forms: buildForms(term, actWordSet),
         letter: /[A-Z]/.test(letter) ? letter : "#",
         instrument: meta.instrument,
         section: meta.section,
@@ -163,8 +197,10 @@ function main() {
       console.error(`Missing coverage-map row for ${src.instrument} ${src.section}`);
       process.exit(1);
     }
-    const lines = fs.readFileSync(path.join(TEXT_DIR, src.file), "utf8").split(/\r?\n/);
-    const entries = extractDefinitions(lines, range.start, range.end, src, range.unitId);
+    const rawFile = fs.readFileSync(path.join(TEXT_DIR, src.file), "utf8");
+    const actWordSet = new Set((rawFile.toLowerCase().match(/[a-z]{3,}/g) || []));
+    const lines = rawFile.split(/\r?\n/);
+    const entries = extractDefinitions(lines, range.start, range.end, src, range.unitId, actWordSet);
     counts[src.instrument] = entries.length;
     allEntries.push(...entries);
   }

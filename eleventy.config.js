@@ -118,14 +118,16 @@ function renderDefinitionLaw(act, section, cleanedLines) {
   let current = null;
   let inPost = false;
 
-  const defCueRe = /^(?:means|includes|has the same meaning|shall|refers|—|–|-|,|\(|in relation|in respect)/i;
+  const defCueRe = /^(?:means|includes|include|has the same meaning|shall|refers|—|–|-|,|\(|in relation|in respect)/i;
   const pairedRe = /^([“"'‘]\s*([^”"'’]+?)\s*[”"'’]\s+and\s+[“"'‘]\s*([^”"'’]+?)\s*[”"'’][-,]?)\s*(.*)$/i;
 
-  for (const line of splitLines) {
+  for (let li = 0; li < splitLines.length; li++) {
+    const line = splitLines[li];
+    const nextLine = li + 1 < splitLines.length ? splitLines[li + 1] : "";
     const pm = !inPost ? line.match(pairedRe) : null;
     const m = !inPost && !pm ? line.match(DEF_START_RE) : null;
 
-    if (pm && defCueRe.test(pm[4].trim())) {
+    if (pm) {
       if (current) defs.push(current);
       current = {
         quotedTerm: pm[1],
@@ -133,7 +135,7 @@ function renderDefinitionLaw(act, section, cleanedLines) {
         letter: (pm[2].trim()[0] || "#").toUpperCase(),
         restLines: pm[4] ? [pm[4]] : []
       };
-    } else if (m && defCueRe.test(m[3].trim())) {
+    } else if (m) {
       if (current) defs.push(current);
       const quotedTerm = m[1];
       const bareTerm = m[2].trim();

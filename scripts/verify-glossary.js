@@ -3,16 +3,46 @@ const path = require("path");
 
 const ROOT = process.cwd();
 const GLOSSARY_PATH = path.join(ROOT, "content/glossary.json");
+const COVERAGE_CSV = path.join(ROOT, "content/coverage-map.csv");
 const TEXT_DIR = path.join(ROOT, "sources/text");
 const DIST_UNITS = path.join(ROOT, "dist/units");
 const DIST_SEARCH = path.join(ROOT, "dist/search-index.json");
 
 const INST_FILES = {
-  "Customs Act": "customs-act.txt",
-  "Customs Regulations": "customs-regulations.txt",
-  "Excise Act": "excise-act.txt",
-  "Excise Regulations": "excise-regulations.txt"
+  "Customs Act": { file: "customs-act.txt", section: "s.2" },
+  "Customs Regulations": { file: "customs-regulations.txt", section: "reg.2" },
+  "Excise Act": { file: "excise-act.txt", section: "s.2" },
+  "Excise Regulations": { file: "excise-regulations.txt", section: "reg.2" }
 };
+
+function parseCsvLine(line) {
+  const cols = [];
+  let cur = "";
+  let inQ = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"') {
+      if (inQ && line[i + 1] === '"') { cur += '"'; i++; }
+      else inQ = !inQ;
+    } else if (ch === "," && !inQ) {
+      cols.push(cur.trim()); cur = "";
+    } else cur += ch;
+  }
+  cols.push(cur.trim());
+  return cols;
+}
+
+function getSectionRange(rows, instrument, section) {
+  const instRows = rows
+    .filter((r) => r.instrument === instrument && r.body_line)
+    .map((r) => ({ ...r, bl: parseInt(r.body_line, 10) }))
+    .sort((a, b) => a.bl - b.bl);
+  const idx = instRows.findIndex((r) => r.section === section);
+  if (idx === -1) return null;
+  const start = instRows[idx].bl;
+  const end = idx + 1 < instRows.length ? instRows[idx + 1].bl - 1 : start + 400;
+  return { start, end };
+}
 
 function normText(str) {
   return String(str || "")
@@ -36,8 +66,50 @@ function main() {
 
   // 1. Every definition in glossary.json matches sources/text verbatim (whitespace collapsed)
   const sourceCache = {};
-  for (const [inst, file] of Object.entries(INST_FILES)) {
-    sourceCache[inst] = normText(fs.readFileSync(path.join(TEXT_DIR, file), "utf8"));
+  const rawLinesCache = {};
+  for (const [inst, meta] of Object.entries(INST_FILES)) {
+    const raw = fs.readFileSync(path.join(TEXT_DIR, meta.file), "utf8");
+    rawLinesCache[inst] = raw.split(/\r?\n/);
+    sourceCache[inst] = normText(raw);
+  }
+
+  // 1b. Count every line in the four definition sections starting with a quoted term; fail if any is missing
+  const csvLines = fs.readFileSync(COVERAGE_CSV, "utf8").split(/\r?\n/).filter(Boolean);
+  const csvHeader = parseCsvLine(csvLines[0]);
+  const csvRows = csvLines.slice(1).map((line) => {
+    const cols = parseCsvLine(line);
+    const obj = {};
+    csvHeader.forEach((h, i) => { obj[h] = cols[i] || ""; });
+    return obj;
+  });
+
+  let sourceQuotedLines = 0;
+  for (const [inst, meta] of Object.entries(INST_FILES)) {
+    const range = getSectionRange(csvRows, inst, meta.section);
+    if (!range) {
+      console.error(`FAIL [verify-glossary] Could not find ${inst} ${meta.section} in coverage-map.csv`);
+      failures++;
+      continue;
+    }
+    const instTerms = new Set(
+      glossary.filter((g) => g.instrument === inst).map((g) => g.term.toLowerCase())
+    );
+    const slice = rawLinesCache[inst]
+      .slice(range.start - 1, range.end)
+      .filter((line) => !/^\s*\d+(?:\s+\d+)*\s*$/.test(line))
+      .map((line) => line.replace(/ ,/g, ",").trim())
+      .filter(Boolean);
+
+    for (const line of slice) {
+      const m = line.match(/^[“"'‘]\s*([^”"'’]+?)\s*[”"'’](.*)$/);
+      if (!m) continue;
+      const term = m[1].trim();
+      sourceQuotedLines++;
+      if (!instTerms.has(term.toLowerCase())) {
+        console.error(`FAIL [verify-glossary] Missing glossary entry for ${inst} ${meta.section}: "${term}" (line: ${line.slice(0, 80)})`);
+        failures++;
+      }
+    }
   }
 
   for (const entry of glossary) {
@@ -109,6 +181,19 @@ function main() {
       );
       failures++;
     }
+    // Check required search queries return a Definition entry first
+    const requiredQueries = ["prohibited goods", "dutiable goods", "agent", "container", "vehicle"];
+    for (const rq of requiredQueries) {
+      const hit = defItems.find(
+        (d) =>
+          d.term.toLowerCase() === rq ||
+          (d.forms || []).some((f) => f.toLowerCase() === rq)
+      );
+      if (!hit) {
+        console.error(`FAIL [verify-glossary] Required search "${rq}" did not return a Definition entry.`);
+        failures++;
+      }
+    }
     for (const entry of glossary) {
       const q = entry.term.toLowerCase();
       const hit = defItems.find(
@@ -129,7 +214,7 @@ function main() {
   }
 
   console.log(
-    `verify-glossary passed (${glossary.length} definitions [${instCounts.join(", ")}] verified verbatim, ${termLinkCount} unit term links verified, ${defRowTotal} rendered definition rows).`
+    `verify-glossary passed (${glossary.length} definitions [${instCounts.join(", ")}] verified verbatim, ${sourceQuotedLines} quoted-term lines checked, ${termLinkCount} unit term links verified, ${defRowTotal} rendered definition rows).`
   );
 }
 
