@@ -908,6 +908,18 @@ module.exports = function (eleventyConfig) {
     return require("./scripts/lib/unit-layout").reorderUnit(content);
   });
 
+  // Transform (Prompt 19, final link check): drop in-page links to law, meaning and glossary-letter ids that the page does not contain
+  // (a listed section with no law block, a glossary letter with no entries), so no page has a dead anchor.
+  eleventyConfig.addTransform("dropDeadAnchors", function (content) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
+    if (!/href="#(?:law|meaning|letter)-/.test(content)) return content;
+    const ids = new Set([...content.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
+    const dead = (id) => /^(?:law|meaning|letter)-/.test(id) && !ids.has(id);
+    let out = content.replace(/<li(?:\s[^>]*)?>\s*<a\s[^>]*href="#([^"]+)"[^>]*>[^<]*<\/a>\s*<\/li>\s*/g, (all, id) => (dead(id) ? "" : all));
+    out = out.replace(/<a\s[^>]*href="#([^"]+)"[^>]*>([\s\S]*?)<\/a>/g, (all, id, text) => (dead(id) ? text : all));
+    return out;
+  });
+
   // Transform: link first use of each defined term in teaching paragraphs (never inside law boxes, headings, or links)
   eleventyConfig.addTransform("linkDefinedTerms", function (content) {
     if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;

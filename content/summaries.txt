@@ -415,3 +415,16 @@
 - The master and each crew member can keep per day 30 g tobacco, 150 cc spirits, 300 cc wine and 500 cc ale or beer from stores already on board. | reg.63(1) CR
 - It is for their own use on board while in Mauritius. | reg.63(2) CR
 - None of the crew allowance is landed without paying duty, excise duty and taxes. | reg.63(3) CR
+
+# p
+## The laws
+- Two laws: the Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017 (banned goods, import permits); the Safety Requirements Regulations 2019 and Toys (Safety) Regulations 2021 (certificates of conformity). | s.28B CPPSCA; reg.6 CPSR; reg.3 TSR
+- Permits are enforced by the Director-General with the Permanent Secretary. | s.28B(3) CPPSCA
+## Banned goods and import permits
+- Prohibited goods: no person shall import them. | reg.3 CPIR
+- Restricted goods: import permit from the Permanent Secretary, valid 12 months, not transferable. | reg.4(1) CPIR; reg.5(4) CPIR; reg.6(1) CPIR
+- No permit needed for passengers' household and personal effects (not second-hand vehicles), samples of no commercial value, ship stores and transhipment, foreign-government gifts. | reg.4(2) CPIR
+- Removal from Customs: permit plus Director-General's clearance; second-hand vehicles cleared by the Permanent Secretary. | reg.8(1) CPIR; reg.9(1) CPIR
+## Safety goods and toys
+- Safety goods: certificate of conformity or test report; First Schedule goods are released once the Bureau's report shows compliance. | reg.6(1) CPSR; reg.7(4) CPSR
+- Toys: Certificate of Conformity, Suppliers Declaration of Conformity or Test Report; up to 10 for personal use with an undertaking; refused toys seized on request to the Director-General. | reg.3 TSR; reg.8(3) TSR

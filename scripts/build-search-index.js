@@ -86,6 +86,9 @@ for (const r of al.rows) {
 add({ kind: "Allowance", group: "Allowances", title: "What can a passenger bring? Passenger and crew allowances", heading: "Passenger allowances guide: airport arrival hall, green and red channel, duty-free allowance, traveller",
   chapter: "Passengers and crew", refs: refsOf("item E8 item E9 item E10 item E96"), url: "chapters/passengers-and-crew/#guide",
   text: "Allowances, channels, currency and crew. What a passenger or traveller arriving at the airport or seaport can bring into Mauritius, and what to declare.", label: "Passenger guide" });
+add({ kind: "Unit", group: "Units", title: "Consumer protection goods: banned goods, import permits, safety certificates, toys", heading: "Consumer protection goods chapter: prohibited goods, restricted goods, import permit, certificate of conformity, toys, safety requirements",
+  chapter: "Consumer protection goods", refs: "", url: "chapters/consumer-protection-goods/",
+  text: "Goods banned or needing a permit or safety certificate under the consumer protection laws, who clears them, and what happens without clearance.", label: "Chapter" });
 const guidePage = path.join(DIST, "chapters/passengers-and-crew/index.html");
 if (fs.existsSync(guidePage)) {
   const gh = fs.readFileSync(guidePage, "utf8");

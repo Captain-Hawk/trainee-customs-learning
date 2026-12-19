@@ -85,7 +85,7 @@
           <li><a class="govuk-link" href="#floor-case">Worked example</a></li>
           <li><a class="govuk-link" href="#why-this-law-exists">Why this law exists</a></li>
           {% for sec in sections %}
-            {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") %}
+            {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") | replace("Consumer Protection (Price and Supplies Control) Act ", "") | replace("Consumer Protection (Control of Imports) Regulations 2017 ", "") | replace("Consumer Protection (Safety Requirements) Regulations 2019 ", "") | replace("Toys (Safety) Regulations 2021 ", "") %}
             {% set secSlug = secShort | slugifyId %}
             <li><a class="govuk-link" href="#law-{{ secSlug }}">Exact legal text: {{ secShort }}</a></li>
             <li><a class="govuk-link" href="#meaning-{{ secSlug }}">What {{ secShort }} means</a></li>
@@ -147,7 +147,7 @@
           <li><a class="govuk-link alc-toc-link" href="#floor-case">Worked example</a></li>
           <li><a class="govuk-link alc-toc-link" href="#why-this-law-exists">Why this law exists</a></li>
           {% for sec in sections %}
-            {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") | replace("Customs Tariff Act ", "") %}
+            {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") | replace("Customs Tariff Act ", "") | replace("Consumer Protection (Price and Supplies Control) Act ", "") | replace("Consumer Protection (Control of Imports) Regulations 2017 ", "") | replace("Consumer Protection (Safety Requirements) Regulations 2019 ", "") | replace("Toys (Safety) Regulations 2021 ", "") %}
             {% set secSlug = secShort | slugifyId %}
             <li><a class="govuk-link alc-toc-link" href="#law-{{ secSlug }}">Exact legal text: {{ secShort }}</a></li>
             <li><a class="govuk-link alc-toc-link" href="#meaning-{{ secSlug }}">What {{ secShort }} means</a></li>

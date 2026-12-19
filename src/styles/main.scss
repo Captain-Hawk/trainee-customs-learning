@@ -90,6 +90,7 @@ $alc-chapter-colours: (
   k: (bg: govuk-colour("dark-blue"), text: govuk-colour("white")),
   l: (bg: govuk-colour("black"), text: govuk-colour("white")),
   o: (bg: govuk-colour("dark-grey"), text: govuk-colour("white")),
+  p: (bg: govuk-colour("brown"), text: govuk-colour("black")),
   m: (bg: govuk-colour("dark-grey"), text: govuk-colour("white"))
 );
 
@@ -1657,6 +1658,7 @@ $alc-dark-map: (
   l: (bg: #0b0c0c, fg: #f3f2f1),
   n: (bg: #00703c, fg: #f3f2f1),
   o: (bg: #505a5f, fg: #f3f2f1),
+  p: (bg: #b58840, fg: #0b0c0c),
   m: (bg: #505a5f, fg: #f3f2f1)
 );
 @media screen {

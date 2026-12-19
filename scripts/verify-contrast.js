@@ -152,7 +152,7 @@ function main() {
   const summary = extractColorFromRule(css, ".alc-summary");
   pushPair("Chapter summary panel (.alc-summary)", "#0b0c0c", summary.bg);
 
-  for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"]) {
+  for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "p"]) {
     const band = extractColorFromRule(css, `.alc-chapter-opener--${letter}`);
     pushPair(`Chapter ${letter} band`, band.color, band.bg);
 
@@ -181,7 +181,7 @@ function main() {
   pushDark("warning banner text", D["--alc-text"], D["--alc-tint-yellow"]);
   pushDark("footer text", D["--alc-text"], D["--alc-tint-black"]);
   pushDark("focus (#0b0c0c on #ffdd00)", "#0b0c0c", "#ffdd00");
-  for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "n", "o"]) {
+  for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "n", "o", "p"]) {
     const band = darkRule(dk(`.alc-chapter-opener--${letter}`));
     pushDark(`chapter ${letter} band and tag`, band.color, band.bg);
     const law = darkRule(dk(`.alc-chapter--${letter} .alc-law-box`));

@@ -8,5 +8,49 @@
       "passengers-and-crew-02",
       "passengers-and-crew-03"
     ]
+  },
+  {
+    "name": "Consumer Protection (Control of Imports) Regulations 2017 (GN 160 of 2017)",
+    "url": "https://commerce.govmu.org/Documents/Legislations/GN%20160%20of%202017-Consumer%20Protection%20%28Control%20of%20Imports%29%20Regulations%202017.PDF",
+    "sha256": "d4c35a2b781e79c50f5fcb5f9eb06e59a8dfb7feeec317422cdfb4d381aa28d5",
+    "units": [
+      "consumer-protection-goods-02",
+      "consumer-protection-goods-03"
+    ]
+  },
+  {
+    "name": "Consumer Protection (Price and Supplies Control) Act (Ministry of Commerce copy 24.09.24)",
+    "url": "https://commerce.govmu.org/Documents/___Legislations/%20Consumer%20Protection%20%28Price%20and%20Supplies%20Control%29%20Act%2024.09.24%20updated%20%281%29.pdf",
+    "sha256": "9efffecc1402ed6ef5a19d5893069efb27efe23c045fbf51d676f77b108040bf",
+    "units": [
+      "consumer-protection-goods-01"
+    ]
+  },
+  {
+    "name": "Consumer Protection (Safety Requirements) Regulations 2019 (GN 142 of 2019)",
+    "url": "https://commerce.govmu.org/Documents/Legislations/Consumer%20Protection%20Safety%20Requirements%20Regulations%202019.pdf",
+    "sha256": "7c897a4579968845a328d3a32f8ca3175643f3f43f338323f9f0c3b2a5ee1796",
+    "units": [
+      "consumer-protection-goods-04"
+    ]
+  },
+  {
+    "name": "Toys (Safety) Regulations 2021 (GN 262 of 2021)",
+    "url": "https://commerce.govmu.org/Documents/Legislations/GN%20262%20of%202021.pdf",
+    "sha256": "50da3cfa0dd280690ba3c3b5d3cee2bd345e776ebfa9151a9c3ce3ea4e1f4030",
+    "units": [
+      "consumer-protection-goods-04"
+    ]
+  },
+  {
+    "name": "Ministry of Commerce: Acts and Regulations page (flags new amendments)",
+    "url": "https://commerce.govmu.org/Pages/Legislations/Acts-and-Regulations.aspx",
+    "sha256": "",
+    "units": [
+      "consumer-protection-goods-01",
+      "consumer-protection-goods-02",
+      "consumer-protection-goods-03",
+      "consumer-protection-goods-04"
+    ]
   }
 ]

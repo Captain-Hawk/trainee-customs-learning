@@ -434,6 +434,8 @@ relevant Government agency to certify that the goods are fit for export.
 may determine and listed as such on the website of the Authority.
 {% endlaw %}
 
+See: MRA's list of selected prohibited goods includes goods taken from the Third Schedule of the Consumer Protection (Control of Imports) Regulations 2017. See the chapter [Consumer protection goods](/chapters/consumer-protection-goods/).
+
 ### What s.156A means
 
 - Without prejudice to section 156(1)(b), anyone who imports "selected prohibited goods"—prohibited goods determined by the Director-General and listed on the Authority's website—is liable to a penalty of up to 100,000 rupees claimed by written notice.

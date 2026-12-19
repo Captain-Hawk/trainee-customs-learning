@@ -21,7 +21,7 @@ function summaryBodyHtml(group, accent) {
     (accent || "#1d70b8") + ';padding:12px 16px;color:#0b0c0c;">' +
     "<h1>Chapter summary: Section " + group.letter.toUpperCase() + ", " + esc(group.title) + "</h1>" +
     '<p class="meta">Each point ends with the section it comes from, checked against the law as at 1 October 2026. ' +
-    "CA Customs Act, CR Customs Regulations, EA Excise Act, ER Excise Regulations, FA Freeport Act.</p>" +
+    "CA Customs Act, CR Customs Regulations, EA Excise Act, ER Excise Regulations, FA Freeport Act" + (group.letter === "p" ? ", CPPSCA Consumer Protection (Price and Supplies Control) Act, CPIR Control of Imports Regulations 2017, CPSR Safety Requirements Regulations 2019, TSR Toys (Safety) Regulations 2021" : "") + ".</p>" +
     topics + "</div>";
 }
 

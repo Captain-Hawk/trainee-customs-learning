@@ -5,8 +5,8 @@ const path = require("path");
 const { parseSummaries } = require("../src/_data/summaries.js");
 
 const ROOT = process.cwd();
-const INSTRUMENTS = { CA: "Customs Act", CR: "Customs Regulations", EA: "Excise Act", ER: "Excise Regulations", FA: "Freeport Act", CTA: "Customs Tariff Act" };
-const REF = /^(s|reg)\.(\d+[A-Z]*)((?:\([0-9A-Za-z]+\))*)\s(CA|CR|EA|ER|FA)$/;
+const INSTRUMENTS = { CA: "Customs Act", CR: "Customs Regulations", EA: "Excise Act", ER: "Excise Regulations", FA: "Freeport Act", CTA: "Customs Tariff Act", CPPSCA: "Consumer Protection (Price and Supplies Control) Act", CPIR: "Consumer Protection (Control of Imports) Regulations 2017", CPSR: "Consumer Protection (Safety Requirements) Regulations 2019", TSR: "Toys (Safety) Regulations 2021" };
+const REF = /^(s|reg)\.(\d+[A-Z]*)((?:\([0-9A-Za-z]+\))*)\s(CA|CR|EA|ER|FA|CPPSCA|CPIR|CPSR|TSR)$/;
 const CTA_REF = /^item\s+(E\d+[A-Z]?)(?:\([0-9A-Za-z]+\))*\s+CTA$/;
 const HEDGE = /\b(may|might|possibly|probably|perhaps|unclear|arguably|likely|seems?)\b/i;
 
@@ -53,7 +53,7 @@ for (const [letter, chapter] of Object.entries(summaries)) {
         const m = ref.match(REF);
         if (!m) { errors.push(`${where}: badly formed reference "${ref}"`); continue; }
         const [, prefix, num, , abbr] = m;
-        if ((prefix === "s") !== ["CA", "EA", "FA"].includes(abbr)) errors.push(`${where}: "${ref}" uses the wrong prefix for ${abbr}`);
+        if ((prefix === "s") !== ["CA", "EA", "FA", "CPPSCA"].includes(abbr)) errors.push(`${where}: "${ref}" uses the wrong prefix for ${abbr}`);
         const status = coverage.get(`${INSTRUMENTS[abbr]}|${prefix}.${num}`);
         if (status === undefined) errors.push(`${where}: "${ref}" is not in content/coverage-map.csv`);
         else if (status !== "in force") errors.push(`${where}: "${ref}" is ${status}`);

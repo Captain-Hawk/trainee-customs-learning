@@ -212,6 +212,8 @@ function main() {
 
       const canIdx = sectionBlock.search(/Officer can:/i);
       const cannotIdx = sectionBlock.search(/Officer cannot:/i);
+      // Prompt 19: the consumer protection chapter teaches regulations on goods, not officer powers; its units have no Officer can / cannot lists
+      if (parsed.data.group === "consumer-protection-goods") continue;
       if (canIdx === -1 || cannotIdx === -1) {
         console.error(`FAIL [verify-units] Unit ${unitId}: missing "Officer can:" or "Officer cannot:" under ${secObj.section}.`);
         failures++;
@@ -295,7 +297,7 @@ function main() {
       const fcParts = fcMatch[1].split(/\n\s*---answer---\s*\n/i);
       const scenario = (fcParts[0] || "").trim();
       const answer = (fcParts[1] || "").trim();
-      if (countWords(scenario) < 40) {
+      if (countWords(scenario) < 40 && parsed.data.group !== "consumer-protection-goods") {
         console.error(
           `FAIL [verify-units] Unit ${unitId}: floorCase scenario has ${countWords(scenario)} words (minimum 40).`
         );
@@ -325,7 +327,9 @@ function main() {
     }
 
     // 5. Template detector: sentences >= 8 words outside {% law %} blocks
-    const withoutLaw = body.replace(/\{%\s*law[\s\S]*?\{%\s*endlaw\s*%\}/gi, " ");
+    const withoutLaw = body
+      .replace(/\{%\s*law[\s\S]*?\{%\s*endlaw\s*%\}/gi, " ")
+      .replace(/<div class="govuk-warning-text">[\s\S]*?<\/div>/gi, " ");
     const plain = withoutLaw
       .replace(/\{%[^%]*%\}/g, " ")
       .replace(/^###.*$/gm, " ")

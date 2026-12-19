@@ -8,7 +8,7 @@
     <button type="button" class="govuk-button govuk-button--secondary govuk-!-margin-bottom-0 govuk-!-margin-right-3" data-print-summary>Print this summary</button>
     <a class="govuk-link govuk-!-font-weight-bold" href="/print/chapter-summaries.pdf">Download all summaries (PDF)</a>
   </div>
-  <p class="govuk-body-s alc-summary__key">CA Customs Act &middot; CR Customs Regulations &middot; EA Excise Act &middot; ER Excise Regulations &middot; FA Freeport Act</p>
+  <p class="govuk-body-s alc-summary__key">CA Customs Act &middot; CR Customs Regulations &middot; EA Excise Act &middot; ER Excise Regulations &middot; FA Freeport Act{% if group.letter == "p" %} &middot; CPPSCA Consumer Protection (Price and Supplies Control) Act &middot; CPIR Control of Imports Regulations 2017 &middot; CPSR Safety Requirements Regulations 2019 &middot; TSR Toys (Safety) Regulations 2021{% endif %}</p>
   {% for topic in summary.topics %}
   <h3 class="govuk-heading-m alc-summary__topic">{{ topic.heading }}</h3>
   {% for chunk in topic.points | chunkPoints %}

@@ -1,0 +1,223 @@
+LEGAL SUPPLEMENT 569
+to the Government Gazette of Mauritius No. 72 of 26 August 2023
+Government Notice No. 116 of 2023
+THE CONSUMER PROTECTION ACT
+Regulations made by the Minister under section 4(1) of
+the Consumer Protection Act
+1. These regulations may be cited as the Consumer Protection
+(Safety Requirements) (Amendment) Regulations 2023.
+2. In these regulations –
+“principal regulations” means the Consumer Protection (Safety
+Requirements) Regulations 2019.
+3. Regulation 7 of the principal regulations is amended, in
+paragraph (6), by revoking subparagraph (g) and replacing it by the
+following subparagraph –
+(g) (i) Where testing of the sample is carried out by
+a conformity assessment body, other than the Bureau –
+(A) the cost of the testing shall be borne by
+the importer; and
+(B) the Bureau shall, not later than
+2 working days after receipt of the test
+report, issue the conformity report.
+(ii) The guidelines shall –
+(A) set out a list of such goods that may be
+tested by a conformity assessment body
+other than the Bureau; and
+(B) the appropriate fee payable.
+
+570 Government Notices 2023
+4. The First Schedule to the principal regulations is amended, in
+Part II, by revoking Sub-part B and replacing it by the Sub-part set
+out in the Schedule to these regulations.
+5. These regulations shall come into operation on 15 September
+2023.
+Made by the Minister on 23 August 2023.
+
+Government Notices 2023 571
+SCHEDULE
+[Regulation 4]
+Sub-Part B – Electrical Accessories
+Item H.S. Code Description of Standard
+goods
+1. 9405.20.10 F l u o r e s c e n t MS IEC 60598 – 2 – 4
+fixtures
+Luminaires
+9405.20.30 Light emitting Part 2 – particular requirements
+diode fixtures
+Section 4 – portable general purpose
+luminaires
+9405.20.90 Other Or any other equivalent standard
+2. 9405.30.10 Light emitting MS IEC 60598-2-20
+diode (LED)
+Luminaires
+9405.30.20 Incandescent Part 2-20 – particular requirements
+Lighting chains
+Or any other equivalent standard
+3. 8504.10.10 Electronic for MS IEC61347-2-3
+f l u o r e s c e n t
+lamp
+Lamp control gear
+Part 2-3 – particular requirements for a.c
+and/or d.c supplied electronic control
+gear for fluorescent lamps
+Or any other equivalent standard
+4. 8504.10.20 Magnetic for MS IEC 61347-2-8
+f l u o r e s c e n t
+Lamp control gear
+lamp
+Part 2-8 – particular requirements for
+ballasts fluorescent lamps
+
+572 Government Notices 2023
+5. 8504.31.00 Having a
+MS IEC 61558-2-6
+power handling
+capacity not
+Safety of transformers, reactors, power
+e x c e e d i n g
+supply units and similar products for
+1 Kva
+supply voltages up to 1,100V
+Part 2-6 – particular requirements and
+tests for safety isolating transformers and
+power supply units incorporating safety
+isolating transformers
+IEC 61347-2-2
+8504.32.00 Having a
+Lamp Control gear
+power handling
+c a p a c i t y
+Part 2-2 – particular requirements for
+e x c e e d i n g
+d.c or a.c supplied electronic step-down
+1 Kva but not
+converters for filament lamps
+e x c e e d i n g
+16 Kva
+MS IEC 61347-2-13
+Lamp control gear
+Part 2-3 – particular requirements for a.c
+and/or d.c supplied electronic control
+gear for LED modules
+Or any other equivalent standard
+6. 8536.61.00 Lamp-holders
+IEC 61184
+Bayonet lamp holders
+IEC 60238
+Edison screw lamp holders
+
+Government Notices 2023 573
+7. 8539.50.10 Self-ballasted Shall comply with –
+Light emitting
+(a) IEC 62560 and IEC 62471;
+diode (LED)
+lamps for
+(b) any other equivalent standard
+general lighting
+services with
+supply voltages
+between 50V
+and 250V and
+with a rated
+power of 60W
+or less, having
+lamp cap listed
+as B15d, B22d,
+E11, E12, E14,
+E17, E26, E27,
+E39, E40,
+GU10, GZ10,
+GX53
+8. 8539.50.20 Double-capped Shall comply with –
+light-emitting
+(a) IEC 62776 and IEC 62471;
+diode (LED)
+lamps with
+(b) any other equivalent standard
+G5 and G13
+caps, intended
+for replacing
+f l u o r e s c e n t
+lamps with
+the same caps,
+having rated
+power up to
+125W and rated
+voltage of up to
+250V
+
+574 Government Notices 2023
+9. 9405.10.41 With integrated Shall comply with –
+( n o n -
+(a) IEC 60598-2-1 (fixed general purpose
+r e m o v a b l e )
+luminaires), IEC 62031 and IEC
+light-emitting
+62471; or
+diode (LED)
+modules
+(b) IEC 60598-2-2 (recessed luminaires),
+IEC 62031 and IEC 62471;
+(c) any other equivalent standard
+10. 9405.20.31 With integrated Shall comply with –
+( n o n -
+(a) IEC 60598-2-4,IEC62031 and IEC
+r e m o v a b l e )
+62471;
+light-emitting
+diode (LED)
+( b) any other equivalent standard
+modules
+11. 9405.40.41 With integrated Shall comply with –
+( n o n -
+(a) luminaire for road and street lighting:
+r e m o v a b l e )
+IEC 60598-2-3, IEC 62031 and IEC
+light-emitting
+62471;
+diode (LED)
+modules
+(b) floodlights: IEC 60598-2-5, IEC
+62031 and IEC 62471;
+(c) hand lamps: IEC 60598-2-8, IEC
+62031 and IEC 62471;
+(d) potable luminaires for children: IEC
+60598-2-10, IEC 62031 and IEC
+62471;
+(e) aquarium luminaires: IEC 60598-2-
+11, IEC 62031 and IEC 62471;
+(f) mains socket-outlet mounted
+nightlights: IEC 60598-2-12, IEC
+62031 and IEC 62471;
+(g) ground recessed luminaires: IEC
+60598-2-3, IEC 62031 and IEC
+62471;
+
+Government Notices 2023 575
+(h) luminaires for stage lighting,
+television and film studios (outdoor
+and indoor): IEC 60598-2-17, IEC
+62031 and IEC 62471;
+(i) luminaires for swimming pools and
+similar applications: IEC 60598-2-
+18, IEC 62031 and IEC 62471;
+(j) air handling luminaires: IEC 60598-
+2-19, IEC 62031 and IEC 62471;
+(k) rope lights: IEC 60598-2-21, IEC
+62031 and IEC 62471;
+(l) luminaires for emergency lighting:
+IEC 60598-2-22, IEC 62031 and IEC
+62471;
+(m) extra-low-voltage lighting systems
+for ELV light sources IEC 60598-2-
+23, IEC 62031 and IEC 62471;
+(n) luminaires with limited surface
+temperatures: IEC 60598-2-24, IEC
+62031 and IEC 62471;
+(o) luminaires for use in clinical areas of
+hospitals and health care buildings:
+IEC 60598-2-25, IEC 62031 and
+IEC 62471;
+(p) any other equivalent standard
+_____________
+By Authority: Government Printin G De PA rtment, L A t our Koeni G 72/08/2023 – 962

@@ -99,6 +99,13 @@
   },
   {
     "chapterNumber": 15,
+    "letter": "p",
+    "slug": "consumer-protection-goods",
+    "title": "Consumer protection goods",
+    "description": "Goods banned or needing a permit or safety certificate under the consumer protection laws, who clears them, and what happens without clearance."
+  },
+  {
+    "chapterNumber": 16,
     "letter": "m",
     "slug": "international-conventions",
     "title": "International conventions",

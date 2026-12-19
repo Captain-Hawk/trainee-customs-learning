@@ -34,6 +34,10 @@ permalink: "/chapters/{{ group.slug }}/index.html"
 <p class="govuk-body">Allowances for passengers and crew are in <a class="govuk-link" href="/chapters/passengers-and-crew/#guide">Chapter 4: Passengers and crew</a>.</p>
 {% endif %}
 
+{% if group.letter == "j" %}
+<p class="govuk-body">Goods controlled by the consumer protection laws (banned goods, import permits, safety certificates, toys) are in the chapter <a class="govuk-link" href="/chapters/consumer-protection-goods/">Consumer protection goods</a>.</p>
+{% endif %}
+
 {% if group.letter == "o" %}
 {% include "powers-chapter.njk" %}
 {% endif %}

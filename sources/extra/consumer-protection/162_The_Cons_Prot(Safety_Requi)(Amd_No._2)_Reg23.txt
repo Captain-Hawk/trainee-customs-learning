@@ -1,0 +1,85 @@
+LEGAL SUPPLEMENT 953
+to the Government Gazette of Mauritius No. 94 of 4 November 2023
+Government Notice No. 162 of 2023
+THE CONSUMER PROTECTION ACT
+Regulations made by the Minister under section 4(1) of
+the Consumer Protection Act
+1. These regulations may be cited as the Consumer Protection
+(Safety Requirements) (Amendment No. 2) Regulations 2023.
+2. In these regulations –
+“principal regulations” means the Consumer Protection (Safety
+Requirements) Regulations 2019.
+3. Regulation 7 of the principal regulations is amended, in
+paragraph (6), by revoking subparagraph (g) and replacing it by the
+following subparagraph –
+(g) Where testing of the sample is carried out by a
+conformity assessment body, other than the Bureau, the Bureau
+shall issue the conformity report within 2 working days of
+receipt of the test report.
+4. The First Schedule to the principal regulations is amended, in
+Part II, by revoking Sub-part B and replacing it by the Sub-part set
+out in the Schedule to these regulations.
+5. These regulati ons sh all be deemed to have come into operation
+on 15 September 2023.
+Made by the Minister on 26 October 2023.
+
+954 Government Notices 2023
+SCHEDULE
+[Regulation 4]
+Sub-Part B - Electrical Accessories
+Heading/H.S.Code Description of goods Standard
+1. 9405.20.10 Table lamp and floor MS IEC 60598-2-4
+standing lamp
+Luminaires
+9405.20.30 Part 2 - particular requirements
+Section 4 - portable general purpose
+luminaires
+9405.20.90 Or any other equivalent standard
+2. 9405.30.20 Lighting chains using MS IEC 60598-2-20
+incandescent lamps for
+Luminaires
+use in Christmas tree or
+other decorative use Part 2-20 - particular requirements
+Lighting chains
+Or any other equivalent standard
+3. 8504.10.00 Electronic ballast for MS IEC 61347-2-3
+fluorescent lamp
+Lamp control gear
+Part 2-3 – particular requirements
+for a.c and/or d.c supplied electronic
+control gear for fluorescent lamps
+Or any other equivalent standard
+4. 8504.10.00 Magnetic ballast for MS IEC 61347-2-8
+fluorescent lamp
+Lamp control gear
+Part 2-8 – particular requirements
+for ballasts fluorescent lamps
+
+Government Notices 2023 955
+5. 8504.32.00 Isolating transformer for MS IEC 61558-2-6
+downlight fitting
+Safety of transformers, reactors,
+power supply units and similar
+products for supply voltages up
+to 1,100V
+Part 2-6 – particular requirements
+and tests for safety isolating
+transformers and power supply
+units incorporating safety isolating
+transformers
+IEC 61347-2-2
+Lamp Control gear
+Part 2-2 – particular requirements
+for d.c or a.c supplied electronic
+step-down converters for filament
+lamps
+MS IEC 61347-2-13
+Lamp control gear
+Part 2-3 – particular requirements
+for a.c and/or d.c supplied electronic
+control gear for LED modules
+Or any other equivalent standard
+6. 8536.61.00 Lamp holders IEC 61184
+Bayonet lamp holders
+IEC 60238
+Edison screw lamp holders

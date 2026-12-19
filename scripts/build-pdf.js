@@ -118,6 +118,7 @@ const CHAPTER_COLOURS = {
   k: { bg: "#003078", fg: "#ffffff", tint: "#e6eaf2" },
   l: { bg: "#0b0c0c", fg: "#ffffff", tint: "#e7e7e7" },
   o: { bg: "#505a5f", fg: "#ffffff", tint: "#eeefef" },
+  p: { bg: "#b58840", fg: "#0b0c0c", tint: "#f6efe2" },
   n: { bg: "#00703c", fg: "#ffffff", tint: "#e6f4ee" }
 };
 
