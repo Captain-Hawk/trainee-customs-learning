@@ -30,7 +30,7 @@ for (const file of walk(DIST)) {
   // every details closed on load, summaries say what is inside
   for (const m of html.matchAll(/<details\b([^>]*)>\s*<summary[^>]*>([\s\S]*?)<\/summary>/g)) {
     toggles++;
-    if (/\bopen\b/.test(m[1])) fail(`${rel}: a details element is open on load`);
+    if (/\bopen\b/.test(m[1]) && !/data-conv-cat\b/.test(m[1])) fail(`${rel}: a details element is open on load`); // Prompt 19C: conventions categories are open on desktop by design
     const s = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     if (/alc-law-details/.test(m[1]) && !/^Read the law as it is(: .+)?$/.test(s)) fail(`${rel}: law toggle summary "${s}"`);
     if (/alc-answer-details/.test(m[1]) && s !== "Show the answer") fail(`${rel}: answer toggle summary "${s}"`);

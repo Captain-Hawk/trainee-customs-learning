@@ -1382,9 +1382,9 @@ $alc-chapter-colours: (
   font-size: 16px;
   font-weight: 700;
   cursor: pointer;
-  color: #0b0c0c;
-  background: govuk-colour("white");
-  border: 2px solid govuk-colour("white");
+  color: var(--alc-text);
+  background: var(--alc-panel);
+  border: 2px solid var(--alc-panel);
   &:focus { @include govuk-focused-text; }
 }
 [data-alc-search] { position: relative; }
@@ -1397,9 +1397,9 @@ $alc-chapter-colours: (
   margin: 0;
   padding: 0;
   list-style: none;
-  background: govuk-colour("white");
+  background: var(--alc-panel);
   color: var(--alc-text);
-  border: 2px solid govuk-colour("black");
+  border: 2px solid var(--alc-border);
   min-width: 260px;
 }
 .alc-suggest__option {
@@ -1736,7 +1736,7 @@ html[data-theme="dark"] .alc-theme-toggle__moon { display: none; }
 @media print { .alc-theme-toggle { display: none !important; } }
 
 // 18: conventions look-up
-.alc-convention-table-wrap { overflow-x: auto; margin-bottom: 32px; }
+.alc-convention-table-wrap { display: none; overflow-x: auto; margin-bottom: 32px; }
 .alc-convention-table { min-width: 640px; font-size: 16px; }
 .alc-convention-cat-row th { background: var(--alc-panel); }
 .alc-convention-card { background: var(--alc-panel); border: 1px solid var(--alc-border); border-left: 5px solid #505a5f; padding: 16px; margin: 0 0 24px; }
@@ -1744,9 +1744,38 @@ html[data-theme="dark"] .alc-theme-toggle__moon { display: none; }
 .alc-convention-card .govuk-summary-list__key, .alc-convention-card .govuk-summary-list__value { color: var(--alc-text); }
 .alc-convention-card .govuk-summary-list__value p { margin-bottom: 8px; }
 @media print {
-  .alc-convention-card { break-inside: avoid; }
+  .alc-convention-table-wrap { display: block; }
+  .alc-convention-card, .alc-conv-tile { break-inside: avoid; }
   .alc-convention-filter { display: none !important; }
+  .alc-conv-grid { display: block !important; }
+  .alc-conv-tile > .alc-conv-tile__body, .alc-conv-cat > .alc-conv-grid { display: block !important; }
+  .alc-conv-tile > summary::after, .alc-conv-cat > summary::after { display: none; }
 }
+
+// Prompt 19C: conventions as tiles with toggles
+.alc-conv-cat { margin: 0 0 24px; }
+.alc-conv-cat > summary { cursor: pointer; list-style: none; position: relative; padding: 8px 40px 8px 0; border-bottom: 2px solid var(--alc-border); }
+.alc-conv-cat > summary::-webkit-details-marker, .alc-conv-tile > summary::-webkit-details-marker { display: none; }
+.alc-conv-cat > summary h2 { margin: 0; color: var(--alc-text); }
+.alc-conv-cat__count { font-weight: 400; color: var(--alc-text-2); }
+.alc-conv-cat > summary::after, .alc-conv-tile > summary::after {
+  content: ""; position: absolute; right: 12px; top: 50%; width: 10px; height: 10px; margin-top: -8px;
+  border-right: 3px solid var(--alc-link); border-bottom: 3px solid var(--alc-link); transform: rotate(45deg); transition: transform 0.15s;
+}
+.alc-conv-cat[open] > summary::after, .alc-conv-tile[open] > summary::after { transform: rotate(-135deg); margin-top: -2px; }
+.alc-conv-cat > summary:focus-visible, .alc-conv-tile > summary:focus-visible { outline: 3px solid #ffdd00; outline-offset: 0; box-shadow: 0 4px 0 #0b0c0c; }
+.alc-conv-grid { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: start; margin-top: 16px; }
+@media (min-width: 640px) { .alc-conv-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .alc-conv-grid { grid-template-columns: repeat(3, 1fr); } }
+.alc-conv-tile { background: var(--alc-panel); color: var(--alc-text); border: 1px solid var(--alc-border); border-left: 5px solid #505a5f; }
+.alc-conv-tile > summary { cursor: pointer; list-style: none; position: relative; display: block; padding: 14px 44px 14px 14px; }
+.alc-conv-tile__title { display: block; font-weight: 700; font-size: 19px; color: var(--alc-text); }
+.alc-conv-tile__covers { display: block; margin-top: 4px; font-size: 16px; color: var(--alc-text-2); }
+.alc-conv-tag { display: inline-block; margin-left: 6px; padding: 1px 6px; font-size: 14px; font-weight: 700; background: var(--alc-border); color: var(--alc-text); vertical-align: middle; }
+.alc-conv-tile__body { padding: 0 14px 14px; }
+.alc-conv-tile__body .govuk-summary-list__key, .alc-conv-tile__body .govuk-summary-list__value { color: var(--alc-text); display: block; width: 100%; padding-right: 0; }
+.alc-conv-tile__body .govuk-summary-list__row { display: block; border-bottom: 1px solid var(--alc-border); }
+.alc-conv-tile__body .govuk-summary-list__value p { margin-bottom: 8px; }
 
 // Prompt 19B: amber panel (where the Customs Act gives no power) and the drugs legal framework map
 .alc-amber {

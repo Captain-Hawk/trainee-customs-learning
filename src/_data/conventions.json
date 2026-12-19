@@ -2,6 +2,7 @@
   {
     "id": "wco",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "WCO membership",
     "name": "Convention establishing a Customs Co-operation Council (World Customs Organization), 1950",
     "covers": "Sets up the Customs Co-operation Council, known today as the World Customs Organization (WCO). The WCO writes the main customs conventions, including the HS, Kyoto, Istanbul, ATA and Nairobi conventions.",
@@ -20,6 +21,7 @@
   {
     "id": "hs",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "HS Convention",
     "name": "International Convention on the Harmonized Commodity Description and Coding System (HS Convention), 1983",
     "covers": "The Harmonized System (HS) is the shared world list of goods, with numbered headings, subheadings and rules for deciding where goods fall. Each party's tariff must use the HS headings, codes, General Interpretative Rules and Notes without changing them (Article 3).",
@@ -38,6 +40,7 @@
   {
     "id": "revised-kyoto",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "Revised Kyoto Convention",
     "name": "International Convention on the Simplification and Harmonization of Customs Procedures, as amended (Revised Kyoto Convention), 1999",
     "covers": "Sets standard, simple customs procedures for the whole journey of goods, from arrival and clearance to warehousing, transit, temporary admission and travellers. Every party accepts the General Annex and chooses which Specific Annex chapters it accepts.",
@@ -54,8 +57,47 @@
     "checked": "2026-12-19"
   },
   {
+    "id": "arusha",
+    "category": "Customs and trade",
+    "kind": "declaration",
+    "short": "Revised Arusha Declaration",
+    "name": "The Revised Arusha Declaration: Declaration of the Customs Co-operation Council concerning Good Governance and Integrity in Customs",
+    "covers": "A declaration of the Customs Co-operation Council (the WCO), adopted at Arusha, Tanzania, on 7 July 1993 and revised in June 2003. It says an effective national Customs integrity programme must address 10 key factors: leadership and commitment, regulatory framework, transparency, automation, reform and modernization, audit and investigation, code of conduct, human resource management, morale and organizational culture, and relationship with the private sector.",
+    "covers_short": "WCO declaration (7 July 1993, revised June 2003) on good governance and integrity: 10 key factors for a Customs integrity programme.",
+    "joined": "Not ratified: a WCO Council declaration that applies to WCO Members. Mauritius has been a WCO Member since 29 March 1973.",
+    "mu_notes": "",
+    "joined_source": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/wco-members/list-of-members-with-membership-date.pdf?db=web",
+    "joined_record": "WCO list of Members with membership date (last update 16 October 2025)",
+    "law": "Not confirmed",
+    "law_short": "Not confirmed",
+    "law_source": "",
+    "counter": "Factor 7 of the declaration says a code of conduct should set out \"in very practical and unambiguous terms the behaviour expected of all Customs personnel\".",
+    "text_url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/legal-instruments/declarations/revised_arusha_declaration_en.pdf?la=en",
+    "checked": "2026-12-19"
+  },
+  {
+    "id": "safe-framework",
+    "category": "Customs and trade",
+    "kind": "framework",
+    "short": "WCO SAFE Framework of Standards",
+    "name": "WCO SAFE Framework of Standards to Secure and Facilitate Global Trade (June 2025 edition)",
+    "covers": "A framework of standards that WCO Members adopted in June 2005; this edition is dated June 2025. It rests on three pillars: Customs-to-Customs network arrangements, Customs-to-Business partnerships and Customs-to-other Government Agencies co-operation. Its core elements include harmonized advance electronic cargo information, a consistent risk management approach, and benefits for businesses that meet minimal supply chain security standards (Authorized Economic Operators, AEOs).",
+    "covers_short": "WCO standards (June 2025 edition) for supply chain security: advance electronic cargo information, risk management, Authorized Economic Operators (AEO).",
+    "joined": "Not ratified: a WCO framework of standards. Mauritius has been a WCO Member since 29 March 1973.",
+    "mu_notes": "",
+    "joined_source": "https://www.wcoomd.org/-/media/wco/public/global/pdf/about-us/wco-members/list-of-members-with-membership-date.pdf?db=web",
+    "joined_record": "WCO list of Members with membership date (last update 16 October 2025)",
+    "law": "Not confirmed",
+    "law_short": "Not confirmed",
+    "law_source": "",
+    "counter": "The framework says Authorized Economic Operators will reap benefits, such as faster processing of goods by Customs, for example through reduced examination rates.",
+    "text_url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/facilitation/instruments-and-tools/tools/safe-package/safe-framework-2025_en.pdf?la=en",
+    "checked": "2026-12-19"
+  },
+  {
     "id": "istanbul",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "Istanbul Convention",
     "name": "Convention on Temporary Admission (Istanbul Convention), 1990",
     "covers": "Lets listed goods enter for a limited time without import duties and taxes, as long as they are re-exported. Each annex covers one kind of goods, and Annex A covers the ATA and CPD carnets used as the temporary admission document.",
@@ -74,6 +116,7 @@
   {
     "id": "ata",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "ATA Convention",
     "name": "Customs Convention on the A.T.A. Carnet for the Temporary Admission of Goods (ATA Convention), 1961",
     "covers": "Each party accepts an ATA carnet in place of its own customs documents and as security for goods brought in temporarily. A guaranteeing association approved by customs pays the duties if the carnet conditions are broken (Articles 3 and 6).",
@@ -92,6 +135,7 @@
   {
     "id": "nairobi",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "Nairobi Convention",
     "name": "International Convention on Mutual Administrative Assistance for the Prevention, Investigation and Repression of Customs Offences (Nairobi Convention), 1977",
     "covers": "Customs administrations agree to help each other prevent, investigate and repress customs offences, under the annexes each party accepts. It does not cover arresting people or collecting duties or fines for another party (Article 2).",
@@ -110,6 +154,7 @@
   {
     "id": "wto",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "WTO membership",
     "name": "WTO membership: Marrakesh Agreement, including GATT 1994, the Customs Valuation Agreement and the Agreement on Rules of Origin",
     "covers": "The Customs Valuation Agreement makes transaction value, the price actually paid or payable, the main basis for valuing imports, with set fallback methods. The Agreement on Rules of Origin sets common rules for non-preferential origin.",
@@ -128,6 +173,7 @@
   {
     "id": "wto-tfa",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "WTO Trade Facilitation Agreement",
     "name": "WTO Agreement on Trade Facilitation",
     "covers": "Sets rules to speed up the release and clearance of goods, such as advance rulings, risk management, post-clearance audit, single windows and customs cooperation. Developing members place each measure in Category A, B or C to set when they apply it.",
@@ -146,6 +192,7 @@
   {
     "id": "afcfta",
     "category": "Customs and trade",
+    "kind": "convention",
     "short": "AfCFTA Agreement",
     "name": "Agreement Establishing the African Continental Free Trade Area (AfCFTA), 2018",
     "covers": "Aims to create a single African market for goods and services. Its Protocol on Trade in Goods gives lower duties to goods originating in a State Party, under the rules of origin in Annex 2.",
@@ -164,6 +211,7 @@
   {
     "id": "single-1961",
     "category": "Drugs",
+    "kind": "convention",
     "short": "Single Convention 1961",
     "name": "Single Convention on Narcotic Drugs, 1961",
     "covers": "The main treaty on narcotic drugs such as opium, heroin, cocaine and cannabis. It limits them to medical and scientific use and sets up import and export authorisations.",
@@ -182,6 +230,7 @@
   {
     "id": "protocol-1972",
     "category": "Drugs",
+    "kind": "convention",
     "short": "1972 Protocol",
     "name": "Protocol amending the Single Convention on Narcotic Drugs, 1972",
     "covers": "Amends the 1961 Single Convention to tighten controls on drug production and illicit traffic, and adds treatment and rehabilitation of drug users.",
@@ -200,6 +249,7 @@
   {
     "id": "psychotropic-1971",
     "category": "Drugs",
+    "kind": "convention",
     "short": "Psychotropic Substances 1971",
     "name": "Convention on Psychotropic Substances, 1971",
     "covers": "Controls psychotropic substances, such as amphetamines, LSD and some sedative medicines, through four schedules. Their trade and use are limited to medical and scientific purposes.",
@@ -218,6 +268,7 @@
   {
     "id": "vienna-1988",
     "category": "Drugs",
+    "kind": "convention",
     "short": "1988 Vienna Convention",
     "name": "UN Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances, 1988",
     "covers": "Makes drug trafficking, and laundering its proceeds, criminal offences and sets up cross-border cooperation against it. It also controls precursor chemicals used to make drugs.",
@@ -236,6 +287,7 @@
   {
     "id": "untoc",
     "category": "Crime and corruption",
+    "kind": "convention",
     "short": "UNTOC",
     "name": "UN Convention against Transnational Organized Crime, 2000",
     "covers": "Requires states to make taking part in an organised criminal group, money laundering, corruption and obstruction of justice crimes. It sets rules for extradition, mutual legal assistance and law enforcement cooperation.",
@@ -254,6 +306,7 @@
   {
     "id": "trafficking-persons",
     "category": "Crime and corruption",
+    "kind": "convention",
     "short": "Trafficking in Persons Protocol",
     "name": "Protocol to Prevent, Suppress and Punish Trafficking in Persons, Especially Women and Children, 2000",
     "covers": "Defines trafficking in persons and requires states to make it a crime, protect victims and cooperate to prevent it.",
@@ -272,6 +325,7 @@
   {
     "id": "smuggling-migrants",
     "category": "Crime and corruption",
+    "kind": "convention",
     "short": "Smuggling of Migrants Protocol",
     "name": "Protocol against the Smuggling of Migrants by Land, Sea and Air, 2000",
     "covers": "Requires states to make smuggling migrants for profit a crime and to cooperate against it, including at sea, while protecting the rights of the migrants.",
@@ -290,6 +344,7 @@
   {
     "id": "uncac",
     "category": "Crime and corruption",
+    "kind": "convention",
     "short": "UNCAC",
     "name": "UN Convention against Corruption, 2003",
     "covers": "Requires states to prevent and criminalise corruption, such as bribing public officials, and to cooperate internationally, including returning stolen assets.",
@@ -308,6 +363,7 @@
   {
     "id": "firearms-protocol",
     "category": "Weapons and nuclear",
+    "kind": "convention",
     "short": "Firearms Protocol",
     "name": "Protocol against the Illicit Manufacturing of and Trafficking in Firearms, their Parts and Components and Ammunition, 2001",
     "covers": "Requires states to control the making, marking and cross-border movement of firearms, their parts and ammunition, and to make illicit manufacture and trafficking crimes.",
@@ -326,6 +382,7 @@
   {
     "id": "att",
     "category": "Weapons and nuclear",
+    "kind": "convention",
     "short": "Arms Trade Treaty",
     "name": "Arms Trade Treaty, 2013",
     "covers": "Sets common standards for international trade in conventional arms, from tanks and warships to small arms, so that transfers are assessed and diversion is prevented.",
@@ -344,6 +401,7 @@
   {
     "id": "cwc",
     "category": "Weapons and nuclear",
+    "kind": "convention",
     "short": "Chemical Weapons Convention",
     "name": "Chemical Weapons Convention, 1993",
     "covers": "Bans developing, making, stockpiling, transferring and using chemical weapons, and requires their destruction. Chemicals that could be misused are listed in three Schedules with trade controls.",
@@ -362,6 +420,7 @@
   {
     "id": "iaea-safeguards",
     "category": "Weapons and nuclear",
+    "kind": "convention",
     "short": "IAEA safeguards",
     "name": "IAEA Safeguards Agreement under the Non-Proliferation Treaty (INFCIRC/190) and Additional Protocol",
     "covers": "Mauritius lets the IAEA check that nuclear material is used only for peaceful purposes. The Additional Protocol gives the IAEA more information, including reports on certain nuclear-related items imported or exported.",
@@ -380,6 +439,7 @@
   {
     "id": "basel",
     "category": "Wastes, chemicals and ozone",
+    "kind": "convention",
     "short": "Basel Convention",
     "name": "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal, 1989",
     "covers": "Controls the movement of hazardous and other wastes between countries and their disposal. Waste may not be sent abroad unless the importing country has agreed in writing.",
@@ -398,6 +458,7 @@
   {
     "id": "rotterdam",
     "category": "Wastes, chemicals and ozone",
+    "kind": "convention",
     "short": "Rotterdam Convention",
     "name": "Rotterdam Convention on the Prior Informed Consent Procedure for Certain Hazardous Chemicals and Pesticides in International Trade, 1998",
     "covers": "Sets up a prior informed consent procedure for hazardous chemicals and pesticides listed in Annex III. Importing countries record whether they accept future imports, and exporting countries must respect those decisions.",
@@ -416,6 +477,7 @@
   {
     "id": "stockholm",
     "category": "Wastes, chemicals and ozone",
+    "kind": "convention",
     "short": "Stockholm Convention",
     "name": "Stockholm Convention on Persistent Organic Pollutants, 2001",
     "covers": "Protects health and the environment from persistent organic pollutants, toxic chemicals that last a long time and build up in living things. Parties must eliminate or restrict the listed chemicals.",
@@ -434,6 +496,7 @@
   {
     "id": "minamata",
     "category": "Wastes, chemicals and ozone",
+    "kind": "convention",
     "short": "Minamata Convention",
     "name": "Minamata Convention on Mercury, 2013",
     "covers": "Protects health and the environment from mercury released by human activity. It controls mercury supply and trade, and phases out listed mercury-added products.",
@@ -452,6 +515,7 @@
   {
     "id": "vienna-ozone",
     "category": "Wastes, chemicals and ozone",
+    "kind": "convention",
     "short": "Vienna Ozone Convention",
     "name": "Vienna Convention for the Protection of the Ozone Layer, 1985",
     "covers": "A framework treaty under which parties agree to protect the ozone layer through research, information-sharing and national measures. The detailed controls are in the Montreal Protocol.",
@@ -470,6 +534,7 @@
   {
     "id": "montreal",
     "category": "Wastes, chemicals and ozone",
+    "kind": "convention",
     "short": "Montreal Protocol",
     "name": "Montreal Protocol on Substances that Deplete the Ozone Layer, 1987",
     "covers": "Controls the production and use of ozone-depleting substances, such as CFCs and HCFCs, with schedules for phasing them out. It also controls trade in these substances.",
@@ -488,6 +553,7 @@
   {
     "id": "kigali",
     "category": "Wastes, chemicals and ozone",
+    "kind": "convention",
     "short": "Kigali Amendment",
     "name": "Kigali Amendment to the Montreal Protocol, 2016",
     "covers": "Adds hydrofluorocarbons (HFCs), gases used mainly in refrigeration and air conditioning, to the Montreal Protocol. Parties must cut their HFC use in steps.",
@@ -506,6 +572,7 @@
   {
     "id": "cites",
     "category": "Wildlife, plants and biosafety",
+    "kind": "convention",
     "short": "CITES",
     "name": "Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), 1973",
     "covers": "Makes sure international trade in wild animals and plants does not threaten their survival. Species are listed in three Appendices, and trade in them needs permits or certificates.",
@@ -524,6 +591,7 @@
   {
     "id": "cbd",
     "category": "Wildlife, plants and biosafety",
+    "kind": "convention",
     "short": "Biological Diversity (CBD)",
     "name": "Convention on Biological Diversity, 1992",
     "covers": "Aims to conserve the variety of life on Earth, use its parts sustainably and share fairly the benefits from using genetic resources.",
@@ -542,6 +610,7 @@
   {
     "id": "cartagena",
     "category": "Wildlife, plants and biosafety",
+    "kind": "convention",
     "short": "Cartagena Protocol",
     "name": "Cartagena Protocol on Biosafety, 2000",
     "covers": "Controls the movement across borders of living modified organisms (genetically modified living things). Shipments must travel with documents that identify them.",
@@ -560,6 +629,7 @@
   {
     "id": "nagoya",
     "category": "Wildlife, plants and biosafety",
+    "kind": "convention",
     "short": "Nagoya Protocol",
     "name": "Nagoya Protocol on Access to Genetic Resources and Benefit-Sharing, 2010",
     "covers": "Anyone using genetic resources from another country needs that country's prior informed consent and agreed terms, and must share the benefits fairly.",
@@ -578,6 +648,7 @@
   {
     "id": "ippc",
     "category": "Wildlife, plants and biosafety",
+    "kind": "convention",
     "short": "Plant Protection (IPPC)",
     "name": "International Plant Protection Convention, 1951 (revised 1979 and 1997)",
     "covers": "Stops plant pests spreading across borders. Exporting countries issue phytosanitary certificates, and importing countries may inspect, treat, detain, refuse or destroy consignments.",
@@ -596,6 +667,7 @@
   {
     "id": "fctc",
     "category": "Tobacco",
+    "kind": "convention",
     "short": "WHO FCTC",
     "name": "WHO Framework Convention on Tobacco Control, 2003",
     "covers": "WHO's tobacco treaty. It reduces demand (taxes, health warnings, advertising bans) and supply, including action against illicit trade.",
@@ -614,6 +686,7 @@
   {
     "id": "illicit-tobacco",
     "category": "Tobacco",
+    "kind": "convention",
     "short": "Illicit Tobacco Protocol",
     "name": "Protocol to Eliminate Illicit Trade in Tobacco Products, 2012",
     "covers": "A protocol to the WHO FCTC to stop illicit trade in tobacco. It controls the supply chain through licences, record-keeping and a tracking and tracing system with unique markings on packs.",
@@ -632,6 +705,7 @@
   {
     "id": "psma",
     "category": "Fisheries",
+    "kind": "convention",
     "short": "Port State Measures Agreement",
     "name": "FAO Agreement on Port State Measures to Prevent, Deter and Eliminate Illegal, Unreported and Unregulated Fishing, 2009",
     "covers": "Port countries keep vessels involved in illegal, unreported and unregulated (IUU) fishing out of their ports. Foreign fishing vessels must ask in advance to enter a designated port.",

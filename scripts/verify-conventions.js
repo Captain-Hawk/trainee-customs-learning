@@ -12,10 +12,10 @@ const PDF = process.argv.includes("--pdf");
 const DATA = path.join(ROOT, "src/_data/conventions.json");
 const DIST = path.join(ROOT, "dist");
 const NC = "Not confirmed";
-const EXPECTED_SHA = "3dc136b772a80eee16a29f1c945e564182ed2d2a826c020a702e5f545246a647";
-const EXPECTED_IDS = ["wco","hs","revised-kyoto","istanbul","ata","nairobi","wto","wto-tfa","afcfta","single-1961","protocol-1972","psychotropic-1971","vienna-1988","untoc","trafficking-persons","smuggling-migrants","uncac","firearms-protocol","att","cwc","iaea-safeguards","basel","rotterdam","stockholm","minamata","vienna-ozone","montreal","kigali","cites","cbd","cartagena","nagoya","ippc","fctc","illicit-tobacco","psma"];
-const REQUIRED = ["id","category","short","name","covers","covers_short","joined","joined_source","joined_record","law","law_short","counter","text_url","checked"];
-const KEYS = ["id","category","short","name","covers","covers_short","joined","mu_notes","joined_source","joined_record","law","law_short","law_source","counter","text_url","checked"];
+const EXPECTED_SHA = "9f74b4c71af52bcbd72127c5b3e671fca4805faf871cdd59e98fae0351d4b1f7";
+const EXPECTED_IDS = ["wco","hs","revised-kyoto","arusha","safe-framework","istanbul","ata","nairobi","wto","wto-tfa","afcfta","single-1961","protocol-1972","psychotropic-1971","vienna-1988","untoc","trafficking-persons","smuggling-migrants","uncac","firearms-protocol","att","cwc","iaea-safeguards","basel","rotterdam","stockholm","minamata","vienna-ozone","montreal","kigali","cites","cbd","cartagena","nagoya","ippc","fctc","illicit-tobacco","psma"];
+const REQUIRED = ["id","category","kind","short","name","covers","covers_short","joined","joined_source","joined_record","law","law_short","counter","text_url","checked"];
+const KEYS = ["id","category","kind","short","name","covers","covers_short","joined","mu_notes","joined_source","joined_record","law","law_short","law_source","counter","text_url","checked"];
 const DATE_RE = /\b\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b/;
 const PLACEHOLDER_RE = /PLACEHOLDER|\bTODO\b|\bTBC\b|lorem ipsum/i;
 
@@ -45,7 +45,10 @@ if (!fs.existsSync(DATA)) {
         for (const k of KEYS) if (PLACEHOLDER_RE.test(String(c[k] || ""))) fail(id + ": field " + k + " has placeholder text.");
         if (!isHttps(c.joined_source)) fail(id + ": joined_source must be an https URL (every date needs its record).");
         if (!isHttps(c.text_url)) fail(id + ": text_url (official text) must be an https URL.");
-        if (!DATE_RE.test(c.joined)) fail(id + ": joined has no full date.");
+        if (!["convention", "declaration", "framework"].includes(c.kind)) fail(id + ": kind must be convention, declaration or framework.");
+        if (c.kind === "convention" && !DATE_RE.test(c.joined)) fail(id + ": joined has no full date.");
+        if (c.kind !== "convention" && !/\b(\d{1,2} )?(January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b/.test(c.covers)) fail(id + ": a declaration or framework needs its adoption date in covers.");
+        if (c.kind !== "convention" && !/^Not ratified/.test(c.joined)) fail(id + ": a declaration or framework must say Not ratified in joined.");
         if ((c.law === NC) !== (c.law_short === NC)) fail(id + ": law and law_short disagree on Not confirmed.");
         if (c.law === NC && c.law_source) fail(id + ": law is Not confirmed but law_source is set.");
         if (c.law !== NC && !isHttps(c.law_source)) fail(id + ": a confirmed law needs an https law_source.");
@@ -89,6 +92,7 @@ if (BUILT) {
       if (!html.includes('href="' + amp(c.joined_source) + '"') && !html.includes('href="' + c.joined_source + '"')) fail(c.id + ": status record link missing on its card.");
       if (c.law_source && !html.includes('href="' + amp(c.law_source) + '"') && !html.includes('href="' + c.law_source + '"')) fail(c.id + ": law source link missing on its card.");
     }
+    if (!html.includes("WCO declaration") || !html.includes("WCO framework")) fail("built page lacks the WCO declaration / WCO framework tags.");
     if (!/href="[^"]*\/print\/international-conventions\.pdf"/.test(html)) fail("built page has no link to /print/international-conventions.pdf.");
   }
   const idx = path.join(DIST, "search-index.json");

@@ -23,7 +23,7 @@
   <p class="govuk-body-s govuk-!-margin-top-2 govuk-!-margin-bottom-0" aria-live="polite" data-convention-count hidden></p>
 </div>
 
-<div class="alc-convention-table-wrap" tabindex="0" role="region" aria-label="Summary table, scrolls sideways">
+<div class="alc-convention-table-wrap" aria-hidden="true">
 <table class="govuk-table alc-convention-table">
   <caption class="govuk-table__caption govuk-table__caption--m">Summary of the {{ conventions.length }} entries</caption>
   <thead class="govuk-table__head">
@@ -51,11 +51,16 @@
 </div>
 
 {% for cat in convGroups %}
-<div data-convention-cat-block="{{ cat.name | slugifyId }}">
-<h2 class="govuk-heading-l govuk-!-margin-top-8" id="cat-{{ cat.name | slugifyId }}">{{ cat.name }}</h2>
+<details class="alc-conv-cat" data-conv-cat data-convention-cat-block="{{ cat.name | slugifyId }}" open>
+<summary><h2 class="govuk-heading-l" id="cat-{{ cat.name | slugifyId }}">{{ cat.name }} <span class="alc-conv-cat__count">({{ cat.items.length }})</span></h2></summary>
+<div class="alc-conv-grid">
 {% for c in cat.items %}
-<section class="alc-convention-card" id="conv-{{ c.id }}" data-convention-card="{{ c.id }}" data-law-unconfirmed="{% if c.law == 'Not confirmed' %}true{% else %}false{% endif %}">
-  <h3 class="govuk-heading-m govuk-!-margin-bottom-1">{{ c.short }}</h3>
+<details class="alc-conv-tile" id="conv-{{ c.id }}" data-convention-card="{{ c.id }}" data-law-unconfirmed="{% if c.law == 'Not confirmed' %}true{% else %}false{% endif %}">
+  <summary>
+    <span class="alc-conv-tile__title">{{ c.short }}{% if c.kind == "declaration" %} <span class="alc-conv-tag">WCO declaration</span>{% elif c.kind == "framework" %} <span class="alc-conv-tag">WCO framework</span>{% endif %}</span>
+    <span class="alc-conv-tile__covers">{{ c.covers_short }}</span>
+  </summary>
+  <div class="alc-conv-tile__body">
   <p class="govuk-body-s alc-convention-card__name">{{ c.name }}</p>
   <dl class="govuk-summary-list">
     <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">What it is</dt><dd class="govuk-summary-list__value">{{ c.covers }}</dd></div>
@@ -72,10 +77,11 @@
     </ul></dd></div>
     <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Checked</dt><dd class="govuk-summary-list__value">{{ c.checked | longDate }}</dd></div>
   </dl>
-</section>
+  </div>
+</details>
 {% endfor %}
-<p class="govuk-body alc-no-print"><a class="govuk-link" href="#main-content">Back to summary table</a></p>
 </div>
+</details>
 {% endfor %}
 
 <h2 class="govuk-heading-l govuk-!-margin-top-8">Not listed yet</h2>

@@ -30,6 +30,12 @@ const tests = [
   ["controlled delivery", (r) => /drugs-and-smuggling-(01|02|09)|drugs-and-smuggling\/$/.test(r.url)],
   ["dangerous drug", (r) => /drugs-and-smuggling|glossary/.test(r.url)],
   ["precursor", (r) => /drugs-and-smuggling-05|glossary|drugs-and-smuggling\/$/.test(r.url)],
+  ["Arusha", (r) => /#conv-arusha/.test(r.url)],
+  ["integrity", (r) => /#conv-arusha/.test(r.url) || /integrity/i.test(r.title)],
+  ["good governance", (r) => /#conv-arusha/.test(r.url)],
+  ["SAFE Framework", (r) => /#conv-safe-framework/.test(r.url)],
+  ["AEO", (r) => /#conv-safe-framework/.test(r.url)],
+  ["Authorized Economic Operator", (r) => /#conv-safe-framework/.test(r.url)],
   ["allowence", (r) => r.group === "Allowances" || /allowance/i.test(r.title)]
 ];
 let failed = 0;

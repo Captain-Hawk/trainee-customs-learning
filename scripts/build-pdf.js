@@ -524,7 +524,7 @@ async function main() {
           g.items
             .map(
               (c) => `<div class="conv-card" style="break-inside:avoid;border:1px solid #ddd6c8;border-left:5px solid #505a5f;padding:8px 12px;margin:0 0 10px 0;">
-              <h3 style="margin:0 0 2px 0;">${escapeHtml(c.short)}</h3><p class="meta">${escapeHtml(c.name)}</p>
+              <h3 style="margin:0 0 2px 0;">${escapeHtml(c.short)}${c.kind === "declaration" ? " (WCO declaration)" : c.kind === "framework" ? " (WCO framework)" : ""}</h3><p class="meta">${escapeHtml(c.name)}</p>
               <p><strong>What it is:</strong> ${escapeHtml(c.covers)}</p>
               <p><strong>Mauritius joined:</strong> ${escapeHtml(c.joined)}${c.mu_notes ? "<br>" + escapeHtml(c.mu_notes) : ""}</p>
               <p><strong>Mauritian law:</strong> ${c.law === "Not confirmed" ? "Not confirmed. Mauritian implementing law: not confirmed." : escapeHtml(c.law) + (c.law_source ? " " + link("Read the law", c.law_source) : "")}</p>

@@ -374,6 +374,29 @@
     }
   }
 
+  function initConventionTiles() {
+    const cats = Array.from(document.querySelectorAll("details.alc-conv-cat"));
+    if (!cats.length) return;
+    if (window.matchMedia && window.matchMedia("(max-width: 639px)").matches) cats.forEach((c) => { c.open = false; });
+    function openHash() {
+      const id = decodeURIComponent((location.hash || "").slice(1));
+      if (!id) return;
+      const el = document.getElementById(id);
+      if (!el) return;
+      const tile = el.closest("details.alc-conv-tile") || (el.matches("details.alc-conv-tile") ? el : null);
+      const cat = el.closest("details.alc-conv-cat");
+      if (cat) cat.open = true;
+      if (tile) tile.open = true;
+      if (tile || cat) el.scrollIntoView();
+    }
+    openHash();
+    window.addEventListener("hashchange", openHash);
+    const all = () => Array.from(document.querySelectorAll("details.alc-conv-cat, details.alc-conv-tile"));
+    let was = null;
+    window.addEventListener("beforeprint", () => { was = all().map((d) => d.open); all().forEach((d) => { d.open = true; }); });
+    window.addEventListener("afterprint", () => { if (was) all().forEach((d, i) => { d.open = was[i]; }); was = null; });
+  }
+
   function initConventionFilter() {
     const input = document.querySelector("[data-convention-filter]");
     if (!input) return;
@@ -402,6 +425,10 @@
         const slug = r.getAttribute("data-convention-cat");
         r.hidden = !rows.some((x) => x.getAttribute("data-convention-cat-of") === slug && !x.hidden);
       });
+      if (words.length) {
+        cards.forEach((card) => { if (!card.hidden) card.open = true; });
+        cats.forEach((c) => { if (!c.hidden) c.open = true; });
+      }
       if (count) {
         count.hidden = false;
         count.textContent = shown + " of " + total + " shown";
@@ -871,6 +898,7 @@
     initSearch();
     initServiceWorker();
     initTheme();
+    initConventionTiles();
     initConventionFilter();
     initTocHighlight();
     initReadingProgress();
