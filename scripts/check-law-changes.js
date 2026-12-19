@@ -35,13 +35,20 @@ function walkMd(dir) {
   return out;
 }
 
+// The Laws of Mauritius portal stamps every page with the signer and the download time. That stamp changes on every download, so it is not law.
+function stripStamp(t) {
+  return t
+    .replace(/Signed by: Attorney-General.s Office\s*Location: Port-Louis, Mauritius\s*Contact Info: \(230\) 203-4740\s*(?:\d{1,3}\s*)?Date:\d\d\/\d\d\/\d{4} \d\d:\d\d:\d\d/g, " ")
+    .replace(/^(Signed by: .*|Location: .*|Contact Info: .*|Date:\d\d\/\d\d\/\d{4} \d\d:\d\d:\d\d)\s*$/gm, "");
+}
+
 // text of a PDF (pdftotext) or of a plain text file
 function textOfBuffer(buf, isPdf) {
   if (!isPdf) return buf.toString("utf8");
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "lw-"));
   const f = path.join(dir, "x.pdf");
   fs.writeFileSync(f, buf);
-  try { return execFileSync("pdftotext", [f, "-"], { maxBuffer: 1 << 28 }).toString("utf8"); }
+  try { return stripStamp(execFileSync("pdftotext", [f, "-"], { maxBuffer: 1 << 28 }).toString("utf8")); }
   finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }
 const looksPdf = (buf) => buf.slice(0, 5).toString() === "%PDF-";
@@ -99,14 +106,9 @@ async function main() {
     if (known === newHash) { report.unchanged++; continue; }
 
     const change = { name: entry.name, url: entry.url, oldHash: known, newHash, sections: [], units: [], mode: "source" };
-    // save the new copy with its date
     const ext = looksPdf(buf) ? ".pdf" : ".txt";
     const slug = String(entry.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
     const rel = `sources/updates/${slug}-${TODAY}${ext}`;
-    fs.mkdirSync(P("sources/updates"), { recursive: true });
-    fs.writeFileSync(P(rel), buf);
-    change.newCopy = rel;
-
     // section-level diff when the entry names its instrument and there is a local copy to compare with
     let changedIds = null;
     let newSecs = null;
@@ -122,6 +124,11 @@ async function main() {
         change.sections = changedIds.map((id) => entry.prefix + id);
       } catch (e) { change.note = "section diff failed: " + e.message; changedIds = null; }
     }
+
+    if (changedIds && changedIds.length === 0) { report.unchanged++; continue; } // only the page stamp differs
+    fs.mkdirSync(P("sources/updates"), { recursive: true });
+    fs.writeFileSync(P(rel), buf);
+    change.newCopy = rel;
 
     const affected = new Set();
     for (const u of unitFiles) {

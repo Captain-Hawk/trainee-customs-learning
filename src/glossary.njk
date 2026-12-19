@@ -39,8 +39,8 @@ permalink: /glossary/index.html
       <div class="alc-def-row__body">
         <p class="govuk-body govuk-!-margin-bottom-2">{{ entry.definition }}</p>
         <p class="alc-law-source govuk-!-margin-bottom-0">
-          {{ entry.instrument }}, {{ entry.section }}. {% if entry.instrument == "Dangerous Drugs Act" %}Checked against the Revised Laws copy (Ministry of Health), downloaded 19 December 2026.{% else %}Checked against the MRA copy dated 1 October 2026.{% endif %}
-          {{ verifyResults.checks["verify-glossary"].passed | verifiedBadge("Checked against " + entry.instrument + ", " + entry.section + (", MRA copy dated 1 October 2026" if entry.instrument != "Dangerous Drugs Act" else ", Revised Laws copy"), false) | safe }}
+          {{ entry.instrument }}, {{ entry.section }}. {% if entry.instrument == "Dangerous Drugs Act" %}Checked against the consolidated copy (Laws of Mauritius, Attorney General's Office, amended to Act 8 of 2025), downloaded 19 December 2026.{% else %}Checked against the MRA copy dated 1 October 2026.{% endif %}
+          {{ verifyResults.checks["verify-glossary"].passed | verifiedBadge("Checked against " + entry.instrument + ", " + entry.section + (", MRA copy dated 1 October 2026" if entry.instrument != "Dangerous Drugs Act" else ", consolidated copy amended to Act 8 of 2025"), false) | safe }}
           {% if entry.unitId %}
             &middot; <a class="govuk-link" href="/units/{{ entry.unitId }}/">Read in unit</a>
           {% endif %}

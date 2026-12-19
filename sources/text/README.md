@@ -14,4 +14,4 @@ Examples:
 
 Legal texts belong to their respective official publishers. Add the plain-text files here locally or in your repository before marking a unit as `verified`.
 
-- `dangerous-drugs-act.txt`: Dangerous Drugs Act (Revised Laws copy). Extracted with pdftotext and cleaned by `scripts/extract-dangerous-drugs-clean.js` (running headers, issue marks and page-continuation lines removed).
+- `dangerous-drugs-act.txt`: Dangerous Drugs Act (consolidated copy, Laws of Mauritius, amended to Act 8 of 2025). Extracted with pdftotext and cleaned by `scripts/extract-dangerous-drugs-clean.js` (the portal stamp on each page removed).

@@ -6,7 +6,7 @@ const { extractPdf, stripRepeatedHeadersFooters, joinLineBreakHyphens } = requir
 
 const ROOT = process.cwd();
 const MAIN = {
-  "DangerousDrugsAct2000.pdf": "dangerous-drugs-act.txt"
+  "DangerousDrugsAct2000-consolidated-2025.pdf": "dangerous-drugs-act.txt"
 };
 (async () => {
   const pdfjsLib = await import("pdfjs-dist/legacy/build/pdf.mjs");

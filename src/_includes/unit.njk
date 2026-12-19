@@ -56,7 +56,7 @@
       </p>
       {% endif %}
       <p class="govuk-body-s govuk-!-margin-bottom-2">
-        Law checked against MRA copy dated 1 October 2026
+        {% if group == "drugs-and-smuggling" and id != "drugs-and-smuggling-01" and id != "drugs-and-smuggling-10" %}Dangerous Drugs Act checked against the consolidated copy amended to Act 8 of 2025{% else %}Law checked against MRA copy dated 1 October 2026{% endif %}
       </p>
       <p class="govuk-body-s alc-verified-legend"><strong>Verified:</strong> checked against the law text and source shown. <strong>Under review:</strong> the law changed or a check is pending.</p>
     </div>

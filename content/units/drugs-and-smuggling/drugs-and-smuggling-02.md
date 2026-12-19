@@ -16,12 +16,12 @@ sections:
   - "Dangerous Drugs Act s.55"
   - "Dangerous Drugs Act s.57"
 law_checked: 2026-12-19
-status: under-review
+status: verified
 sources:
   - title: "Customs Act (MRA copy dated 1 October 2026)"
     url: "sources/pdf/CustomsAct1988.pdf"
-  - title: "Dangerous Drugs Act (Revised Laws of Mauritius, Act 41 of 2000, Ministry of Health copy, downloaded 2026-12-19)"
-    url: "sources/pdf/DangerousDrugsAct2000.pdf"
+  - title: "Dangerous Drugs Act (consolidated, Laws of Mauritius, Attorney General's Office, amended to Act 8 of 2025, downloaded 2026-12-19)"
+    url: "sources/pdf/DangerousDrugsAct2000-consolidated-2025.pdf"
 ---
 
 {% floorCase %}
@@ -53,7 +53,7 @@ sources:
 {% flowchart "Drugs at the border: the steps in order" %}
 flowchart TD
   A["Officer questions the traveller and searches the person (s.131 CA, s.132 CA, s.53 DDA)"]
-  B["Drug suspected inside the body: Magistrate's order for a medical examination (s.132 CA, s.54 DDA)"]
+  B["Drug suspected inside the body: medical examination (s.132 CA, s.54 DDA)"]
   C["Officer seizes the dangerous drug and arrests on the grounds in the Act (s.151 CA, s.51 DDA, s.137 CA, s.57 DDA)"]
   D["Person is referred to the Police within 24 hours (s.137 CA)"]
   E["Offence and penalty for importing or exporting a dangerous drug (s.30 DDA)"]
@@ -150,20 +150,20 @@ flowchart TD
 
 ### Step 6. Drugs inside the body
 
-- **Who may decide:** A Magistrate (s.132(5)(a) CA; s.54(1) DDA).
-- **Condition the law sets:** The Magistrate is satisfied on information on oath from a proper officer (s.132(5)(a) CA), or from a police officer not below the rank of Superintendent of Police (s.54(1) DDA).
-- **Condition the law sets (continued):** That a person is reasonably suspected of having concealed a dangerous drug inside his body.
+- **Who may decide:** A Magistrate (s.132(5)(a) CA); a Government medical officer, on the recommendation of a police officer not below the rank of Superintendent of Police (s.54(1) DDA).
+- **Condition the law sets:** The Magistrate is satisfied on information on oath from a proper officer (s.132(5)(a) CA).
+- **Condition the law sets (continued):** That a person is reasonably suspected of having concealed a dangerous drug inside his body (s.54(1) DDA).
 - **What the officer may do:** Have the person submitted to a medical examination, including X-ray or other tests, and to medical treatment by a Government medical officer (s.132(5)(a) CA)
 - **What the officer may do (continued):** the official report goes to the Director-General (s.132(5)(b) CA) or to the police officer (s.54(2) DDA).
 
 **Limits, time and consequence**
 
-- **What the officer must not do or must do first:** The officer does not order the examination; only a Magistrate makes the order.
+- **What the officer must not do or must do first:** Under the Customs Act a Magistrate makes the order (s.132(5)(a) CA). Under the Dangerous Drugs Act a Government medical officer conducts the examination (s.54(1) DDA).
 - **Time limit:** The law is silent on this.
-- **Consequence of refusal:** The person commits an offence: fine not exceeding one million rupees and imprisonment not exceeding 10 years (s.132(5)(c) CA); fine not exceeding 100,000 rupees and imprisonment not exceeding 10 years (s.54(3) DDA).
+- **Consequence of refusal:** The person commits an offence: fine not exceeding one million rupees and imprisonment not exceeding 10 years (s.132(5)(c) CA); fine not exceeding one million rupees and imprisonment not exceeding 10 years (s.54(3) DDA).
 - **Section:** s.132(4) and (5) CA; s.54 DDA.
 
-<div class="alc-amber" role="note"><p><strong>Two Acts, two applicants.</strong> The Customs Act text has the information on oath come from a proper officer (s.132(5)(a)). The Dangerous Drugs Act text has it come from a police officer not below the rank of Superintendent of Police (s.54(1)). The Dangerous Drugs (Amendment) Act 2022 replaces s.54(1) and is noted but not applied in this unit.</p></div>
+<div class="alc-amber" role="note"><p><strong>Two Acts, two routes.</strong> The Customs Act text has the information on oath come from a proper officer (s.132(5)(a)). The Dangerous Drugs Act text has no Magistrate: a Government medical officer conducts the examination on the recommendation of a police officer not below the rank of Superintendent of Police (s.54(1)).</p></div>
 
 
 ### Step 7. Seizure
@@ -223,7 +223,7 @@ flowchart TD
 - **Who may decide:** A police officer not below the rank of Superintendent of Police (s.55(1) DDA).
 - **Condition the law sets:** A consignment of dangerous drugs suspected of being dispatched with a view to an offence under the Act, for the purpose of identifying the persons involved (s.55(1) DDA).
 - **What the officer may do:** The police officer may authorise the passage or entry of the consignment.
-- **What the officer may do (continued):** And may cause it to be lawfully intercepted and allowed to proceed intact or after seizure of the drugs, with their replacement by other substances (s.55(2) DDA).
+- **What the officer may do (continued):** And may cause the consignment to be lawfully intercepted and allowed to proceed its way, intact or with the drugs replaced by other substances (s.55(2) DDA).
 
 **Limits, time and consequence**
 
@@ -265,7 +265,7 @@ flowchart TD
 
 **Continued**
 
-- **Source copy:** The Dangerous Drugs Act text used here is the Revised Laws copy. The Dangerous Drugs (Amendment) Act 2022 is noted but not applied, so this unit is under review.
+- **Source copy:** The Dangerous Drugs Act text used here is the consolidated copy from the Laws of Mauritius portal, amended to Act 8 of 2025.
 - **Silence:** Where a card says "The law is silent on this", the quoted text of both Acts has no provision on the point.
 - **Practice lines:** The three lines labelled "MRA Customs practice" are not law. They are stated by Koogen Vencatasawmy, Technical Officer, MRA Customs.
 - **Other law that applies:** Dangerous Drugs Act (the offences, penalties and police powers). Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).

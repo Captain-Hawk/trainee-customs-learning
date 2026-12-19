@@ -24,7 +24,7 @@ j|Customs Act|16AA 25C 62 63 64 65 66 66A 66B 66BA 66C 66D 66DA 66E 131A 156A
 k|Customs Act|143 144 145 146 147 151 152 153 154 155 157 158 158A 158B 159 160 161 162
 k|Excise Act|40 41 42 43 44 45 46 47 48 49 50
 l|Customs Act|142A 156
-l|Dangerous Drugs Act|2 3 6 12 13 16 21 27 29 30 33 41 46 47 51 52 53 54 55 57 58 59
+l|Dangerous Drugs Act|2 3 6 12 13 16 21 27 29 30 33 41 46 47 51 52 53 54 55 57 58 58A 59
 n|Customs Tariff Act|E8 E9 E10 E96
 p|Consumer Protection (Price and Supplies Control) Act|28B 31
 p|Consumer Protection (Control of Imports) Regulations 2017|3 4 5 6 7 8 9 10

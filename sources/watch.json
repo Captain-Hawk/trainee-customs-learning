@@ -73,9 +73,9 @@
     ]
   },
   {
-    "name": "Dangerous Drugs Act (Revised Laws of Mauritius, Act 41 of 2000), Ministry of Health copy",
-    "url": "https://health.govmu.org/health/wp-content/uploads/2023/03/DANGEROUS-DRUGS-ACT-2000-1.pdf",
-    "sha256": "0a87b1cc74958b67282f057128d918bab9c40469b7c8bbd7b5de47b18b4fbd37",
+    "name": "Dangerous Drugs Act (consolidated, Laws of Mauritius, amended to Act 8 of 2025)",
+    "url": "https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web/?doctitle=RGFuZ2Vyb3VzIERydWdzIEFjdA==&docnumber&doctype=act",
+    "sha256": "e9d8ce0d3d6772b10b98e4be642c3e851a59de8f8c5742d0b6cf5334cac0de25",
     "copy_date": "2026-12-19",
     "units": [
       "drugs-and-smuggling-02",
@@ -90,10 +90,10 @@
     "last_checked": "2026-12-19",
     "instrument": "Dangerous Drugs Act",
     "prefix": "s.",
-    "file": "sources/pdf/DangerousDrugsAct2000.pdf"
+    "file": "sources/pdf/DangerousDrugsAct2000-consolidated-2025.pdf"
   },
   {
-    "name": "Dangerous Drugs (Amendment) Act 2022 (Act No. 17 of 2022), National Assembly copy",
+    "name": "Dangerous Drugs (Amendment) Act 2022 (Act No. 17 of 2022), National Assembly copy (already in the consolidated copy)",
     "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/act1722.pdf",
     "sha256": "34ae34c1ed9df6e2b63f269c859a47a43e5a1e95f8f3bf84ee8301f11d73f660",
     "copy_date": "2026-12-19",

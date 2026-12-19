@@ -279,7 +279,7 @@ async function main() {
         .map(
           (lb) => `<h2>Exact legal text: ${escapeHtml(lb.section)}</h2>
           <div class="law-box" style="background:${chCol.tint};border-left:5px solid ${chCol.bg};">${escapeHtml(lb.content)}</div>
-          <p class="meta">${escapeHtml(lb.act)}, ${escapeHtml(lb.section)}. Checked against the MRA copy dated 1 October 2026.</p>`
+          <p class="meta">${escapeHtml(lb.act)}, ${escapeHtml(lb.section)}. Checked against ${lb.act === "Dangerous Drugs Act" ? "the consolidated copy (Laws of Mauritius, Attorney General's Office, amended to Act 8 of 2025)" : "the MRA copy dated 1 October 2026"}.</p>`
         )
         .join("") +
         extractFlowcharts(unit.body)

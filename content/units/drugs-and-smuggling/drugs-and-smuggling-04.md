@@ -8,12 +8,10 @@ sections:
   - "Dangerous Drugs Act s.13"
   - "Dangerous Drugs Act s.16"
 law_checked: 2026-12-19
-status: under-review
+status: verified
 sources:
-  - title: "Dangerous Drugs Act (Revised Laws of Mauritius, Act 41 of 2000, Ministry of Health copy, downloaded 2026-12-19)"
-    url: "sources/pdf/DangerousDrugsAct2000.pdf"
-  - title: "Dangerous Drugs (Amendment) Act 2022 (Act No. 17 of 2022), noted but not applied"
-    url: "sources/extra/dangerous-drugs/DangerousDrugsAmendmentAct2022.pdf"
+  - title: "Dangerous Drugs Act (consolidated, Laws of Mauritius, Attorney General's Office, amended to Act 8 of 2025, downloaded 2026-12-19)"
+    url: "sources/pdf/DangerousDrugsAct2000-consolidated-2025.pdf"
 ---
 
 {% floorCase %}
@@ -41,19 +39,22 @@ sources:
 {% law "Dangerous Drugs Act", "s.12", "dangerous-drugs-act.txt" %}
 12. Import and export
 (1) Any person who exports or imports dangerous drugs shall apply for separate authorisation from the Permanent Secretary on a standard form established by the Commission on Narcotic Drugs of the United Nations Economic and Social Council as specified in regulations made under section 60.
-(2) (a) An application for authorisation shall indicate— (i) the nature of the operation envisaged; (ii) the names and addresses of the importer and exporter and, if known, those of the consignee;
-
+(2) (a) An application for authorisation shall indicate –
+(i) the nature of the operation envisaged;
+(ii) the names and addresses of the importer and exporter and, if known, those of the consignee;
 (iii) the international non-proprietary name of each substance or, failing this, the name of the substance in the Schedules, the pharmaceutical form and, in the case of a preparation, its name if it has one, the quantity of each substance and preparation involved in the operation, the period during which the operation shall take place, the mode of transport or shipment to be used, and the point of entry into, or of departure from, Mauritius.
 (b) The import certificate issued by the Government of the importing country or territory shall be attached to every application for export.
 (3) (a) An import or export authorisation shall contain the same details as the relevant application regarding the operation that it permits.
-(b) The import authorisation shall specify whether the import is to be effected in a single consignment or may be effected in more than one consignment.
+(b) The import authorisation shall specify whether the import is to
+
+be effected in a single consignment or may be effected in more than one consignment.
 (c) The export authorisation shall also indicate the number and date of the import certificate, affirming that the import of the substance or the preparation has been authorised.
 (4) After an imported consignment has entered Mauritius or when the period stipulated in the import authorisation has expired, the Permanent Secretary shall send the export authorisation to the Government of the exporting country or territory, with an endorsement specifying the quantity of each plant, substance and preparation actually imported.
-(5) Every dangerous drug shall—
+(5) Every dangerous drug shall –
 (a) on importation, be kept at a Government store at the risk and expense of the importer;
 (b) be delivered or taken from the Government store only on production by and in the presence of the authorised person, of a delivery permit signed by the Permanent Secretary in the form prescribed.
 (6) Any commercial document, such as an invoice, a cargo manifest or a customs, transport or other shipping document, shall include the names of the plants and substances listed in the Schedules, the names of the preparations, if they have one, the quantities exported from Mauritius or to be imported into it, and the name and address of the exporter, the importer and, where available, the consignee.
-(7) Any consignment entering or leaving Mauritius shall—
+(7) Any consignment entering or leaving Mauritius shall –
 (a) be detained by the customs authorities until the legitimacy of the consignment is confirmed or until a Court orders its forfeiture, where it is not accompanied by a proper export or import authorisation; and
 (b) be seized where no export or import authorisation has been granted.
 {% endlaw %}
@@ -115,7 +116,6 @@ Officer cannot:
 {% limits %}
 - **Authorisation:** Under s.12(7), the detention and seizure rules apply to a consignment that is not accompanied by a proper authorisation or for which none has been granted.
 - **Transit:** Under s.13(5), the transit rule in s.13(1) does not apply to transit by post or to the medical stores of a ship or aircraft.
-- **Amendments:** The Dangerous Drugs (Amendment) Act 2022 is noted but not applied, so this unit is under review.
 - **Other law that applies:** Customs Act (border powers for drugs: s.125 and s.126 CA). Customs enforces the Dangerous Drugs Act at the border so far as it relates to import and export.
 {% endlimits %}
 

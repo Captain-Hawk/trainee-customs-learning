@@ -616,7 +616,7 @@ module.exports = function (eleventyConfig) {
     const { azHtml, innerHtml } = renderStructuredLaw(content, act, section);
     const status = (this.ctx && this.ctx.status) || "";
     const badge = status === "verified"
-      ? " " + renderVerifiedBadge(isCheckPassed("verify-law-quotes"), `Checked against ${act}, ${section}, MRA copy dated 1 October 2026`, false)
+      ? " " + renderVerifiedBadge(isCheckPassed("verify-law-quotes"), `Checked against ${act}, ${section}, ${act === "Dangerous Drugs Act" ? "consolidated copy amended to Act 8 of 2025" : "MRA copy dated 1 October 2026"}`, false)
       : "";
     const subCount = (innerHtml.match(/alc-law-row__marker">\(\d+[A-Za-z]*\)</g) || []).length;
     const lawSummary = `Read the law as it is: ${section}${subCount ? ` (${subCount} subsection${subCount === 1 ? "" : "s"})` : ""}`;
@@ -631,7 +631,7 @@ module.exports = function (eleventyConfig) {
         ${innerHtml}
       </div>
       <p class="alc-law-source">
-        ${escapeHtml(act)}, ${escapeHtml(section)}. Checked against the MRA copy dated 1 October 2026.
+        ${escapeHtml(act)}, ${escapeHtml(section)}. Checked against ${act === "Dangerous Drugs Act" ? "the consolidated copy (Laws of Mauritius, Attorney General's Office, amended to Act 8 of 2025)" : "the MRA copy dated 1 October 2026"}.
       </p>
     </div>
   </details>

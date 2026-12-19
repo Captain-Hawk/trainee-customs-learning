@@ -6,12 +6,10 @@ order: 9
 sections:
   - "Dangerous Drugs Act s.55"
 law_checked: 2026-12-19
-status: under-review
+status: verified
 sources:
-  - title: "Dangerous Drugs Act (Revised Laws of Mauritius, Act 41 of 2000, Ministry of Health copy, downloaded 2026-12-19)"
-    url: "sources/pdf/DangerousDrugsAct2000.pdf"
-  - title: "Dangerous Drugs (Amendment) Act 2022 (Act No. 17 of 2022), noted but not applied"
-    url: "sources/extra/dangerous-drugs/DangerousDrugsAmendmentAct2022.pdf"
+  - title: "Dangerous Drugs Act (consolidated, Laws of Mauritius, Attorney General's Office, amended to Act 8 of 2025, downloaded 2026-12-19)"
+    url: "sources/pdf/DangerousDrugsAct2000-consolidated-2025.pdf"
 ---
 
 {% floorCase %}
@@ -38,8 +36,10 @@ sources:
 {% law "Dangerous Drugs Act", "s.55", "dangerous-drugs-act.txt" %}
 55. Controlled delivery
 (1) A police officer not below the rank of Superintendent of Police may authorise the passage or entry into Mauritius of any consignment of dangerous drugs suspected of being dispatched with a view to the commission of an offence under this Act, for the purpose of identifying the persons involved in the commission of such an offence.
-(2) The police officer may, if he thinks fit, cause the consignment to be lawfully intercepted and allowed to proceed upon its way either intact or after seizure of the dangerous drugs contained therein and may also direct their replacement by substances other than dangerous drugs.
+(2) The police officer may, if he thinks fit, cause the consignment of dangerous drugs to be lawfully intercepted and allowed to proceed its way either intact or by replacing the drugs, or part of the drugs, with substances other than dangerous drugs.
+[RR 17/22 (cio 10/3/23).]
 (3) The exercise of any of the powers contained in this section shall afford no defence to any person charged with an offence under section 30 or with conspiracy to commit any such offence.
+[S. 55 amended by s. 16 of Act 17 of 2022 w.e.f. 10 March 2023.]
 {% endlaw %}
 
 ### What s.55 means
@@ -47,7 +47,7 @@ sources:
 - Section 55 sets out controlled delivery of dangerous drugs.
 - A police officer not below the rank of Superintendent of Police may authorise the passage or entry into Mauritius of a consignment of dangerous drugs (s.55(1)).
 - The consignment must be suspected of being dispatched with a view to an offence under the Act, and the purpose is identifying the persons involved (s.55(1)).
-- The police officer may, if he thinks fit, cause the consignment to be lawfully intercepted and allowed to proceed either intact or after seizure of the drugs, and may direct their replacement by other substances (s.55(2)).
+- The police officer may, if he thinks fit, cause the consignment to be lawfully intercepted and allowed to proceed its way, intact or with the drugs, or part of them, replaced by other substances (s.55(2)).
 
 Officer can:
 - Act on the authorisation of a police officer not below the rank of Superintendent of Police for a controlled delivery (s.55(1)).
@@ -61,7 +61,6 @@ Officer cannot:
 - **Authority:** Under s.55(1), the authorisation comes from a police officer not below the rank of Superintendent of Police.
 - **Customs Act:** Customs Act s.142A applies to dutiable goods being imported or put for home consumption (s.142A(1) CA).
 - **In practice:** In practice, controlled delivery of drugs is usually carried out by the Police (MRA Customs practice, stated by Koogen Vencatasawmy, Technical Officer, MRA Customs).
-- **Amendments:** The Dangerous Drugs (Amendment) Act 2022 replaces s.55(2); the amendment is noted but not applied, so this unit is under review.
 - **Other law that applies:** Customs Act (border powers for drugs: s.125 and s.126 CA). Customs enforces the Dangerous Drugs Act at the border so far as it relates to import and export.
 {% endlimits %}
 
