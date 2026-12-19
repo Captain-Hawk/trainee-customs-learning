@@ -48,12 +48,19 @@
 - **declaration-and-clearance-07** — Damaged Goods: Customs Regulations reg.17, Customs Regulations reg.17A, Customs Regulations reg.18, Customs Regulations reg.27, Customs Regulations reg.28
 - **declaration-and-clearance-08** — Importation on behalf of Persons Claiming Exemption or concession: Customs Regulations reg.29, Customs Regulations reg.30, Customs Regulations reg.31, Customs Regulations reg.33
 
-## E. Valuation, classification and origin (4 units)
+## E. Valuation, classification and origin (11 units)
 
 - **valuation-classification-and-origin-01** — Mode of ascertaining ad valorem duties: Customs Act s.18, Customs Act s.18A, Customs Act s.18B, Customs Act s.18C, Customs Act s.18D
 - **valuation-classification-and-origin-02** — Computed method of valuation: Customs Act s.18E, Customs Act s.18F, Customs Act s.19, Customs Act s.19A, Customs Act s.19B
 - **valuation-classification-and-origin-03** — Disputes relating to classification or origin of goods: Customs Act s.20, Customs Regulations reg.10, Customs Regulations reg.10A, Customs Regulations reg.10B, Customs Regulations reg.10C
 - **valuation-classification-and-origin-04** — Deductive method of valuation: Customs Regulations reg.10D, Customs Regulations reg.10E, Customs Regulations reg.10F, Customs Regulations reg.10G, Customs Regulations reg.11, Customs Regulations reg.12
+- **valuation-classification-and-origin-method-01** — Learn the method: which valuation method applies, and Method 1 step by step: Customs Act s.18, Customs Act s.18A, Customs Regulations reg.10, Customs Regulations reg.10A, Customs Regulations reg.10G
+- **valuation-classification-and-origin-method-02** — Learn the method: valuation Methods 2 to 6, used machinery and motor vehicles: Customs Act s.18B, Customs Act s.18C, Customs Act s.18D, Customs Act s.18E, Customs Act s.18F, Customs Regulations reg.10B, Customs Regulations reg.10C, Customs Regulations reg.10D, Customs Regulations reg.10E, Customs Regulations reg.10F
+- **valuation-classification-and-origin-method-03** — Learn the method: how an HS code is built and how to read a tariff line: Harmonized System (HS 2022) code structure, MRA Integrated Tariff as at 1 October 2026
+- **valuation-classification-and-origin-method-04** — Learn the method: classify any product in five steps (GIR 1 and GIR 6): General Interpretative Rules 1 and 6 (HS 2022), Customs Act s.19B
+- **valuation-classification-and-origin-method-05** — Learn the method: when two headings fit (GIR 2 and GIR 3): General Interpretative Rules 2 and 3 (HS 2022)
+- **valuation-classification-and-origin-method-06** — Learn the method: the last rules, GIR 4 and GIR 5 (most akin, cases and packing): General Interpretative Rules 4 and 5 (HS 2022)
+- **valuation-classification-and-origin-method-07** — Learn the method: rules of origin made simple: Customs Act s.19B, Customs Act s.20, MRA Rules of Origin Handbook (updated 12 October 2026)
 
 ## F. Duties, taxes and excise (35 units)
 
