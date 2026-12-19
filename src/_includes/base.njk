@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="en" class="govuk-template">
 <head>
+  <script>(function(){try{var t=localStorage.getItem("alc-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})();</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1d70b8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1d70b8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161a1d" media="(prefers-color-scheme: dark)">
   <title>{% if title %}{{ title }} — {% endif %}{{ site.name }}</title>
   <meta name="description" content="{{ description or site.tagline }}">
   <link rel="manifest" href="/manifest.webmanifest">
@@ -30,6 +33,7 @@
           <li><a href="/quick-reference/" class="alc-header__nav-link">Quick reference</a></li>
           <li><a href="/how-this-was-designed/" class="alc-header__nav-link">How this was designed</a></li>
           <li><a href="{{ site.pdfPath }}" class="alc-header__nav-link">Print PDF</a></li>
+          <li><button type="button" class="alc-theme-toggle alc-no-print" aria-pressed="false" data-theme-toggle><svg class="alc-theme-toggle__icon" aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path class="alc-theme-toggle__moon" d="M21 14.5A9 9 0 0 1 9.5 3 9 9 0 1 0 21 14.5z"/><g class="alc-theme-toggle__sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></g></svg><span data-theme-label>Dark mode</span></button></li>
         </ul>
       </nav>
     </div>

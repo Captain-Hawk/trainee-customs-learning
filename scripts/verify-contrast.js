@@ -66,7 +66,29 @@ function main() {
     loadPaths: [path.join(ROOT, "node_modules")],
     quietDeps: true
   });
-  const css = compiled.css;
+  const rawCss = compiled.css;
+  // Colour tokens: the light values live on :root, the dark values on html[data-theme=dark].
+  const readVars = (re) => {
+    const m = rawCss.match(re);
+    const out = {};
+    if (m) for (const v of m[1].matchAll(/(--alc-[a-z0-9-]+):\s*([^;]+);/g)) out[v[1]] = v[2].trim();
+    return out;
+  };
+  const lightVars = readVars(/:root\s*\{([^}]*--alc-bg[^}]*)\}/);
+  const darkVars = Object.assign({}, lightVars, readVars(/html\[data-theme=["']?dark["']?\]\s*\{([^}]*--alc-bg[^}]*)\}/));
+  const subst = (text, vars) => text.replace(/var\((--alc-[a-z0-9-]+)\)/g, (m, n) => vars[n] || m);
+  const css = subst(rawCss, lightVars);
+  const darkCss = subst(rawCss, darkVars);
+  const normSel = (t) => t.replace(/["']/g, "").replace(/\s+/g, " ").trim();
+  function darkRule(selector) {
+    let color = null, bg = null;
+    for (const m of darkCss.matchAll(/([^{}]+)\{([^}]*)\}/g)) {
+      if (!m[1].split(",").map(normSel).includes(normSel(selector))) continue;
+      const c = m[2].match(/(?:^|;|\s)color:\s*(#[0-9a-fA-F]{3,6}|rgb\([^)]+\))/); if (c) color = c[1];
+      const b = m[2].match(/background-color:\s*(#[0-9a-fA-F]{3,6}|rgb\([^)]+\))/); if (b) bg = b[1];
+    }
+    return { color, bg };
+  }
 
   let failures = 0;
 
@@ -141,10 +163,47 @@ function main() {
     pushPair(`Chapter ${letter} limits box`, lim.color, lim.bg);
   }
 
+  // Dark theme pairs
+  const dk = (sel) => `html[data-theme=dark] ${sel}`;
+  const D = darkVars;
+  const darkPairs = [];
+  const pushDark = (label, fg, bg) => darkPairs.push({ label: "Dark: " + label, fg, bg });
+  pushDark("body text on page", D["--alc-text"], D["--alc-bg"]);
+  pushDark("body text on panel", D["--alc-text"], D["--alc-panel"]);
+  pushDark("secondary text on page", D["--alc-text-2"], D["--alc-bg"]);
+  pushDark("secondary text on panel", D["--alc-text-2"], D["--alc-panel"]);
+  pushDark("link on page", D["--alc-link"], D["--alc-bg"]);
+  pushDark("link on panel", D["--alc-link"], D["--alc-panel"]);
+  pushDark("visited link on page", D["--alc-link-visited"], D["--alc-bg"]);
+  pushDark("visited link on panel", D["--alc-link-visited"], D["--alc-panel"]);
+  pushDark("hover link on panel", D["--alc-link-hover"], D["--alc-panel"]);
+  pushDark("table cell text", D["--alc-text"], D["--alc-bg"]);
+  pushDark("warning banner text", D["--alc-text"], D["--alc-tint-yellow"]);
+  pushDark("footer text", D["--alc-text"], D["--alc-tint-black"]);
+  pushDark("focus (#0b0c0c on #ffdd00)", "#0b0c0c", "#ffdd00");
+  for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "n", "o"]) {
+    const band = darkRule(dk(`.alc-chapter-opener--${letter}`));
+    pushDark(`chapter ${letter} band and tag`, band.color, band.bg);
+    const law = darkRule(dk(`.alc-chapter--${letter} .alc-law-box`));
+    pushDark(`chapter ${letter} law box`, law.color || D["--alc-text"], law.bg);
+    const lim = darkRule(dk(`.alc-chapter--${letter} .alc-block--limits`));
+    pushDark(`chapter ${letter} limits box`, lim.color || D["--alc-text"], lim.bg);
+  }
+  for (const [name, vars] of [["light", lightVars], ["dark", darkVars]]) {
+    for (const k of ["--alc-bg", "--alc-panel", "--alc-tint-blue", "--alc-tint-yellow", "--alc-tint-black", "--alc-row-hover"]) {
+      if (/^(#000000|#000|#ffffff|#fff|black|white)$/i.test(vars[k] || "")) {
+        console.error(`FAIL [verify-contrast] ${name} theme uses pure black or white for ${k}`);
+        failures++;
+      }
+    }
+  }
+  pairs.push(...[]);
+  const lightCount = pairs.length;
+
   let minRatio = Infinity;
   let minLabel = "";
 
-  for (const p of pairs) {
+  for (const p of pairs.concat(darkPairs)) {
     const ratio = contrastRatio(p.fg, p.bg);
     if (ratio === null) {
       console.error(`FAIL [verify-contrast] ${p.label}: missing colour (fg=${p.fg}, bg=${p.bg})`);
@@ -167,7 +226,7 @@ function main() {
   }
 
   console.log(
-    `verify-contrast passed (${pairs.length} colour pairs checked, 0 #FFFFFF backgrounds; minimum ${minRatio.toFixed(2)}:1 on ${minLabel}, all >= 4.5:1).`
+    `verify-contrast passed (${lightCount} light pairs and ${darkPairs.length} dark pairs checked, 0 pure black or white page or panel backgrounds in either theme; minimum ${minRatio.toFixed(2)}:1 on ${minLabel}, all >= 4.5:1).`
   );
 }
 

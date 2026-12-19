@@ -340,6 +340,39 @@
     });
   }
 
+  function initTheme() {
+    const root = document.documentElement;
+    const btn = document.querySelector("[data-theme-toggle]");
+    const apply = () => {
+      const dark = root.dataset.theme === "dark";
+      if (btn) {
+        btn.setAttribute("aria-pressed", dark ? "true" : "false");
+        const label = btn.querySelector("[data-theme-label]");
+        if (label) label.textContent = dark ? "Light mode" : "Dark mode";
+      }
+    };
+    apply();
+    if (btn) {
+      btn.addEventListener("click", () => {
+        const next = root.dataset.theme === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        try { localStorage.setItem("alc-theme", next); } catch (e) { /* private mode */ }
+        apply();
+      });
+    }
+    if (window.matchMedia) {
+      const mq = window.matchMedia("(prefers-color-scheme: dark)");
+      const onChange = (e) => {
+        let saved = null;
+        try { saved = localStorage.getItem("alc-theme"); } catch (err) { /* ignore */ }
+        if (saved === "light" || saved === "dark") return;
+        root.dataset.theme = e.matches ? "dark" : "light";
+        apply();
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onChange);
+    }
+  }
+
   function initServiceWorker() {
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
@@ -800,6 +833,7 @@
     initRevealButtons();
     initSearch();
     initServiceWorker();
+    initTheme();
     initTocHighlight();
     initReadingProgress();
     initGlossaryFilter();

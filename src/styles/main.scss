@@ -9,6 +9,23 @@ $alc-sand-bg: #f7f3ea;
 $alc-panel-bg: #fcfaf5;
 $alc-border: #ddd6c8;
 
+// Colour tokens (light theme values; the dark theme overrides them under html[data-theme="dark"])
+:root {
+  color-scheme: light;
+  --alc-bg: #f7f3ea;
+  --alc-panel: #fcfaf5;
+  --alc-border: #ddd6c8;
+  --alc-text: #0b0c0c;
+  --alc-text-2: #505a5f;
+  --alc-link: #1d70b8;
+  --alc-link-visited: #4c2c92;
+  --alc-link-hover: #003078;
+  --alc-tint-blue: #{mix($alc-sand-bg, govuk-colour("blue"), 90%)};
+  --alc-tint-yellow: #{mix($alc-sand-bg, govuk-colour("yellow"), 85%)};
+  --alc-tint-black: #{mix(govuk-colour("black"), $alc-sand-bg, 5%)};
+  --alc-row-hover: #{mix(govuk-colour("black"), $alc-panel-bg, 4%)};
+}
+
 // Self-hosted Public Sans Variable (latin woff2)
 @font-face {
   font-family: "Public Sans Variable";
@@ -22,8 +39,8 @@ html,
 body,
 .govuk-template,
 .govuk-template__body {
-  background-color: $alc-sand-bg;
-  color: govuk-colour("black");
+  background-color: var(--alc-bg);
+  color: var(--alc-text);
   font-family: $govuk-font-family;
   font-size: 19px;
 }
@@ -50,7 +67,7 @@ body,
 .govuk-caption-m,
 .govuk-hint {
   font-weight: 400;
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
 }
 
 .govuk-button,
@@ -135,12 +152,12 @@ $alc-chapter-colours: (
 
 // Design panel on Welcome page
 .alc-design-panel {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-left: 5px solid govuk-colour("blue");
   padding: govuk-spacing(5);
   margin-bottom: govuk-spacing(6);
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-section-header {
@@ -173,11 +190,11 @@ $alc-chapter-colours: (
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-top: 5px solid govuk-colour("blue");
   padding: govuk-spacing(4);
-  color: govuk-colour("black");
+  color: var(--alc-text);
 
   &:hover {
     background-color: mix(govuk-colour("black"), $alc-panel-bg, 3%);
@@ -188,7 +205,7 @@ $alc-chapter-colours: (
   display: inline-block;
   font-size: 16px;
   font-weight: 700;
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
   margin-bottom: govuk-spacing(1);
 }
 
@@ -220,13 +237,13 @@ $alc-chapter-colours: (
 
 .alc-card__desc {
   margin: 0 0 govuk-spacing(3) 0;
-  color: govuk-colour("black");
+  color: var(--alc-text);
   font-size: 19px;
 }
 
 .alc-card__meta {
   font-size: 16px;
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
   margin: 0;
 }
 
@@ -274,8 +291,8 @@ $alc-chapter-colours: (
   align-items: center;
   justify-content: space-between;
   gap: govuk-spacing(3);
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-left: 5px solid govuk-colour("blue");
   padding: govuk-spacing(4);
 }
@@ -283,7 +300,7 @@ $alc-chapter-colours: (
 .alc-chapter-unit-card__sections {
   margin: 0;
   font-size: 16px;
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
 }
 
 // Slim chapter band on unit pages
@@ -349,11 +366,11 @@ $alc-chapter-colours: (
 
 .alc-toc-box,
 .alc-chapter-nav {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   padding: govuk-spacing(4);
   margin-bottom: govuk-spacing(4);
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-toc-list,
@@ -419,7 +436,7 @@ $alc-chapter-colours: (
       background-color: $limits-bg;
       border-left: 5px solid $bg;
       padding: govuk-spacing(5);
-      color: govuk-colour("black");
+      color: var(--alc-text);
     }
 
     .alc-chapter-nav__item--current {
@@ -430,15 +447,15 @@ $alc-chapter-colours: (
 
 // Search box & results
 .alc-search {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-left: 5px solid govuk-colour("blue");
   padding: govuk-spacing(4);
   margin-bottom: govuk-spacing(6);
 }
 
 .govuk-input {
-  background-color: $alc-panel-bg;
+  background-color: var(--alc-panel);
 }
 
 .alc-search__results {
@@ -448,8 +465,8 @@ $alc-chapter-colours: (
 }
 
 .alc-search__item {
-  background-color: $alc-sand-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-bg);
+  border: 1px solid var(--alc-border);
   padding: govuk-spacing(3);
   margin-bottom: govuk-spacing(2);
 }
@@ -464,30 +481,30 @@ $alc-chapter-colours: (
 }
 
 .alc-block--floor-case {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   padding: govuk-spacing(5);
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-street-rule {
-  background-color: mix($alc-sand-bg, govuk-colour("blue"), 90%);
+  background-color: var(--alc-tint-blue);
   border-left: 5px solid govuk-colour("blue");
   padding: govuk-spacing(5);
   font-size: 21px;
   font-weight: 700;
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 // Structured law box (hanging-indent rows, no white-space: pre-wrap)
 .alc-law-box {
-  background-color: mix($alc-sand-bg, govuk-colour("blue"), 90%);
+  background-color: var(--alc-tint-blue);
   border-left: 5px solid govuk-colour("blue");
   padding: govuk-spacing(5);
   font-size: 19px;
   font-weight: 400;
   line-height: 1.6;
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-law-box__title {
@@ -518,7 +535,7 @@ $alc-chapter-colours: (
 
 .alc-law-source {
   font-size: 16px;
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
   margin: govuk-spacing(2) 0 0 0;
 }
 
@@ -529,8 +546,8 @@ $alc-chapter-colours: (
   gap: govuk-spacing(2);
   margin-bottom: govuk-spacing(3);
   padding: govuk-spacing(2) govuk-spacing(3);
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
 }
 
 .alc-law-az__link {
@@ -545,8 +562,8 @@ $alc-chapter-colours: (
 
 .alc-def-row {
   padding: govuk-spacing(4) 0;
-  border-bottom: 1px solid $alc-border;
-  color: govuk-colour("black");
+  border-bottom: 1px solid var(--alc-border);
+  color: var(--alc-text);
 
   &:last-child {
     border-bottom: none;
@@ -566,11 +583,11 @@ $alc-chapter-colours: (
 }
 
 .alc-glossary-panel {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-left: 5px solid govuk-colour("blue");
   padding: govuk-spacing(5);
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-glossary-letter {
@@ -581,33 +598,33 @@ $alc-chapter-colours: (
 }
 
 .alc-search-def-card {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-left: 5px solid govuk-colour("blue");
   padding: govuk-spacing(4);
   margin-bottom: govuk-spacing(3);
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-term-details {
-  background-color: $alc-sand-bg;
+  background-color: var(--alc-bg);
   padding: govuk-spacing(2) govuk-spacing(3);
   margin-top: govuk-spacing(2);
   margin-bottom: govuk-spacing(4);
-  border-left: 3px solid $alc-border;
-  color: govuk-colour("black");
+  border-left: 3px solid var(--alc-border);
+  color: var(--alc-text);
 }
 
 // Meaning panels
 .alc-meaning {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-top: 5px solid govuk-colour("blue");
   padding: govuk-spacing(5);
   margin-bottom: govuk-spacing(6);
   font-size: 19px;
   font-weight: 400;
-  color: govuk-colour("black");
+  color: var(--alc-text);
 
   ul {
     padding-left: govuk-spacing(4);
@@ -633,7 +650,7 @@ $alc-chapter-colours: (
 .alc-reveal-panel {
   margin-top: govuk-spacing(3);
   padding: govuk-spacing(4);
-  background-color: $alc-sand-bg;
+  background-color: var(--alc-bg);
   border-left: 4px solid govuk-colour("green");
 }
 
@@ -644,8 +661,8 @@ $alc-chapter-colours: (
 .alc-recall-item {
   margin-bottom: govuk-spacing(4);
   padding: govuk-spacing(4);
-  border: 1px solid $alc-border;
-  background-color: $alc-panel-bg;
+  border: 1px solid var(--alc-border);
+  background-color: var(--alc-panel);
 }
 
 .alc-recall-item__q {
@@ -658,16 +675,16 @@ $alc-chapter-colours: (
   text-align: center;
   overflow-x: auto;
   padding: govuk-spacing(4);
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
 }
 
 .alc-warning-banner {
   border: 5px solid govuk-colour("yellow");
-  background-color: mix($alc-sand-bg, govuk-colour("yellow"), 85%);
+  background-color: var(--alc-tint-yellow);
   padding: govuk-spacing(4);
   margin-bottom: govuk-spacing(5);
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-warning-banner__title {
@@ -678,11 +695,11 @@ $alc-chapter-colours: (
 
 // Footer
 .alc-footer {
-  background-color: mix(govuk-colour("black"), $alc-sand-bg, 5%);
-  border-top: 1px solid $alc-border;
+  background-color: var(--alc-tint-black);
+  border-top: 1px solid var(--alc-border);
   padding: govuk-spacing(6) 0;
   margin-top: govuk-spacing(8);
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-footer__links {
@@ -697,7 +714,7 @@ $alc-chapter-colours: (
 .alc-reading {
   margin-top: govuk-spacing(3);
   padding-top: govuk-spacing(3);
-  border-top: 1px solid $alc-border;
+  border-top: 1px solid var(--alc-border);
 }
 
 .alc-reading:first-of-type {
@@ -766,10 +783,10 @@ $alc-chapter-colours: (
 .alc-summary {
   margin-top: 48px;
   padding: 24px 24px 8px;
-  background-color: #fcfaf5;
-  border: 1px solid #ddd6c8;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-top: 8px solid govuk-colour("blue");
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 @each $letter, $spec in $alc-chapter-colours {
@@ -788,7 +805,7 @@ $alc-chapter-colours: (
 }
 
 .alc-summary__key {
-  color: govuk-colour("black");
+  color: var(--alc-text);
 }
 
 .alc-summary__ref {
@@ -961,7 +978,7 @@ $alc-chapter-colours: (
 
 // Prompt 14: Quick reference & printable chapter summaries
 .alc-qr-key {
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
 }
 
 .alc-qr-contents {
@@ -970,8 +987,8 @@ $alc-chapter-colours: (
 }
 
 .alc-qr-search-wrap {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-left: 5px solid govuk-colour("blue");
   padding: govuk-spacing(5);
   margin-bottom: govuk-spacing(6);
@@ -991,8 +1008,8 @@ $alc-chapter-colours: (
 }
 
 .alc-s156-panel {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-left: 5px solid govuk-colour("red");
   padding: govuk-spacing(5);
   margin-bottom: govuk-spacing(6);
@@ -1028,7 +1045,7 @@ $alc-chapter-colours: (
 
 .alc-quickref mark {
   background-color: govuk-colour("yellow");
-  color: govuk-colour("black");
+  color: var(--alc-text);
   padding: 0 2px;
 }
 
@@ -1112,7 +1129,7 @@ $alc-chapter-colours: (
   font-weight: 700;
   font-size: 27px;
   line-height: 1.2;
-  color: govuk-colour("black");
+  color: var(--alc-text);
   margin: 0 0 govuk-spacing(3) 0;
 
   @include govuk-media-query($from: tablet) {
@@ -1188,8 +1205,8 @@ $alc-chapter-colours: (
 }
 
 .alc-brief-card {
-  background-color: $alc-panel-bg;
-  border: 1px solid $alc-border;
+  background-color: var(--alc-panel);
+  border: 1px solid var(--alc-border);
   border-left: 5px solid var(--alc-chapter-colour, #{govuk-colour("blue")});
   padding: govuk-spacing(4);
   margin-bottom: govuk-spacing(4);
@@ -1212,7 +1229,7 @@ $alc-chapter-colours: (
   display: inline-block;
   margin-left: govuk-spacing(1);
   font-size: 16px;
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
 }
 
 .alc-guide-controls {
@@ -1240,7 +1257,7 @@ $alc-chapter-colours: (
 }
 
 .alc-section-progress {
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
   font-weight: 700;
 }
 
@@ -1255,7 +1272,7 @@ $alc-chapter-colours: (
 }
 
 .alc-fold-brief {
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
   margin-bottom: govuk-spacing(2);
 }
 
@@ -1338,7 +1355,7 @@ $alc-chapter-colours: (
 }
 
 .alc-verified-legend {
-  color: govuk-colour("dark-grey");
+  color: var(--alc-text-2);
   margin-top: 0;
   margin-bottom: govuk-spacing(3);
 }
@@ -1363,7 +1380,7 @@ $alc-chapter-colours: (
   font-size: 16px;
   font-weight: 700;
   cursor: pointer;
-  color: govuk-colour("black");
+  color: #0b0c0c;
   background: govuk-colour("white");
   border: 2px solid govuk-colour("white");
   &:focus { @include govuk-focused-text; }
@@ -1379,7 +1396,7 @@ $alc-chapter-colours: (
   padding: 0;
   list-style: none;
   background: govuk-colour("white");
-  color: govuk-colour("black");
+  color: var(--alc-text);
   border: 2px solid govuk-colour("black");
   min-width: 260px;
 }
@@ -1390,7 +1407,7 @@ $alc-chapter-colours: (
   &[aria-selected="true"], &:hover { background: govuk-colour("blue"); color: govuk-colour("white"); }
 }
 .alc-search__big { width: 100%; max-width: 560px; }
-.alc-search__snippet mark { background: #ffdd00; color: govuk-colour("black"); padding: 0 1px; }
+.alc-search__snippet mark { background: #ffdd00; color: var(--alc-text); padding: 0 1px; }
 .alc-search-group { margin-bottom: govuk-spacing(4); list-style: none; }
 
 // ===== 14H reading experience (see docs/ux-rules.md) =====
@@ -1416,24 +1433,24 @@ body, .govuk-template__body { line-height: 1.5; }
 .alc-block, .alc-in-short {
   padding: 16px 16px 16px 20px;
   border: 0;
-  border-left: 5px solid $alc-border;
-  background: $alc-panel-bg;
+  border-left: 5px solid var(--alc-border);
+  background: var(--alc-panel);
   box-shadow: none;
 }
 .alc-in-short { border-left-color: #1d70b8; }
 .alc-block--floor-case { border-left-color: #4c2c92; }
 .alc-block--why { border-left-color: #28a197; }
 .alc-block--limits { border-left-color: #f47738; }
-.alc-block--limits .alc-block__heading { color: govuk-colour("black"); }
+.alc-block--limits .alc-block__heading { color: var(--alc-text); }
 .alc-block--standard, .alc-block--flowchart { border-left-color: #003078; }
 .alc-block--recall { border-left-color: #1d70b8; }
-.alc-block--law { border-left: 5px solid #b1b4b6; background: $alc-sand-bg; border-top: 0; border-right: 0; border-bottom: 0; padding: 0 0 0 16px; }
+.alc-block--law { border-left: 5px solid #b1b4b6; background: var(--alc-bg); border-top: 0; border-right: 0; border-bottom: 0; padding: 0 0 0 16px; }
 .alc-block--law .alc-block__heading { margin-bottom: 8px; }
 .alc-meaning { border: 0; background: transparent; padding: 0; margin-bottom: 16px; }
 .alc-meaning__tag-row { margin: 16px 0 8px; }
 .alc-meaning ul li, .alc-in-short ul li, .alc-block ul li { margin-bottom: 8px; }
 .alc-block > *:last-child, .alc-in-short > *:last-child { margin-bottom: 0; }
-.alc-sec-group { margin-bottom: 32px; padding-top: 8px; border-top: 1px solid $alc-border; }
+.alc-sec-group { margin-bottom: 32px; padding-top: 8px; border-top: 1px solid var(--alc-border); }
 .alc-sec-group:first-of-type { border-top: 0; }
 .alc-sec-group__title { margin-bottom: 16px; }
 .alc-block--law .alc-law-details { margin-bottom: 0; }
@@ -1448,7 +1465,7 @@ body, .govuk-template__body { line-height: 1.5; }
 .alc-toc-more > summary { cursor: pointer; font-size: 16px; padding: 8px 0; min-height: 44px; }
 .alc-toc-link { display: inline-block; padding: 4px 0; }
 @media (max-width: 64em) {
-  .alc-mobile-contents { position: sticky; top: 0; z-index: 90; background: $alc-sand-bg; border-bottom: 1px solid $alc-border; margin: 0; }
+  .alc-mobile-contents { position: sticky; top: 0; z-index: 90; background: var(--alc-bg); border-bottom: 1px solid var(--alc-border); margin: 0; }
 }
 @media (min-width: 64.0625em) {
   .alc-unit-sidebar { position: sticky; top: 16px; align-self: flex-start; max-height: calc(100vh - 32px); overflow-y: auto; }
@@ -1457,13 +1474,13 @@ body, .govuk-template__body { line-height: 1.5; }
 
 // Tables
 .govuk-table { width: 100%; }
-.govuk-table__header { position: sticky; top: 0; background: $alc-sand-bg; z-index: 1; }
+.govuk-table__header { position: sticky; top: 0; background: var(--alc-bg); z-index: 1; }
 .govuk-table__cell--numeric, .govuk-table__header--numeric { text-align: right; }
-@media (hover: hover) { .govuk-table__body .govuk-table__row:hover { background: mix(govuk-colour("black"), $alc-panel-bg, 4%); } }
+@media (hover: hover) { .govuk-table__body .govuk-table__row:hover { background: var(--alc-row-hover); } }
 @media (max-width: 40.0525em) {
   .govuk-table.alc-stack thead { display: none; }
   .govuk-table.alc-stack, .govuk-table.alc-stack tbody, .govuk-table.alc-stack tr, .govuk-table.alc-stack td { display: block; width: 100%; }
-  .govuk-table.alc-stack tr { border-bottom: 1px solid $alc-border; padding: 8px 0; }
+  .govuk-table.alc-stack tr { border-bottom: 1px solid var(--alc-border); padding: 8px 0; }
   .govuk-table.alc-stack td { border: 0; padding: 4px 0; }
   .govuk-table.alc-stack td::before { content: attr(data-label) ": "; font-weight: 700; }
 }
@@ -1485,17 +1502,17 @@ pre, .mermaid { overflow-x: auto; }
 .alc-rule-item { padding: 16px 0; border-bottom: 1px solid #b1b4b6; margin: 0; }
 .alc-rule-item:first-child { padding-top: 0; }
 .alc-rule-item:last-child { border-bottom: 0; }
-.alc-rule-item__law { font-size: 16px; color: #505a5f; margin: 0; }
+.alc-rule-item__law { font-size: 16px; color: var(--alc-text-2); margin: 0; }
 .alc-brief-item { font-size: 19px; }
 
 // Home: Follow the goods path; chapter cards
 .alc-path { list-style: none; margin: 0; padding: 0; max-width: 68ch; }
-.alc-path__item { position: relative; display: flex; gap: 16px; padding: 16px 0 16px 0; border-bottom: 1px solid $alc-border; }
+.alc-path__item { position: relative; display: flex; gap: 16px; padding: 16px 0 16px 0; border-bottom: 1px solid var(--alc-border); }
 .alc-path__number { flex: 0 0 44px; height: 44px; line-height: 44px; text-align: center; font-weight: 700; font-size: 19px; background: govuk-colour("blue"); color: govuk-colour("white"); border-radius: 50%; }
 .alc-path__body { flex: 1; }
 .alc-chapter-unit-card__brief { font-size: 16px; margin: 4px 0 8px; max-width: 68ch; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .alc-qr-cards { max-width: 68ch; }
-.alc-qr-card { padding: 16px 0 16px 20px; border-left: 5px solid #1d70b8; border-bottom: 1px solid $alc-border; margin: 0 0 16px; }
+.alc-qr-card { padding: 16px 0 16px 20px; border-left: 5px solid #1d70b8; border-bottom: 1px solid var(--alc-border); margin: 0 0 16px; }
 .alc-qr-card__figure { font-weight: 700; font-size: 19px; margin: 0 0 8px; font-variant-numeric: tabular-nums; }
 
 // 14H fixes from the browser checks
@@ -1621,3 +1638,95 @@ strong > .alc-term-link, b > .alc-term-link { color: #003078; }
   .alc-flowchart__svg { max-height: 22cm; width: auto; }
   .alc-flowchart__text { display: none; }
 }
+
+
+// ===== 17: dark theme (screen only; print and PDFs always stay light) =====
+$alc-dark-map: (
+  a: (bg: #1d70b8, fg: #f3f2f1),
+  b: (bg: #28a197, fg: #0b0c0c),
+  c: (bg: #00703c, fg: #f3f2f1),
+  d: (bg: #4c2c92, fg: #f3f2f1),
+  e: (bg: #f47738, fg: #0b0c0c),
+  f: (bg: #5694ca, fg: #0b0c0c),
+  g: (bg: #d53880, fg: #0b0c0c, band: #f7d7e6, band-fg: #80224d),
+  h: (bg: #ffdd00, fg: #0b0c0c),
+  i: (bg: #912b88, fg: #f3f2f1),
+  j: (bg: #d4351c, fg: #f3f2f1, band: #f0705a, band-fg: #0b0c0c),
+  k: (bg: #003078, fg: #f3f2f1),
+  l: (bg: #0b0c0c, fg: #f3f2f1),
+  n: (bg: #00703c, fg: #f3f2f1),
+  o: (bg: #505a5f, fg: #f3f2f1)
+);
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --alc-bg: #161a1d;
+    --alc-panel: #1f2428;
+    --alc-border: #3b4248;
+    --alc-text: #f3f2f1;
+    --alc-text-2: #b1b4b6;
+    --alc-link: #5694ca;
+    --alc-link-visited: #a68acf;
+    --alc-link-hover: #8bb8e8;
+    --alc-tint-blue: #1f2a36;
+    --alc-tint-yellow: #3a3418;
+    --alc-tint-black: #1f2428;
+    --alc-row-hover: #272d32;
+  }
+  html[data-theme="dark"] {
+    .govuk-body, .govuk-body-l, .govuk-body-m, .govuk-body-s, .govuk-body-xs,
+    .govuk-heading-xl, .govuk-heading-l, .govuk-heading-m, .govuk-heading-s,
+    .govuk-caption-xl, .govuk-caption-l, .govuk-caption-m, .govuk-label, .govuk-fieldset__legend,
+    .govuk-list, .govuk-table__cell, .govuk-table__header, .govuk-table__caption, .govuk-details__text,
+    .govuk-inset-text, .govuk-breadcrumbs__list-item, .govuk-pagination__item, .govuk-warning-text__text,
+    .govuk-summary-list__key, .govuk-summary-list__value, .alc-footer, .alc-footer p {
+      color: var(--alc-text);
+    }
+    .govuk-hint, .govuk-caption-m, .govuk-caption-l, .govuk-caption-xl, .alc-law-source { color: var(--alc-text-2); }
+    .govuk-link:link:not(:focus), .govuk-breadcrumbs__link:not(:focus), .govuk-back-link:not(:focus),
+    .govuk-details__summary:not(:focus), .govuk-details__summary-text { color: var(--alc-link); }
+    .govuk-link:visited:not(:focus) { color: var(--alc-link-visited); }
+    .govuk-link:hover:not(:focus), .govuk-details__summary:hover:not(:focus) { color: var(--alc-link-hover); }
+    .govuk-back-link::before { border-color: var(--alc-text); }
+    .govuk-input, .govuk-select, .govuk-textarea { background-color: var(--alc-panel); color: var(--alc-text); border-color: var(--alc-border); }
+    .govuk-input::placeholder { color: var(--alc-text-2); }
+    .govuk-table__header, .govuk-table__cell { border-bottom-color: var(--alc-border); background: transparent; }
+    .govuk-details__text { border-left-color: var(--alc-border); }
+    .govuk-inset-text { border-left-color: var(--alc-border); }
+    .alc-footer a:link, .alc-footer a:visited { color: var(--alc-link); }
+    .alc-flowchart, .flowchart-box { background-color: #f7f3ea; color: #0b0c0c; padding: 12px; border-radius: 4px; }
+    .alc-header, .alc-header a, .alc-header__brand { color: #ffffff; }
+    .alc-theme-toggle { color: #ffffff; }
+    .alc-reading-progress__bar { background: var(--alc-link); }
+    .govuk-tag { filter: none; }
+  }
+  @each $letter, $spec in $alc-dark-map {
+    $bg: map-get($spec, bg);
+    $band: if(map-has-key($spec, band), map-get($spec, band), $bg);
+    $bandfg: if(map-has-key($spec, band-fg), map-get($spec, band-fg), map-get($spec, fg));
+    $tint: mix($bg, #1f2428, 18%);
+    html[data-theme="dark"] {
+      .alc-chapter-opener--#{$letter}, .alc-unit-chapter-band--#{$letter}, .alc-unit-band--#{$letter} {
+        background-color: $band;
+        color: $bandfg;
+      }
+      .alc-chapter--#{$letter} .alc-law-box,
+      .alc-chapter--#{$letter} .alc-block--limits {
+        background-color: $tint;
+        color: var(--alc-text);
+      }
+    }
+  }
+}
+
+.alc-theme-toggle {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 10px 0; border: 0; background: transparent;
+  color: #ffffff; font: inherit; font-weight: 700; cursor: pointer;
+}
+.alc-theme-toggle:hover { text-decoration: underline; }
+.alc-theme-toggle:focus { outline: 3px solid transparent; color: #0b0c0c; background-color: #ffdd00; box-shadow: 0 -2px #ffdd00, 0 4px #0b0c0c; text-decoration: none; }
+.alc-theme-toggle__sun { display: none; }
+html[data-theme="dark"] .alc-theme-toggle__sun { display: inline; }
+html[data-theme="dark"] .alc-theme-toggle__moon { display: none; }
+@media print { .alc-theme-toggle { display: none !important; } }
