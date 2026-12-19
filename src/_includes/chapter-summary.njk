@@ -1,0 +1,17 @@
+{#- Chapter summary panel. Set summaryLetter (the chapter letter, a to m) before including this file. -#}
+{% set summary = summaries[summaryLetter] %}
+{% if summary %}
+<section class="alc-summary alc-summary--{{ summaryLetter }}" aria-labelledby="summary-heading">
+  <h2 id="summary-heading" class="govuk-heading-l alc-summary__heading">Chapter summary</h2>
+  <p class="govuk-body alc-summary__intro">The key points of this chapter. Each point ends with the section it comes from, checked against the law as at 1 October 2026.</p>
+  <p class="govuk-body-s alc-summary__key">CA Customs Act &middot; CR Customs Regulations &middot; EA Excise Act &middot; ER Excise Regulations &middot; FA Freeport Act</p>
+  {% for topic in summary.topics %}
+  <h3 class="govuk-heading-m alc-summary__topic">{{ topic.heading }}</h3>
+  <ul class="govuk-list govuk-list--bullet">
+    {% for point in topic.points %}
+    <li>{{ point.text }} <span class="alc-summary__ref">({{ point.ref }})</span></li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</section>
+{% endif %}

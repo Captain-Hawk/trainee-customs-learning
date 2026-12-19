@@ -56,6 +56,9 @@ permalink: "/chapters/{{ group.slug }}/index.html"
 <p class="govuk-body">No units have been added to this chapter yet.</p>
 {% endif %}
 
+{% set summaryLetter = group.letter %}
+{% include "chapter-summary.njk" %}
+
 <p class="govuk-!-margin-top-6 alc-no-print">
   <a class="govuk-back-link" href="/">Back to all chapters</a>
 </p>

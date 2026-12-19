@@ -17,7 +17,8 @@
     "verify:law-render": "node scripts/verify-law-render.js",
     "verify:nav": "node scripts/verify-nav.js",
     "verify:glossary": "node scripts/verify-glossary.js",
-    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units && npm run verify:contrast && npm run verify:law-render && npm run verify:nav && npm run verify:glossary",
+    "verify:summaries": "node scripts/verify-summaries.js",
+    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units && npm run verify:contrast && npm run verify:law-render && npm run verify:nav && npm run verify:glossary && npm run verify:summaries",
     "build:site": "npm run verify && npm run build:css && eleventy",
     "build:pdf": "node scripts/build-pdf.js",
     "build": "npm run build:site"

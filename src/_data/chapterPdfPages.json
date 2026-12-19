@@ -2,61 +2,61 @@
   "foundations": {
     "chapterNumber": 1,
     "file": "chapter-1-foundations.pdf",
-    "pages": 114
+    "pages": 116
   },
   "before-arrival": {
     "chapterNumber": 2,
     "file": "chapter-2-before-arrival.pdf",
-    "pages": 12
+    "pages": 13
   },
   "arrival-and-reporting": {
     "chapterNumber": 3,
     "file": "chapter-3-arrival-and-reporting.pdf",
-    "pages": 60
+    "pages": 63
   },
   "declaration-and-clearance": {
     "chapterNumber": 4,
     "file": "chapter-4-declaration-and-clearance.pdf",
-    "pages": 47
+    "pages": 50
   },
   "valuation-classification-and-origin": {
     "chapterNumber": 5,
     "file": "chapter-5-valuation-classification-and-origin.pdf",
-    "pages": 29
+    "pages": 31
   },
   "duties-taxes-and-excise": {
     "chapterNumber": 6,
     "file": "chapter-6-duties-taxes-and-excise.pdf",
-    "pages": 187
+    "pages": 190
   },
   "warehousing": {
     "chapterNumber": 7,
     "file": "chapter-7-warehousing.pdf",
-    "pages": 51
+    "pages": 53
   },
   "special-regimes": {
     "chapterNumber": 8,
     "file": "chapter-8-special-regimes.pdf",
-    "pages": 69
+    "pages": 72
   },
   "export": {
     "chapterNumber": 9,
     "file": "chapter-9-export.pdf",
-    "pages": 47
+    "pages": 49
   },
   "prohibited-and-restricted-goods": {
     "chapterNumber": 10,
     "file": "chapter-10-prohibited-and-restricted-goods.pdf",
-    "pages": 24
+    "pages": 26
   },
   "offences-seizure-and-penalties": {
     "chapterNumber": 11,
     "file": "chapter-11-offences-seizure-and-penalties.pdf",
-    "pages": 55
+    "pages": 57
   },
   "drugs-and-smuggling": {
     "chapterNumber": 12,
     "file": "chapter-12-drugs-and-smuggling.pdf",
-    "pages": 7
+    "pages": 8
   }
 }

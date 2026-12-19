@@ -768,3 +768,44 @@ $alc-chapter-colours: (
     break-before: page;
   }
 }
+
+// Chapter summary panel at the end of each chapter page (sand panel)
+.alc-summary {
+  margin-top: 48px;
+  padding: 24px 24px 8px;
+  background-color: #fcfaf5;
+  border: 1px solid #ddd6c8;
+  border-top: 8px solid govuk-colour("blue");
+  color: govuk-colour("black");
+}
+
+@each $letter, $spec in $alc-chapter-colours {
+  .alc-summary--#{$letter} {
+    border-top-color: map-get($spec, bg);
+  }
+}
+
+.alc-summary__heading {
+  margin-top: 0;
+}
+
+.alc-summary__topic {
+  margin-top: 28px;
+  margin-bottom: 8px;
+}
+
+.alc-summary__key {
+  color: govuk-colour("black");
+}
+
+.alc-summary__ref {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media print {
+  .alc-summary {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

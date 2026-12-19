@@ -4,6 +4,7 @@ const matter = require("gray-matter");
 const QRCode = require("qrcode");
 const { PDFDocument } = require("pdf-lib");
 const { chromium } = require("playwright");
+const { summaryBodyHtml } = require("./lib/summary-pdf.js");
 
 const ROOT = process.cwd();
 const GROUPS_PATH = path.join(ROOT, "src/_data/groups.json");
@@ -320,6 +321,18 @@ async function main() {
       const unitBuf = await renderPdfBuffer(page, unitHtml, footerText);
       await appendBuf(chPdf, unitBuf);
       await appendBuf(fullPdf, unitBuf);
+    }
+
+    // Chapter summary page (after units, before answer key)
+    const sumHtml = summaryBodyHtml(group, chCol.bg);
+    if (sumHtml) {
+      const sumBuf = await renderPdfBuffer(
+        page,
+        `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>${sumHtml}</body></html>`,
+        `Chapter summary — Chapter ${group.chapterNumber}: ${group.title}`
+      );
+      await appendBuf(chPdf, sumBuf);
+      await appendBuf(fullPdf, sumBuf);
     }
 
     // Chapter answer key

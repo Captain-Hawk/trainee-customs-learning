@@ -122,6 +122,9 @@ function main() {
   const termDetails = extractColorFromRule(css, ".alc-term-details");
   pushPair("Inline term details (.alc-term-details)", termDetails.color, termDetails.bg);
 
+  const summary = extractColorFromRule(css, ".alc-summary");
+  pushPair("Chapter summary panel (.alc-summary)", "#0b0c0c", summary.bg);
+
   for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"]) {
     const band = extractColorFromRule(css, `.alc-chapter-opener--${letter}`);
     pushPair(`Chapter ${letter} band`, band.color, band.bg);
