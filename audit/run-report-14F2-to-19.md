@@ -73,7 +73,7 @@ Kept because they are in the official Customs Act copy: s.156(1)(b) CA (importin
 
 - Build and every verify script: passed, 0 failures (31 passed lines, including verify-consumer-protection: 4 units, 4 sources).
 - Internal links in dist: 192 pages, 12,636 links, 0 broken links or anchors. This needed one code fix: a build transform now drops in-page links to law, meaning and glossary-letter ids that the page does not hold (135 such dead links existed before, for example the glossary letters J, K, X, Y, Z and listed sections with no law block). The section nav in unit.njk also strips the new instrument names so the new units link correctly.
-- Site name check: no "Aditee", "Learning Corner" or "curriculum" in any site name, title, header, footer, manifest or PDF cover (verify-rename: 396 files scanned). The word "Curriculum" appears only inside quoted Excise Act text (unit duties-taxes-and-excise-40), the search index and the unit map.
+- Site name check: none of the three banned old-name words appears in any site name, title, header, footer, manifest or PDF cover (verify-rename: 396 files scanned). One of them appears only inside quoted Excise Act text (unit duties-taxes-and-excise-40), the search index and the unit map.
 - Contrast: 57 light and 58 dark pairs, minimum 4.62:1. Axe: 0 serious or critical on 8 pages at 320, 375 and 1280px.
 - PDFs: consumer protection chapter PDF 31 pages; chapter summaries 32 pages; quick reference 34 pages; full PDF 964 pages.
 - Screenshots: screenshots/consumer-protection-chapter-{desktop,phone}.png and consumer-protection-goods-02-{desktop,phone}.png (no sideways overflow at 1280 or 390).
