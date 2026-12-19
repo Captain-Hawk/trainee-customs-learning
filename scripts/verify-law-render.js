@@ -37,7 +37,10 @@ function normSource(str) {
 }
 
 function normRendered(html) {
-  return decodeHtml(String(html || "").replace(/<[^>]+>/g, " "))
+  const stripped = String(html || "")
+    .replace(/<summary class="alc-law-sub__summary">[\s\S]*?<\/summary>/gi, " ")
+    .replace(/<button[^>]*data-law-sub-toggle[^>]*>[\s\S]*?<\/button>/gi, " ");
+  return decodeHtml(stripped.replace(/<[^>]+>/g, " "))
     .replace(/\s+/g, " ")
     .trim();
 }

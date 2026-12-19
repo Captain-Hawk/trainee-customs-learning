@@ -21,7 +21,8 @@
     "verify:schedules": "node scripts/verify-schedules.js",
     "fetch:international": "node scripts/fetch-international.js",
     "verify:official": "node scripts/verify-official.js",
-    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units && npm run verify:contrast && npm run verify:law-render && npm run verify:nav && npm run verify:glossary && npm run verify:summaries && npm run verify:schedules && npm run verify:official",
+    "verify:law-toggle": "node scripts/verify-law-toggle.js",
+    "verify": "npm run verify:groups && npm run verify:quotes && npm run verify:coverage && npm run verify:sources && npm run verify:units && npm run verify:contrast && npm run verify:law-render && npm run verify:nav && npm run verify:glossary && npm run verify:summaries && npm run verify:schedules && npm run verify:official && npm run verify:law-toggle",
     "build:site": "npm run verify && npm run build:css && eleventy",
     "build:pdf": "node scripts/build-pdf.js",
     "build": "npm run build:site"

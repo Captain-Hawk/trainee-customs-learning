@@ -844,3 +844,123 @@ $alc-chapter-colours: (
     break-inside: avoid;
   }
 }
+
+
+// Prompt 13: Fold exact law text, spacious law box, split long sections
+.alc-law-details {
+  margin-top: govuk-spacing(2);
+  margin-bottom: govuk-spacing(4);
+
+  > .govuk-details__text {
+    border-left: 0;
+    padding-left: 0;
+    padding-top: govuk-spacing(3);
+  }
+}
+
+.alc-law-box {
+  padding: govuk-spacing(4);
+  line-height: 1.75;
+
+  @include govuk-media-query($from: tablet) {
+    padding: govuk-spacing(6);
+  }
+}
+
+.alc-law-box__title {
+  margin-bottom: govuk-spacing(4);
+}
+
+.alc-law-body {
+  max-width: 42em;
+}
+
+.alc-law-row,
+.alc-law-row--cont {
+  margin-bottom: govuk-spacing(4);
+}
+
+.alc-law-row {
+  grid-template-columns: 3.6em 1fr;
+  gap: govuk-spacing(3);
+}
+
+.alc-law-row + .alc-law-level-1,
+.alc-law-row--cont + .alc-law-level-1 {
+  margin-top: govuk-spacing(3);
+}
+
+.alc-law-row__marker {
+  font-weight: 700;
+  color: govuk-colour("dark-blue");
+}
+
+.alc-law-sub-toggle {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0 0 govuk-spacing(3) 0;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  color: govuk-colour("blue");
+  text-decoration: underline;
+  cursor: pointer;
+
+  &:focus {
+    @include govuk-focused-text;
+  }
+}
+
+.alc-law-sub {
+  border-top: 1px solid govuk-colour("mid-grey");
+  padding: govuk-spacing(3) 0;
+
+  &[open] > .alc-law-row:first-of-type,
+  &[open] > .alc-law-row--cont:first-of-type {
+    margin-top: govuk-spacing(3);
+  }
+}
+
+.alc-law-sub__summary {
+  cursor: pointer;
+  color: govuk-colour("blue");
+  font-size: 19px;
+  line-height: 1.5;
+  list-style: disclosure-closed inside;
+
+  .alc-law-sub[open] > & {
+    list-style: disclosure-open inside;
+  }
+
+  &:focus {
+    @include govuk-focused-text;
+  }
+}
+
+.alc-law-sub__marker {
+  font-weight: 700;
+}
+
+@media print {
+  .alc-law-details > .govuk-details__text {
+    display: block !important;
+  }
+
+  .alc-law-details > .govuk-details__summary {
+    display: none !important;
+  }
+
+  .alc-law-sub__summary {
+    display: none !important;
+  }
+
+  .alc-law-sub > .alc-law-row,
+  .alc-law-sub > .alc-law-row--cont {
+    display: grid !important;
+  }
+
+  .alc-law-sub > .alc-law-row--cont {
+    display: block !important;
+  }
+}

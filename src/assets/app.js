@@ -297,6 +297,74 @@
     map.forEach((_, target) => observer.observe(target));
   }
 
+  function initLawToggles() {
+    // Open/close all subsections toggle buttons
+    document.querySelectorAll("[data-law-sub-toggle]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const box = btn.closest(".alc-law-body") || btn.closest(".alc-law-box");
+        if (!box) return;
+        const subs = Array.from(box.querySelectorAll("details.alc-law-sub"));
+        const anyClosed = subs.some((d) => !d.open);
+        subs.forEach((d) => {
+          d.open = anyClosed;
+        });
+        btn.textContent = anyClosed ? "Close all subsections" : "Open all subsections";
+      });
+    });
+
+    // Print: open all folded law details and subsections, restore afterprint
+    let closedBeforePrint = [];
+    window.addEventListener("beforeprint", () => {
+      closedBeforePrint = [];
+      document.querySelectorAll("details.alc-law-details, details.alc-law-sub").forEach((d) => {
+        if (!d.open) {
+          closedBeforePrint.push(d);
+          d.open = true;
+        }
+      });
+    });
+    window.addEventListener("afterprint", () => {
+      closedBeforePrint.forEach((d) => {
+        d.open = false;
+      });
+      closedBeforePrint = [];
+    });
+
+    // Hash navigation: open enclosing or owned closed details and scroll into view
+    function openForHash() {
+      const rawHash = window.location.hash;
+      if (!rawHash || rawHash.length < 2) return;
+      const id = decodeURIComponent(rawHash.slice(1));
+      const target = document.getElementById(id);
+      if (!target) return;
+
+      let openedAny = false;
+      let cur = target.closest("details.alc-law-sub, details.alc-law-details");
+      while (cur) {
+        if (!cur.open) {
+          cur.open = true;
+          openedAny = true;
+        }
+        cur = cur.parentElement ? cur.parentElement.closest("details.alc-law-sub, details.alc-law-details") : null;
+      }
+
+      if (target.matches("section.alc-block--law")) {
+        const inner = target.querySelector("details.alc-law-details");
+        if (inner && !inner.open) {
+          inner.open = true;
+          openedAny = true;
+        }
+      }
+
+      if (openedAny) {
+        target.scrollIntoView();
+      }
+    }
+
+    openForHash();
+    window.addEventListener("hashchange", openForHash);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initProgressTracking();
     initRevealButtons();
@@ -305,5 +373,6 @@
     initServiceWorker();
     initTocHighlight();
     initGlossaryFilter();
+    initLawToggles();
   });
 })();

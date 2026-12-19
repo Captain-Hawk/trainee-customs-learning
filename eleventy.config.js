@@ -304,17 +304,54 @@ function renderStructuredLaw(rawContent, act, section) {
     }
   }
 
-  const rowsHtml = blocks
-    .map((b) => {
-      const cleanText = b.text.replace(/ ,/g, ",");
-      if (!b.marker) {
-        return `<p class="alc-law-row alc-law-row--cont alc-law-level-${b.level}">${escapeHtml(cleanText)}</p>`;
-      }
-      return `<div class="alc-law-row alc-law-level-${b.level}"><span class="alc-law-row__marker">${escapeHtml(b.marker)}</span><span class="alc-law-row__text">${escapeHtml(cleanText)}</span></div>`;
-    })
-    .join("\n");
+  const renderRow = (b) => {
+    const cleanText = b.text.replace(/ ,/g, ",");
+    if (!b.marker) {
+      return `<p class="alc-law-row alc-law-row--cont alc-law-level-${b.level}">${escapeHtml(cleanText)}</p>`;
+    }
+    return `<div class="alc-law-row alc-law-level-${b.level}"><span class="alc-law-row__marker">${escapeHtml(b.marker)}</span><span class="alc-law-row__text">${escapeHtml(cleanText)}</span></div>`;
+  };
 
-  return { azHtml: "", innerHtml: `${titleHtml}\n<div class="alc-law-body">${rowsHtml}</div>` };
+  const level1Count = blocks.filter((b) => b.level === 1 && b.marker).length;
+  const totalWords = cleanedLines.join(" ").split(/\s+/).filter(Boolean).length;
+  const isLong = level1Count >= 3 && totalWords > 250;
+
+  let bodyHtml = "";
+  if (isLong) {
+    const preRows = [];
+    const subs = [];
+    let curSub = null;
+    for (const b of blocks) {
+      if (b.level === 1 && b.marker) {
+        if (curSub) subs.push(curSub);
+        curSub = { marker: b.marker, firstText: b.text.replace(/ ,/g, ","), rows: [b] };
+      } else if (curSub) {
+        curSub.rows.push(b);
+      } else {
+        preRows.push(b);
+      }
+    }
+    if (curSub) subs.push(curSub);
+
+    const preHtml = preRows.map(renderRow).join("\n");
+    const toggleBtn = `<button type="button" class="alc-law-sub-toggle alc-no-print" data-law-sub-toggle>Open all subsections</button>`;
+    const subsHtml = subs
+      .map((s) => {
+        const words = s.firstText.trim().split(/\s+/).filter(Boolean);
+        const preview = words.length > 12 ? words.slice(0, 12).join(" ") + "…" : words.join(" ");
+        return `<details class="alc-law-sub">
+<summary class="alc-law-sub__summary"><span class="alc-law-sub__marker">${escapeHtml(s.marker)}</span> <span class="alc-law-sub__preview" aria-hidden="true">${escapeHtml(preview)}</span><span class="govuk-visually-hidden">Subsection ${escapeHtml(s.marker)}</span></summary>
+${s.rows.map(renderRow).join("\n")}
+</details>`;
+      })
+      .join("\n");
+
+    bodyHtml = `<div class="alc-law-body">\n${preHtml ? preHtml + "\n" : ""}${toggleBtn}\n${subsHtml}\n</div>`;
+  } else {
+    bodyHtml = `<div class="alc-law-body">${blocks.map(renderRow).join("\n")}</div>`;
+  }
+
+  return { azHtml: "", innerHtml: `${titleHtml}\n${bodyHtml}` };
 }
 
 module.exports = function (eleventyConfig) {
@@ -445,13 +482,18 @@ module.exports = function (eleventyConfig) {
     return `
 <section class="alc-block alc-block--law" id="law-${escapeHtml(secSlug)}" aria-labelledby="heading-law-${escapeHtml(secSlug)}">
   <h2 id="heading-law-${escapeHtml(secSlug)}" class="govuk-heading-m alc-block__heading">Exact legal text: ${escapeHtml(section)}</h2>
-  ${azHtml}
-  <div class="alc-law-box" data-act="${escapeHtml(act)}" data-section="${escapeHtml(section)}" data-source-file="${escapeHtml(sourceFile)}">
-    ${innerHtml}
-  </div>
-  <p class="alc-law-source">
-    ${escapeHtml(act)}, ${escapeHtml(section)}. Checked against the MRA copy dated 1 October 2026.
-  </p>
+  <details class="govuk-details alc-law-details">
+    <summary class="govuk-details__summary"><span class="govuk-details__summary-text">Read the law as it is</span></summary>
+    <div class="govuk-details__text">
+      ${azHtml}
+      <div class="alc-law-box" data-act="${escapeHtml(act)}" data-section="${escapeHtml(section)}" data-source-file="${escapeHtml(sourceFile)}">
+        ${innerHtml}
+      </div>
+      <p class="alc-law-source">
+        ${escapeHtml(act)}, ${escapeHtml(section)}. Checked against the MRA copy dated 1 October 2026.
+      </p>
+    </div>
+  </details>
 </section>`;
   });
 

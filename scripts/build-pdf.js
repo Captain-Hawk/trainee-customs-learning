@@ -141,7 +141,7 @@ const PRINT_STYLES = `
   .design-panel { background: #fcfaf5; border: 1px solid #ddd6c8; border-left: 5px solid #1d70b8; padding: 14px 16px; margin: 14px 0; }
   .floor-panel { background: #fcfaf5; border: 1px solid #ddd6c8; padding: 10px 12px; margin: 8px 0; }
   .street-rule { background: #e8f1f8; border-left: 5px solid #1d70b8; padding: 10px 12px; font-weight: 600; }
-  .law-box { padding: 10px 12px; margin: 8px 0; white-space: pre-wrap; line-height: 1.55; }
+  .law-box { padding: 14px 16px; margin: 8px 0; white-space: pre-wrap; line-height: 1.7; }
   .limits-panel { padding: 10px 12px; margin: 8px 0; }
   .page-break { page-break-before: always; break-before: page; }
   .recall-q { margin-bottom: 8px; }
