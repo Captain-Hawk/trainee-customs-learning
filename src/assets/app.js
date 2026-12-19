@@ -104,8 +104,23 @@
         .replace(/"/g, "&quot;");
     }
 
+    function normQuery(str) {
+      return String(str || "")
+        .toLowerCase()
+        .replace(/[“”"'‘’]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function singularise(word) {
+      if (word.endsWith("ies") && word.length > 4) return word.slice(0, -3) + "y";
+      if (word.endsWith("es") && word.length > 4) return word.slice(0, -2);
+      if (word.endsWith("s") && word.length > 3) return word.slice(0, -1);
+      return word;
+    }
+
     input.addEventListener("input", async () => {
-      const q = input.value.trim().toLowerCase();
+      const q = normQuery(input.value);
       if (!q) {
         resultsEl.hidden = true;
         resultsEl.innerHTML = "";
@@ -113,32 +128,71 @@
         return;
       }
 
+      const qSing = singularise(q);
       const items = await getIndex();
-      const matches = items.filter((item) => {
-        const inTitle = (item.title || "").toLowerCase().includes(q);
-        const inId = (item.id || "").toLowerCase().includes(q);
-        const inGroup = (item.groupTitle || "").toLowerCase().includes(q);
-        const inSections = (item.sections || []).some((s) =>
-          String(s).toLowerCase().includes(q)
-        );
-        return inTitle || inId || inGroup || inSections;
-      });
+
+      const defMatches = [];
+      const unitMatches = [];
+
+      for (const item of items) {
+        if (item.type === "Definition") {
+          const termNorm = normQuery(item.term);
+          const formsNorm = (item.forms || []).map(normQuery);
+          const exactOrForm =
+            termNorm === q ||
+            termNorm === qSing ||
+            formsNorm.includes(q) ||
+            formsNorm.includes(qSing) ||
+            termNorm.includes(q) ||
+            formsNorm.some((f) => f.includes(q));
+          if (exactOrForm) {
+            const rank = termNorm === q || formsNorm.includes(q) || termNorm === qSing ? 0 : 1;
+            defMatches.push({ item, rank });
+          }
+        } else {
+          const inTitle = normQuery(item.title).includes(q);
+          const inId = normQuery(item.id).includes(q);
+          const inGroup = normQuery(item.groupTitle).includes(q);
+          const inSections = (item.sections || []).some((s) => normQuery(s).includes(q));
+          if (inTitle || inId || inGroup || inSections) {
+            unitMatches.push(item);
+          }
+        }
+      }
+
+      defMatches.sort((a, b) => a.rank - b.rank || a.item.term.localeCompare(b.item.term));
+      const total = defMatches.length + unitMatches.length;
 
       statusEl.textContent =
-        matches.length === 1
-          ? "1 matching unit found."
-          : `${matches.length} matching units found.`;
+        total === 1 ? "1 matching result found." : `${total} matching results found.`;
 
-      if (!matches.length) {
+      if (!total) {
         resultsEl.hidden = true;
         resultsEl.innerHTML = "";
         return;
       }
 
-      resultsEl.innerHTML = matches
+      const defHtml = defMatches
+        .map(({ item: d }) => {
+          return `<li class="alc-search-def-card" data-result-type="Definition">
+            <p class="govuk-!-margin-bottom-1">
+              <strong class="govuk-tag govuk-tag--blue">Definition</strong>
+              <strong class="govuk-!-margin-left-2">${escapeHtml(d.term)}</strong>
+            </p>
+            <p class="govuk-body govuk-!-margin-bottom-2">${escapeHtml(d.definition)}</p>
+            <p class="govuk-body-s govuk-!-margin-bottom-0">
+              ${escapeHtml(d.instrument)}, ${escapeHtml(d.section)}
+              &middot; <a class="govuk-link" href="${escapeHtml(d.glossaryUrl)}">View in glossary</a>
+              &middot; <a class="govuk-link" href="${escapeHtml(d.unitUrl)}">Open unit</a>
+            </p>
+          </li>`;
+        })
+        .join("");
+
+      const unitHtml = unitMatches
         .map((m) => {
           const secs = (m.sections || []).join(", ");
-          return `<li class="alc-search__item">
+          return `<li class="alc-search__item" data-result-type="Unit">
             <a class="govuk-link govuk-!-font-weight-bold" href="${escapeHtml(m.url)}">${escapeHtml(m.title)}</a>
             <div class="govuk-body-s govuk-!-margin-top-1 govuk-!-margin-bottom-0">
               ${escapeHtml(m.groupTitle)}${secs ? ` &middot; ${escapeHtml(secs)}` : ""}
@@ -146,7 +200,54 @@
           </li>`;
         })
         .join("");
+
+      resultsEl.innerHTML = defHtml + unitHtml;
       resultsEl.hidden = false;
+    });
+  }
+
+  function initGlossaryFilter() {
+    const input = document.getElementById("alc-glossary-filter");
+    const statusEl = document.getElementById("alc-glossary-status");
+    const listEl = document.getElementById("alc-glossary-list");
+    if (!input || !listEl) return;
+
+    const rows = Array.from(listEl.querySelectorAll("[data-glossary-item]"));
+    const headings = Array.from(listEl.querySelectorAll("[data-glossary-letter]"));
+
+    input.addEventListener("input", () => {
+      const q = input.value.trim().toLowerCase().replace(/[“”"'‘’]/g, "");
+      let shown = 0;
+      const activeLetters = new Set();
+
+      rows.forEach((row) => {
+        const hay =
+          (row.getAttribute("data-term") || "") +
+          " " +
+          (row.getAttribute("data-forms") || "") +
+          " " +
+          (row.getAttribute("data-def") || "");
+        const match = !q || hay.includes(q);
+        row.hidden = !match;
+        if (match) {
+          shown++;
+          const letter = (row.getAttribute("data-term") || "#")[0].toUpperCase();
+          activeLetters.add(letter);
+        }
+      });
+
+      headings.forEach((h) => {
+        const l = h.getAttribute("data-glossary-letter");
+        h.hidden = q ? !activeLetters.has(l) : false;
+      });
+
+      if (statusEl) {
+        statusEl.textContent = q
+          ? shown === 1
+            ? "1 matching definition."
+            : `${shown} matching definitions.`
+          : "";
+      }
     });
   }
 
@@ -203,5 +304,6 @@
     initMermaid();
     initServiceWorker();
     initTocHighlight();
+    initGlossaryFilter();
   });
 })();

@@ -1,0 +1,3250 @@
+[
+  {
+    "id": "def-customs-act-abandoned-goods",
+    "term": "abandoned goods",
+    "forms": [
+      "abandoned goods",
+      "abandoned good"
+    ],
+    "letter": "A",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“abandoned goods\" means goods which are not claimed or removed from customs control within the specified in section 61; “agent” (a) means a freight forwarding agent appointed under this Act; (aa) includes a person holding a postal service licence or a courier service licence under the Postal Services Act, appointed as freight forwarding agent under this Act; and (b) in relation to the master or owner of an aircraft or ship, includes any person who notifies the Director-General in writing that he is entitled to act as the agent and who, or on whose behalf any person authorised by him, signs any document required or permitted by customs laws to be signed by an agent;"
+  },
+  {
+    "id": "def-customs-regulations-act",
+    "term": "Act",
+    "forms": [
+      "Act",
+      "Acts"
+    ],
+    "letter": "A",
+    "instrument": "Customs Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-07",
+    "definition": "“ Act ” means the Customs Act 1988;"
+  },
+  {
+    "id": "def-excise-regulations-act",
+    "term": "Act",
+    "forms": [
+      "Act",
+      "Acts"
+    ],
+    "letter": "A",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“Act” means the Excise Act ;"
+  },
+  {
+    "id": "def-excise-act-admixed-spirit",
+    "term": "admixed spirit",
+    "forms": [
+      "admixed spirit",
+      "admixed spirits"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ admixed spirit ” means a product having an alcoholic strength of not less than 40 per cent of alcohol by volume obtained by mixing redistilled alcohol with – (a) malt whisky; and (b) odiferous substances and mixtures including alcoholic solutions;"
+  },
+  {
+    "id": "def-excise-act-admixed-wine",
+    "term": "admixed wine",
+    "forms": [
+      "admixed wine",
+      "admixed wines"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ admixed wine ” means a product having an alcoholic strength of not le ss than 1.2 per cent and not more than 18 per cent of alcohol by volume obtained by mixing wine in a proportion not exceeding 20 per cent with island wine or fruit wine or made-wine;"
+  },
+  {
+    "id": "def-customs-regulations-agreement",
+    "term": "Agreement",
+    "forms": [
+      "Agreement",
+      "Agreements"
+    ],
+    "letter": "A",
+    "instrument": "Customs Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-07",
+    "definition": "“ Agreement ” – (a) means the World Trade Organisation (WTO) Agreement; and (b) includes the General Agreement on Tariffs and Trade 1994."
+  },
+  {
+    "id": "def-excise-act-agricultural-rum",
+    "term": "agricultural rum",
+    "forms": [
+      "agricultural rum",
+      "agricultural rums"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ agricultural rum ” means a product obtained exclusively from alcoholic fermentation and distillation of sugar cane juice, having the aromatic characteristics specific to rum and a content of volatile substances equal to or exceeding 225 grams per hectolitre of alcohol of 100 per cent by volume and when bottled for consumption has a minimum alcoholic strength of 37 per cent by volume and a maximum of 50 per cent by volume;"
+  },
+  {
+    "id": "def-customs-act-aircraft",
+    "term": "aircraft",
+    "forms": [
+      "aircraft",
+      "aircrafts"
+    ],
+    "letter": "A",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"aircraft\" includes balloon, helicopter, kite, glider, airship, flying machine and any other means of aerial locomotion;"
+  },
+  {
+    "id": "def-customs-act-airport",
+    "term": "airport",
+    "forms": [
+      "airport",
+      "airports"
+    ],
+    "letter": "A",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“airport\" means such airport as may be prescribed; “approved place of loading\" and \" approved place of unloading\" means a place approved by the Director-General to be a place where goods may be loaded or unloaded, as the case may be;"
+  },
+  {
+    "id": "def-customs-regulations-airport",
+    "term": "airport",
+    "forms": [
+      "airport",
+      "airports"
+    ],
+    "letter": "A",
+    "instrument": "Customs Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-07",
+    "definition": "“ airport ” means the airport specified in the Third Schedule;"
+  },
+  {
+    "id": "def-excise-act-alcohol",
+    "term": "alcohol",
+    "forms": [
+      "alcohol",
+      "alcohols"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ alcohol ” means a product obtained by distilling a fermented liquid;"
+  },
+  {
+    "id": "def-excise-act-alcoholic-beverage",
+    "term": "alcoholic beverage",
+    "forms": [
+      "alcoholic beverage",
+      "alcoholic beverages"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ alcoholic beverage ” means a beverage having an alcoholic strength exceeding 0.5 per cent of alcohol by volume but does not include beer and spirit cooler;"
+  },
+  {
+    "id": "def-excise-act-alcoholic-products",
+    "term": "alcoholic products",
+    "forms": [
+      "alcoholic products",
+      "alcoholic product"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ alcoholic products ” means agricultural rum, compounded spirits, island recipe rum, local rum and rum;"
+  },
+  {
+    "id": "def-excise-act-alcoholic-strength",
+    "term": "alcoholic strength",
+    "forms": [
+      "alcoholic strength",
+      "alcoholic strengths"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ alcoholic strength ” means the ratio of the volume of pure alcohol present in a product at 20 degrees Celsius to the total volume of that product at the same temperature measured in accordance with the system recommended by the International Organisation of Legal Metrology;"
+  },
+  {
+    "id": "def-excise-act-anhydrous-ethanol",
+    "term": "anhydrous ethanol",
+    "forms": [
+      "anhydrous ethanol",
+      "anhydrous ethanols"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ anhydrous ethanol ” means a product, which is dehydrated, having an alcoholic strength of more than 99 per cent by volume obtained by distilling fermented molasses of sugar cane;"
+  },
+  {
+    "id": "def-excise-act-aperitif",
+    "term": "aperitif",
+    "forms": [
+      "aperitif",
+      "aperitifs"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ aperitif ” – (a) means redistilled alcohol flavoured, aromatised or sweetened and having an alcoholic strength of not less than 15 per cent of alcohol by volume; and (b) includes cordial or liqueur;"
+  },
+  {
+    "id": "def-excise-act-apparatus",
+    "term": "apparatus",
+    "forms": [
+      "apparatus",
+      "apparatu"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ apparatus ” means any instrument, appliance, vessel, utensil, equipment or machinery used or designed or adapted for the manufacture of excisable goods and includes any part of an apparatus;"
+  },
+  {
+    "id": "def-customs-act-assessment-review-committee",
+    "term": "Assessment Review Committee",
+    "forms": [
+      "Assessment Review Committee",
+      "Assessment Review Committees"
+    ],
+    "letter": "A",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“Assessment Review Committee” means the Assessment Review Committee established under the repealed section 18 of the Mauritius Revenue Authority Act;"
+  },
+  {
+    "id": "def-customs-act-audit-based-control",
+    "term": "audit - based control",
+    "forms": [
+      "audit - based control",
+      "audit - based controls"
+    ],
+    "letter": "A",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“audit - based control” means such measures as the Director -General or the proper officer considers necessary to ascertain the accuracy and authenticity of documents through the examination of relevant books, records, computers, electronic devices and commercial data held by an importer, an exporter, an agent or a broker;"
+  },
+  {
+    "id": "def-excise-act-audit-based-control",
+    "term": "audit-based control",
+    "forms": [
+      "audit-based control",
+      "audit-based controls"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ audit-based control ” means such measures as the Director -General or the proper officer considers necessary to ascertain the accuracy and authenticity of documents through the examination of relevant books, records, computers, electronic devices and commercial data held by an importer, an exporter or a manufacturer;"
+  },
+  {
+    "id": "def-customs-act-authority",
+    "term": "Authority",
+    "forms": [
+      "Authority",
+      "Authorities"
+    ],
+    "letter": "A",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“Authority” means the Mauritius Revenue Authority established under the Mauritius Revenue Authority Act ;"
+  },
+  {
+    "id": "def-excise-act-authority",
+    "term": "Authority",
+    "forms": [
+      "Authority",
+      "Authorities"
+    ],
+    "letter": "A",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Authority ” means the Mauritius Revenue Authority established under the Mauritius Revenue Authority Act ;"
+  },
+  {
+    "id": "def-excise-act-beer",
+    "term": "beer",
+    "forms": [
+      "beer",
+      "beers"
+    ],
+    "letter": "B",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ beer ” – (a) means a product obtained from the fermentation of malt, any other agricultural product or its derivatives or any other saccharine substance and flavoured with hops or other bitters; and (b) includes ale, porter, lager, stout or any other similar product manufactured and sold as beer;"
+  },
+  {
+    "id": "def-excise-act-blended-brandy",
+    "term": "blended brandy",
+    "forms": [
+      "blended brandy",
+      "blended brandies"
+    ],
+    "letter": "B",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ blended brandy ” means a product having an alcoholic strength of not less than 36 per cent of alcohol by volume obtained by blending brandy with redistilled alcohol;"
+  },
+  {
+    "id": "def-excise-act-blended-gin",
+    "term": "blended gin",
+    "forms": [
+      "blended gin",
+      "blended gins"
+    ],
+    "letter": "B",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ blended gin ” means a product having an alcoholic strength of not less than 37 per cent of alcohol by volume obtained by blending gin with redistilled alcohol;"
+  },
+  {
+    "id": "def-excise-act-blended-mogas",
+    "term": "blended mogas",
+    "forms": [
+      "blended mogas",
+      "blended moga"
+    ],
+    "letter": "B",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ blended mogas ” means a product obtained by blending anhydrous ethanol with mogas;"
+  },
+  {
+    "id": "def-excise-act-blended-whisky",
+    "term": "blended whisky",
+    "forms": [
+      "blended whisky",
+      "blended whiskies"
+    ],
+    "letter": "B",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ blended whisky ” means a product having an alcoholic strength of not less than 40 per cent of alcohol by volume obtained by blending a number of distillates each of which separately is entitled to the description of whisky;"
+  },
+  {
+    "id": "def-customs-act-bonded-vehicle",
+    "term": "bonded vehicle",
+    "forms": [
+      "bonded vehicle",
+      "bonded vehicles"
+    ],
+    "letter": "B",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“bonded vehicle” has the same meaning as in regulation 14A (2) of the Customs Regulations 1989;"
+  },
+  {
+    "id": "def-customs-act-bonded-warehouse",
+    "term": "bonded warehouse",
+    "forms": [
+      "bonded warehouse",
+      "bonded warehouses"
+    ],
+    "letter": "B",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"bonded warehouse\" means any place whether building, store, shed, yard, dock, storage tank, showroom or other premises, approved by the Director-General in which goods entered to be warehoused may be lodged, kept or secured pending payment of duty, excise duty or taxes; and includes any central bonded warehouse;"
+  },
+  {
+    "id": "def-excise-act-bottling-premises",
+    "term": "bottling premises",
+    "forms": [
+      "bottling premises",
+      "bottling premise"
+    ],
+    "letter": "B",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ bottling premises ” means premises in a factory approved by the Director -General for the manufacture and bottling of liquor and alcoholic products;"
+  },
+  {
+    "id": "def-excise-act-brandy",
+    "term": "brandy",
+    "forms": [
+      "brandy",
+      "brandies"
+    ],
+    "letter": "B",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ brandy ” means a prod uct having an alcoholic strength of not less than 36 per cent of alcohol by volume obtained by distilling fermented grape juice wine, wine, or wine lees, fruit wine or fruit wine lees ;"
+  },
+  {
+    "id": "def-excise-act-brewer",
+    "term": "brewer",
+    "forms": [
+      "brewer",
+      "brewers"
+    ],
+    "letter": "B",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ brewer ” means a person licensed to carry on the business authorised a s specified in Part I of the Second Schedule;"
+  },
+  {
+    "id": "def-customs-act-broker",
+    "term": "broker",
+    "forms": [
+      "broker",
+      "brokers"
+    ],
+    "letter": "B",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“broker\" means a licensed customs house broker appointed under this Act;"
+  },
+  {
+    "id": "def-customs-act-by-authority",
+    "term": "by authority",
+    "forms": [
+      "by authority",
+      "by authorities"
+    ],
+    "letter": "B",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“by authority\" means by the authority of the Director-General;"
+  },
+  {
+    "id": "def-excise-act-can",
+    "term": "can",
+    "forms": [
+      "can",
+      "cans"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ can ” means a container of any shape or size manufactured from any m etal or metal alloy;"
+  },
+  {
+    "id": "def-excise-act-cane-spirit",
+    "term": "cane spirit",
+    "forms": [
+      "cane spirit",
+      "cane spirits"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ cane spirit ” means a product having an alcoholic strength of not less than 33 nor more than 50 per cent of alcohol by volume obtained by adding flavours or essences to redistilled alcohol produced from sugar cane or its derivatives;"
+  },
+  {
+    "id": "def-customs-act-cargo",
+    "term": "cargo",
+    "forms": [
+      "cargo",
+      "cargos"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“cargo\" includes all goods imported or exported in any aircraft or ship other than such goods as are required as stores for consumption or use by or for the aircraft or ship, its master, crew and passengers and the bona fide personal accompanied baggage of such passengers, crew and master;"
+  },
+  {
+    "id": "def-excise-act-cask",
+    "term": "cask",
+    "forms": [
+      "cask",
+      "casks"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ cask ” means a container of not less than 10 litres approved by the Director -General for use in a factory;"
+  },
+  {
+    "id": "def-excise-act-cctv-system",
+    "term": "CCTV system",
+    "forms": [
+      "CCTV system",
+      "CCTV systems"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ CCTV system ” means a closed circuit television system;"
+  },
+  {
+    "id": "def-excise-regulations-certificate-of-age",
+    "term": "certificate of age",
+    "forms": [
+      "certificate of age",
+      "certificate of ages"
+    ],
+    "letter": "C",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“certificate of age” means a certificate issued under regulation 80A and specifying the age of matured rum, matured agricultural rum or matured local rum;"
+  },
+  {
+    "id": "def-excise-regulations-certificate-of-conformity",
+    "term": "certificate of conformity",
+    "forms": [
+      "certificate of conformity",
+      "certificate of conformities"
+    ],
+    "letter": "C",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“certificate of conformity”, in relation to regulation 99E, means a certificate specifying the energy consumption of an electrical appliance based on the standard load or energy efficiency index or energy efficiency ratio or seasonal energy efficiency ratio, as the case may be, in accordance with the appropriate MS;"
+  },
+  {
+    "id": "def-excise-regulations-chief-government-analyst",
+    "term": "Chief Government Analyst",
+    "forms": [
+      "Chief Government Analyst",
+      "Chief Government Analysts"
+    ],
+    "letter": "C",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“Chief Government Analyst” means the Chief Government Analyst of the Ministry responsible for the subject of health;"
+  },
+  {
+    "id": "def-excise-act-cider",
+    "term": "cider",
+    "forms": [
+      "cider",
+      "ciders"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ cider ” means an alcoholic beverage made from the fermentation of apples or concentrated apple juice having an alcoholic strength of not less than 2.5 per cent and not more than 13 per cent of alcohol by volume;"
+  },
+  {
+    "id": "def-excise-act-classic-or-vintage-motor-car",
+    "term": "classic or vintage motor car",
+    "forms": [
+      "classic or vintage motor car",
+      "classic or vintage motor cars"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ classic or vintage motor car ” has the same meaning as in the Road Traffic Act;"
+  },
+  {
+    "id": "def-customs-act-clearance",
+    "term": "clearance",
+    "forms": [
+      "clearance",
+      "clearances"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“clearance” means the accomplishment of customs and other Government agencies formalities necessary to allow goods to enter for home consumption, to be exported or to be placed under another customs procedure;"
+  },
+  {
+    "id": "def-excise-act-co-2",
+    "term": "CO 2",
+    "forms": [
+      "CO 2",
+      "CO 2s"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ CO 2 ” means carbon dioxide;"
+  },
+  {
+    "id": "def-excise-act-co-2-emission",
+    "term": "CO 2 emission",
+    "forms": [
+      "CO 2 emission",
+      "CO 2 emissions"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ CO 2 emission ” means the average combined measurement of carbon dioxide (CO 2 ) measured in grammes per kilometre;"
+  },
+  {
+    "id": "def-excise-act-co-2-levy",
+    "term": "CO 2 levy",
+    "forms": [
+      "CO 2 levy",
+      "CO 2 levies"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ CO 2 levy ” means the CO 2 levy referred to in section 3C;"
+  },
+  {
+    "id": "def-excise-act-co-2-rebate",
+    "term": "CO 2 rebate",
+    "forms": [
+      "CO 2 rebate",
+      "CO 2 rebates"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ CO 2 rebate ” means the CO 2 rebate referred to in section 3C;"
+  },
+  {
+    "id": "def-excise-act-co-2-threshold",
+    "term": "CO 2 threshold",
+    "forms": [
+      "CO 2 threshold",
+      "CO 2 thresholds"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ CO 2 threshold ” means the CO 2 threshold referred to in Sub-Part B of Part III of the First Schedule;"
+  },
+  {
+    "id": "def-customs-act-coastwise-trade",
+    "term": "coastwise trade",
+    "forms": [
+      "coastwise trade",
+      "coastwise trades"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“coastwise trade\" means the trade by air or by sea from any one part of Mauritius to any other part;"
+  },
+  {
+    "id": "def-customs-act-commission-agent",
+    "term": "commission agent",
+    "forms": [
+      "commission agent",
+      "commission agents"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“commission agent\" means a licensed person appointed under this Act; “container” (a) means an article of transport equipment - (i) of a permanent character and strong enough to be suitable for repeated use; (ii) specially designed to facilitate the carriage of goods by one or more modes of transport without intermediate reloading; (iii) fitted with devices permitting its ready handling, particularly its transfer from one mode of transport to another; (iv) so designed as to be easy to fill and empty; (v) having an internal volume of one cubic metre or more; and (b) includes the normal accessories and equipment of the container when imported with the container; (c) excludes vehicles and conventional packing;"
+  },
+  {
+    "id": "def-excise-act-commissioner",
+    "term": "Commissioner",
+    "forms": [
+      "Commissioner",
+      "Commissioners"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Commissioner ” means the Commissioner of Police; Committee – Deleted by Finance Act 23 of 2001 Committee – Deleted by MRA Act 33 of 2004"
+  },
+  {
+    "id": "def-excise-act-composite-licence",
+    "term": "composite licence",
+    "forms": [
+      "composite licence",
+      "composite licences"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ composite licence ” means a combination of licences specified in column 1 of Part I of the Second Schedule;"
+  },
+  {
+    "id": "def-excise-act-compounded-spirits",
+    "term": "compounded spirits",
+    "forms": [
+      "compounded spirits",
+      "compounded spirit"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ compounded spirits ” means rum, local rum or agricultural rum compounded into a product of a different flavour, taste or colour and having an alcoholic strength of not less than 37 per cent and not more than 50 per cent of alcohol by volume;"
+  },
+  {
+    "id": "def-excise-act-comptroller",
+    "term": "Comptroller",
+    "forms": [
+      "Comptroller",
+      "Comptrollers"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Comptroller ” –"
+  },
+  {
+    "id": "def-excise-act-cordial",
+    "term": "cordial",
+    "forms": [
+      "cordial",
+      "cordials"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "\" cordial \" means a product having an alcoholic strength of not less than 15 per cent of alcohol by volume obtained by - (a) adding sugar, honey or other natural sweeteners, provided that their mixtures when added in the manufacture shall have a sugar content, expressed as invert sugar, of at least 50 grams per litre; and (b) distilling or mixing ethyl alcohol or distilled spirits with lime juice or any fruit juice, and which is labelled as such;"
+  },
+  {
+    "id": "def-excise-act-cosmetic",
+    "term": "cosmetic",
+    "forms": [
+      "cosmetic",
+      "cosmetics"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ cosmetic ” means a toilet preparation containing alcohol; “ country liquor ”"
+  },
+  {
+    "id": "def-excise-act-cosmetic-2",
+    "term": "cosmetic",
+    "forms": [
+      "cosmetic",
+      "cosmetics"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ cosmetic ” means a toilet preparation containing alcohol;"
+  },
+  {
+    "id": "def-customs-act-country-of-export",
+    "term": "country of export",
+    "forms": [
+      "country of export",
+      "country of exports"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“country of export” means – (a) the country from which goods are shipped directly to Mauritius; or (b) the country from which goods are exported to Mauritius and passing through any other country on their voyage to Mauritius whether transhipped in that other country or not;"
+  },
+  {
+    "id": "def-customs-act-crew",
+    "term": "crew",
+    "forms": [
+      "crew",
+      "crews"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“crew\" includes every person, other than the master, employed or engaged in any capacity on board any aircraft or ship;"
+  },
+  {
+    "id": "def-customs-act-customs",
+    "term": "Customs",
+    "forms": [
+      "Customs",
+      "Custom"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"Customs\" means the Customs and Excise Department;"
+  },
+  {
+    "id": "def-customs-act-customs-area",
+    "term": "customs area",
+    "forms": [
+      "customs area",
+      "customs areas"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“customs area\", in respect of a port or an airport, means an area approved by the Director - General for the landing of passengers and the deposit of goods subject to customs control;"
+  },
+  {
+    "id": "def-customs-act-customs-control",
+    "term": "customs control",
+    "forms": [
+      "customs control",
+      "customs controls"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“customs control\" means any measure app lied to ensure compliance with the laws and regulations, the enforcement of which is the responsibility of Customs;"
+  },
+  {
+    "id": "def-excise-act-customs-control",
+    "term": "customs control",
+    "forms": [
+      "customs control",
+      "customs controls"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ customs control ” has the same meaning as in the Customs Act ;"
+  },
+  {
+    "id": "def-excise-act-customs-duty",
+    "term": "customs duty",
+    "forms": [
+      "customs duty",
+      "customs duties"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ customs duty ” means the duty leviable under the Customs Tariff Act;"
+  },
+  {
+    "id": "def-customs-act-customs-laws",
+    "term": "customs laws",
+    "forms": [
+      "customs laws",
+      "customs law"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“customs laws” – (a) means this Act; and (b) includes – (i) the Customs Tariff Act; (ii) the Excise Act; and (iii) any other enactment relating to customs control or to a tax;"
+  },
+  {
+    "id": "def-excise-act-customs-laws",
+    "term": "customs laws",
+    "forms": [
+      "customs laws",
+      "customs law"
+    ],
+    "letter": "C",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ customs laws ” has the same meaning as in the Customs Act;"
+  },
+  {
+    "id": "def-customs-act-customs-warehouse",
+    "term": "customs warehouse",
+    "forms": [
+      "customs warehouse",
+      "customs warehouses"
+    ],
+    "letter": "C",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“customs warehouse\" means any place belonging or rented to the Authority, and used as a customs warehouse for the deposit of goods, including abandoned, seized or forfeited goods, pending the payment of duty, excise duty and taxes or charges payable or pending the disposal of such goods, in accordance with any enactment in force;"
+  },
+  {
+    "id": "def-customs-act-deferred-duty-and-tax-scheme",
+    "term": "Deferred Duty and Tax Scheme",
+    "forms": [
+      "Deferred Duty and Tax Scheme",
+      "Deferred Duty and Tax Schemes"
+    ],
+    "letter": "D",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“Deferred Duty and Tax Scheme” means such scheme as may be prescribed, whereby any shop under that scheme may - (a) export goods without payment of duty, excise duty and taxes; and (b) sell goods - (i) mainly to visitors, to a duty-free shop or to another shop under that scheme, to a departing citizen of Mauritius, to a diplomatic agent, or to a master or member of a crew leaving for a foreign port or airport, without payment of duty, excise duty or taxes; and (ii) to other persons upon payment of duty, excise duty or taxes;"
+  },
+  {
+    "id": "def-excise-act-denatured-alcohol",
+    "term": "denatured alcohol",
+    "forms": [
+      "denatured alcohol",
+      "denatured alcohols"
+    ],
+    "letter": "D",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ denatured alcohol ” means heating and lighting alcohol, power alcohol (red), power alcohol (white) and combustible fuel obtained by denaturing alcohol with such materials and in such manner as may be prescribed;"
+  },
+  {
+    "id": "def-customs-act-departing-citizen-of-mauritius",
+    "term": "departing citizen of Mauritius",
+    "forms": [
+      "departing citizen of Mauritius",
+      "departing citizen of Mauritiu"
+    ],
+    "letter": "D",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“departing citizen of Mauritius” means a citizen of Mauritius who holds – (a) a valid passport; and (b) a valid ticket for travel by air or sea to a foreign airport or port;"
+  },
+  {
+    "id": "def-customs-act-director-general",
+    "term": "Director - General",
+    "forms": [
+      "Director - General",
+      "Director - Generals"
+    ],
+    "letter": "D",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“Director - General” means the Director -General of the Authority;"
+  },
+  {
+    "id": "def-excise-act-director-general",
+    "term": "Director-General",
+    "forms": [
+      "Director-General",
+      "Director-Generals"
+    ],
+    "letter": "D",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Director-General ” means the Director General of the Authority;"
+  },
+  {
+    "id": "def-excise-act-distilled-gin",
+    "term": "distilled gin",
+    "forms": [
+      "distilled gin",
+      "distilled gins"
+    ],
+    "letter": "D",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ distilled gin ” – (a) means a product having an alcoholic strength of not less than 37.5 per cent of alcohol by volume - (i) produced by redistilling organoleptically alcohol produced from agricultural raw materials other than grains in the presence of juniper berries and of other natural botanicals provided that the juniper taste is predominant; or (ii) the mixture of the product of such distillation and alcohol with natural and/or nature-identical flavouring substances and/or flavouring preparations; but (b) does not include a product obtained simply by adding essences or flavourings to the alcohol;"
+  },
+  {
+    "id": "def-excise-act-distiller-bottler",
+    "term": "distiller-bottler",
+    "forms": [
+      "distiller-bottler",
+      "distiller-bottlers"
+    ],
+    "letter": "D",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ distiller-bottler ” means a person licensed to carry on the business authorised as specified in Part I of the Second Schedule;"
+  },
+  {
+    "id": "def-excise-act-distillery",
+    "term": "distillery",
+    "forms": [
+      "distillery",
+      "distilleries"
+    ],
+    "letter": "D",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ distillery ” means premises in a factory approved by the Director -General for the distillation of a fermented liquid into alcohol or for the re-distillation of alcohol;"
+  },
+  {
+    "id": "def-customs-act-document",
+    "term": "document",
+    "forms": [
+      "document",
+      "documents"
+    ],
+    "letter": "D",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“document” includes – (a) a book of account, a record, a bank statement, an invoice, a bill of lading, a bill of entry, a contract or an agreement; and (b) any information or data stored on a mechanical or electronic data storage device, together with access to the technology, enabling information in electronic form to be retrieved;"
+  },
+  {
+    "id": "def-excise-act-document",
+    "term": "document",
+    "forms": [
+      "document",
+      "documents"
+    ],
+    "letter": "D",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ document ” has the same meaning as in the Customs Act;"
+  },
+  {
+    "id": "def-customs-act-drawback",
+    "term": "drawback",
+    "forms": [
+      "drawback",
+      "drawbacks"
+    ],
+    "letter": "D",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"drawback\" means a refund of all or part of any duty or excise duty paid in respect of goods exported or used in a manner or for a purpose prescribed as a condition for granting drawback; \"dutiable goods\" include all goods subject to any duty, excise duty, taxes or related charges;"
+  },
+  {
+    "id": "def-excise-act-drug",
+    "term": "drug",
+    "forms": [
+      "drug",
+      "drugs"
+    ],
+    "letter": "D",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ drug ” means a medicinal preparation containing alcohol and prepared accordin g to formulae laid down in the British Pharmacopeia or the French Codex, or according to specifications approved by the Permanent Secretary;"
+  },
+  {
+    "id": "def-customs-act-duty",
+    "term": "duty",
+    "forms": [
+      "duty",
+      "duties"
+    ],
+    "letter": "D",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“duty” - (a) means any duty leviable under this Act and the Customs Tariff Act; and (b) includes - (i) any special duty or surcharge; (ii) any penalty and interest;"
+  },
+  {
+    "id": "def-customs-act-duty-free-shop",
+    "term": "duty-free shop",
+    "forms": [
+      "duty-free shop",
+      "duty-free shops"
+    ],
+    "letter": "D",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“ duty-free shop” means a shop, at a port or an airport, approved by the Director - General, for the sale of goods – (a) free of duty, excise duty or taxes to – (i) a passenger leaving for, or arriving from, a foreign port or airport; (ii) a master or member of a crew leaving for a foreign port or airport; (iii) another duty-free shop; (iv) a shop under the Deferred Duty and Tax Scheme; or (v) a Customs-Approved Storeroom; or (b) to any other person on payment of duty, excise duty or taxes, on such terms and conditions as may be prescribed; “ duty paid value”"
+  },
+  {
+    "id": "def-excise-regulations-effective-date",
+    "term": "effective date",
+    "forms": [
+      "effective date",
+      "effective dates"
+    ],
+    "letter": "E",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“effective date” means the date by whic h all required documents, information or samples are submitted;"
+  },
+  {
+    "id": "def-excise-regulations-election",
+    "term": "election",
+    "forms": [
+      "election",
+      "elections"
+    ],
+    "letter": "E",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“election” has the same meaning as in the Representation of the People Act;"
+  },
+  {
+    "id": "def-excise-regulations-electrical-appliance",
+    "term": "electrical appliance",
+    "forms": [
+      "electrical appliance",
+      "electrical appliances"
+    ],
+    "letter": "E",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“electrical appliance” means an appliance specified in Part IV of the First Schedule to the Act; “excise stamp” mea ns the excise stamp referred to in regulation 99A (4);"
+  },
+  {
+    "id": "def-customs-act-eligible-vessel",
+    "term": "eligible vessel",
+    "forms": [
+      "eligible vessel",
+      "eligible vessels"
+    ],
+    "letter": "E",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“eligible vessel” means – (a) any fishing vessel bound for a fishing expedition on the high seas; (b) any vessel bound for a foreign port; (c) any vessel bound for any island comprised in the State of Mauritius; (d) any vessel which, for such reasons as are considered appropriate by the Director-General of the Mauritius Ports Authority and the Director-General, remains within the limits of the port; or (e) vessel involved in the supply of bunker fuel;"
+  },
+  {
+    "id": "def-excise-act-entry",
+    "term": "entry",
+    "forms": [
+      "entry",
+      "entries"
+    ],
+    "letter": "E",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ entry ” means a declaration made by a manufacturer in such manner and in such form as may be approved by the Director-General for the purposes of section 4;"
+  },
+  {
+    "id": "def-customs-act-excise-duty",
+    "term": "excise duty",
+    "forms": [
+      "excise duty",
+      "excise duties"
+    ],
+    "letter": "E",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“excise duty” means the excise duty chargeable under the Excise Act on the excisable goods specified in Part I of the First Schedule to that Act;"
+  },
+  {
+    "id": "def-excise-act-excise-duty",
+    "term": "excise duty",
+    "forms": [
+      "excise duty",
+      "excise duties"
+    ],
+    "letter": "E",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ excise duty ” – (a) means the excise duty specified in section 3; and (b) includes any penalty or interest; “ excisable goods ” means goods specified in the First Schedule;"
+  },
+  {
+    "id": "def-excise-act-excise-seal",
+    "term": "excise seal",
+    "forms": [
+      "excise seal",
+      "excise seals"
+    ],
+    "letter": "E",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ excise seal ” means a seal, cap, label or other device approved by the Director-General;"
+  },
+  {
+    "id": "def-excise-act-excise-warehouse",
+    "term": "excise warehouse",
+    "forms": [
+      "excise warehouse",
+      "excise warehouses"
+    ],
+    "letter": "E",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ excise warehouse ” means premises, whether or not in a factory approved by the Director-General for the deposit of excisable goods;"
+  },
+  {
+    "id": "def-customs-act-export",
+    "term": "export",
+    "forms": [
+      "export",
+      "exports"
+    ],
+    "letter": "E",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“export\" means to take or cause to be taken out of Mauritius;"
+  },
+  {
+    "id": "def-excise-act-export",
+    "term": "export",
+    "forms": [
+      "export",
+      "exports"
+    ],
+    "letter": "E",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ export ” has the same meaning as in the Customs Act ;"
+  },
+  {
+    "id": "def-customs-act-exporter",
+    "term": "exporter",
+    "forms": [
+      "exporter",
+      "exporters"
+    ],
+    "letter": "E",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“exporter\" - (a) means any person by whom any goods, whether previously imported or not, are exported; (b) includes the owner of such goods or any person acting on his behalf;"
+  },
+  {
+    "id": "def-excise-act-factory",
+    "term": "factory",
+    "forms": [
+      "factory",
+      "factories"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ factory ” – (a) means premises approved by the Director-General in which excisable goods may be manufactured, stored or sold by wholesale; and (b) includes the storeroom and the excise warehouse of a factory;."
+  },
+  {
+    "id": "def-customs-act-foreign-port",
+    "term": "foreign port",
+    "forms": [
+      "foreign port",
+      "foreign ports"
+    ],
+    "letter": "F",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"foreign port\" means any place in a country, other than Mauritius, to which aircraft or ships may have access;"
+  },
+  {
+    "id": "def-excise-act-formula",
+    "term": "formula",
+    "forms": [
+      "formula",
+      "formulas"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ formula ” means the formula specified in Sub -Part B of Part III of the First Schedule;"
+  },
+  {
+    "id": "def-excise-act-fortified-admixed-wine",
+    "term": "fortified admixed wine",
+    "forms": [
+      "fortified admixed wine",
+      "fortified admixed wines"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ fortified admixed wine ” means a product having an alcoholic strength of not more than 24 per cent of alcohol by volume obtained by adding spirits of not less than 50 per cent of alcohol by volume to admixed wine; “ fortified country liquor ”"
+  },
+  {
+    "id": "def-excise-act-fortified-fruit-wine",
+    "term": "fortified fruit wine",
+    "forms": [
+      "fortified fruit wine",
+      "fortified fruit wines"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ fortified fruit wine ” means a product having an alcoholic strength of not more than 24 per cent of alcohol by volume and obtained by adding spirits of not less than 50 per cent of alcohol by volume to fruit wine;"
+  },
+  {
+    "id": "def-excise-act-fortified-island-wine",
+    "term": "fortified island wine",
+    "forms": [
+      "fortified island wine",
+      "fortified island wines"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ fortified island wine ” means a product having an alcoholic strength of not more than 24 per cent of alcohol by volume obtained by adding spirits of not less than 50 per cent of alcohol by volume to island wine;"
+  },
+  {
+    "id": "def-excise-act-fortified-made-wine",
+    "term": "fortified made wine",
+    "forms": [
+      "fortified made wine",
+      "fortified made wines"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ fortified made wine ” means a product having an alcoholic strengt h of not more than 24 per cent of alcohol by volume obtained by adding spirits of not less than 50 per cent of alcohol by volume to made wine;"
+  },
+  {
+    "id": "def-excise-act-fortified-wine",
+    "term": "fortified wine",
+    "forms": [
+      "fortified wine",
+      "fortified wines"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ fortified wine ” means a product having an alcoholic strength of not more than 24 per cent of alcohol by volume obtained by adding spirits of not less than 50 per cent of alcohol by volume to wine;"
+  },
+  {
+    "id": "def-customs-act-freeport-zone",
+    "term": "freeport zone",
+    "forms": [
+      "freeport zone",
+      "freeport zones"
+    ],
+    "letter": "F",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“freeport zone” - has the same meaning as in the Freeport Act"
+  },
+  {
+    "id": "def-excise-act-fruit-wine",
+    "term": "fruit wine",
+    "forms": [
+      "fruit wine",
+      "fruit wines"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ fruit wine ” means a product having an alcoholic strength of not less than 1.2 per cent and not more than 18 per cent of alcohol by volume obtained from the fermentation of any fresh fruit or fruit must, whether condensed or concentrated, other than grape must, fresh grapes or sound grapes;"
+  },
+  {
+    "id": "def-excise-act-furfuraldehyde",
+    "term": "furfuraldehyde",
+    "forms": [
+      "furfuraldehyde",
+      "furfuraldehydes"
+    ],
+    "letter": "F",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ furfuraldehyde ” means the chemical organic substance known under that name or as furfural, furfurol or pyromucic aldehyde;"
+  },
+  {
+    "id": "def-excise-act-gin",
+    "term": "gin",
+    "forms": [
+      "gin",
+      "gins"
+    ],
+    "letter": "G",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ gin ” means a product having an alcoholic strength of not less than 37.5 per cent of alcohol by volume obtained by flavouring redistilled alcohol produced from the distillation of grains with or over juniper berries and other aromatics, or with or over extracts derived from infusions, percolations or maceration of such materials; “ gin concentrate ”"
+  },
+  {
+    "id": "def-excise-act-golden-agricultural-rum",
+    "term": "golden agricultural rum",
+    "forms": [
+      "golden agricultural rum",
+      "golden agricultural rums"
+    ],
+    "letter": "G",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ golden agricultural rum” means agricultural rum which has been placed in a wooden cask for a period of at least 3 months but not exceeding 23 months and, when bottled for consumption in Mauritius, has an alcoholic strength of not less than 37 per cent nor more than 55 per cent of alcohol by volume;"
+  },
+  {
+    "id": "def-excise-act-golden-local-rum",
+    "term": "golden local rum",
+    "forms": [
+      "golden local rum",
+      "golden local rums"
+    ],
+    "letter": "G",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ golden local rum ” means local rum which has been placed in a wooden cask for a period of at least 3 months but not exceeding 23 months and when bottled for consumption in Mauritius, has an alcoholic strength of not less than 37 per cent nor more than 55 per cent of alcohol by volume;"
+  },
+  {
+    "id": "def-excise-act-golden-rum",
+    "term": "golden rum",
+    "forms": [
+      "golden rum",
+      "golden rums"
+    ],
+    "letter": "G",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ golden rum ” means rum which has been placed in a wooden cask for a period of at l east 3 months but not exceeding 23 months and when bottled for consumption in Mauritius, has an alcoholic strength of not less than 37 per cent nor more than 55 per cent of alcohol by volume;"
+  },
+  {
+    "id": "def-customs-act-goods",
+    "term": "goods",
+    "forms": [
+      "goods",
+      "good"
+    ],
+    "letter": "G",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“goods\" includes, unless otherwise specified in this Act, all kinds of articles, wares, merchandise, animals and movable property of any kind whatsoever, whether for sale or not;"
+  },
+  {
+    "id": "def-customs-regulations-goods-of-the-same-class-or-kind",
+    "term": "goods of the same class or kind",
+    "forms": [
+      "goods of the same class or kind",
+      "goods of the same class or kinds"
+    ],
+    "letter": "G",
+    "instrument": "Customs Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-07",
+    "definition": "“ goods of the same class or kind ” – (a) means goods which fall within a group or range of goods produced by a particular industry or industry sector; and (b) includes identical or similar goods."
+  },
+  {
+    "id": "def-customs-act-goods-under-drawback",
+    "term": "goods under drawback",
+    "forms": [
+      "goods under drawback",
+      "goods under drawbacks"
+    ],
+    "letter": "G",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“goods under drawback\" means any goods in relation to which a claim for drawback has been made;"
+  },
+  {
+    "id": "def-excise-regulations-guidelines",
+    "term": "guidelines",
+    "forms": [
+      "guidelines",
+      "guideline"
+    ],
+    "letter": "G",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“guidelines” means guidelines issued by the Director -General – (a) setting out the requirements for, the applicable law relating to, and the procedures for, an application for the issue, renewal or transfer of a licence; (b) listing all fees leviable under these regulations; (c) available for consultation at the Authority; (d) posted on the website of the Authority; and (e) listing all businesses for which a licence is required; “home consumption” m eans for use on the local market; [ “local authority” ] - Definition revoked"
+  },
+  {
+    "id": "def-customs-regulations-house-manifest",
+    "term": "house manifest",
+    "forms": [
+      "house manifest",
+      "house manifests"
+    ],
+    "letter": "H",
+    "instrument": "Customs Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-07",
+    "definition": "“ house manifest ” means a list of information treated as a cargo manifest for the house waybills associated with the freight forwa rder’s consolidation;"
+  },
+  {
+    "id": "def-excise-act-hydrous-ethanol",
+    "term": "hydrous ethanol",
+    "forms": [
+      "hydrous ethanol",
+      "hydrous ethanols"
+    ],
+    "letter": "H",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ hydrous ethanol ” means a product, which is not dehydrated, having an alcoholic strength of more than 99 per cent by volume obtained by distilling fermented molasses of sugar cane;"
+  },
+  {
+    "id": "def-customs-act-import",
+    "term": "import",
+    "forms": [
+      "import",
+      "imports"
+    ],
+    "letter": "I",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“import\" means to bring or to cause to be brought into Mauritius from any country;"
+  },
+  {
+    "id": "def-excise-act-import",
+    "term": "import",
+    "forms": [
+      "import",
+      "imports"
+    ],
+    "letter": "I",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ import ” has the same meaning as in the Customs Act ;"
+  },
+  {
+    "id": "def-excise-act-import-permit",
+    "term": "import permit",
+    "forms": [
+      "import permit",
+      "import permits"
+    ],
+    "letter": "I",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ import permit ” has the same meaning as in the Consumer Protection (Control of Imports) Regulations 1999;"
+  },
+  {
+    "id": "def-customs-act-importer",
+    "term": "importer",
+    "forms": [
+      "importer",
+      "importers"
+    ],
+    "letter": "I",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"importer\", in relation to any goods at the time of import, includes the owner of the goods or his agent or any other person for the time being possessed of or beneficially interested in the goods;"
+  },
+  {
+    "id": "def-excise-act-inspection-certificate",
+    "term": "inspection certificate",
+    "forms": [
+      "inspection certificate",
+      "inspection certificates"
+    ],
+    "letter": "I",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ inspection certificate ” means the inspection certificate referred to in the Consumer Protection (Control of Imports) Regulations 1999;"
+  },
+  {
+    "id": "def-customs-act-inward-processing",
+    "term": "inward processing",
+    "forms": [
+      "inward processing",
+      "inward processings"
+    ],
+    "letter": "I",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“inward processing” means the customs procedure under which goods can be imported conditionally relieved from payment of duty, excise duty and taxes, where such goods are intended for manufacturing, processing or repair and subsequent exportation;"
+  },
+  {
+    "id": "def-excise-act-island-recipe-rum",
+    "term": "island recipe rum",
+    "forms": [
+      "island recipe rum",
+      "island recipe rums"
+    ],
+    "letter": "I",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ island recipe rum ” means a product having an alcoholic strength of not less than 30 per cent and not more than 40 per cent of alcohol by volume and obtained by mixing agricultural rum, rum or local rum with fruits, sugar, spices with or without flavouring substances;"
+  },
+  {
+    "id": "def-excise-act-island-wine",
+    "term": "island wine",
+    "forms": [
+      "island wine",
+      "island wines"
+    ],
+    "letter": "I",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ island wine ” means a product having an alcoholic strength of not less tha n 1.2 per cent and not more than 18 per cent of alcohol by volume obtained from the fermentation of sugar;"
+  },
+  {
+    "id": "def-excise-act-leaf-tobacco",
+    "term": "leaf tobacco",
+    "forms": [
+      "leaf tobacco",
+      "leaf tobaccos"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ leaf tobacco ” means tobacco leaves which are being or have been cured but which have not undergone any other process to render them fit for the manufacture of tobacco products;"
+  },
+  {
+    "id": "def-customs-act-levy",
+    "term": "levy",
+    "forms": [
+      "levy",
+      "levies"
+    ],
+    "letter": "L",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“levy” -"
+  },
+  {
+    "id": "def-excise-act-licence",
+    "term": "licence",
+    "forms": [
+      "licence",
+      "licences"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ licence ” means a licence specified in column 1 of the Second Schedule and includes a composite licence;"
+  },
+  {
+    "id": "def-excise-act-licence-fee",
+    "term": "licence fee",
+    "forms": [
+      "licence fee",
+      "licence fees"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ licence fee ”, in relation to a licence, means the fee corresponding to the licence and to the business authorised as specified in columns 2 and 3 respectively of the Second Schedule;"
+  },
+  {
+    "id": "def-excise-act-licensed-premises",
+    "term": "licensed premises",
+    "forms": [
+      "licensed premises",
+      "licensed premise"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ licensed premises ” means premises, other than a factory, on which a licensee is authorised to carry on his business;"
+  },
+  {
+    "id": "def-excise-act-licensee",
+    "term": "licensee",
+    "forms": [
+      "licensee",
+      "licensees"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ licensee ” means the holder of a licence and includes a person whose name is endorsed on a licence under section 13 (4);"
+  },
+  {
+    "id": "def-excise-act-licensing-authority",
+    "term": "licensing authority",
+    "forms": [
+      "licensing authority",
+      "licensing authorities"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ licensing authority ”, in relation to a license under the Second Schedule, means the Director - General;"
+  },
+  {
+    "id": "def-excise-act-liqueur",
+    "term": "liqueur",
+    "forms": [
+      "liqueur",
+      "liqueurs"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ liqueur ” means a product having an alcoholic strength of not less than 15 per cent of alcohol by volume obtained by – (a) adding sugar, honey or other natural sweeteners, provided that their mixtures when added in the manufacture – (i) shall have a minimum sugar content, expressed as invert sugar, of – (A) 70 grams per litre for cherry liqueurs, the ethyl alcohol of which consists exclusively of cherry spirit; or (B) 80 grams per litre for gentian or similar liqueurs prepared with gentian or similar plants as the sole aromatic substance; or (C) 100 grams per litre, in any other case; and (ii) adding extracts or essences; and (b) distilling or mixing ethyl alcohol or distilled spirits with fruit, flowers, leaves, other botanical substances, their juices or with extracts derived by infusion, percolation or maceration of such botanical substances, or with other natural flavouring materials or cream, milk or other milk products, fruit, wine or flavoured wine, and which is labelled as such;"
+  },
+  {
+    "id": "def-excise-act-liquor",
+    "term": "liquor",
+    "forms": [
+      "liquor",
+      "liquors"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ liquor ” – (a) means any beverage having an alcoholic strength of not less than 2 per cent of alcohol by volume; but (b) does not include alcoholic products;"
+  },
+  {
+    "id": "def-excise-regulations-liquor-depot",
+    "term": "liquor depot",
+    "forms": [
+      "liquor depot",
+      "liquor depots"
+    ],
+    "letter": "L",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“liquor depot” means such premises as the Director-General may approve for use by a bottler of imported liquor;"
+  },
+  {
+    "id": "def-excise-act-local-rum",
+    "term": "local rum",
+    "forms": [
+      "local rum",
+      "local rums"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ local rum ” means a product having an alcoholic strength of not less than 37 and not more than 50 per cent of alcohol by volume obtained by diluting alcohol produced from the fermentation and distillation of sugar cane or its derivatives;"
+  },
+  {
+    "id": "def-excise-act-london-gin",
+    "term": "London gin",
+    "forms": [
+      "London gin",
+      "London gins"
+    ],
+    "letter": "L",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ London gin ” means a product having an alcoholic strength of not less than 37.5 per cent of alcohol by volume – (a) obtained from alcohol, whose flavour is introduced exclusively through the redistillation in traditional stills of ethyl alcohol in the presence of all the natural plant materials used; (b) the resultant distillate of which contains at least 70 % alcohol by volume; (c) which does not contain added sweetening exceeding 0,1 gram of sugars per litre of the final product nor colorants; (d) which does not contain any other added ingredients other than water;"
+  },
+  {
+    "id": "def-excise-act-made-wine",
+    "term": "made-wine",
+    "forms": [
+      "made-wine",
+      "made-wines"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ made-wine ” means a product having an alcoholic strength of not less than 1.2 per cent and not more than 18 per cent of alcohol by volume obtained from the fermentation of the mixture of grape must concentrate and sugar;"
+  },
+  {
+    "id": "def-customs-act-manifest",
+    "term": "manifest",
+    "forms": [
+      "manifest",
+      "manifests"
+    ],
+    "letter": "M",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“manifest” means any list of goods and passengers which is e stablished for customs purposes, by the master of an aircraft or ship or his agent;"
+  },
+  {
+    "id": "def-excise-act-manufacture",
+    "term": "manufacture",
+    "forms": [
+      "manufacture",
+      "manufactures"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ manufacture ” means make, prepare, produce, process, distil, redistill, modify, mix, blend, treat, assemble, bottle, put into containers, label or pack, excisable goods other than leaf tobacco and includes any stage in the manufacture;"
+  },
+  {
+    "id": "def-excise-act-manufacturer",
+    "term": "manufacturer",
+    "forms": [
+      "manufacturer",
+      "manufacturers"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ manufacturer ” means any person who manufactures excisable goods;"
+  },
+  {
+    "id": "def-customs-act-master",
+    "term": "master",
+    "forms": [
+      "master",
+      "masters"
+    ],
+    "letter": "M",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“master\", in relation to any aircraft or ship - (a) means the person in charge or in command of such aircraft or ship; (b) does not include a person appointed for the conduct of ships into or out of a port;"
+  },
+  {
+    "id": "def-excise-act-matured",
+    "term": "matured",
+    "forms": [
+      "matured",
+      "matureds"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ matured ” means matured in a wooden cask for a period of not less than 2 years or such other period as the Director-General may determine;"
+  },
+  {
+    "id": "def-excise-act-matured-agricultural-rum",
+    "term": "matured agricultural rum",
+    "forms": [
+      "matured agricultural rum",
+      "matured agricultural rums"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ matured agricultural rum ” means agricultural rum put to be matured which, when bottled for consumption in Mauritius, has an alcoholic strength of not less than 37 per cent and not more than 55 per cent of alcohol by volume;"
+  },
+  {
+    "id": "def-excise-act-matured-local-rum",
+    "term": "matured local rum",
+    "forms": [
+      "matured local rum",
+      "matured local rums"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ matured local rum ” means local rum put to be matured which, when bottled for consumption in Mauritius, has an alcoholic strength of not less than 37 per cent and not more than 55 per cent of alcohol by volume;"
+  },
+  {
+    "id": "def-excise-act-matured-rum",
+    "term": "matured rum",
+    "forms": [
+      "matured rum",
+      "matured rums"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ matured rum ” means rum put to be matured which, when bottled for consumption in Mauritius, has an alcoholic strength of not less than 37 per cent and not more than 55 per cent of alcohol by volume;"
+  },
+  {
+    "id": "def-customs-act-mauritius",
+    "term": "Mauritius",
+    "forms": [
+      "Mauritius",
+      "Mauritiu"
+    ],
+    "letter": "M",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"Mauritius\" –"
+  },
+  {
+    "id": "def-customs-act-mauritius-ports-authority",
+    "term": "Mauritius Ports Authority",
+    "forms": [
+      "Mauritius Ports Authority",
+      "Mauritius Ports Authorities"
+    ],
+    "letter": "M",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"Mauritius Ports Authority\" means the Mauritius Ports Authority established under the Ports Act;"
+  },
+  {
+    "id": "def-excise-regulations-mauritius-standards-bureau",
+    "term": "Mauritius Standards Bureau",
+    "forms": [
+      "Mauritius Standards Bureau",
+      "Mauritius Standards Bureaus"
+    ],
+    "letter": "M",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“Mauritius Standards Bureau” means the Mauritius Standards Bureau established under the Mauritius Standards Bureau Act;"
+  },
+  {
+    "id": "def-excise-act-medicinal-tincture",
+    "term": "medicinal tincture",
+    "forms": [
+      "medicinal tincture",
+      "medicinal tinctures"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ medicinal tincture ” – (a) means a medicinal tincture containing alcohol and prepared according to formulae laid down in the British Pharmacopeia or the French Codex, or according to specifications approved by the Permanent Secretary; but (b) does not include tinctures of Cocheneal (Tincture Cocci);"
+  },
+  {
+    "id": "def-excise-act-mid",
+    "term": "MID",
+    "forms": [
+      "MID",
+      "MIDs"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ MID ”, in relation to sections 3A and 3B, means Maurice Ile Durable;"
+  },
+  {
+    "id": "def-customs-act-minister",
+    "term": "Minister",
+    "forms": [
+      "Minister",
+      "Ministers"
+    ],
+    "letter": "M",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“Minister\" means the Minister to whom responsibility for the subject of finance is assigned;"
+  },
+  {
+    "id": "def-excise-act-minister",
+    "term": "Minister",
+    "forms": [
+      "Minister",
+      "Ministers"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Minister ” means the Minister to whom responsibility for the subject of finance is assigned;"
+  },
+  {
+    "id": "def-excise-act-model-code",
+    "term": "model code",
+    "forms": [
+      "model code",
+      "model codes"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ model code ”, in relation to a motor car referred to in section 3C, includes engine capacity in cubic centimetres (cc), transmission system and weight;"
+  },
+  {
+    "id": "def-excise-act-molasses",
+    "term": "molasses",
+    "forms": [
+      "molasses",
+      "molasse"
+    ],
+    "letter": "M",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ molasses ” means a substance from which wash may be prepared;"
+  },
+  {
+    "id": "def-excise-regulations-ms",
+    "term": "MS",
+    "forms": [
+      "MS"
+    ],
+    "letter": "M",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“MS” means the Mauritius Standard under the Mauritius Standards Bur eau Act;"
+  },
+  {
+    "id": "def-customs-act-name",
+    "term": "name",
+    "forms": [
+      "name",
+      "names"
+    ],
+    "letter": "N",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“name\", in re spect of any aircraft or ship, includes the registration mark of the aircraft or ship;"
+  },
+  {
+    "id": "def-excise-regulations-national-electronic-licensing-system",
+    "term": "National Electronic Licensing System",
+    "forms": [
+      "National Electronic Licensing System",
+      "National Electronic Licensing Systems"
+    ],
+    "letter": "N",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“National Electronic Licensing System” means the National Electronic Licensing System referred to in section 27A of the Economic Development Board Act 2017; “opening time” in relation to a licence specified in column 1 of the Second Schedule, means, subject to regulation 27(3), the days and hours specified in the corresponding item of column 2 of that Schedule;"
+  },
+  {
+    "id": "def-excise-act-new-motor-vehicle",
+    "term": "new motor vehicle",
+    "forms": [
+      "new motor vehicle",
+      "new motor vehicles"
+    ],
+    "letter": "N",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ new motor vehicle ” – (a) means a motor vehicle of Headings 87.02, 87.03 and 87.04 – (i) which is sold by a manufacturer or any person authorised by the manufacturer to a distributor, an importer or a dealer under a valid contract; and (ii) in respect of which no document witnessing ownership has been registered in any country; but (b) does not include - (i) a quad bike or a vehicle used for karting; (ii) an ambulance or a hearse; (iii) a vehicle specially designed for travelling on snow, a golf car or an off-road utility task vehicle; (iv) a motor car which has undergone mechanical or other modifications acceptable to the Director-General and imported under item 25 or 72 of Part IA of the First Schedule; (v) a motor car imported under item E83, E84, E85 or E106 of Part II of the First Schedule to the Customs Tariff Act or item 3, 20, 26, 60 or 87 of Part IA of the First Schedule; (vi) a motor car imported under regulation 9(3) of the Economic Development Board (Mauritius Diaspora Scheme) Regulations 2015; (vii) a bus operating under a road service licence and used for the transport of the general public; (viii) a motor vehicle of H.S. Code 8704.21.25, 8704.21.61, 8704.22.31, 8704.22.41, 8704.22.51, 8704.23.31, 8704.23.41, 8704.31.61, 8704.32.31 or 8704.32.41; or (ix) any other motor vehicle of chapter 87."
+  },
+  {
+    "id": "def-customs-act-objection-directorate",
+    "term": "objection directorate",
+    "forms": [
+      "objection directorate",
+      "objection directorates"
+    ],
+    "letter": "O",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“objection directorate” means a directorate set up by the Director - General within the Authority for the purposes of dealing with objections made under sections 15, 19, 20, 23, 24 and 24A;"
+  },
+  {
+    "id": "def-excise-act-objection-directorate",
+    "term": "objection directorate",
+    "forms": [
+      "objection directorate",
+      "objection directorates"
+    ],
+    "letter": "O",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ objection directorate ” means a directorate set up by the Director -General within the Authority for the purposes of dealing with objections made under sections 5, 22 and 52;"
+  },
+  {
+    "id": "def-customs-act-occupier",
+    "term": "occupier",
+    "forms": [
+      "occupier",
+      "occupiers"
+    ],
+    "letter": "O",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“occupier\", in relation to bonded warehouses, means any person licensed and authorized to warehouse goods in such approved bonded warehouses;"
+  },
+  {
+    "id": "def-customs-act-officer",
+    "term": "officer",
+    "forms": [
+      "officer",
+      "officers"
+    ],
+    "letter": "O",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“officer\" has the same meaning as in the Mauritius Revenue Authority Act ;"
+  },
+  {
+    "id": "def-excise-act-officer",
+    "term": "officer",
+    "forms": [
+      "officer",
+      "officers"
+    ],
+    "letter": "O",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ officer ” has the same meaning as in the Mauritius Revenue Act ;"
+  },
+  {
+    "id": "def-customs-act-outward-processing",
+    "term": "outward processing",
+    "forms": [
+      "outward processing",
+      "outward processings"
+    ],
+    "letter": "O",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“outward processing” means the customs procedure under which goods which are in free circulation in Mauritius may be temporarily exported for manufacturing, processing or repair abroad and be subsequently imported with total or partial exemption from duty, excise duty and taxes;"
+  },
+  {
+    "id": "def-customs-act-owner",
+    "term": "owner",
+    "forms": [
+      "owner",
+      "owners"
+    ],
+    "letter": "O",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“owner\" - (a) in respect of goods, includes any person being or holding himself out to be the owner, importer, exporter, consignee, agent of the goods or any person possessed of or beneficially interested in or having control of or power of disposal over such goods; (b) in respect of a ship or aircraft, includes the master or other responsible officer of the ship or aircraft and any person acting as an agent for the owner or any charterer or operator;"
+  },
+  {
+    "id": "def-customs-act-package",
+    "term": "package",
+    "forms": [
+      "package",
+      "packages"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“package\" includes every means by which g oods for carriage may be cased, carried, enclosed, contained or packed;"
+  },
+  {
+    "id": "def-customs-act-parcel",
+    "term": "parcel",
+    "forms": [
+      "parcel",
+      "parcels"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“parcel\" means any postal packet which is posted in Mauritius and accepted by Mauritius Post Limited as a parcel in accordance with any enactment relating to postal services, or which is received in Mauritius from abroad by parcel post;"
+  },
+  {
+    "id": "def-excise-regulations-part-i-licence",
+    "term": "Part I licence",
+    "forms": [
+      "Part I licence",
+      "Part I licences"
+    ],
+    "letter": "P",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“Part I licence” means a licence specified in Part I of the Second Schedule to the Act;"
+  },
+  {
+    "id": "def-excise-regulations-part-ii-licence",
+    "term": "Part II licence",
+    "forms": [
+      "Part II licence",
+      "Part II licences"
+    ],
+    "letter": "P",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“Part II licence” means a licence specified in Part II of the Second Schedule to the Act;"
+  },
+  {
+    "id": "def-excise-regulations-part-iii-licence",
+    "term": "Part III licence",
+    "forms": [
+      "Part III licence",
+      "Part III licences"
+    ],
+    "letter": "P",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“Part III licence” means a licence specified in Part III of the Second Schedule to the Act; [ “plastic container”] - Definition revoked"
+  },
+  {
+    "id": "def-customs-act-passenger",
+    "term": "passenger",
+    "forms": [
+      "passenger",
+      "passengers"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“passenger” - (a) means any person who travels, or who holds a valid ticket to travel, in an aircraft or a ship; but (b) does not include the master and member of the crew of an aircraft or a ship;"
+  },
+  {
+    "id": "def-excise-act-perfumed-spirits",
+    "term": "perfumed spirits",
+    "forms": [
+      "perfumed spirits",
+      "perfumed spirit"
+    ],
+    "letter": "P",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ perfumed spirits ” means a product o btained by mixing alcohol with essential oils or essences;"
+  },
+  {
+    "id": "def-excise-act-permanent-secretary",
+    "term": "Permanent Secretary",
+    "forms": [
+      "Permanent Secretary",
+      "Permanent Secretaries"
+    ],
+    "letter": "P",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Permanent Secretary ” means the Permanent Secretary of the Ministry responsible for the subject of Health;"
+  },
+  {
+    "id": "def-excise-act-permit",
+    "term": "permit",
+    "forms": [
+      "permit",
+      "permits"
+    ],
+    "letter": "P",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ permit ” means a permit referred to in section 19;"
+  },
+  {
+    "id": "def-excise-act-perry",
+    "term": "perry",
+    "forms": [
+      "perry",
+      "perries"
+    ],
+    "letter": "P",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ perry ” means an al coholic beverage made from the fermentation of pears or concentrated pear juice having an alcoholic strength of not less than 2.5 per cent and not more than 13 per cent of alcohol by volume”;"
+  },
+  {
+    "id": "def-customs-act-person",
+    "term": "person",
+    "forms": [
+      "person",
+      "persons"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“person\" –"
+  },
+  {
+    "id": "def-excise-act-plastic",
+    "term": "plastic",
+    "forms": [
+      "plastic",
+      "plastics"
+    ],
+    "letter": "P",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ plastic ” has the same meaning as in the Environment (Control of Single Use Plast ic Products) Regulations 2020;"
+  },
+  {
+    "id": "def-excise-act-plastic-bottle",
+    "term": "plastic bottle",
+    "forms": [
+      "plastic bottle",
+      "plastic bottles"
+    ],
+    "letter": "P",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ plastic bottle ” means a container – (a) manufactured from plastic; (b) of any shape; and (c) whose exterior height exceeds the exterior width of its base;"
+  },
+  {
+    "id": "def-customs-act-pleasure-boat",
+    "term": "pleasure boat",
+    "forms": [
+      "pleasure boat",
+      "pleasure boats"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“pleasure boat\" means any ship used for pleasure, sports and leisure activities;"
+  },
+  {
+    "id": "def-customs-act-port",
+    "term": "port",
+    "forms": [
+      "port",
+      "ports"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“port\" means such port as may be prescribed;"
+  },
+  {
+    "id": "def-customs-regulations-port",
+    "term": "port",
+    "forms": [
+      "port",
+      "ports"
+    ],
+    "letter": "P",
+    "instrument": "Customs Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-07",
+    "definition": "“ port ” has the same meaning as in the Ports Act;"
+  },
+  {
+    "id": "def-customs-act-port-premises",
+    "term": "port premises",
+    "forms": [
+      "port premises",
+      "port premise"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“port premises” has the same meaning as in the Ports Act;"
+  },
+  {
+    "id": "def-customs-act-pr-ohibited-goods",
+    "term": "pr ohibited goods",
+    "forms": [
+      "pr ohibited goods",
+      "pr ohibited good"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“pr ohibited goods\"- (a) means any goods, the import or export of which is prohibited by law; (b) includes any restricted goods;"
+  },
+  {
+    "id": "def-excise-regulations-preservative",
+    "term": "preservative",
+    "forms": [
+      "preservative",
+      "preservatives"
+    ],
+    "letter": "P",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“preservative” – (a) means a substance capable of inhibiting, retarding or preventing the process of fermentation, acidification or other decomposition of a beverage; but (b) does not include sugar, glycerine, herbs, spices and essential oils used for flavouring purposes;"
+  },
+  {
+    "id": "def-customs-act-produce",
+    "term": "produce",
+    "forms": [
+      "produce",
+      "produces"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"produce\" means to grow, to manufacture or to mine;"
+  },
+  {
+    "id": "def-customs-act-proper-officer",
+    "term": "proper officer",
+    "forms": [
+      "proper officer",
+      "proper officers"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“proper officer\" means the officer instructed by the Director-General to be the proper officer to carry out any specific provision of customs laws and of any other enactment, as the case may be;"
+  },
+  {
+    "id": "def-excise-act-proper-officer",
+    "term": "proper officer",
+    "forms": [
+      "proper officer",
+      "proper officers"
+    ],
+    "letter": "P",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ proper officer ” has the same meaning as in the Customs Act;"
+  },
+  {
+    "id": "def-customs-act-proprietor",
+    "term": "proprietor",
+    "forms": [
+      "proprietor",
+      "proprietors"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"proprietor\", in relation to bonded warehouses, means an owner of any duly approved bonded warehouse;"
+  },
+  {
+    "id": "def-customs-act-public-notice",
+    "term": "public notice",
+    "forms": [
+      "public notice",
+      "public notices"
+    ],
+    "letter": "P",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“public notice” means a notice published in the Gazette, in a newspaper, in electronic form or through any other technological means or in such other manner as the Director- General may determine;"
+  },
+  {
+    "id": "def-excise-regulations-public-notice",
+    "term": "public notice",
+    "forms": [
+      "public notice",
+      "public notices"
+    ],
+    "letter": "P",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“public notice” means a notice published in the Gazette, in a newspaper, in electronic form or through any other technological means or in such other manner as the Director-General may determine;"
+  },
+  {
+    "id": "def-customs-act-quay",
+    "term": "quay",
+    "forms": [
+      "quay",
+      "quays"
+    ],
+    "letter": "Q",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“quay\" means such quay as may be prescribed;"
+  },
+  {
+    "id": "def-excise-act-record",
+    "term": "record",
+    "forms": [
+      "record",
+      "records"
+    ],
+    "letter": "R",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ record ” means a record specified in section 24"
+  },
+  {
+    "id": "def-excise-act-regulation-no-101",
+    "term": "Regulation No. 101",
+    "forms": [
+      "Regulation No. 101",
+      "Regulation No. 101s"
+    ],
+    "letter": "R",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Regulation No. 101 ” means Regulation No. 101 of the Economic Commission for Europe of the United Nations (UN/ECE);"
+  },
+  {
+    "id": "def-customs-act-release",
+    "term": "release",
+    "forms": [
+      "release",
+      "releases"
+    ],
+    "letter": "R",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"release”, in relation to goods, means handing over of the goods under seal or in such other manner as the Director-General may determine, to the relevant Government agency for onward clearance, after completion of customs formalities;"
+  },
+  {
+    "id": "def-customs-act-relief-consignments",
+    "term": "relief consignments",
+    "forms": [
+      "relief consignments",
+      "relief consignment"
+    ],
+    "letter": "R",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“relief consignments” means - (a) goods, including foodstuffs, medicaments, clothing, blankets, tents, prefabricated houses, water purifying and water storage items or other goods of prime necessity, forwarded as aid to persons affected by disaster; and (b) all equipment, vehicles and other means of transport, specially trained animals, provisions, supplies, personal effects and other goods for disaster relief personnel to enable them to perform their duties and to support their living and working in the territory of the disaster throughout the duration of their mission;"
+  },
+  {
+    "id": "def-customs-act-restricted-goods",
+    "term": "restricted goods",
+    "forms": [
+      "restricted goods",
+      "restricted good"
+    ],
+    "letter": "R",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“restricted goods\" means any goods, the import or export of which is restricted by law;"
+  },
+  {
+    "id": "def-excise-act-returning-resident",
+    "term": "returning resident",
+    "forms": [
+      "returning resident",
+      "returning residents"
+    ],
+    "letter": "R",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ returning resident ” means a person referred to in paragraph 6 of Part I of the Eighth Sc hedule to the Consumer Protection (Control of Imports) Regulations 1999;"
+  },
+  {
+    "id": "def-customs-act-revenue",
+    "term": "revenue",
+    "forms": [
+      "revenue",
+      "revenues"
+    ],
+    "letter": "R",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“revenue\", means any amount payable in accordance with the provisions of any applicable law of Mauritius;"
+  },
+  {
+    "id": "def-excise-act-revenue-law",
+    "term": "Revenue Law",
+    "forms": [
+      "Revenue Law",
+      "Revenue Laws"
+    ],
+    "letter": "R",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Revenue Law ” has the same meaning as in the Mauritius Revenue Authority Act;"
+  },
+  {
+    "id": "def-customs-act-revenue-laws",
+    "term": "Revenue Laws",
+    "forms": [
+      "Revenue Laws",
+      "Revenue Law"
+    ],
+    "letter": "R",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“Revenue Laws” has the same meaning as in the Mauritius Revenue Authority Act;"
+  },
+  {
+    "id": "def-customs-act-risk-management",
+    "term": "risk management",
+    "forms": [
+      "risk management",
+      "risk managements"
+    ],
+    "letter": "R",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“risk management” – (a) means the systematic application of management procedures and practices which provide Customs with the necessary information to monitor movements of persons or consignments that present a risk; and (b) includes collection of data and information, analysis and assessment of risk, taking action in accordance with risk assessment, regular monitoring and review of processes and outcomes in accordance with international best practices;"
+  },
+  {
+    "id": "def-excise-act-risk-management",
+    "term": "risk management",
+    "forms": [
+      "risk management",
+      "risk managements"
+    ],
+    "letter": "R",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ risk management ” has the same meaning as in the Customs Act;"
+  },
+  {
+    "id": "def-customs-act-rs",
+    "term": "Rs",
+    "forms": [
+      "Rs"
+    ],
+    "letter": "R",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“Rs\" means Mauritian rupees;"
+  },
+  {
+    "id": "def-excise-act-rum",
+    "term": "rum",
+    "forms": [
+      "rum",
+      "rums"
+    ],
+    "letter": "R",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ rum ” means a product obtained from alcoholic fermentation and distillation of either molasses or syrup produced in the manufacture of cane sugar or of sugar cane juice itself and distilled at less than 96 per cent of alcohol by volume so that the distillate has the discernible specific organoleptic characteristics of the raw materials used and when bottled for consumption has an alcoholic strength of not less than 37 per cent and not more than 50 per cent of alcohol by volume; “ Sales tax ”"
+  },
+  {
+    "id": "def-excise-act-second-hand-motor-vehicle",
+    "term": "Second-hand motor vehicle",
+    "forms": [
+      "Second-hand motor vehicle",
+      "Second-hand motor vehicles"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Second-hand motor vehicle ” has the same meaning as in the Consumer Protection (Importation and Sale of Second-hand Motor Vehicles) Regulations 2004;"
+  },
+  {
+    "id": "def-customs-act-security",
+    "term": "security",
+    "forms": [
+      "security",
+      "securities"
+    ],
+    "letter": "S",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“security” means a guarantee which is provided to the satisfaction of the Director-General for the payment of duty, excise duty and taxes on any goods or for compliance with customs laws, as the case may be;"
+  },
+  {
+    "id": "def-excise-act-shandy",
+    "term": "shandy",
+    "forms": [
+      "shandy",
+      "shandies"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ shandy ” means an alcoholic beverage obtained by mixing beer with soft drink;"
+  },
+  {
+    "id": "def-customs-act-ship",
+    "term": "ship",
+    "forms": [
+      "ship",
+      "ships"
+    ],
+    "letter": "S",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“ship\" includes any seagoing vessel, hovercraft or boat of any kind, including yachts, pleasure boats or fishing boats, whether propelled by engine or otherwise, or towed;"
+  },
+  {
+    "id": "def-customs-act-showroom",
+    "term": "showroom",
+    "forms": [
+      "showroom",
+      "showrooms"
+    ],
+    "letter": "S",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“showroom”, in relation to a bonded warehouse, means any fenced yard, building or part of a building approved by the Director-General for the display of imported motor vehicles;"
+  },
+  {
+    "id": "def-customs-act-single-window",
+    "term": "single window",
+    "forms": [
+      "single window",
+      "single windows"
+    ],
+    "letter": "S",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“single window” means such electronic platform as the Director -General may approve which allows economic operators involved in trade and transport to lodge standardised information and documents with a single entry point to fulfil import, export, transhipment or transit-related regulatory requirements;"
+  },
+  {
+    "id": "def-customs-act-sita",
+    "term": "SITA",
+    "forms": [
+      "SITA",
+      "SITAs"
+    ],
+    "letter": "S",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“SITA” means Société Internationale de Transports Aéronautiques ;"
+  },
+  {
+    "id": "def-customs-act-smuggling",
+    "term": "smuggling",
+    "forms": [
+      "smuggling",
+      "smugglings"
+    ],
+    "letter": "S",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“smuggling\" means any import, introduction, export or attempted import, introduction or export of goods with the intent to- (a) defrauding or evading the payment of duty, excise duty, taxes and other payable charges, as the case may be; or (b) evading any prohibition of, restriction on, or regulation as to, the import, introduction or export of any goods;"
+  },
+  {
+    "id": "def-excise-act-soft-drink",
+    "term": "soft drink",
+    "forms": [
+      "soft drink",
+      "soft drinks"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ soft drink ” – has the same meaning as in the Food Regulations 1999;"
+  },
+  {
+    "id": "def-excise-act-sparkling-wine",
+    "term": "sparkling wine",
+    "forms": [
+      "sparkling wine",
+      "sparkling wines"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ sparkling wine ” means a wine having an alcoholic strength of not less than 1.2 per cent and not more than 18 per cent of alcohol by volume and charged with carbon dioxide, either by conducting the final fermentation in a closed vessel or by adding the gas artificially after bottling;"
+  },
+  {
+    "id": "def-excise-act-spirit-cooler",
+    "term": "spirit cooler",
+    "forms": [
+      "spirit cooler",
+      "spirit coolers"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ spirit cooler ” means a product, whether carbonated or not, having an alcoholic strength of not more than 9 per cent of alcohol by volume obtained by mixing a spirit, liqueur, or other spirituous beverage, falling under Tariff Heading 22.08 of the First Schedule to the Customs Tariff Act with flavours and or other non-alcoholic beverages;"
+  },
+  {
+    "id": "def-excise-act-spirit-vinegar",
+    "term": "spirit vinegar",
+    "forms": [
+      "spirit vinegar",
+      "spirit vinegars"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ spirit vinegar ” means an acid liquid, obtained wholly from acetous fermentation of a distilled alcoholic liquid, which contains more than 2 degrees of acetic acid measured by Salleron’s acidimeter;"
+  },
+  {
+    "id": "def-excise-act-spirits",
+    "term": "spirits",
+    "forms": [
+      "spirits",
+      "spirit"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ spirits ” means alcohol, compounded spirits or liquor,"
+  },
+  {
+    "id": "def-excise-act-standard",
+    "term": "standard",
+    "forms": [
+      "standard",
+      "standards"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“standard” has the same meaning as in the Mauritius Standards Bureau Act;"
+  },
+  {
+    "id": "def-excise-act-standard-alcoholometer",
+    "term": "standard alcoholometer",
+    "forms": [
+      "standard alcoholometer",
+      "standard alcoholometers"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ standard alcoholometer ” means the standard alcoholometer approved as such by the Director- General;"
+  },
+  {
+    "id": "def-excise-act-still",
+    "term": "still",
+    "forms": [
+      "still",
+      "stills"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ still ” means an apparatus which may be used for distillation and includes any part of a still;"
+  },
+  {
+    "id": "def-excise-act-sugar",
+    "term": "sugar",
+    "forms": [
+      "sugar",
+      "sugars"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“sugar” includes sucrose, lactose, maltose, fructose and glucose; Deleted by Act No. 7 of 2020"
+  },
+  {
+    "id": "def-excise-act-sugar-sweetened-products",
+    "term": "sugar sweetened products",
+    "forms": [
+      "sugar sweetened products",
+      "sugar sweetened product"
+    ],
+    "letter": "S",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ sugar sweetened products ” means – (a) non-alcoholic beverages containing sugar, including juices, milk-based beverages and soft drinks; and (b) non-staple sugar sweetened food products;"
+  },
+  {
+    "id": "def-excise-regulations-sulphur-dioxide",
+    "term": "sulphur dioxide",
+    "forms": [
+      "sulphur dioxide",
+      "sulphur dioxides"
+    ],
+    "letter": "S",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“sulphur dioxide” includes sulphites of sodium and potassium ;"
+  },
+  {
+    "id": "def-customs-regulations-taxable-goods",
+    "term": "taxable goods",
+    "forms": [
+      "taxable goods",
+      "taxable good"
+    ],
+    "letter": "T",
+    "instrument": "Customs Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-07",
+    "definition": "“taxable goods” has the same meaning as in the Value Added Tax Act 1998"
+  },
+  {
+    "id": "def-customs-act-taxes",
+    "term": "taxes",
+    "forms": [
+      "taxes",
+      "taxe"
+    ],
+    "letter": "T",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"taxes\" includes – (a) VAT on import levied under any enactment relating to value added tax; and (b) any other tax or levy, the collection of which is the responsibility of Customs;"
+  },
+  {
+    "id": "def-customs-act-temporary-admission",
+    "term": "temporary admission",
+    "forms": [
+      "temporary admission",
+      "temporary admissions"
+    ],
+    "letter": "T",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"temporary admission\" means the import, for a specific purpose, of goods intended for reexport within a specified period and without having undergone any change except normal depreciation due to the use made of such goods;"
+  },
+  {
+    "id": "def-customs-act-time",
+    "term": "time",
+    "forms": [
+      "time",
+      "times"
+    ],
+    "letter": "T",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“time\", in relation to import or export respectively, means - (a) the time at which an aircraft or ship actually lands in Mauritius or the time at which any such ship or aircraft enters Mauritius; (b) the time at which goods are loaded on board an exporting aircraft or ship;"
+  },
+  {
+    "id": "def-excise-act-tobacco",
+    "term": "tobacco",
+    "forms": [
+      "tobacco",
+      "tobaccos"
+    ],
+    "letter": "T",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ tobacco ” means a plant belonging to the species Nicotiana Tabaccum or Nicotiana Rustica, a nd includes any tobacco substitute;"
+  },
+  {
+    "id": "def-excise-act-tobacco-board",
+    "term": "Tobacco Board",
+    "forms": [
+      "Tobacco Board",
+      "Tobacco Boards"
+    ],
+    "letter": "T",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Tobacco Board ” means the Board established under the Tobacco Production and Marketing Act;"
+  },
+  {
+    "id": "def-excise-act-tobacco-products",
+    "term": "tobacco products",
+    "forms": [
+      "tobacco products",
+      "tobacco product"
+    ],
+    "letter": "T",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ tobacco products ” means any product manufactured from leaf tobacco and includes cigarettes, cigars and prepared tobacco;"
+  },
+  {
+    "id": "def-customs-act-tradenet",
+    "term": "TradeNet",
+    "forms": [
+      "TradeNet",
+      "TradeNets"
+    ],
+    "letter": "T",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“TradeNet” means the Electronic Data Interchange network system or such other electronic system operated by an organisation as may be approved by the Minister for the secured transmission of electronic declarations, trade documentation and related transactions in connection with the import or export of goods under this Act and with the making of entries in respect of excisable goods under the Excise Act, and for payment of duty, excise duty and taxes;"
+  },
+  {
+    "id": "def-customs-regulations-tradenet",
+    "term": "TradeNet",
+    "forms": [
+      "TradeNet",
+      "TradeNets"
+    ],
+    "letter": "T",
+    "instrument": "Customs Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-07",
+    "definition": "“TradeNet” has the same meaning as in the Customs (Use of Computer) Regulations 1997 ."
+  },
+  {
+    "id": "def-excise-regulations-tradenet",
+    "term": "TradeNet",
+    "forms": [
+      "TradeNet",
+      "TradeNets"
+    ],
+    "letter": "T",
+    "instrument": "Excise Regulations",
+    "section": "reg.2",
+    "unitId": "foundations-14",
+    "definition": "“TradeNet” has the same meaning as in the Customs Act."
+  },
+  {
+    "id": "def-customs-act-transaction-value",
+    "term": "transaction value",
+    "forms": [
+      "transaction value",
+      "transaction values"
+    ],
+    "letter": "T",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "\"transaction value\", in relation to imported goods, means the transaction value as determined in accordance with section 18A;"
+  },
+  {
+    "id": "def-customs-act-transhipment",
+    "term": "transhipment",
+    "forms": [
+      "transhipment",
+      "transhipments"
+    ],
+    "letter": "T",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“transhipment” means the tran sfer of goods under customs control from the importing means of transport to the exporting means of transport; Tribunal” means the Revenue Tribunal established under the Revenue Tribunal Act 2025;"
+  },
+  {
+    "id": "def-excise-act-tribunal",
+    "term": "Tribunal",
+    "forms": [
+      "Tribunal",
+      "Tribunals"
+    ],
+    "letter": "T",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ Tribunal ” means the Revenue Tribunal established under the Revenue Tribunal Act 2025; Tribunal – Unified Revenue Board"
+  },
+  {
+    "id": "def-customs-act-trusted-trader-certificate",
+    "term": "trusted trader certificate",
+    "forms": [
+      "trusted trader certificate",
+      "trusted trader certificates"
+    ],
+    "letter": "T",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“trusted trader certificate” means a certificate issued by a Government Agency for the importation of a specified regulated product from a specified country;"
+  },
+  {
+    "id": "def-customs-act-unified-revenue-board",
+    "term": "Unified Revenue Board",
+    "forms": [
+      "Unified Revenue Board",
+      "Unified Revenue Boards"
+    ],
+    "letter": "U",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“Unified Revenue Board” –"
+  },
+  {
+    "id": "def-customs-act-value",
+    "term": "value",
+    "forms": [
+      "value",
+      "values"
+    ],
+    "letter": "V",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“value\" - (a) in respect of the computation of any duty, means the value as determined in accordance with section 18 of this Act; (b) in respect of any penalty or forfeiture imposed under this Act and based upon the value of any goods, means the duty, excise duty and taxes underpaid, if any, on those goods at the time and place of the commission of the offence by which the penalty or forfeiture is incurred;"
+  },
+  {
+    "id": "def-excise-act-value-at-importation",
+    "term": "value at importation",
+    "forms": [
+      "value at importation",
+      "value at importations"
+    ],
+    "letter": "V",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ value at importation ” means - (a) in the case of second hand motor vehicles, the value determined in such manner as may be prescribed; (b) in any other case, the value under the Customs Act;"
+  },
+  {
+    "id": "def-customs-act-vat",
+    "term": "VAT",
+    "forms": [
+      "VAT",
+      "VATs"
+    ],
+    "letter": "V",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“VAT” means VAT referred to in section 9(5) of the Value Added Tax Act; “vehicle\" (a) means any means of conveyance of any kind, whether drawn or propelled by hand, by animal, by power or by steam; (b) does not include any aircraft or a ship;"
+  },
+  {
+    "id": "def-excise-act-vat",
+    "term": "VAT",
+    "forms": [
+      "VAT",
+      "VATs"
+    ],
+    "letter": "V",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ VAT ” means the value added tax chargeable under the Value Added Tax Act ;"
+  },
+  {
+    "id": "def-excise-act-vat-2",
+    "term": "vat",
+    "forms": [
+      "vat",
+      "vats"
+    ],
+    "letter": "V",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ vat ” means a container permanently fixed in a factory in the manner required by the Director - General;"
+  },
+  {
+    "id": "def-excise-act-vinegar",
+    "term": "vinegar",
+    "forms": [
+      "vinegar",
+      "vinegars"
+    ],
+    "letter": "V",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ vinegar ” means an acid liquid containing more than 2 degrees of acetic acid measured by Salleron’s acidimeter obtained wholly from acetous fermentation of country liquor or wine;"
+  },
+  {
+    "id": "def-customs-act-visitor",
+    "term": "visitor",
+    "forms": [
+      "visitor",
+      "visitors"
+    ],
+    "letter": "V",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“visitor” means a person holding – (a) a foreign passport; and (b) a valid ticket for travel by air and sea to a foreign port or airport;"
+  },
+  {
+    "id": "def-excise-act-vodka",
+    "term": "vodka",
+    "forms": [
+      "vodka",
+      "vodkas"
+    ],
+    "letter": "V",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ vodka ” means a product having an alcoholic strength of not less than 37.5 per cent of alcohol by volume and obtained by treating distilled fermented mash of – (a) cereals and/or potatoes; or (b) other agricultural raw materials, with activated charcoal, so as to render the product without distinctive characteristic aroma or taste;"
+  },
+  {
+    "id": "def-excise-act-wash",
+    "term": "wash",
+    "forms": [
+      "wash",
+      "washes"
+    ],
+    "letter": "W",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ wash ” means a fermented liquid fit for distillation and includes any liquid undergoing preparation to render it fit for distillation;"
+  },
+  {
+    "id": "def-customs-act-wharf",
+    "term": "wharf",
+    "forms": [
+      "wharf",
+      "wharfs"
+    ],
+    "letter": "W",
+    "instrument": "Customs Act",
+    "section": "s.2",
+    "unitId": "foundations-01",
+    "definition": "“wharf\" means such wharf as may be prescribed. PART II - ADMINISTRATION"
+  },
+  {
+    "id": "def-excise-act-whisky",
+    "term": "whisky",
+    "forms": [
+      "whisky",
+      "whiskies"
+    ],
+    "letter": "W",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ whisky ” means a product having an alcoholic strength of not less than 40 per cent of alcohol by volume obtained by distilling a mash of cereals, saccharified by the diastase of the malt contained therein, with or without other natural enzymes – (a) fermented by the action of yeast; (b) distilled at less than 94.8 per cent volume, so that the distillate has an aroma and taste derived from the raw materials used; and (c) matured for at least 3 years in a wooden cask;"
+  },
+  {
+    "id": "def-excise-act-wine",
+    "term": "wine",
+    "forms": [
+      "wine",
+      "wines"
+    ],
+    "letter": "W",
+    "instrument": "Excise Act",
+    "section": "s.2",
+    "unitId": "foundations-12",
+    "definition": "“ wine ” means a beverage having an alcoholic strength of not less than 1.2 per cent and not more than 18 per cent of alcohol by volume obtained from the fermentation of juice of fresh grapes, sound grapes or grape must. PART II – LIABILITY TO EXCISE DUTY“, MID LEVY AND CO 2 LEVY OR GRANTING OF CO 2 REBATE"
+  }
+]

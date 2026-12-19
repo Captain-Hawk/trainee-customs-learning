@@ -3,9 +3,23 @@ permalink: /search-index.json
 eleventyExcludeFromCollections: true
 ---
 [
+{%- for entry in glossary %}
+  {
+    "type": "Definition",
+    "id": {{ entry.id | dump | safe }},
+    "term": {{ entry.term | dump | safe }},
+    "forms": {{ entry.forms | dump | safe }},
+    "definition": {{ entry.definition | dump | safe }},
+    "instrument": {{ entry.instrument | dump | safe }},
+    "section": {{ entry.section | dump | safe }},
+    "glossaryUrl": {{ ('/glossary/#' + entry.id) | url | dump | safe }},
+    "unitUrl": {{ ('/units/' + entry.unitId + '/') | url | dump | safe }}
+  },
+{%- endfor %}
 {%- for unit in collections.unit %}
   {%- set g = groups | findGroup(unit.data.group) %}
   {
+    "type": "Unit",
     "id": {{ unit.data.id | dump | safe }},
     "title": {{ unit.data.title | dump | safe }},
     "group": {{ unit.data.group | dump | safe }},

@@ -2,9 +2,10 @@
 permalink: /sw.js
 eleventyExcludeFromCollections: true
 ---
-const CACHE_NAME = "alc-cache-v3";
+const CACHE_NAME = "alc-cache-v4";
 const PRECACHE_URLS = [
   "{{ '/' | url }}",
+  "{{ '/glossary/' | url }}",
   "{{ '/how-this-was-designed/' | url }}",
   "{{ '/assets/main.css' | url }}",
   "{{ '/assets/app.js' | url }}",

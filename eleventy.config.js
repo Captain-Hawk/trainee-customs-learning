@@ -78,14 +78,158 @@ function classifyMarker(marker, lastLevel2) {
   return 1;
 }
 
-function renderStructuredLaw(rawContent) {
+const DEF_START_RE = /^([“"'‘]\s*([^”"'’]+?)\s*[”"'’][-,]?)\s*(.*)$/;
+
+function isDefinitionSection(act, section, cleanedLines) {
+  const a = String(act || "").toLowerCase();
+  const s = String(section || "").toLowerCase();
+  if (
+    (a === "customs act" && s === "s.2") ||
+    (a === "customs regulations" && s === "reg.2") ||
+    (a === "excise act" && s === "s.2") ||
+    (a === "excise regulations" && s === "reg.2")
+  ) {
+    return true;
+  }
+  let defCount = 0;
+  for (const l of cleanedLines) {
+    const m = l.match(DEF_START_RE);
+    if (m && /^(?:means|includes|has the same meaning)\b/i.test(m[3].trim())) {
+      defCount++;
+    }
+  }
+  return defCount >= 2;
+}
+
+function renderDefinitionLaw(act, section, cleanedLines) {
+  const instSlug = slugifyId(act);
+  const preamble = [];
+  const defs = [];
+  const postamble = [];
+  let current = null;
+  let inPost = false;
+
+  for (const line of cleanedLines) {
+    const m = line.match(DEF_START_RE);
+    if (!inPost && m && /^(?:means|includes|has the same meaning|shall|refers|—|–|-|,|\()/i.test(m[3].trim())) {
+      if (current) defs.push(current);
+      const quotedTerm = m[1];
+      const bareTerm = m[2].trim();
+      const rest = m[3];
+      current = {
+        quotedTerm,
+        bareTerm,
+        letter: (bareTerm[0] || "#").toUpperCase(),
+        restLines: rest ? [rest] : []
+      };
+    } else if (current) {
+      if (/^\(2\)/.test(line)) {
+        defs.push(current);
+        current = null;
+        inPost = true;
+        postamble.push(line);
+      } else {
+        current.restLines.push(line);
+      }
+    } else if (inPost) {
+      postamble.push(line);
+    } else {
+      preamble.push(line);
+    }
+  }
+  if (current) defs.push(current);
+
+  const letters = [...new Set(defs.map((d) => (/[A-Z]/.test(d.letter) ? d.letter : "#")))].sort();
+  const seenIds = new Map();
+  const seenLetterAnchor = new Set();
+
+  const preHtml = preamble.length
+    ? `<p class="alc-law-box__title">${escapeHtml(preamble.join(" ").replace(/ ,/g, ","))}</p>`
+    : "";
+
+  const defRowsHtml = defs
+    .map((d) => {
+      let id = `def-${instSlug}-${slugifyId(d.bareTerm)}`;
+      const cnt = seenIds.get(id) || 0;
+      seenIds.set(id, cnt + 1);
+      if (cnt > 0) id = `${id}-${cnt + 1}`;
+
+      const letterAttr = !seenLetterAnchor.has(d.letter)
+        ? ` data-def-letter="${escapeHtml(d.letter)}"`
+        : "";
+      seenLetterAnchor.add(d.letter);
+
+      // Format sub-items (a), (b), (i) inside restLines
+      const blocks = [];
+      let lastL2 = "";
+      let curL = 0;
+      for (const rl of d.restLines) {
+        const bm = rl.match(/^(\([0-9a-zA-Z]+\))\s+(.*)$/);
+        if (bm) {
+          const level = classifyMarker(bm[1], lastL2);
+          if (level === 2) lastL2 = bm[1].slice(1, -1);
+          curL = level;
+          blocks.push({ marker: bm[1], text: bm[2], level });
+        } else if (blocks.length > 0) {
+          if (/^provided that\b/i.test(rl)) {
+            blocks.push({ marker: "", text: rl, level: Math.max(0, curL - 1) });
+          } else {
+            blocks[blocks.length - 1].text += " " + rl;
+          }
+        } else {
+          blocks.push({ marker: "", text: rl, level: 0 });
+        }
+      }
+
+      const bodyHtml = blocks
+        .map((b) => {
+          const ct = b.text.replace(/ ,/g, ",");
+          if (!b.marker) {
+            return `<p class="alc-law-row alc-law-row--cont alc-law-level-${b.level}">${escapeHtml(ct)}</p>`;
+          }
+          return `<div class="alc-law-row alc-law-level-${b.level}"><span class="alc-law-row__marker">${escapeHtml(b.marker)}</span><span class="alc-law-row__text">${escapeHtml(ct)}</span></div>`;
+        })
+        .join("\n");
+
+      return `<div class="alc-def-row" id="${escapeHtml(id)}"${letterAttr}>
+  <p class="alc-def-row__term">${escapeHtml(d.quotedTerm.replace(/ ,/g, ","))}</p>
+  <div class="alc-def-row__body">${bodyHtml}</div>
+</div>`;
+    })
+    .join("\n");
+
+  const postHtml = postamble.length
+    ? `<p class="alc-law-row alc-law-row--cont alc-law-level-0">${escapeHtml(postamble.join(" ").replace(/ ,/g, ","))}</p>`
+    : "";
+
+  const azHtml =
+    letters.length > 0
+      ? `<nav class="alc-law-az alc-no-print" aria-label="Jump to definition letter">
+  ${letters
+    .map((L) => {
+      const firstDef = defs.find((d) => d.letter === L);
+      const targetId = `def-${instSlug}-${slugifyId(firstDef.bareTerm)}`;
+      return `<a class="govuk-link alc-law-az__link" href="#${escapeHtml(targetId)}">${escapeHtml(L)}</a>`;
+    })
+    .join(" ")}
+</nav>`
+      : "";
+
+  return { azHtml, innerHtml: `${preHtml}\n${defRowsHtml}\n${postHtml}` };
+}
+
+function renderStructuredLaw(rawContent, act, section) {
   const cleanedLines = String(rawContent || "")
     .split(/\r?\n/)
     .filter((line) => !/^\s*\d+(?:\s+\d+)*\s*$/.test(line))
     .map((line) => line.replace(/ ,/g, ",").trim())
     .filter((line) => line.length > 0);
 
-  if (cleanedLines.length === 0) return "";
+  if (cleanedLines.length === 0) return { azHtml: "", innerHtml: "" };
+
+  if (isDefinitionSection(act, section, cleanedLines)) {
+    return renderDefinitionLaw(act, section, cleanedLines);
+  }
 
   // First line(s) up to the first "(" marker = section title
   const titleLines = [];
@@ -93,20 +237,18 @@ function renderStructuredLaw(rawContent) {
   while (idx < cleanedLines.length && !/^\([0-9a-zA-Z]+\)/.test(cleanedLines[idx])) {
     titleLines.push(cleanedLines[idx]);
     idx++;
-    // If first line is a heading and next line doesn't start with "(" but is body text (no numbered subsections)
     if (titleLines.length === 1 && idx < cleanedLines.length && !/^\([0-9a-zA-Z]+\)/.test(cleanedLines[idx])) {
       break;
     }
   }
 
   const titleHtml = titleLines.length
-    ? `<p class="alc-law-box__title">${escapeHtml(titleLines.join(" "))}</p>`
+    ? `<p class="alc-law-box__title">${escapeHtml(titleLines.join(" ").replace(/ ,/g, ","))}</p>`
     : "";
 
   const bodyLines = cleanedLines.slice(idx);
-  if (bodyLines.length === 0) return titleHtml;
+  if (bodyLines.length === 0) return { azHtml: "", innerHtml: titleHtml };
 
-  // Split mid-line right after "]" if followed by a marker
   const expanded = [];
   for (const l of bodyLines) {
     const parts = l.split(/(?<=\])\s+(?=\([0-9a-zA-Z]+\)\s)/);
@@ -148,7 +290,7 @@ function renderStructuredLaw(rawContent) {
     })
     .join("\n");
 
-  return `${titleHtml}\n<div class="alc-law-body">${rowsHtml}</div>`;
+  return { azHtml: "", innerHtml: `${titleHtml}\n<div class="alc-law-body">${rowsHtml}</div>` };
 }
 
 module.exports = function (eleventyConfig) {
@@ -271,12 +413,13 @@ module.exports = function (eleventyConfig) {
   // 5. law
   eleventyConfig.addPairedShortcode("law", function (content, act, section, sourceFile) {
     const secSlug = slugifyId(section);
-    const structured = renderStructuredLaw(content);
+    const { azHtml, innerHtml } = renderStructuredLaw(content, act, section);
     return `
 <section class="alc-block alc-block--law" id="law-${escapeHtml(secSlug)}" aria-labelledby="heading-law-${escapeHtml(secSlug)}">
   <h2 id="heading-law-${escapeHtml(secSlug)}" class="govuk-heading-m alc-block__heading">Exact legal text: ${escapeHtml(section)}</h2>
+  ${azHtml}
   <div class="alc-law-box" data-act="${escapeHtml(act)}" data-section="${escapeHtml(section)}" data-source-file="${escapeHtml(sourceFile)}">
-    ${structured}
+    ${innerHtml}
   </div>
   <p class="alc-law-source">
     ${escapeHtml(act)}, ${escapeHtml(section)}. Checked against the MRA copy dated 1 October 2026.
@@ -389,7 +532,7 @@ module.exports = function (eleventyConfig) {
   // Transform: wrap "What s.X means" in section.alc-meaning, convert Officer can/cannot tags, link "See s.X:" pointers
   eleventyConfig.addTransform("meaningPanels", function (content) {
     if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
-    if (!this.page.outputPath.includes(`${path.sep}units${path.sep}`)) return content;
+    if (!/[\\/]units[\\/]/.test(this.page.outputPath)) return content;
 
     const prefix = pathPrefix.replace(/\/?$/, "/");
 
@@ -425,6 +568,123 @@ module.exports = function (eleventyConfig) {
     );
 
     return out;
+  });
+
+  // Transform: link first use of each defined term in teaching paragraphs (never inside law boxes, headings, or links)
+  eleventyConfig.addTransform("linkDefinedTerms", function (content) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return content;
+    if (!/[\\/]units[\\/]/.test(this.page.outputPath)) return content;
+
+    const glossaryPath = path.join(process.cwd(), "content/glossary.json");
+    if (!fs.existsSync(glossaryPath)) return content;
+    const glossary = JSON.parse(fs.readFileSync(glossaryPath, "utf8"));
+    if (!glossary.length) return content;
+
+    const prefix = pathPrefix.replace(/\/?$/, "/");
+
+    // Determine primary instrument of this unit from its first data-act="..."
+    const actM = content.match(/data-act="([^"]+)"/i);
+    const primaryInst = actM ? actM[1] : "Customs Act";
+
+    // Filter glossary to primary instrument (fallback to Customs Act if Freeport Act)
+    let candidates = glossary.filter((g) => g.instrument === primaryInst);
+    if (candidates.length === 0) {
+      candidates = glossary.filter((g) => g.instrument === "Customs Act");
+    }
+
+    // Build term patterns sorted longest-first (skip 1-2 char terms to avoid noise)
+    const patterns = [];
+    for (const entry of candidates) {
+      const forms = (entry.forms || [entry.term]).filter((f) => f.length >= 3);
+      for (const f of forms) {
+        patterns.push({ form: f, entry });
+      }
+    }
+    patterns.sort((a, b) => b.form.length - a.form.length);
+
+    const linkedIds = new Set();
+    const usedEntries = [];
+
+    // Protect law boxes, headings, and existing anchors by processing only <p ...>...</p> outside .alc-law-box
+    // Split on law-box sections so we never touch them
+    const segments = content.split(/(<section class="alc-block alc-block--law"[\s\S]*?<\/section>)/gi);
+
+    const processed = segments.map((seg, idx) => {
+      if (idx % 2 === 1) return seg; // Law box section: untouched!
+
+      return seg.replace(/(<p(?:\s+class="govuk-body")?>)([\s\S]*?)(<\/p>)/gi, (full, openP, inner, closeP) => {
+        // Skip paragraphs that are already inside tags/headings or contain no plain text
+        if (/<h[1-6]|alc-meaning__tag-row|alc-law-source/i.test(openP)) return full;
+
+        let updatedInner = inner;
+        const matchedHere = [];
+
+        // Split inner by HTML tags so we never match inside tag attributes or existing <a>...</a>
+        let inAnchor = false;
+        const tokens = updatedInner.split(/(<[^>]+>)/g);
+        for (let t = 0; t < tokens.length; t++) {
+          const tok = tokens[t];
+          if (tok.startsWith("<")) {
+            if (/^<a\b/i.test(tok)) inAnchor = true;
+            else if (/^<\/a>/i.test(tok)) inAnchor = false;
+            continue;
+          }
+          if (inAnchor || !tok.trim()) continue;
+
+          let textPart = tok;
+          for (const pat of patterns) {
+            if (linkedIds.has(pat.entry.id)) continue;
+            const esc = pat.form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            const re = new RegExp(`\\b(${esc})\\b`, "i");
+            const m = textPart.match(re);
+            if (m) {
+              linkedIds.add(pat.entry.id);
+              matchedHere.push(pat.entry);
+              usedEntries.push(pat.entry);
+              textPart = textPart.replace(
+                re,
+                `<a class="govuk-link alc-term-link" href="${prefix}glossary/#${escapeHtml(pat.entry.id)}">$1</a>`
+              );
+              break; // Never match a second pattern inside the newly inserted <a> tag
+            }
+          }
+          tokens[t] = textPart;
+        }
+
+        if (matchedHere.length === 0) return full;
+
+        const detailsHtml = matchedHere
+          .map(
+            (e) =>
+              `<details class="govuk-details alc-term-details alc-no-print"><summary class="govuk-details__summary"><span class="govuk-details__summary-text">What &lsquo;${escapeHtml(e.term)}&rsquo; means in law</span></summary><div class="govuk-details__text"><p class="govuk-body">${escapeHtml(e.definition)}</p><p class="govuk-body-s govuk-!-margin-bottom-0">${escapeHtml(e.instrument)}, ${escapeHtml(e.section)}. Checked against the MRA copy dated 1 October 2026.</p></div></details>`
+          )
+          .join("\n");
+
+        return `${openP}${tokens.join("")}${closeP}\n${detailsHtml}`;
+      });
+    });
+
+    let finalHtml = processed.join("");
+
+    // Append print-only footnotes at the bottom of .alc-unit-content
+    if (usedEntries.length > 0) {
+      const footItems = usedEntries
+        .map(
+          (e) =>
+            `<li><strong>${escapeHtml(e.term)}</strong> (${escapeHtml(e.instrument)}, ${escapeHtml(e.section)}): ${escapeHtml(e.definition)}</li>`
+        )
+        .join("\n");
+      const footnotesHtml = `\n<section class="alc-print-only alc-term-footnotes" aria-label="Definitions in this unit">
+  <h2 class="govuk-heading-s">Definitions in this unit</h2>
+  <ul class="govuk-list">${footItems}</ul>
+</section>\n`;
+      finalHtml = finalHtml.replace(
+        /(<nav class="govuk-pagination)/,
+        `${footnotesHtml}$1`
+      );
+    }
+
+    return finalHtml;
   });
 
   return {

@@ -1,0 +1,50 @@
+---
+layout: base.njk
+title: Glossary of legal definitions
+permalink: /glossary/index.html
+---
+<h1 class="govuk-heading-xl govuk-!-margin-bottom-3">Glossary</h1>
+<p class="govuk-body-l">
+  Statutory definitions from the Customs Act (s.2), Customs Regulations (reg.2), Excise Act (s.2) and Excise Regulations (reg.2).
+</p>
+
+<section class="alc-search alc-no-print" aria-labelledby="glossary-filter-heading">
+  <h2 id="glossary-filter-heading" class="govuk-heading-m govuk-!-margin-bottom-2">Filter definitions</h2>
+  <div class="govuk-form-group govuk-!-margin-bottom-0">
+    <label class="govuk-label" for="alc-glossary-filter">Find a definition</label>
+    <input class="govuk-input" id="alc-glossary-filter" name="q" type="search" autocomplete="off" placeholder="Type a term or keyword (for example, manifest)">
+  </div>
+  <p id="alc-glossary-status" class="govuk-body-s govuk-!-margin-top-2 govuk-!-margin-bottom-0" aria-live="polite"></p>
+</section>
+
+{% set letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" | list %}
+<nav class="alc-law-az alc-no-print" aria-label="Jump to letter">
+  {% for L in letters %}
+    <a class="govuk-link alc-law-az__link" href="#letter-{{ L }}">{{ L }}</a>
+  {% endfor %}
+</nav>
+
+<div class="alc-glossary-panel" id="alc-glossary-list">
+  {% set currentLetter = "" %}
+  {% for entry in glossary %}
+    {% if entry.letter != currentLetter %}
+      {% set currentLetter = entry.letter %}
+      <h2 class="govuk-heading-l alc-glossary-letter" id="letter-{{ currentLetter }}" data-glossary-letter="{{ currentLetter }}">{{ currentLetter }}</h2>
+    {% endif %}
+    <div class="alc-def-row" id="{{ entry.id }}" data-glossary-item data-term="{{ entry.term | lower }}" data-forms="{{ entry.forms | join(' ') | lower }}" data-def="{{ entry.definition | lower }}">
+      <p class="alc-def-row__term">
+        {{ entry.term }}
+        <strong class="govuk-tag govuk-tag--grey govuk-!-margin-left-2">{{ entry.instrument }}</strong>
+      </p>
+      <div class="alc-def-row__body">
+        <p class="govuk-body govuk-!-margin-bottom-2">{{ entry.definition }}</p>
+        <p class="alc-law-source govuk-!-margin-bottom-0">
+          {{ entry.instrument }}, {{ entry.section }}. Checked against the MRA copy dated 1 October 2026.
+          {% if entry.unitId %}
+            &middot; <a class="govuk-link" href="/units/{{ entry.unitId }}/">Read in unit</a>
+          {% endif %}
+        </p>
+      </div>
+    </div>
+  {% endfor %}
+</div>

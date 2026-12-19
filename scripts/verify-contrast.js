@@ -110,6 +110,18 @@ function main() {
   const toc = extractColorFromRule(css, ".alc-toc-box");
   pushPair("Contents bar (.alc-toc-box)", toc.color || "#0b0c0c", toc.bg || "#fcfaf5");
 
+  const glossaryPanel = extractColorFromRule(css, ".alc-glossary-panel");
+  pushPair("Glossary panel (.alc-glossary-panel)", glossaryPanel.color, glossaryPanel.bg);
+
+  const defRow = extractColorFromRule(css, ".alc-def-row");
+  pushPair("Definition row (.alc-def-row on .alc-glossary-panel)", defRow.color, glossaryPanel.bg);
+
+  const searchDef = extractColorFromRule(css, ".alc-search-def-card");
+  pushPair("Search definition card (.alc-search-def-card)", searchDef.color, searchDef.bg);
+
+  const termDetails = extractColorFromRule(css, ".alc-term-details");
+  pushPair("Inline term details (.alc-term-details)", termDetails.color, termDetails.bg);
+
   for (const letter of ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"]) {
     const band = extractColorFromRule(css, `.alc-chapter-opener--${letter}`);
     pushPair(`Chapter ${letter} band`, band.color, band.bg);

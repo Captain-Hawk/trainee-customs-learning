@@ -168,6 +168,8 @@ async function appendBuf(targetDoc, buf) {
 
 async function main() {
   const groups = JSON.parse(fs.readFileSync(GROUPS_PATH, "utf8")).filter((g) => g.letter !== "m");
+  const glossaryPath = path.join(ROOT, "content/glossary.json");
+  const glossary = fs.existsSync(glossaryPath) ? JSON.parse(fs.readFileSync(glossaryPath, "utf8")) : [];
   const files = walkMarkdown(UNITS_DIR);
   const units = files.map((file) => {
     const parsed = matter(fs.readFileSync(file, "utf8"));
@@ -340,6 +342,29 @@ async function main() {
     await appendBuf(chPdf, keyBuf);
     await appendBuf(fullPdf, keyBuf);
 
+    // Chapter glossary appendix (terms used in this chapter)
+    const chapterTextLower = groupUnits.map((u) => u.body).join(" ").toLowerCase();
+    const chTerms = glossary.filter(
+      (g) => g.term.length >= 4 && chapterTextLower.includes(g.term.toLowerCase())
+    );
+    if (chTerms.length > 0) {
+      const chGlossHtml = chTerms
+        .map(
+          (g) =>
+            `<p><strong>${escapeHtml(g.term)}</strong> (${escapeHtml(g.instrument)}, ${escapeHtml(g.section)}): ${escapeHtml(g.definition)}</p>`
+        )
+        .join("");
+      const chGlossBuf = await renderPdfBuffer(
+        page,
+        `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>
+          <h1>Glossary Appendix &mdash; Chapter ${group.chapterNumber}: ${escapeHtml(group.title)}</h1>
+          ${chGlossHtml}
+        </body></html>`,
+        `Glossary — Chapter ${group.chapterNumber}: ${group.title}`
+      );
+      await appendBuf(chPdf, chGlossBuf);
+    }
+
     const chFile = `chapter-${group.chapterNumber}-${group.slug}.pdf`;
     fs.writeFileSync(path.join(PRINT_DIR, chFile), await chPdf.save());
     chapterPageCounts[group.slug] = {
@@ -371,6 +396,26 @@ async function main() {
     "How this was designed — Aditee's Learning Corner"
   );
   await appendBuf(fullPdf, designBuf);
+
+  // 4. Full Glossary Appendix in full PDF
+  if (glossary.length > 0) {
+    const fullGlossHtml = glossary
+      .map(
+        (g) =>
+          `<p><strong>${escapeHtml(g.term)}</strong> (${escapeHtml(g.instrument)}, ${escapeHtml(g.section)}): ${escapeHtml(g.definition)}</p>`
+      )
+      .join("");
+    const fullGlossBuf = await renderPdfBuffer(
+      page,
+      `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>
+        <h1>Glossary Appendix</h1>
+        <p class="meta">Statutory definitions checked against MRA copies dated 1 October 2026.</p>
+        ${fullGlossHtml}
+      </body></html>`,
+      "Glossary Appendix — Aditee's Learning Corner"
+    );
+    await appendBuf(fullPdf, fullGlossBuf);
+  }
 
   await browser.close();
   fs.writeFileSync(OUTPUT_PATH, await fullPdf.save());
