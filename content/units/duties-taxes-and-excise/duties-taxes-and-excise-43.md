@@ -14,19 +14,21 @@ sources:
 
 {% floorCase %}
 - **Situation:** A cigarette importer who entered 900,000 units of cigarettes under HS Code 2402.20.00 for home consumption from 1 July up to the day before a controlled period asks for its allowable quantity `AQ`.
-- **Detail:** Separately, an excise broker submits one entry for excisable goods, one export entry for excisable goods, and two amended entries.
+- **Amounts involved:** Separately, an excise broker submits one entry for excisable goods, one export entry for excisable goods, and two amended entries.
 - **Question:** What is `AQ` and what are the total processing fees?
 ---answer---
-- **Answer:** Under the Eighth Schedule [Section 3F], Part I covers cigarettes of HS Codes 2402.20.00 and 2402.90.90, and Part II sets `AQ = (TQ ÷ 9) x 2.5`, so `(900,000 ÷ 9) x 2.5 = 250,000` units.
-- **Basis:** Under the Ninth Schedule [Section 4(1A)], the processing fees are Rs 140 for the entry for excisable goods (item 1), Rs 70 for the export entry (item 2), and Rs 50 each for the two amended entries (item 3), totalling Rs 310.
+- **Applying the law:** Under the Eighth Schedule [Section 3F], Part I covers cigarettes of HS Codes 2402.20.00 and 2402.90.90, and Part II sets `AQ = (TQ ÷ 9) x 2.5`, so `(900,000 ÷ 9) x 2.5 = 250,000` units.
+- **Legal outcome:** Under the Ninth Schedule [Section 4(1A)], the processing fees are Rs 140 for the entry for excisable goods (item 1), Rs 70 for the export entry (item 2), and Rs 50 each for the two amended entries (item 3), totalling Rs 310.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Eighth Schedule caps controlled-period cigarette clearances (HS Codes 2402.20.00 and 2402.90.90) using `AQ = (TQ ÷ 9) x 2.5`, and the Ninth Schedule charges per-entry processing fees of Rs 140 for excisable goods, Rs 70 for excisable goods for export, and Rs 50 for every amended entry.
+- **Core principle:** The Eighth Schedule caps controlled-period cigarette clearances (HS Codes 2402.20.00 and 2402.90.90) using `AQ = (TQ ÷ 9) x 2.5` (EIGHTH SCHEDULE).
+- **Movement:** The Ninth Schedule charges per-entry processing fees of Rs 140 for excisable goods, Rs 70 for excisable goods for export (EIGHTH SCHEDULE).
+- **Records and entries:** Rs 50 for every amended entry (EIGHTH SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** The Eighth Schedule supplies the excisable goods and quota formula required by section 3F, and the Ninth Schedule establishes the fixed per-entry processing fees payable under section 4(1A).
+- **Statutory aim:** The Eighth Schedule supplies the excisable goods and quota formula required by section 3F, and the Ninth Schedule establishes the fixed per-entry processing fees payable under section 4(1A).
 {% endwhy %}
 
 {% law "Excise Act", "EIGHTH SCHEDULE", "excise-act.txt" %}
@@ -85,9 +87,9 @@ Officer cannot:
 - Cannot charge the Rs 140 standard fee on an export entry for excisable goods or waive the Rs 50 fee on an amended entry under this Schedule (NINTH SCHEDULE, items 1–3).
 
 {% limits %}
-- Part I of the Eighth Schedule applies only to cigarettes of HS Codes 2402.20.00 and 2402.90.90.
-- `TQ` in the Eighth Schedule counts only units entered for home consumption from 1 July of the financial year comprising the controlled period up to the day prior to the start of the controlled period.
-- Ninth Schedule fees are charged per entry, including Rs 50 for every amended entry.
+- **Boundary:** Part I of the Eighth Schedule applies only to cigarettes of HS Codes 2402.20.00 and 2402.90.90.
+- **Time limit:** `TQ` in the Eighth Schedule counts only units entered for home consumption from 1 July of the financial year comprising the controlled period up to the day prior to the start of the controlled period.
+- **Boundary:** Ninth Schedule fees are charged per entry, including Rs 50 for every amended entry.
 {% endlimits %}
 
 {% recall %}

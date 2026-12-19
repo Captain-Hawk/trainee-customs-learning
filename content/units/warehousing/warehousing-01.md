@@ -17,23 +17,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** The Director-General revokes the appointment of an approved bonded warehouse in writing after establishing that the proprietor continuously failed to grant online access to the warehouse CCTV system for 6 months.
-- **Detail:** Three months after the revocation notice, part of the warehoused stock has still not been paid for, moved to another approved warehouse, or exported.
+- **Timing:** Three months after the revocation notice, part of the warehoused stock has still not been paid for, moved to another approved warehouse, or exported.
 - **Question:** What can Customs do with the remaining goods, and what offence has been committed?
 ---answer---
-- **Answer:** Under Customs Act s.67(4), the Director-General may revoke an appointment by notice in writing where the proprietor or occupier continuously fails to comply with s.67(3A)(a), (b), or (c) for 6 months.
-- **Basis:** Under s.69(1), within 2 months of revocation the proprietor or occupier must pay duty, excise duty, and taxes on all warehoused goods (including unaccounted goods), or the owner must remove them to another approved warehouse or export them.
-- **Basis:** Because the 2-month deadline has passed, under s.69(2) the Director-General may transfer the goods to a customs warehouse or an approved auction warehouse for sale under s.61, and under s.69(3) failing to comply with s.69(1) is an offence carrying a fine up to 100,000 rupees.
+- **Applying the law:** Under Customs Act s.67(4), the Director-General may revoke an appointment by notice in writing where the proprietor or occupier continuously fails to comply with s.67(3A)(a), (b), or (c) for 6 months.
+- **Time limit:** Under s.69(1), within 2 months of revocation the proprietor or occupier must pay duty, excise duty, and taxes on all warehoused goods (including unaccounted goods), or the owner must remove them to another approved warehouse or export them.
+- **Consequence:** Because the 2-month deadline has passed, under s.69(2) the Director-General may transfer the goods to a customs warehouse or an approved auction warehouse for sale under s.61, and under s.69(3) failing to comply with s.69(1) is an offence carrying a fine up to 100,000 rupees.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Director-General appoints bonded warehouses with mandatory CCTV and online access (s.67), allows proprietors to operate without Customs locks except for re-export removals (s.67A), applies s.71 and s.71A accounting rules to duty-free and Deferred Duty and Tax Scheme shops (s.22A), and requires all stock to be cleared, moved, or exported within 2 months of revocation (s.69).
+- **Regime:** The Director-General appoints bonded warehouses with mandatory CCTV (s.22A).
+- **Movement:** Online access (s.67), allows proprietors to operate without Customs locks except for re-export removals (s.67A), applies s.71 (s.22A).
+- **Duty and value:** S.71A accounting rules to duty-free and Deferred Duty and Tax Scheme shops (s.22A).
+- **Core principle:** Requires all stock to be cleared, moved, or exported within 2 months of revocation (s.69).
 {% endstreetRule %}
 
 {% why %}
-- **Section 67(3A):** Section 67(3A) states that The Director-General shall "be granted online access to the CCTV system or to any other electronic system in place at the warehouse and their recordings shall be provided, on dem".
-- **Section 68:** Section 68 states that it applies "for the purpose of establishing a central bonded warehouse".
-- **Section 69(1):** Section 69(1) states that it applies "for the purpose of auction sales and sold in accordance with section 61".
-- **Purpose:** For s.22A and s.67A, the Act does not state their purpose.
+- **s.67(3A), statutory duty:** Section 67(3A) states that The Director-General shall "be granted online access to the CCTV system or to any other electronic system in place at the warehouse and their recordings shall be provided, on demand, to the Director-General".
+- **s.68, statutory duty:** Section 68 states that it applies "for the purpose of establishing a central bonded warehouse".
+- **s.69, statutory duty:** Section 69 does not state its purpose.
+- **Statutory aim:** For s.22A and s.67A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.22A", "customs-act.txt" %}
@@ -116,8 +119,10 @@ warehouse.
 
 ### What s.67 means
 
-- On application, the Director-General can appoint approved buildings, places, or surfaces in writing as bonded warehouses where goods are stored without paying duty, excise duty, and taxes on first entry, and can direct how and in which divisions goods are kept.
-- Every approved warehouse must have a CCTV system determined by the Director-General, archive recordings for the required period, grant online access to CCTV and other electronic systems, and provide recordings on demand; non-compliance carries a daily penalty of 5,000 rupees up to 50,000 rupees (subject to objection under s.24A(3) and appeal to the Revenue Tribunal).
+- On application, the Director-General can appoint approved buildings, places, or surfaces in writing as bonded warehouses where goods are stored without paying duty, excise duty.
+- Taxes on first entry, and can direct how and in which divisions goods are kept.
+- Every approved warehouse must have a CCTV system determined by the Director-General, archive recordings for the required period, grant online access to CCTV and other electronic systems, and provide recordings on demand.
+- Non-compliance carries a daily penalty of 5,000 rupees up to 50,000 rupees (subject to objection under s.24A(3) and appeal to the Revenue Tribunal).
 - The Director-General can revoke or alter an appointment in writing for 6 continuous months of non-operation, misconduct/dishonesty/malpractice/fraud, or 6 continuous months of CCTV/electronic-access non-compliance, and must give public notice of any appointment or revocation.
 
 Officer can:
@@ -148,7 +153,8 @@ in compliance with any applicable enactment, other than goods for re-export.
 ### What s.67A means
 
 - The proprietor or occupier of a bonded warehouse may manage warehouse operations without Customs locks.
-- They may also move goods into or out of the warehouse without a customs officer present, provided any applicable duty, excise duty, and taxes are paid and applicable enactments are followed—except for goods for re-export, which are excluded from officer-absent entry or removal.
+- They may also move goods into or out of the warehouse without a customs officer present.
+- Provided any applicable duty, excise duty, and taxes are paid and applicable enactments are followed—except for goods for re-export, which are excluded from officer-absent entry or removal.
 
 Officer can:
 - Require the presence of a customs officer for the entry into or removal from a bonded warehouse of goods for re-export (s.67A(1)(b)).
@@ -197,8 +203,10 @@ shall, on conviction, be liable to a fine not exceeding 100,000 rupees.
 
 ### What s.69 means
 
-- When a bonded warehouse appointment under s.67(1) is revoked in writing, there is a 2-month window to clear the stock: either the proprietor/occupier pays duty, excise duty, and taxes on all warehoused goods (including unaccounted goods) to the Director-General's satisfaction, or the owner removes the goods to another approved warehouse or exports them.
-- If that is not done within 2 months, the Director-General may transfer the goods to a customs warehouse or an approved auction warehouse and sell them under section 61, and non-compliance is an offence punishable on conviction by a fine up to 100,000 rupees.
+- When a bonded warehouse appointment under s.67(1) is revoked in writing, there is a 2-month window to clear the stock: either the proprietor/occupier pays duty, excise duty.
+- Taxes on all warehoused goods (including unaccounted goods) to the Director-General's satisfaction, or the owner removes the goods to another approved warehouse or exports them.
+- If that is not done within 2 months, the Director-General may transfer the goods to a customs warehouse or an approved auction warehouse and sell them under section 61.
+- Non-compliance is an offence punishable on conviction by a fine up to 100,000 rupees.
 
 Officer can:
 - Require payment of duty, excise duty, and taxes on all warehoused goods (including unaccounted goods) within 2 months of revocation, or removal to another approved warehouse or export by the owner (s.69(1)).
@@ -208,11 +216,11 @@ Officer cannot:
 - Cannot transfer and sell warehoused goods before the 2-month period from revocation has expired (s.69(1)–(2)).
 
 {% limits %}
-- Under s.67(3), revocation or alteration of a warehouse appointment requires establishing either 6 continuous months of non-operation or misconduct, dishonesty, malpractice, or fraud; under s.67(4), CCTV revocation requires 6 continuous months of non-compliance with s.67(3A)(a), (b), or (c).
-- Under s.67(3B)(a), the daily penalty of 5,000 rupees for CCTV non-compliance is capped at 50,000 rupees in total, and under s.67(3B)(c) the proprietor or occupier may object under s.24A(3) and appeal to the Revenue Tribunal.
-- Under s.67(5), the Director-General must give public notice of the appointment or revocation of a warehouse.
-- Under s.67A(1)(b), removing or entering goods without a customs officer present does not apply to goods for re-export.
-- Under s.69(1), the proprietor/occupier or owner has 2 months from revocation to pay duties and taxes, move the goods to another approved warehouse, or export them before transfer for auction under s.69(2).
+- **Time limit:** Under s.67(3), revocation or alteration of a warehouse appointment requires establishing either 6 continuous months of non-operation or misconduct, dishonesty, malpractice, or fraud; under s.67(4), CCTV revocation requires 6 continuous months of non-compliance with s.67(3A)(a), (b), or (c).
+- **Boundary:** Under s.67(3B)(a), the daily penalty of 5,000 rupees for CCTV non-compliance is capped at 50,000 rupees in total, and under s.67(3B)(c) the proprietor or occupier may object under s.24A(3) and appeal to the Revenue Tribunal.
+- **Authority required:** Under s.67(5), the Director-General must give public notice of the appointment or revocation of a warehouse.
+- **Boundary:** Under s.67A(1)(b), removing or entering goods without a customs officer present does not apply to goods for re-export.
+- **Time limit:** Under s.69(1), the proprietor/occupier or owner has 2 months from revocation to pay duties and taxes, move the goods to another approved warehouse, or export them before transfer for auction under s.69(2).
 {% endlimits %}
 
 {% recall %}

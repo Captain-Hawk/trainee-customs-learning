@@ -29,19 +29,19 @@ sources:
 
 {% floorCase %}
 - **Situation:** A trader imports a second-hand car that has been used for 24 months.
-- **Detail:** There is no sale price Customs can accept under Method 1, and no identical, similar, deductive or computed value can be worked out.
-- **Detail:** The FOB price of the car when new is Rs 800,000.
-- **Detail:** The figures are made up for practice.
+- **Amounts involved:** There is no sale price Customs can accept under Method 1, and no identical, similar, deductive or computed value can be worked out.
+- **Amounts involved:** The FOB price of the car when new is Rs 800,000.
+- **Key facts:** The figures are made up for practice.
 - **Question:** How is the car valued?
 ---answer---
-- **Answer:** The car is valued under the fall back method, because Methods 1 to 5 cannot be used (s.18F(1)).
-- **Basis:** For a second-hand motor vehicle, reg.10F(c) bases the value on the FOB value when new, reduced by 9 per cent for the first month of use (reg.10F(c)(i)) and one per cent for each later month (reg.10F(c)(ii)), up to 50 per cent.
-- **Basis:** For 24 months the reduction is 9 + 23 = 32 per cent, so the value is 68 per cent of Rs 800,000, which is Rs 544,000.
+- **Applying the law:** The car is valued under the fall back method, because Methods 1 to 5 cannot be used (s.18F(1)).
+- **Time limit:** For a second-hand motor vehicle, reg.10F(c) bases the value on the FOB value when new, reduced by 9 per cent for the first month of use (reg.10F(c)(i)) and one per cent for each later month (reg.10F(c)(ii)), up to 50 per cent.
+- **Time limit:** For 24 months the reduction is 9 + 23 = 32 per cent, so the value is 68 per cent of Rs 800,000, which is Rs 544,000 (reg.10F).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** When Method 1 fails, step down one method at a time: identical goods, similar goods, deductive, computed, then fall back.
-- **Key point:** Used machinery, used aircraft and ships, and second-hand cars are valued under fall back with fixed reductions for age.
+- **Core principle:** When Method 1 fails, step down one method at a time: identical goods, similar goods, deductive, computed, then fall back (reg.10F).
+- **Movement:** Used machinery, used aircraft and ships, and second-hand cars are valued under fall back with fixed reductions for age (reg.10F).
 {% endstreetRule %}
 
 {% why %}
@@ -149,9 +149,9 @@ flowchart TD
 {% endflowchart %}
 
 {% limits %}
-- The reductions in reg.10F(b) and (c) stop at 56% and 50%; the reduction in reg.10F(a) is at most 15% a year and stops at 60%.
-- Each of Methods 2, 4 and 5 cannot be used where there is not enough information to work out the adjustments it needs (reg.10B(5), reg.10D(5), reg.10E(2)).
-- The fall back method can never use the six bases listed in s.18F(3).
+- **Time limit:** The reductions in reg.10F(b) and (c) stop at 56% and 50%; the reduction in reg.10F(a) is at most 15% a year and stops at 60%.
+- **Boundary:** Each of Methods 2, 4 and 5 cannot be used where there is not enough information to work out the adjustments it needs (reg.10B(5), reg.10D(5), reg.10E(2)).
+- **Boundary:** The fall back method can never use the six bases listed in s.18F(3).
 {% endlimits %}
 
 {% recall %}

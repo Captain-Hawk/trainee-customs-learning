@@ -1,4 +1,4 @@
-// Chapter summaries for Aditee's Learning Corner.
+// Chapter summaries for Customs Legislation Repository.
 // Written from Kris's distilled notes and checked line by line against the MRA copies dated 1 October 2026.
 // Format: "# a" starts chapter a, "## Topic" starts a topic, "- Point | s.49(1) CA; reg.22(1) CR" is one point.
 // Every point ends with " | " and its section references. scripts/verify-summaries.js checks them.

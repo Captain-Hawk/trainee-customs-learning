@@ -17,23 +17,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** A VAT-registered private company imports industrial machinery with a duty-paid value of 800,000 rupees and requests deferred VAT payment at clearance.
-- **Detail:** Later, an audit reveals that the company failed to declare the deferred VAT as output tax in the required taxable period and also left a separate customs duty assessment unpaid for two months.
-- **Detail:** The executive director argues that the company alone is responsible and that Customs cannot hold the goods or charge both penalty and interest.
+- **Amounts involved:** Later, an audit reveals that the company failed to declare the deferred VAT as output tax in the required taxable period and also left a separate customs duty assessment unpaid for two months.
+- **Key facts:** The executive director argues that the company alone is responsible and that Customs cannot hold the goods or charge both penalty and interest.
 ---answer---
-- **Answer:** Under Customs Act s.9B(2A)(a), failing to declare deferred VAT as output tax in the required taxable period makes the VAT-registered person liable to a 10,000 rupees penalty and requires declaring it in the next taxable period.
-- **Basis:** For the unpaid duty, s.14(1) and (2) make the correct amount a debt due to the Authority secured by a special privilege and a right of retention over the goods.
-- **Basis:** Under s.14A(2) and s.14B(2), late payment triggers a 5% late payment penalty plus 0.5% interest per month or part of a month.
-- **Basis:** Under s.14C(1)(b)–(c), the principal officer of a private company must retain sufficient company money or property to pay duties and taxes and is personally liable to the extent of any amount retained or that should have been retained.
+- **Applying the law:** Under Customs Act s.9B(2A)(a), failing to declare deferred VAT as output tax in the required taxable period makes the VAT-registered person liable to a 10,000 rupees penalty and requires declaring it in the next taxable period.
+- **Calculation:** For the unpaid duty, s.14(1) and (2) make the correct amount a debt due to the Authority secured by a special privilege and a right of retention over the goods.
+- **Consequence:** Under s.14A(2) and s.14B(2), late payment triggers a 5% late payment penalty plus 0.5% interest per month or part of a month.
+- **Legal outcome:** Under s.14C(1)(b)–(c), the principal officer of a private company must retain sufficient company money or property to pay duties and taxes and is personally liable to the extent of any amount retained or that should have been retained.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** VAT on imported plant and machinery worth at least 500,000 rupees duty-paid may be deferred if all six s.9B(2) conditions are met, while any unpaid duty, excise duty, or tax becomes a privileged debt (s.14) attracting a 5% late penalty (s.14A), 0.5% monthly interest (s.14B), and personal liability for a private company's principal officer up to funds that should have been retained (s.14C).
+- **Duty and value:** VAT on imported plant and machinery worth at least 500,000 rupees duty-paid may be deferred if all six (s.9B).
+- **Duty and value:** S.9B(2) conditions are met, while any unpaid duty, excise duty, or tax becomes a privileged debt (s.14) attracting (s.9B).
+- **Enforcement:** A 5% late penalty (s.14A), 0.5% monthly interest (s.14B).
+- **Core principle:** Personal liability for a private company's principal officer up to funds that should have been retained (s.14C).
 {% endstreetRule %}
 
 {% why %}
-- **Section 9B(2A):** Section 9B(2A) states that The Director-General shall "issue to the VAT registered person a written notice claiming the amount of penalty payable under paragraph (a)".
-- **Section 14C(1):** Section 14C(1) states that it applies "in order to pay duty, excise duty and taxes which is, are or will become payable by that company".
-- **Purpose:** For s.14, s.14A and s.14B, the Act does not state their purpose.
+- **s.9B, statutory duty:** Section 9B does not state its purpose.
+- **s.14C(1), statutory duty:** Section 14C(1) states that it applies "in order to pay duty, excise duty and taxes which is, are or will become payable by that company".
+- **Statutory aim:** For s.14, s.14A and s.14B, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.9B", "customs-act.txt" %}
@@ -88,8 +91,11 @@ late payment in accordance with section 24A.
 
 ### What s.9B means
 
-- A VAT-registered importer clearing plant and machinery may defer import VAT if six statutory conditions are met, including a minimum duty-paid value of 500,000 rupees, business use, tax compliance, no insolvency proceedings, an adequate bond with at least one surety, and proper books and records.
-- If the deferred VAT is not declared as output tax in the proper taxable period, the Director-General issues a written notice for a 10,000 rupees penalty and the importer must declare it in the immediately following period; failure to do so triggers full VAT recovery with s.24A penalty and interest.
+- A VAT-registered importer clearing plant.
+- Machinery may defer import VAT if six statutory conditions are met, including a minimum duty-paid value of 500,000 rupees, business use, tax compliance, no insolvency proceedings, an adequate bond with at least one surety, and proper.
+- Books and records.
+- If the deferred VAT is not declared as output tax in the proper taxable period, the Director-General issues a written notice for a 10,000 rupees penalty and the importer must declare it in the immediately following period.
+- Failure to do so triggers full VAT recovery with s.24A penalty and interest.
 
 Officer can:
 - Allow deferred VAT at importation on plant and machinery when all six conditions in s.9B(2)(a)–(f) are satisfied (s.9B(1)–(2)).
@@ -144,7 +150,8 @@ Civil Mauricien.
 ### What s.14 means
 
 - The correct amount of duty, excise duty, taxes, and charges becomes a debt due to the Authority from the moment it should have been paid, whether at import or export.
-- Underpaid amounts are recoverable with a penalty of up to 50% and interest at 0.5% per month or part of a month, and the debt is secured by both a special privilege and the Director-General's right to retain possession of the goods until payment.
+- Underpaid amounts are recoverable with a penalty of up to 50% and interest at 0.5% per month or part of a month.
+- The debt is secured by both a special privilege and the Director-General's right to retain possession of the goods until payment.
 
 Officer can:
 - Recover the correct amount of duty, excise duty, taxes, and charges through court proceedings in the Director-General's name or under Part IVC of the Mauritius Revenue Authority Act after determination of any objection appeal before the Tribunal (s.14(1), (2A)).
@@ -229,11 +236,11 @@ Officer cannot:
 - Cannot hold a person personally liable if they are not the principal officer of a private company as defined in s.14C(2), or for more than what they retained or should have retained (s.14C(1)(c), (2)).
 
 {% limits %}
-- Under s.9B(2), VAT deferral applies only to plant and machinery cleared by a VAT-registered person where the duty-paid value is at least 500,000 rupees and all six listed conditions are met.
-- Under s.14(1A), the penalty on an underpaid amount cannot exceed 50%, and interest is fixed at 0.5% per month or part of a month.
-- Under s.14(2A), Part IVC of the Mauritius Revenue Authority Act applies after determination of any objection appeal before the Tribunal under the Revenue Tribunal Act 2025.
-- Under s.14A(2) and s.14B(2), late payment penalty is fixed at 5% and late payment interest is fixed at 0.5% per month or part of a month.
-- Under s.14C(1)(c), a principal officer's personal liability is capped at the amount of company money or property they retained or should have retained.
+- **Boundary:** Under s.9B(2), VAT deferral applies only to plant and machinery cleared by a VAT-registered person where the duty-paid value is at least 500,000 rupees and all six listed conditions are met.
+- **Time limit:** Under s.14(1A), the penalty on an underpaid amount cannot exceed 50%, and interest is fixed at 0.5% per month or part of a month.
+- **Authority required:** Under s.14(2A), Part IVC of the Mauritius Revenue Authority Act applies after determination of any objection appeal before the Tribunal under the Revenue Tribunal Act 2025.
+- **Time limit:** Under s.14A(2) and s.14B(2), late payment penalty is fixed at 5% and late payment interest is fixed at 0.5% per month or part of a month.
+- **Boundary:** Under s.14C(1)(c), a principal officer's personal liability is capped at the amount of company money or property they retained or should have retained.
 {% endlimits %}
 
 {% recall %}

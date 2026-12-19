@@ -40,6 +40,7 @@ permalink: /glossary/index.html
         <p class="govuk-body govuk-!-margin-bottom-2">{{ entry.definition }}</p>
         <p class="alc-law-source govuk-!-margin-bottom-0">
           {{ entry.instrument }}, {{ entry.section }}. Checked against the MRA copy dated 1 October 2026.
+          {{ verifyResults.checks["verify-glossary"].passed | verifiedBadge("Checked against " + entry.instrument + ", " + entry.section + ", MRA copy dated 1 October 2026", false) | safe }}
           {% if entry.unitId %}
             &middot; <a class="govuk-link" href="/units/{{ entry.unitId }}/">Read in unit</a>
           {% endif %}

@@ -18,23 +18,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** A qualified TradeNet user submits an electronic declaration for an incoming container of agricultural seeds that requires a phytosanitary permit.
-- **Detail:** Before the container is released for home consumption, officers from the Mauritius Police Force arrive at the port warehouse with an authorised warrant to inspect the consignment.
-- **Detail:** The importer asks whether they must submit the phytosanitary permit with the entry, and whether police officers can open and inspect the container on their own.
+- **Documents:** Before the container is released for home consumption, officers from the Mauritius Police Force arrive at the port warehouse with an authorised warrant to inspect the consignment.
+- **Documents:** The importer asks whether they must submit the phytosanitary permit with the entry, and whether police officers can open and inspect the container on their own.
 ---answer---
-- **Answer:** Under Customs Act s.16B(4), even as a qualified TradeNet user, the importer must (unless otherwise authorised) forward the scanned copy of the required phytosanitary permit with the entry so it is saved in the Customs Management System.
-- **Basis:** Under s.25(1)(a), the imported seeds are subject to the control of Customs until removal for home consumption or export, and under s.25(2)(c) when a law enforcement agency (which includes the Mauritius Police Force under s.25(3)) presents an authorised warrant for a consignment in a warehouse or compound under customs control in a customs area, the consignment must be examined, weighed, and secured in the presence of the proper officer.
+- **Applying the law:** Under Customs Act s.16B(4), even as a qualified TradeNet user, the importer must (unless otherwise authorised) forward the scanned copy of the required phytosanitary permit with the entry so it is saved in the Customs Management System.
+- **Legal outcome:** Under s.25(1)(a), the imported seeds are subject to the control of Customs until removal for home consumption or export, and under s.25(2)(c) when a law enforcement agency (which includes the Mauritius Police Force under s.25(3)) presents an authorised warrant for a consignment in a warehouse or compound under customs control in a customs area, the consignment must be examined, weighed, and secured in the presence of the proper officer.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Director-General may allow electronic submissions and advance cargo information through an approved computer system (s.16A), grant paperless-filing facilities to qualified TradeNet users subject to access and permit rules (s.16B), share border information with other agencies (s.16C), administer the Coordinated Border Management Unit (s.16D), keep imported, drawback, and export goods under Customs control (s.25), and use risk management to exercise border control (s.25A).
+- **Core principle:** The Director-General may allow electronic submissions (s.16A).
+- **Records and entries:** Advance cargo information through an approved computer system (s.16A), grant paperless-filing facilities to qualified TradeNet users subject to access (s.16A).
+- **Regime:** Permit rules (s.16B), share border information with other agencies (s.16C), administer the Coordinated Border Management Unit (s.16D), keep imported, drawback (s.16A).
+- **Movement:** Export goods under Customs control (s.25), and use risk management to exercise border control (s.25A).
 {% endstreetRule %}
 
 {% why %}
-- **Section 16C(1):** Section 16C(1) states that information may be shared for the discharge of a public sector agency's or parastatal body's functions, including for border protection purposes.
-- **Section 25A(1):** Section 25A(1) states its purpose: with a view to enforcing customs laws, for the systematic identification of risk and the implementation of necessary measures to limit exposure to risk; s.25A(2) requires risk management to exercise border control.
-- **Section 16B(5):** Section 16B(5) states that it applies "for the purpose of examining the documents referred to in subsection".
-- **Section 16D(1):** Section 16D(1) states that The Coordinated Border Management Unit shall "– (a) comprise the Ministries and agencies specified in the Fourth Schedule".
-- **Purpose:** For s.16A and s.25, the Act does not state their purpose.
+- **s.16C(1), statutory duty:** Section 16C(1) states that information may be shared for the discharge of a public sector agency's or parastatal body's functions, including for border protection purposes.
+- **s.25A(1), statutory duty:** Section 25A(1) states its purpose: with a view to enforcing customs laws, for the systematic identification of risk and the implementation of necessary measures to limit exposure to risk; s.25A(2) requires risk management to exercise border control.
+- **s.16B, statutory duty:** Section 16B does not state its purpose.
+- **s.16D(1)(b), statutory duty:** Section 16D(1)(b) states that the Coordinated Border Management Unit shall "enforce in a coordinated manner the enactments relating to – (i) the importation, exportation and transit of goods; and (ii) the control of any person in the Customs area, port premises, airport or Freeport zone".
+- **Statutory aim:** For s.16A and s.25, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.16A", "customs-act.txt" %}
@@ -107,9 +110,12 @@ Regulations 1997.
 
 ### What s.16B means
 
-- A TradeNet user who meets the prescribed conditions becomes a qualified TradeNet user and does not have to deliver hard copies of electronic declarations and s.16 documents to the Director-General after the prescribed period, provided those documents are kept at the user's business premises in the prescribed form.
-- However, this facility does not apply where goods are subject to examination before delivery, and scanned copies of required health, phytosanitary, or security permits, authorisations, or trusted trader certificates (Third Schedule) must still be forwarded with the entry unless otherwise authorised.
-- A qualified TradeNet user must allow a proper officer access to their business premises at all reasonable times to examine the kept documents; failure to meet prescribed conditions or allow access results in withdrawal of the facilities by written notification, and the facilities cannot be granted again for at least 12 months from the date specified in that notification.
+- A TradeNet user who meets the prescribed conditions becomes a qualified TradeNet user and does not have to deliver hard copies of electronic declarations and s.16 documents to the Director-General after the prescribed period.
+- Provided those documents are kept at the user's business premises in the prescribed form.
+- However, this facility does not apply where goods are subject to examination before delivery.
+- Scanned copies of required health, phytosanitary, or security permits, authorisations, or trusted trader certificates (Third Schedule) must still be forwarded with the entry unless otherwise authorised.
+- A qualified TradeNet user must allow a proper officer access to their business premises at all reasonable times to examine the kept documents.
+- Failure to meet prescribed conditions or allow access results in withdrawal of the facilities by written notification, and the facilities cannot be granted again for at least 12 months from the date specified in that notification.
 
 Officer can:
 - Access a qualified TradeNet user's business premises at all reasonable times to examine the kept electronic declaration and s.16 documents (s.16B(5)).
@@ -147,7 +153,8 @@ with, the performance of –
 
 ### What s.16C means
 
-- Notwithstanding any other enactment, the Director-General can share mutually agreed information electronically or in another appropriate manner with another public sector agency or parastatal body where that body requires it to discharge its functions regarding goods, persons, crafts, import or export transactions, importers or exporters, or border protection purposes.
+- Notwithstanding any other enactment, the Director-General can share mutually agreed information electronically or in another appropriate manner with another public sector agency or parastatal body where that body requires it to discharge its functions regarding goods.
+- Persons, crafts, import or export transactions, importers or exporters, or border protection purposes.
 - Any public sector agency or parastatal body receiving such information is prohibited from disclosing it to a third party unless the data subject has given consent in accordance with the Data Protection Act.
 
 Officer can:
@@ -220,9 +227,11 @@ borders.
 
 ### What s.25 means
 
-- Section 25 defines when goods are under the control of Customs: imported goods from import until removal for home consumption or export (whichever is first); drawback goods from the drawback claim until export; and export goods from arrival at an approved place of loading until export.
+- Section 25 defines when goods are under the control of Customs: imported goods from import until removal for home consumption or export (whichever is first).
+- Drawback goods from the drawback claim until export; and export goods from arrival at an approved place of loading until export.
 - While under Customs control, goods cannot be moved, altered, or interfered with (except as otherwise provided by the Act), and cannot be removed from Customs or delivered to anyone without the Director-General's written authorisation.
-- If a law enforcement agency (Financial Crimes Commission, Mauritius Police Force, or a Ministry or Government agency involved in cross-border trade) presents an authorised warrant for a consignment in a warehouse or compound under customs control in a customs area, the consignment must be examined, weighed, and secured in the presence of the proper officer.
+- If a law enforcement agency (Financial Crimes Commission, Mauritius Police Force, or a Ministry or Government agency involved in cross-border trade) presents an authorised warrant for a consignment in a warehouse or compound under customs control.
+- In a customs area, the consignment must be examined, weighed, and secured in the presence of the proper officer.
 
 Officer can:
 - Authorise in writing (Director-General) the removal from Customs or delivery to any person of goods subject to customs control (s.25(2)(b)).
@@ -251,13 +260,14 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- Under s.16B(3), qualified TradeNet user status under s.16B(1) does not apply where goods covered by an electronic declaration are subject to examination before delivery.
-- Under s.16B(4), unless otherwise authorised, a qualified TradeNet user must still forward scanned copies of required health, phytosanitary, or security permits, authorisations, or trusted trader certificates (Third Schedule) with the entry.
-- Under s.16B(5), a proper officer's access to a qualified TradeNet user's business premises is limited to all reasonable times and for the purpose of examining the documents referred to in s.16B(2).
-- Under s.16B(7), once s.16B(2) facilities are withdrawn, they cannot be granted again before 12 months have expired from the date specified in the Director-General's written notification.
-- Under s.16C(2), a public sector agency or parastatal body that obtains information under s.16C(1) cannot disclose it to a third party unless the data subject has given consent under the Data Protection Act.
-- Under s.25(2)(a)–(b), goods under customs control cannot be moved, altered, or interfered with except as otherwise provided by the Act, and cannot be removed from Customs or delivered to any person without the Director-General's written authorisation.
-- Under s.25(2)(c), a law enforcement agency acting on an authorised warrant in a warehouse or compound under customs control in a customs area must examine, weigh, and secure the consignment in the presence of the proper officer.
+- **Boundary:** Under s.16B(3), qualified TradeNet user status under s.16B(1) does not apply where goods covered by an electronic declaration are subject to examination before delivery.
+- **Boundary:** Under s.16B(4), unless otherwise authorised, a qualified TradeNet user must still forward scanned copies of required health, phytosanitary, or security permits, authorisations, or trusted trader certificates (Third Schedule) with the entry.
+- **Boundary:** Under s.16B(5), a proper officer's access to a qualified TradeNet user's business premises is limited to all reasonable times and for the purpose of examining the documents referred to in s.16B(2).
+- **Authority required:** Under s.16B(7), once s.16B(2) facilities are withdrawn, they cannot be granted again before 12 months have expired from the date specified in the Director-General's written notification.
+- **Authority required:** Under s.16C(2), a public sector agency or parastatal body that obtains information under s.16C(1) cannot disclose it to a third party unless the data subject has given consent under the Data Protection Act.
+- **Authority required:** Under s.25(2)(a)–(b), goods under customs control cannot be moved, altered, or interfered with except as otherwise provided by the Act, and cannot be removed from Customs or delivered to any person without the Director-General's written authorisation.
+- **Authority required:** Under s.25(2)(c), a law enforcement agency acting on an authorised warrant in a warehouse or compound under customs control in a customs area must examine, weigh, and secure the consignment in the presence of the proper officer.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

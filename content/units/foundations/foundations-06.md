@@ -17,14 +17,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** A naval vessel holding a commission from a foreign State arrives at Port Louis carrying commercial cargo laden overseas in addition to its ship's stores.
-- **Detail:** The commanding officer claims diplomatic immunity from Customs inspection and refuses to submit a written account of the cargo or allow a proper officer to board and search the vessel.
+- **Parties:** The commanding officer claims diplomatic immunity from Customs inspection and refuses to submit a written account of the cargo or allow a proper officer to board and search the vessel.
 ---answer---
-- **Answer:** Under Customs Act s.165(1), the person in command of any aircraft or ship holding a commission from a foreign State that has on board goods other than aircraft or ship's stores laden in parts beyond the seas must deliver a written account of the quantity, marks, numbers, shippers, and consignees, declare to its truth, and answer questions about those goods.
-- **Basis:** Under s.165(2), any proper officer may board and search the vessel in the same manner as other ships and bring such goods ashore to place them in a customs warehouse.
+- **Applying the law:** Under Customs Act s.165(1), the person in command of any aircraft or ship holding a commission from a foreign State that has on board goods other than aircraft or ship's stores laden in parts beyond the seas must deliver a written account of the quantity, marks, numbers, shippers, and consignees, declare to its truth, and answer questions about those goods.
+- **Legal outcome:** Under s.165(2), any proper officer may board and search the vessel in the same manner as other ships and bring such goods ashore to place them in a customs warehouse.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Minister makes regulations and amends Schedules with penalties up to 200,000 rupees and 5 years' imprisonment (s.163), proper officers may board, search, and land non-stores cargo from foreign commissioned aircraft or ships (s.165), and recovered penalties go into the Consolidated Fund after costs and expenses (s.167).
+- **Core principle:** The Minister makes regulations and amends Schedules with penalties up to 200,000 rupees (s.163).
+- **Movement:** 5 years' imprisonment (s.163), proper officers may board, search, and land non-stores cargo from foreign commissioned aircraft or ships (s.165).
+- **Core principle:** Recovered penalties go into the Consolidated Fund after costs and expenses (s.167).
 {% endstreetRule %}
 
 {% why %}
@@ -68,7 +70,8 @@ transacting business with Customs.
 
 ### What s.163 means
 
-- The Minister responsible for finance may make regulations to carry out the Customs Act, implement international treaties or customs agreements, amend the Schedules, levy fees and charges, regulate EU exports and EUR 1 certificates, and—on the Authority's recommendation—license persons transacting business with Customs.
+- The Minister responsible for finance may make regulations to carry out the Customs Act, implement international treaties or customs agreements, amend the Schedules, levy fees.
+- Charges, regulate EU exports and EUR 1 certificates, and—on the Authority's recommendation—license persons transacting business with Customs.
 - Those regulations may create offences carrying fines up to 200,000 rupees, imprisonment up to 5 years, and forfeiture of the goods involved.
 
 Officer can:
@@ -110,7 +113,8 @@ warehouse.
 
 ### What s.165 means
 
-- If a foreign State's commissioned aircraft or ship carries goods other than stores that were loaded overseas, the person in command must deliver a signed truthful written account of the goods' quantity, marks, numbers, shippers, and consignees, and answer questions about them.
+- If a foreign State's commissioned aircraft or ship carries goods other than stores that were loaded overseas, the person in command must deliver a signed truthful written account of the goods' quantity, marks, numbers, shippers.
+- Consignees, and answer questions about them.
 - Any proper officer may board and search that aircraft or ship just like any other vessel and bring those non-stores goods ashore into a customs warehouse.
 
 Officer can:
@@ -153,10 +157,10 @@ Officer cannot:
 - Cannot retain recovered penalties outside the Consolidated Fund after deducting costs and expenses (s.167).
 
 {% limits %}
-- Under s.163(2), offences created by Ministerial regulations cannot exceed a fine of 200,000 rupees and imprisonment for 5 years (plus forfeiture of goods).
-- Under s.163(5)(b), regulations licensing persons transacting business with Customs require the recommendation of the Authority.
-- Under s.165(1)–(2), boarding, searching, and landing powers over foreign commissioned aircraft or ships apply only where they have on board goods other than aircraft or ship's stores laden in parts beyond the seas.
-- Under s.167, only costs and expenses may be deducted before paying recovered penalties into the Consolidated Fund.
+- **Time limit:** Under s.163(2), offences created by Ministerial regulations cannot exceed a fine of 200,000 rupees and imprisonment for 5 years (plus forfeiture of goods).
+- **Authority required:** Under s.163(5)(b), regulations licensing persons transacting business with Customs require the recommendation of the Authority.
+- **Boundary:** Under s.165(1)–(2), boarding, searching, and landing powers over foreign commissioned aircraft or ships apply only where they have on board goods other than aircraft or ship's stores laden in parts beyond the seas.
+- **Boundary:** Under s.167, only costs and expenses may be deducted before paying recovered penalties into the Consolidated Fund.
 {% endlimits %}
 
 {% recall %}

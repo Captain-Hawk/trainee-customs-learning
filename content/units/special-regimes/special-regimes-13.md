@@ -17,12 +17,14 @@ sources:
 - **Situation:** A licensed freeport operator wants to run a "Fullfillment Centre" that includes light manufacturing, and asks what annual fee applies if it pays its freeport operator certificate fee after the due date.
 - **Question:** Can the operator include manufacturing in a Fullfillment Centre under the Second Schedule, and what late annual fee applies under the Third Schedule?
 ---answer---
-- **Answer:** No. Under Freeport Act SECOND SCHEDULE item 3(18)(i), a Fullfillment Centre is permitted only provided that it does not include any manufacturing activity (or international buying and selling of tradable commodities in its own name without physically landing them in Mauritius under item 3(18)(ii)).
-- **Basis:** Under Freeport Act THIRD SCHEDULE item 3, the annual fee for a freeport certificate as a freeport operator is Rs 20,000 within the due date and Rs 30,000 after the due date.
+- **Applying the law:** No. Under Freeport Act SECOND SCHEDULE item 3(18)(i), a Fullfillment Centre is permitted only provided that it does not include any manufacturing activity (or international buying and selling of tradable commodities in its own name without physically landing them in Mauritius under item 3(18)(ii)).
+- **Time limit:** Under Freeport Act THIRD SCHEDULE item 3, the annual fee for a freeport certificate as a freeport operator is Rs 20,000 within the due date and Rs 30,000 after the due date.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The First Schedule to the Freeport Act defines the designated freeport zones by Mauritius National Grid coordinates (s.4 and 24), the Second Schedule lists the permitted freeport activities for developers and operators (s.2 and 7), and the Third Schedule fixes the annual certificate and authorisation fees payable within and after the due date (s.11 and 24).
+- **Regime:** The First Schedule to the Freeport Act defines the designated freeport zones by Mauritius National Grid coordinates (s.4 (FIRST SCHEDULE).
+- **Regime:** 24), the Second Schedule lists the permitted freeport activities for developers and operators (s.2 and 7).
+- **Core principle:** The Third Schedule fixes the annual certificate and authorisation fees payable within and after the due date (s.11 and 24).
 {% endstreetRule %}
 
 {% why %}
@@ -48,7 +50,8 @@ point.
 ### What FIRST SCHEDULE means
 
 - The First Schedule demarcates the physical freeport zones under sections 4 and 24 using Mauritius National Grid coordinates, with plans available for consultation at the office of the Economic Development Board.
-- In addition to Zone 1 quoted above, the Schedule lists active Zones 5, 6, 7, 8, 9 (within SSR International Airport), 11, 12, 16, 21, 22, 25, 26, 27, 28, 29, 30, 31, 32, and 33, while Zones 13, 14, 15, 17, 18, 19, 20, 23, and 24 are marked deleted.
+- In addition to Zone 1 quoted above, the Schedule lists active Zones 5, 6, 7, 8, 9 (within SSR International Airport), 11, 12, 16, 21, 22, 25, 26, 27, 28, 29, 30, 31, 32.
+- 33, while Zones 13, 14, 15, 17, 18, 19, 20, 23, and 24 are marked deleted.
 
 Officer can:
 - Verify whether a site lies within a designated freeport zone by checking the First Schedule coordinates and consulting the plans at the office of the Economic Development Board (Freeport Act FIRST SCHEDULE).
@@ -129,7 +132,8 @@ physically landed in Mauritius.
 
 ### What SECOND SCHEDULE means
 
-- The Second Schedule defines the authorised freeport activities under sections 2 and 7 across three tiers: item 1 for a private freeport developer managing its own facilities and item 3 activities, item 2 for a third party freeport developer building and renting facilities, and item 3 for specific freeport operator activities.
+- The Second Schedule defines the authorised freeport activities under sections 2 and 7 across three tiers: item 1 for a private freeport developer managing its own facilities.
+- Item 3 activities, item 2 for a third party freeport developer building and renting facilities, and item 3 for specific freeport operator activities.
 - Item 3(18) allows a Fullfillment Centre only if it excludes manufacturing and non-landed global trading, and item 3(15) restricts security, courier, assaying, or exhibition areas to use wholly and exclusively for item 3(14) vault items.
 
 Officer can:
@@ -192,7 +196,8 @@ section 7(3)(a)(vi)
 ### What THIRD SCHEDULE means
 
 - The Third Schedule fixes the annual fees payable under sections 11 and 24 for freeport certificates and special developer authorisations, with higher late fees after the due date.
-- Developer certificates cost Rs 200,000 on time (Rs 300,000 late), operator certificates cost Rs 20,000 on time (Rs 30,000 late), per-enterprise warehousing or space-rental authorisations cost Rs 3,000 on time (Rs 4,500 late), and exhibition or trade-fair authorisations are charged per event day.
+- Developer certificates cost Rs 200,000 on time (Rs 300,000 late), operator certificates cost Rs 20,000 on time (Rs 30,000 late), per-enterprise warehousing or space-rental authorisations cost Rs 3,000 on time (Rs 4,500 late).
+- Exhibition or trade-fair authorisations are charged per event day.
 
 | Item | Certificate / Authorisation | Scope | Within the due date (Rs) | After the due date (Rs) |
 | --- | --- | --- | --- | --- |
@@ -211,9 +216,9 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- Under SECOND SCHEDULE item 3(15), a security, courier, assaying, or exhibition area must be used wholly and exclusively for the items referred to in sub-item (14).
-- Under SECOND SCHEDULE item 3(18), a Fullfillment Centre must not include any manufacturing activity or international buying and selling of tradable commodities without the commodities being physically landed in Mauritius.
-- Under THIRD SCHEDULE items 1–4, 6, and 7, payment after the due date incurs the higher late fee (Rs 300,000, Rs 30,000, or Rs 4,500 per enterprise).
+- **Boundary:** Under SECOND SCHEDULE item 3(15), a security, courier, assaying, or exhibition area must be used wholly and exclusively for the items referred to in sub-item (14).
+- **Boundary:** Under SECOND SCHEDULE item 3(18), a Fullfillment Centre must not include any manufacturing activity or international buying and selling of tradable commodities without the commodities being physically landed in Mauritius.
+- **Boundary:** Under THIRD SCHEDULE items 1–4, 6, and 7, payment after the due date incurs the higher late fee (Rs 300,000, Rs 30,000, or Rs 4,500 per enterprise).
 {% endlimits %}
 
 {% recall %}

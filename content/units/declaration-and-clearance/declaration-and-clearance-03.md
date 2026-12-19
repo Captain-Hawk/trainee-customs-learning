@@ -17,22 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A bank holding a draft with a bill of lading as guarantee of payment gives written notice to the Director-General before the importer passes an entry for a consignment of machinery imported in two split air shipments.
-- **Detail:** The importer tries to pass the entry without the bank's consent and refuses to answer an officer's questions about the machinery's specifications, arguing that the bill of entry speaks for itself.
+- **Documents:** The importer tries to pass the entry without the bank's consent and refuses to answer an officer's questions about the machinery's specifications, arguing that the bill of entry speaks for itself.
 - **Question:** Can Customs pass the entry without the bank's consent, and must the importer answer the officer's questions?
 ---answer---
-- **Answer:** Under Customs Act s.33(1), once the holder of a draft with a bill of lading in guarantee of payment gives written notice to the Director-General, the Director-General must not allow the passing of entry of those goods without the holder's written consent.
-- **Basis:** Under s.35(1) and (2), any person making an entry must, if required by the Director-General, answer questions relating to the goods referred to in the entry, and the entry is deemed to be a self-assessment with respect to the particulars contained in it.
-- **Basis:** Under s.30A, importing the machinery in multiple or split shipments under the same classification is permitted only if allowed by the Director-General on such conditions as the Director-General determines.
+- **Applying the law:** Under Customs Act s.33(1), once the holder of a draft with a bill of lading in guarantee of payment gives written notice to the Director-General, the Director-General must not allow the passing of entry of those goods without the holder's written consent.
+- **Legal outcome:** Under s.35(1) and (2), any person making an entry must, if required by the Director-General, answer questions relating to the goods referred to in the entry, and the entry is deemed to be a self-assessment with respect to the particulars contained in it.
+- **Legal outcome:** Under s.30A, importing the machinery in multiple or split shipments under the same classification is permitted only if allowed by the Director-General on such conditions as the Director-General determines.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Import entries are made on prescribed forms for home consumption, warehousing, transhipment, or transit—with exceptions for airfreight newspapers, disaster relief, emergencies, and authorised monthly consolidated air entries (s.30)—while every entry counts as a self-assessment requiring answers to questions and a processing fee (s.35), and a draft-holder's written notice blocks passing of entry without written consent (s.33).
+- **Regime:** Import entries are made on prescribed forms for home consumption, warehousing, transhipment, or transit—with exceptions for airfreight newspapers (s.30).
+- **Records and entries:** Disaster relief, emergencies, and authorised monthly consolidated air entries (s.30)—while every entry counts as a self-assessment requiring answers to questions (s.30).
+- **Records and entries:** A processing fee (s.35), and a draft-holder's written notice blocks passing of entry without written consent (s.33).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** Their direct effect is to prescribe the forms and exceptions for import entries, allow split shipments under one classification, protect holders of drafts and bills of lading, specify how bill-of-entry particulars are arranged, and treat entries as self-assessments subject to questioning and processing fees.
-- **Section 33(2):** Section 33(2) states that the importer shall "have no claim against the Director-General for any expenses or other costs incurred by him in connection with the entering of the goods".
-- **Purpose:** For s.30, s.30A, s.34 and s.35, the Act does not state their purpose.
+- **Statutory aim:** Their direct effect is to prescribe the forms and exceptions for import entries, allow split shipments under one classification, protect holders of drafts and bills of lading, specify how bill-of-entry particulars are arranged, and treat entries as self-assessments subject to questioning and processing fees.
+- **s.33(2), statutory duty:** Section 33(2) states that the importer shall "have no claim against the Director-General for any expenses or other costs incurred by him in connection with the entering of the goods".
+- **Statutory aim:** For s.30, s.30A, s.34 and s.35, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.30", "customs-act.txt" %}
@@ -82,7 +84,8 @@ month.
 ### What s.30 means
 
 - Imported goods must be entered on the prescribed form for home consumption, warehousing, transhipment, or transit.
-- Exceptions allow immediate delivery of airfreight or airmail newspapers and magazines under prescribed conditions, duty-free release of disaster relief consignments, emergency or national-security releases on Director-General conditions, and monthly consolidated bills of entry for compliant air importers (validated at month-end or 2 days before the end of June, and paid within 5 working days after month-end or 2 days before the end of June).
+- Exceptions allow immediate delivery of airfreight or airmail newspapers and magazines under prescribed conditions, duty-free release of disaster relief consignments, emergency or national-security releases on Director-General conditions.
+- Monthly consolidated bills of entry for compliant air importers (validated at month-end or 2 days before the end of June, and paid within 5 working days after month-end or 2 days before the end of June).
 
 Officer can:
 - Release relief consignments or disaster-aid goods free of duty, excise duty, and taxes at any time on conditions the Director-General considers appropriate (s.30(3)).
@@ -134,7 +137,8 @@ entering of the goods.
 ### What s.33 means
 
 - If a person holding a draft with a bill of lading as security for payment notifies the Director-General in writing, Customs must not allow an entry for those goods to be passed without that holder's written consent.
-- If the importer already entered the goods but has not taken delivery, the Director-General may—before the goods are disposed of as unclaimed—deliver them to the holder of the draft and bill of lading or other documents of title, and the importer has no claim against the Director-General for entry costs.
+- If the importer already entered the goods but has not taken delivery, the Director-General may—before the goods are disposed of as unclaimed—deliver them to the holder of the draft and bill of lading or other documents of title.
+- The importer has no claim against the Director-General for entry costs.
 
 Officer can:
 - Refuse to pass an entry for goods after receiving written notice from the holder of a draft with a bill of lading until that holder gives written consent (s.33(1)).
@@ -190,10 +194,10 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- Under s.30(5)(c)–(d), a consolidated air-import bill of entry must be validated at month-end (or not later than 2 days before the end of June) and paid within 5 working days from month-end (or not later than 2 days before the end of June).
-- Under s.33(1), the Director-General cannot pass an entry after written notice from a draft-holder without the holder's written consent.
-- Under s.33(2), delivery to a draft-holder is available only before the goods are disposed of as unclaimed.
-- The law is silent on this: the specific form of notice a draft-holder must use under s.33(1), other than that it must be in writing.
+- **Time limit:** Under s.30(5)(c)–(d), a consolidated air-import bill of entry must be validated at month-end (or not later than 2 days before the end of June) and paid within 5 working days from month-end (or not later than 2 days before the end of June).
+- **Authority required:** Under s.33(1), the Director-General cannot pass an entry after written notice from a draft-holder without the holder's written consent.
+- **Boundary:** Under s.33(2), delivery to a draft-holder is available only before the goods are disposed of as unclaimed.
+- **Where the law is silent:** The law is silent on this: the specific form of notice a draft-holder must use under s.33(1), other than that it must be in writing.
 {% endlimits %}
 
 {% recall %}

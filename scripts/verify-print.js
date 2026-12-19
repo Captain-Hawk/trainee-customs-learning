@@ -28,11 +28,11 @@ async function main() {
 
   const sumPath = path.join(PRINT_DIR, "chapter-summaries.pdf");
   const qrPath = path.join(PRINT_DIR, "quick-reference.pdf");
-  const fullPath = path.join(PRINT_DIR, "aditees-learning-corner.pdf");
+  const fullPath = path.join(PRINT_DIR, "customs-legislation-repository.pdf");
 
   if (!fs.existsSync(sumPath)) fail("Missing dist/print/chapter-summaries.pdf");
   if (!fs.existsSync(qrPath)) fail("Missing dist/print/quick-reference.pdf");
-  if (!fs.existsSync(fullPath)) fail("Missing dist/print/aditees-learning-corner.pdf");
+  if (!fs.existsSync(fullPath)) fail("Missing dist/print/customs-legislation-repository.pdf");
 
   if (failures) process.exit(1);
 
@@ -48,14 +48,14 @@ async function main() {
   }
 
   const fullRes = await extractPdfText(pdfjsLib, fullPath);
-  if (!fullRes.text.includes("Quick reference")) fail("aditees-learning-corner.pdf missing 'Quick reference'");
+  if (!fullRes.text.includes("Quick reference")) fail("customs-legislation-repository.pdf missing 'Quick reference'");
 
   if (failures) {
     console.error(`verify-print failed with ${failures} error(s).`);
     process.exit(1);
   }
   console.log(
-    `verify-print passed (chapter-summaries.pdf: ${sumRes.pages} pages, quick-reference.pdf: ${qrRes.pages} pages, aditees-learning-corner.pdf: ${fullRes.pages} pages).`
+    `verify-print passed (chapter-summaries.pdf: ${sumRes.pages} pages, quick-reference.pdf: ${qrRes.pages} pages, customs-legislation-repository.pdf: ${fullRes.pages} pages).`
   );
 }
 

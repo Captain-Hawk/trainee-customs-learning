@@ -17,21 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A spirit vinegar producer uses alcohol at 88 per cent alcohol by volume and adds caramel colouring along with 60 parts per million of sulphur dioxide.
-- **Detail:** Meanwhile, a cigarette manufacturer seeks to return damaged cigarettes to its factory for reconditioning, but the cigarettes have been removed from their original retail packets and placed into loose bulk cartons.
-- **Detail:** An officer reviews both situations.
+- **Key facts:** Meanwhile, a cigarette manufacturer seeks to return damaged cigarettes to its factory for reconditioning, but the cigarettes have been removed from their original retail packets and placed into loose bulk cartons.
+- **Parties:** An officer reviews both situations.
 ---answer---
-- **Answer:** Under Excise Regulations reg.51, alcohol used to manufacture spirit vinegar must not be of an alcoholic strength of less than 92 per cent alcohol by volume, so 88 per cent alcohol is prohibited.
-- **Basis:** Under reg.49(1)(a) and (2), caramel colouring and sulphur dioxide up to 70 parts per million are permitted in spirit vinegar.
-- **Basis:** For the cigarettes, reg.53(1) allows return to a factory for reconditioning only with the Director-General's written authorisation, and reg.53(2) prohibits returning tobacco products unless they are in the original and immediate containers in which they are sold by retail, so loose bulk cartons cannot be returned.
+- **Applying the law:** Under Excise Regulations reg.51, alcohol used to manufacture spirit vinegar must not be of an alcoholic strength of less than 92 per cent alcohol by volume, so 88 per cent alcohol is prohibited.
+- **Legal outcome:** Under reg.49(1)(a) and (2), caramel colouring and sulphur dioxide up to 70 parts per million are permitted in spirit vinegar.
+- **Legal limit:** For the cigarettes, reg.53(1) allows return to a factory for reconditioning only with the Director-General's written authorisation, and reg.53(2) prohibits returning tobacco products unless they are in the original and immediate containers in which they are sold by retail, so loose bulk cartons cannot be returned.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Vinegar and spirit vinegar may use only caramel colouring and up to 70 ppm sulphur dioxide within strict heavy-metal ceilings, with spirit vinegar requiring at least 92% ABV alcohol diluted to 10% ABV and acetous liquid of at least 7 degrees acetic acid (reg.49–51), while leaf tobacco from NAPRO must be stored in an excise warehouse (reg.52) and returned tobacco products require written authorisation and original retail containers (reg.53).
+- **Core principle:** Vinegar and spirit vinegar may use only caramel colouring (reg.49).
+- **Core principle:** Up to 70 ppm sulphur dioxide within strict heavy-metal ceilings, with spirit vinegar requiring at least 92% ABV (reg.49).
+- **Core principle:** Alcohol diluted to 10% ABV (reg.49).
+- **Core principle:** Acetous liquid of at least 7 degrees acetic acid (reg.49–51), while leaf tobacco from NAPRO must be stored (reg.49).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 49 to 53.
-- **Purpose:** Their direct effect is to set chemical and strength standards for vinegar and spirit vinegar, require excise warehouse storage for leaf tobacco, and control returns of tobacco products for reconditioning.
+- **Statutory aim:** Their direct effect is to set chemical and strength standards for vinegar and spirit vinegar, require excise warehouse storage for leaf tobacco, and control returns of tobacco products for reconditioning.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.49", "excise-regulations.txt" %}
@@ -47,6 +50,7 @@ seventy parts per million, in the manufacture of vinegar or spirit vinegar.
 
 ### What reg.49 means
 
+- In an excise warehouse (reg.52) and returned tobacco products require written authorisation and original retail containers (reg.53).
 - Vinegar and spirit vinegar may not contain any colouring matter other than caramel, and must stay within upper limits of 2 ppm lead, 20 ppm copper, and 1 ppm arsenic.
 - Only sulphur dioxide may be used as a preservative, up to a maximum of 70 parts per million.
 
@@ -68,7 +72,8 @@ than 7 degrees of acetic acid measured by Salleron's acidimeter.
 ### What reg.50 means
 
 - Paragraphs (1) and (2) of regulation 50 were revoked by GN 01 of 2010, leaving paragraphs (3) and (4) in force.
-- Under those remaining rules, the alcohol, fruit wine, or wine must be diluted with enough water to bring its strength down to 10 per cent alcohol by volume, and any acetous liquid used in manufacturing spirit vinegar or vinegar must contain at least 7 degrees of acetic acid as measured by Salleron's acidimeter.
+- Under those remaining rules, the alcohol, fruit wine, or wine must be diluted with enough water to bring its strength down to 10 per cent alcohol by volume.
+- Any acetous liquid used in manufacturing spirit vinegar or vinegar must contain at least 7 degrees of acetic acid as measured by Salleron's acidimeter.
 
 Officer can:
 - Verify that alcohol, fruit wine, or wine is diluted with water to 10 per cent alcohol by volume (reg.50(3)).
@@ -128,10 +133,11 @@ Officer cannot:
 - Cannot allow tobacco products to be returned to a factory for reconditioning unless they are in the original and immediate containers in which they are sold by retail (reg.53(2)).
 
 {% limits %}
-- Under reg.49, vinegar and spirit vinegar may contain only caramel colouring, up to 2 ppm lead, 20 ppm copper, 1 ppm arsenic, and up to 70 ppm sulphur dioxide.
-- Under reg.50(3)–(4), alcohol/wine must be diluted to 10% ABV and acetous liquid must have at least 7 degrees of acetic acid by Salleron's acidimeter.
-- Under reg.51, alcohol used for spirit vinegar must be at least 92% ABV.
-- Under reg.53(1)–(2), returned tobacco products require written Director-General authorisation and must be in their original immediate retail containers.
+- **Boundary:** Under reg.49, vinegar and spirit vinegar may contain only caramel colouring, up to 2 ppm lead, 20 ppm copper, 1 ppm arsenic, and up to 70 ppm sulphur dioxide.
+- **Boundary:** Under reg.50(3)–(4), alcohol/wine must be diluted to 10% ABV and acetous liquid must have at least 7 degrees of acetic acid by Salleron's acidimeter.
+- **Boundary:** Under reg.51, alcohol used for spirit vinegar must be at least 92% ABV.
+- **Authority required:** Under reg.53(1)–(2), returned tobacco products require written Director-General authorisation and must be in their original immediate retail containers.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

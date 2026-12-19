@@ -19,15 +19,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer declares industrial machinery from a related foreign supplier and lists a separate charge on the invoice for post-importation installation and technical assistance in Mauritius, while also paying a buying commission to an agent and a trademark royalty to the supplier.
-- **Detail:** The officer checks whether the transaction value under section 18A can be accepted and how each cost must be treated; if transaction value fails and two qualifying identical-goods transaction values exist at different prices, the officer must decide which one to use.
+- **Amounts involved:** The officer checks whether the transaction value under section 18A can be accepted and how each cost must be treated; if transaction value fails and two qualifying identical-goods transaction values exist at different prices, the officer must decide which one to use.
 ---answer---
-- **Answer:** Under Customs Regulations reg.10A(2)(a) and (3), transaction value may be accepted only if the transaction is at arm's length as if between unrelated persons.
-- **Basis:** If accepted, buying commissions are excluded from additions under reg.10A(1)(a)(i), trademark royalties must be added under reg.10A(1)(a)(iii), and post-importation installation and technical assistance costs are deducted if distinguished from the price paid or payable under reg.10A(1)(b).
-- **Basis:** If transaction value cannot be used and more than one qualifying transaction value of identical goods exists, reg.10B(4) requires using the lowest of those transaction values.
+- **Applying the law:** Under Customs Regulations reg.10A(2)(a) and (3), transaction value may be accepted only if the transaction is at arm's length as if between unrelated persons.
+- **Legal outcome:** If accepted, buying commissions are excluded from additions under reg.10A(1)(a)(i), trademark royalties must be added under reg.10A(1)(a)(iii), and post-importation installation and technical assistance costs are deducted if distinguished from the price paid or payable under reg.10A(1)(b).
+- **Legal limit:** If transaction value cannot be used and more than one qualifying transaction value of identical goods exists, reg.10B(4) requires using the lowest of those transaction values.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Director-General determines disputed classification or origin from available information (s.20), WTO valuation texts guide interpretation (reg.10), transaction value requires arm's-length pricing plus listed additions and post-import deductions (reg.10A), and identical or similar goods use the lowest qualifying adjusted transaction value (reg.10B, reg.10C).
+- **Duty and value:** The Director-General determines disputed classification or origin from available information (s.20), WTO valuation texts guide interpretation (reg.10), transaction (s.20).
+- **Duty and value:** Value requires arm's-length pricing plus listed additions and post-import deductions (reg.10A).
+- **Duty and value:** Identical or similar goods use the lowest qualifying adjusted transaction value (reg.10B, reg.10C).
 {% endstreetRule %}
 
 {% why %}
@@ -62,7 +64,8 @@ Assessment Review Committee under subsection (3).
 
 ### What s.20 means
 
-- When the Director-General is not satisfied with the declared classification or origin of goods on an entry, the Director-General must determine the classification or origin and the resulting duty, excise duty, and taxes payable, based on available information and information provided by the importer or exporter.
+- When the Director-General is not satisfied with the declared classification or origin of goods on an entry, the Director-General must determine the classification or origin and the resulting duty, excise duty.
+- Taxes payable, based on available information and information provided by the importer or exporter.
 - Section 15 (payment under protest) applies to that determination, subject to section 127A, with any necessary modifications.
 
 Officer can:
@@ -139,8 +142,10 @@ the Act.
 ### What reg.10A means
 
 - Regulation 10A sets out the mandatory additions, permitted deductions, and arm's-length conditions for transaction value under section 18A.
-- Additions (when not already in the price) include non-buying commissions, brokerage, packing, insurance, importer-supplied free or reduced-cost production assists, patent/trademark/copyright royalties, transport and handling to the place of importation, and fixed airfreight/air parcel post rates; post-importation construction, assembly, maintenance, or technical assistance costs are deducted if separately distinguished.
-- Transaction value can only be accepted if the sale is at arm's length (with broad rules defining related persons, including family members and shared business interests) and free of value-affecting conditions, and if there is insufficient information to determine a required addition, section 18A cannot be used.
+- Additions (when not already in the price) include non-buying commissions, brokerage, packing, insurance, importer-supplied free or reduced-cost production assists, patent/trademark/copyright royalties, transport and handling to the place of importation, and fixed airfreight/air parcel post rates.
+- Post-importation construction, assembly, maintenance, or technical assistance costs are deducted if separately distinguished.
+- Transaction value can only be accepted if the sale is at arm's length (with broad rules defining related persons, including family members and shared business interests) and free of value-affecting conditions.
+- If there is insufficient information to determine a required addition, section 18A cannot be used.
 
 Officer can:
 - Add non-buying commissions, brokerage, packing, insurance, importer-supplied assists, patent/trademark/copyright royalties, transport/handling to the place of importation, and fixed airfreight/air parcel post charges when not already included in the price (reg.10A(1)(a)).
@@ -209,10 +214,10 @@ Officer cannot:
 - Cannot determine value under section 18C if there is insufficient information to make a required adjustment under reg.10B(3), or select a value higher than the lowest qualifying transaction value (reg.10C, reg.10B(4)–(5)).
 
 {% limits %}
-- Under s.20(2), determinations of disputed classification or origin are subject to section 15 and section 127A.
-- Under reg.10A(1)(a)(i) and (b), buying commissions cannot be added, and post-importation construction/assembly/maintenance/technical assistance costs are deductible only if distinguished from the price paid or payable.
-- Under reg.10A(4), reg.10B(5), and reg.10C, if there is insufficient information to determine a required addition or adjustment, valuation under s.18A, s.18B, or s.18C is prohibited.
-- Under reg.10B(4) and reg.10C, when multiple qualifying transaction values exist for identical or similar goods, only the lowest transaction value may be used.
+- **Boundary:** Under s.20(2), determinations of disputed classification or origin are subject to section 15 and section 127A.
+- **Boundary:** Under reg.10A(1)(a)(i) and (b), buying commissions cannot be added, and post-importation construction/assembly/maintenance/technical assistance costs are deductible only if distinguished from the price paid or payable.
+- **Boundary:** Under reg.10A(4), reg.10B(5), and reg.10C, if there is insufficient information to determine a required addition or adjustment, valuation under s.18A, s.18B, or s.18C is prohibited.
+- **Boundary:** Under reg.10B(4) and reg.10C, when multiple qualifying transaction values exist for identical or similar goods, only the lowest transaction value may be used.
 {% endlimits %}
 
 {% recall %}

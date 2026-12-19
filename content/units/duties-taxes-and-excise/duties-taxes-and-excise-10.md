@@ -17,23 +17,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** Suspecting unrecorded production at a licensed bottling factory, the Director-General wants to enter the factory immediately without a warrant, inspect the flowmeter and CCTV recordings from the past 2 years, and order the manufacturer to produce accounting records and goods for examination.
-- **Detail:** The manufacturer claims it does not have to pay for moving the goods to the examination site and demands a remission of excise duty for stock it destroyed on its own without an officer present.
+- **Amounts involved:** The manufacturer claims it does not have to pay for moving the goods to the examination site and demands a remission of excise duty for stock it destroyed on its own without an officer present.
 ---answer---
-- **Answer:** Under Excise Act s.29, for the purpose of detecting a suspected offence under the Act, the Director-General has a right of access at any time and without warrant to a factory or licensed premises and may use necessary force to obtain access.
-- **Basis:** Under s.28(1)(a)–(c), the Director-General may order the manufacturer to produce goods, any apparatus, flowmeter, or CCTV system, and CCTV recordings for any period not exceeding 3 years immediately preceding examination; under s.28(2), conveying, measuring, weighing, counting, unpacking, and repacking are performed by and at the expense and risk of the manufacturer.
-- **Basis:** Under s.27(1)–(2), the Director-General may order production and retention of records (and Customs Act ss.127A–127B apply).
-- **Basis:** For the destroyed stock, s.25(3)(a) allows remission of excise duty only if the goods under customs control were destroyed with the Director-General's written authorisation and under an officer's supervision (unless accidentally destroyed in the circumstances of s.25(3)(b)).
+- **Applying the law:** Under Excise Act s.29, for the purpose of detecting a suspected offence under the Act, the Director-General has a right of access at any time and without warrant to a factory or licensed premises and may use necessary force to obtain access.
+- **Time limit:** Under s.28(1)(a)–(c), the Director-General may order the manufacturer to produce goods, any apparatus, flowmeter, or CCTV system, and CCTV recordings for any period not exceeding 3 years immediately preceding examination; under s.28(2), conveying, measuring, weighing, counting, unpacking, and repacking are performed by and at the expense and risk of the manufacturer.
+- **Legal outcome:** Under s.27(1)–(2), the Director-General may order production and retention of records (and Customs Act ss.127A–127B apply).
+- **Legal limit:** For the destroyed stock, s.25(3)(a) allows remission of excise duty only if the goods under customs control were destroyed with the Director-General's written authorisation and under an officer's supervision (unless accidentally destroyed in the circumstances of s.25(3)(b)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Director-General may issue written directions, lock/seal factories, mandate flowmeters, CCTV with online access, and excise stamps/markings, and remit duty on authorised or accidental destruction (s.25); demand information (s.26); inspect and retain manufacturer records with Customs Act ss.127A–127B powers (s.27); examine goods, apparatus, and up to 3 years of CCTV recordings at the manufacturer's risk and expense (s.28); and enter factories or licensed premises at any time without warrant using necessary force to detect a suspected offence (s.29).
+- **Duty and value:** The Director-General may issue written directions, lock/seal factories, mandate flowmeters, CCTV with online access, and excise stamps/markings (s.25).
+- **Duty and value:** Remit duty on authorised or accidental destruction (s.25); demand information (s.26).
+- **Core principle:** Inspect and retain manufacturer records with Customs Act ss.127A–127B powers (s.27).
+- **Officer powers:** Examine goods, apparatus, and up to 3 years of CCTV recordings at the manufacturer's risk and expense (s.28).
 {% endstreetRule %}
 
 {% why %}
-- **Section 25(1):** Section 25(1)–(2) states its purpose: to control and regulate the manufacture, use, storage, removal, and sale of excisable goods.
-- **Section 26:** Section 26 states its purpose: enabling the Director-General to collect excise duty.
-- **Purpose:** Sections 27(1) and 28(1) state their purpose: ascertaining the excise duty payable.
-- **Section 29:** Section 29 states its purpose: detecting a suspected offence under the Act.
+- **s.25(1), statutory duty:** Section 25(1)–(2) states its purpose: to control and regulate the manufacture, use, storage, removal, and sale of excisable goods.
+- **s.26, statutory duty:** Section 26 states its purpose: enabling the Director-General to collect excise duty.
+- **Statutory aim:** Sections 27(1) and 28(1) state their purpose: ascertaining the excise duty payable.
+- **s.29, statutory duty:** Section 29 states its purpose: detecting a suspected offence under the Act.
 {% endwhy %}
 
 {% law "Excise Act", "s.25", "excise-act.txt" %}
@@ -76,7 +79,9 @@ he may remit the excise duty due on those goods.
 
 ### What s.25 means
 
-- The Director-General has broad written-direction powers to control the manufacture, use, storage, removal, and sale of excisable goods, including locking factories, affixing seals or marks, requiring flowmeters, bottle counters, CCTV systems with online access, and excise stamps, banderoles, or alternative markings.
+- And enter factories or licensed premises at any time without warrant using necessary force to detect a suspected offence (s.29).
+- The Director-General has broad written-direction powers to control the manufacture, use, storage, removal.
+- Sale of excisable goods, including locking factories, affixing seals or marks, requiring flowmeters, bottle counters, CCTV systems with online access, and excise stamps, banderoles, or alternative markings.
 - The Director-General may also remit excise duty on excisable goods destroyed under customs control with written authorisation and officer supervision, or accidentally destroyed in a factory, during factory-to-factory transport under Customs control, or during export under Customs control.
 
 Officer can:
@@ -149,7 +154,8 @@ performed by and at the expense and risk of the manufacturer.
 
 ### What s.28 means
 
-- To ascertain excise duty payable, the Director-General may order a manufacturer to produce excisable goods at a specified time and place, along with any factory apparatus, equipment, flowmeter, CCTV system, and CCTV recordings covering up to 3 years immediately before the examination.
+- To ascertain excise duty payable, the Director-General may order a manufacturer to produce excisable goods at a specified time and place, along with any factory apparatus, equipment, flowmeter, CCTV system.
+- CCTV recordings covering up to 3 years immediately before the examination.
 - All handling—conveying, measuring, weighing, counting, unpacking, repacking, opening, and closing—must be done by the manufacturer at the manufacturer's own risk and expense.
 
 Officer can:
@@ -171,7 +177,8 @@ purpose, use such force as may be necessary to obtain access.
 
 ### What s.29 means
 
-- To detect a suspected offence under the Excise Act, the Director-General has the right to enter a factory, licensed premises, or other business premises of a person authorised to deal in or use excisable goods at any time without a warrant.
+- To detect a suspected offence under the Excise Act, the Director-General has the right to enter a factory, licensed premises, or other business premises of a person authorised to deal in or use excisable goods at.
+- Any time without a warrant.
 - The Director-General may use such force as is necessary to obtain access.
 
 Officer can:
@@ -181,10 +188,10 @@ Officer cannot:
 - Cannot enter private residences or premises unconnected to a factory, licensed premises, or an authorised excisable-goods business, or use force beyond what is necessary to obtain access (s.29).
 
 {% limits %}
-- Under s.25(3)(a), remission for deliberate destruction requires both the Director-General's written authorisation and supervision by an officer while under customs control.
-- Under s.26, information demands must be for enabling the Director-General to collect excise duty.
-- Under s.27(1) and s.28(1), record inspection and goods/equipment examination orders must be for ascertaining the excise duty payable; CCTV recording orders under s.28(1)(c) cannot exceed 3 years immediately preceding examination.
-- Under s.29, warrantless access and necessary force apply only to a factory, licensed premises, or business premises of an authorised excisable-goods dealer/user, and only for detecting a suspected offence under the Excise Act.
+- **Authority required:** Under s.25(3)(a), remission for deliberate destruction requires both the Director-General's written authorisation and supervision by an officer while under customs control.
+- **Authority required:** Under s.26, information demands must be for enabling the Director-General to collect excise duty.
+- **Time limit:** Under s.27(1) and s.28(1), record inspection and goods/equipment examination orders must be for ascertaining the excise duty payable; CCTV recording orders under s.28(1)(c) cannot exceed 3 years immediately preceding examination.
+- **Boundary:** Under s.29, warrantless access and necessary force apply only to a factory, licensed premises, or business premises of an authorised excisable-goods dealer/user, and only for detecting a suspected offence under the Excise Act.
 {% endlimits %}
 
 {% recall %}

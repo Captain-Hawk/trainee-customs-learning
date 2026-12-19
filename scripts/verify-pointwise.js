@@ -11,14 +11,16 @@ if (!fs.existsSync(BEFORE_PATH)) {
 
 const before = JSON.parse(fs.readFileSync(BEFORE_PATH, "utf8"));
 
+const BANNED_LABELS = new Set([
+  "detail", "details", "rule", "basis", "purpose", "note", "info", "point", "fact", "answer"
+]);
+
 function extractFacts(text) {
   const facts = new Set();
   const s = String(text || "");
-  // Section / regulation / item / Schedule refs
   const refMatches = s.match(/\b(?:s\.\s*\d+[A-Za-z0-9()]*|reg\.\s*\d+[A-Za-z0-9()]*|item\s+[A-Z]\d+[A-Za-z0-9()]*|(?:First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth)\s+Schedule)\b/gi) || [];
   for (const m of refMatches) facts.add(m.replace(/\s+/g, " ").toLowerCase());
 
-  // Rs amounts, percentages, time figures (days, months, years)
   const figMatches = s.match(/(?:Rs\.?\s*[\d,]+(?:\.\d+)?|\d+(?:\.\d+)?\s*%|\b\d+(?:,\d+)*\s*(?:working\s+)?(?:days?|months?|years?|hours?|litres?|grammes?|kg|g)\b)/gi) || [];
   for (const m of figMatches) facts.add(m.replace(/\s+/g, " ").toLowerCase());
 
@@ -42,6 +44,7 @@ for (const [rel, kinds] of Object.entries(before)) {
     continue;
   }
   const md = fs.readFileSync(fullPath, "utf8");
+  const mdNorm = norm(md);
 
   for (const kind of ["floorCase", "streetRule", "why", "limits"]) {
     if (typeof kinds[kind] !== "string") continue;
@@ -55,21 +58,45 @@ for (const [rel, kinds] of Object.entries(before)) {
     const afterText = m[1].trim();
     const afterNorm = norm(afterText);
 
-    // 1. Check every fact from before is preserved
+    // 1. Check every fact from before is preserved (in block, or anywhere in unit if streetRule overflowed to What it means)
     const facts = extractFacts(kinds[kind]);
     for (const f of facts) {
       factsVerified++;
-      if (!afterNorm.includes(f)) {
+      const target = kind === "streetRule" || kind === "why" ? mdNorm : afterNorm;
+      if (!target.includes(f)) {
         errors.push(`${rel} [${kind}]: missing fact "${f}"`);
       }
     }
 
-    // 2. Check list-item ratio & non-Explained paragraph word count
+    // 2. Check list-item ratio, banned labels, label repetition, and word limits
     const lines = afterText.split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !/^---answer---$/i.test(l));
-    for (const line of lines) {
+    for (let li = 0; li < lines.length; li++) {
+      const line = lines[li];
       totalLines++;
       if (/^-\s+/.test(line)) {
         bulletLines++;
+        const lm = line.match(/^-\s+\*\*([^*]+?):\*\*\s*(.*)$/);
+        if (lm) {
+          const label = lm[1].trim();
+          const body = lm[2].trim();
+          const labelLow = label.toLowerCase();
+          if (BANNED_LABELS.has(labelLow)) {
+            errors.push(`${rel} [${kind}]: banned label "${label}"`);
+          }
+          if (labelLow === "situation" && !(kind === "floorCase" && li === 0)) {
+            errors.push(`${rel} [${kind}]: "Situation" label only allowed on first scenario line`);
+          }
+          if (body.toLowerCase().startsWith(labelLow + " ")) {
+            errors.push(`${rel} [${kind}]: line repeats its own label "${label}"`);
+          }
+        }
+        if (kind === "streetRule") {
+          const bodyText = line.replace(/^-\s+/, "").replace(/^\*\*[^*]+:\*\*\s*/, "").trim();
+          const wc = bodyText.split(/\s+/).filter(Boolean).length;
+          if (wc > 28) {
+            errors.push(`${rel} [streetRule]: In short point too long (${wc} words)`);
+          }
+        }
       } else {
         const wc = line.split(/\s+/).filter(Boolean).length;
         if (!/^Explained:/i.test(line) && wc > 30) {

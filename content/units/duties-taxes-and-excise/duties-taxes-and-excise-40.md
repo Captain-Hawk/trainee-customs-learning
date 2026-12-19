@@ -13,22 +13,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A returning Mauritian Ambassador applies under Part IA Sub-Part B item 18 for 100 per cent excise duty exemption on a 3-year-old 1,950 c.c.
-- **Detail:** motor car purchased in the country of posting, while a Senior Investigator at the Financial Crimes Commission with 6 years' service in that grade applies under item 28 for a 2-year-old 1,500 c.c.
-- **Detail:** motor car.
+- **Timing:** motor car purchased in the country of posting, while a Senior Investigator at the Financial Crimes Commission with 6 years' service in that grade applies under item 28 for a 2-year-old 1,500 c.c.
+- **Key facts:** motor car.
 - **Question:** What approval or concession applies to each?
 ---answer---
-- **Answer:** Under Part IA, Sub-Part B, item 18(1), the Ambassador may receive 100 per cent of the excise duty payable on a motor car up to 4 years old not exceeding 2,000 c.c.
-- **Basis:** or 180 kW purchased in the country of posting, granted once only and subject to the approval of the High-Powered Committee (First Schedule, Part IA, Sub-Part B, item 18).
-- **Basis:** Under item 28(a), the Senior Investigator with at least 5 years' service in that grade qualifies for 70 per cent of the excise duty payable on a motor car not more than 4 years old with an engine capacity not exceeding 1,600 c.c., granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 28).
+- **Applying the law:** Under Part IA, Sub-Part B, item 18(1), the Ambassador may receive 100 per cent of the excise duty payable on a motor car up to 4 years old not exceeding 2,000 c.c (FIRST SCHEDULE).
+- **Legal outcome:** or 180 kW purchased in the country of posting, granted once only and subject to the approval of the High-Powered Committee (First Schedule, Part IA, Sub-Part B, item 18).
+- **Time limit:** Under item 28(a), the Senior Investigator with at least 5 years' service in that grade qualifies for 70 per cent of the excise duty payable on a motor car not more than 4 years old with an engine capacity not exceeding 1,600 c.c., granted not more than once in every 7 years (First Schedule, Part IA, Sub-Part B, item 28).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Items 16 to 30 of Part IA Sub-Part B cover contract executive officers, returning Ambassadors, Roman Catholic and Hindu Education Authority primary-school staff, Financial Crimes Commission officers, and the Director of the Institute for Judicial and Legal Studies—check the exact grade, service threshold, and 4-year car age limit before applying the concession.
+- **Core principle:** Items 16 to 30 of Part IA Sub-Part B cover contract executive officers, returning Ambassadors, Roman Catholic (FIRST SCHEDULE).
+- **Core principle:** Hindu Education Authority primary-school staff, Financial Crimes Commission officers (FIRST SCHEDULE).
+- **Core principle:** The Director of the Institute for Judicial and Legal Studies—check the exact grade, service threshold (FIRST SCHEDULE).
+- **Core principle:** 4-year car age limit before applying the concession (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** These entries extend the Sub-Part B motor-vehicle concession framework to specified contract executives, diplomatic postings, aided primary-school authorities, the Financial Crimes Commission, and the Institute for Judicial and Legal Studies.
-- **Purpose:** The Schedule does not state a separate policy rationale.
+- **Statutory aim:** These entries extend the Sub-Part B motor-vehicle concession framework to specified contract executives, diplomatic postings, aided primary-school authorities, the Financial Crimes Commission, and the Institute for Judicial and Legal Studies.
+- **Statutory aim:** The Schedule does not state a separate policy rationale.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}
@@ -39,7 +42,8 @@ Note: All information in red is being implemented as administrative measures pen
 
 ### What FIRST SCHEDULE means
 
-- The remaining fifteen active entries in Part IA, Sub-Part B (items 16 to 30, including item 20A and omitting deleted item 24) specify the amount of concession—again labelled "AMOUNT OF CONCESSION" in the Schedule—for contract Responsible and Accounting Officers, contract executives, returning Ambassadors, primary-school heads and educators of the Roman Catholic Education Authority and Hindu Education Authority, five tiers of Financial Crimes Commission officers, and the Director of the Institute for Judicial and Legal Studies.
+- The remaining fifteen active entries in Part IA, Sub-Part B (items 16 to 30, including item 20A and omitting deleted item 24) specify the amount of concession—again labelled "AMOUNT OF CONCESSION" in the Schedule—for contract Responsible.
+- Accounting Officers, contract executives, returning Ambassadors, primary-school heads and educators of the Roman Catholic Education Authority and Hindu Education Authority, five tiers of Financial Crimes Commission officers, and the Director of the Institute for Judicial and Legal Studies.
 
 | Item No. | Body, organisation or person | Rate of excise duty |
 |---|---|---|
@@ -70,9 +74,9 @@ Officer cannot:
 - Cannot treat deleted item 24 (deleted by G.N. 108 of 2026 with effect from 1 January 2026) as an active concession.
 
 {% limits %}
-- Every active entry in items 16 to 30 restricts the vehicle to a motor car not more than (or up to) 4 years old, with item-specific engine capacity or kilowatt caps that must be checked in `sources/pdf/ExciseAct1994.pdf`.
-- Items 18, 23, and 29 are granted once only; accident total-loss replacement under those items is restricted to total loss occurring before the lapse of 4 years from the date of clearance, on only one occasion.
-- Under items 25, 26, 27, 28, and 30, replacement of a total-loss accidented car applies where the total loss occurs before the lapse of 4 years from the date of clearance.
+- **Time limit:** Every active entry in items 16 to 30 restricts the vehicle to a motor car not more than (or up to) 4 years old, with item-specific engine capacity or kilowatt caps that must be checked in `sources/pdf/ExciseAct1994.pdf`.
+- **Time limit:** Items 18, 23, and 29 are granted once only; accident total-loss replacement under those items is restricted to total loss occurring before the lapse of 4 years from the date of clearance, on only one occasion.
+- **Time limit:** Under items 25, 26, 27, 28, and 30, replacement of a total-loss accidented car applies where the total loss occurs before the lapse of 4 years from the date of clearance.
 {% endlimits %}
 
 {% recall %}

@@ -17,14 +17,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** A customs officer requests a firearm for a night patrol, having completed weapon handling training but not yet received a written authorisation from the Director-General.
-- **Detail:** Separately, a compliance team proposes issuing a duty claim on a validated bill of entry that was passed 30 months ago, with no evidence of fraud.
+- **Amounts involved:** Separately, a compliance team proposes issuing a duty claim on a validated bill of entry that was passed 30 months ago, with no evidence of fraud.
 ---answer---
-- **Answer:** Under Customs Act s.4B(5)(c), no firearm, ammunition, or other defensive weapon may be provided to an officer unless the officer holds a written authorisation from the Director-General valid for the period determined by the Director-General, so the firearm cannot be issued yet.
-- **Basis:** Under s.7A(1)(b), the Director-General must not make any assessment or claim in respect of a validated bill of entry passed before a period of 2 years unless satisfied that there is prima facie fraud, so the 30-month-old claim is barred.
+- **Applying the law:** Under Customs Act s.4B(5)(c), no firearm, ammunition, or other defensive weapon may be provided to an officer unless the officer holds a written authorisation from the Director-General valid for the period determined by the Director-General, so the firearm cannot be issued yet.
+- **Legal limit:** Under s.7A(1)(b), the Director-General must not make any assessment or claim in respect of a validated bill of entry passed before a period of 2 years unless satisfied that there is prima facie fraud, so the 30-month-old claim is barred.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Firearms require police-approved light weapons, training or a competency test, and written Director-General authorisation (s.4B); inquiries can compel witnesses and documents (s.5); cargo work outside prescribed hours needs permission and attracts overtime charges (s.6–s.7); and validated bills of entry older than 2 years cannot be assessed or queried without prima facie fraud (s.7A).
+- **Core principle:** Firearms require police-approved light weapons, training or a competency test, and written Director-General authorisation (s.4B).
+- **Core principle:** Inquiries can compel witnesses and documents (s.5); cargo work outside prescribed hours needs permission and attracts overtime charges (s.6–s.7).
+- **Records and entries:** And validated bills of entry older than 2 years cannot be assessed or queried without prima facie fraud (s.7A).
 {% endstreetRule %}
 
 {% why %}
@@ -59,7 +61,8 @@ valid for such period as the Director-General may determine.
 ### What s.4B means
 
 - The Director-General may issue light weapons, ammunition, and defensive weapons approved by the Commissioner of Police to an officer when necessary or desirable for discharging duties or exercising powers safely.
-- Before any weapon is provided, the officer must have completed weapon-handling training or a police competency test and must hold a valid written authorisation from the Director-General, and all weapons must be kept in a secure place when not in actual use under procedures drawn up on police advice.
+- Before any weapon is provided, the officer must have completed weapon-handling training or a police competency test and must hold a valid written authorisation from the Director-General.
+- All weapons must be kept in a secure place when not in actual use under procedures drawn up on police advice.
 
 Officer can:
 - Receive and use approved light firearms, ammunition, and defensive weapons in the discharge of duties and exercise of powers once trained or tested and holding valid written authorisation from the Director-General (s.4B(1), (4), (5)).
@@ -98,7 +101,8 @@ term not exceeding 2 years.
 ### What s.5 means
 
 - The Director-General can hold or direct an inquiry into any matter under the Director-General's responsibility and management, or into the conduct of any officer.
-- For the purposes of the Act, the Director-General may order any person to attend as a witness, produce relevant documents, explain them, or state where an unavailable document is; failing to comply carries a fine up to 25,000 rupees, and giving false evidence carries up to 2 years' imprisonment.
+- For the purposes of the Act, the Director-General may order any person to attend as a witness, produce relevant documents, explain them, or state where an unavailable document is.
+- Failing to comply carries a fine up to 25,000 rupees, and giving false evidence carries up to 2 years' imprisonment.
 
 Officer can:
 - Conduct an inquiry when directed to do so by the Director-General into a matter under the Director-General's responsibility or into an officer's conduct (s.5(1)).
@@ -167,7 +171,8 @@ facie fraud.
 
 ### What s.7A means
 
-- Even though s.24A and other customs laws allow recovery of unpaid amounts, the Director-General is barred from requiring any information or return, or making any assessment or claim, regarding duty, excise duty, and taxes on a validated bill of entry passed more than 2 years earlier.
+- Even though s.24A and other customs laws allow recovery of unpaid amounts, the Director-General is barred from requiring any information or return, or making any assessment or claim, regarding duty, excise duty.
+- Taxes on a validated bill of entry passed more than 2 years earlier.
 - The sole exception is where the Director-General is satisfied that there is prima facie fraud.
 
 Officer can:
@@ -177,10 +182,10 @@ Officer cannot:
 - Cannot require information or a return, or make an assessment or claim for duty, excise duty, and taxes on a validated bill of entry passed before a period of 2 years unless the Director-General is satisfied there is prima facie fraud (s.7A(1)).
 
 {% limits %}
-- Under s.4B(4)–(5), firearms are limited to light weapons approved by the Commissioner of Police and cannot be issued without training or a police competency test and valid written authorisation from the Director-General.
-- Under s.5(2), an inquiry Order must relate to a matter relevant to the inquiry and be made for the purposes of the Act.
-- Under s.6, no cargo discharge, landing, loading, or receipt may occur outside prescribed working days and hours without the Director-General's permission.
-- Under s.7A(1), no information, return, assessment, or claim may be made in respect of a validated bill of entry passed before a period of 2 years unless the Director-General is satisfied there is prima facie fraud.
+- **Authority required:** Under s.4B(4)–(5), firearms are limited to light weapons approved by the Commissioner of Police and cannot be issued without training or a police competency test and valid written authorisation from the Director-General.
+- **Boundary:** Under s.5(2), an inquiry Order must relate to a matter relevant to the inquiry and be made for the purposes of the Act.
+- **Authority required:** Under s.6, no cargo discharge, landing, loading, or receipt may occur outside prescribed working days and hours without the Director-General's permission.
+- **Authority required:** Under s.7A(1), no information, return, assessment, or claim may be made in respect of a validated bill of entry passed before a period of 2 years unless the Director-General is satisfied there is prima facie fraud.
 {% endlimits %}
 
 {% recall %}

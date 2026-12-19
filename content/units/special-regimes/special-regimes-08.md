@@ -17,25 +17,27 @@ sources:
 
 {% floorCase %}
 - **Situation:** During an annual stocktaking in a freeport zone, a freeport developer discovers that a quantity of imported electronics is missing and cannot be accounted for, and also learns that a freeport operator inside the zone is breaching the Freeport Act.
-- **Detail:** Meanwhile, a customs officer authorised in writing by the Director-General wants to stop and search a delivery van leaving the zone, and a certificate holder removes goods from the zone for display at an exhibition without intending to sell them.
+- **Parties:** Meanwhile, a customs officer authorised in writing by the Director-General wants to stop and search a delivery van leaving the zone, and a certificate holder removes goods from the zone for display at an exhibition without intending to sell them.
 - **Question:** What rules apply?
 ---answer---
-- **Answer:** The freeport developer is responsible and accountable to the Director-General for goods entering and leaving the zone and is liable for any duty, excise duty, and VAT on goods missing or not properly accounted for (s.14(4)(a), (c)); upon submitting the auditor-certified annual stock statement, the developer must pay duty, excise duty, and VAT on the missing goods at the same time (s.14(5)(b)).
-- **Basis:** For the non-compliant freeport operator, the developer must immediately report the breach in writing to both the Director-General and the Chief Executive Officer (s.14(3)).
-- **Basis:** The authorised officer has full power to stop and search any person or vehicle entering or leaving a freeport zone at any time (s.15(2)(c)).
-- **Basis:** Finally, goods removed for display at exhibitions and not intended for sale are entered free of duty, excise duty, and VAT (s.17(2)).
+- **Applying the law:** The freeport developer is responsible and accountable to the Director-General for goods entering and leaving the zone and is liable for any duty, excise duty, and VAT on goods missing or not properly accounted for (s.14(4)(a), (c)); upon submitting the auditor-certified annual stock statement, the developer must pay duty, excise duty, and VAT on the missing goods at the same time (s.14(5)(b)).
+- **Legal outcome:** For the non-compliant freeport operator, the developer must immediately report the breach in writing to both the Director-General and the Chief Executive Officer (s.14(3)).
+- **Legal outcome:** The authorised officer has full power to stop and search any person or vehicle entering or leaving a freeport zone at any time (s.15(2)(c)).
+- **Calculation:** Finally, goods removed for display at exhibitions and not intended for sale are entered free of duty, excise duty, and VAT (s.17(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Certificate holders ceasing or transferring business must notify both the Chief Executive Officer and Director-General and return their certificate within 15 days (s.13).
-- **Key point:** Freeport developers are accountable for zone activities, annual audited stocktakings, missing-goods taxes, warehouse management systems, and CCTV with online Director-General access, while authorised officers may control access and stop and search any person or vehicle (s.14, s.15), and goods enter duty-free for export or freeport use but pay full duties and VAT when removed outside unless exported or displayed not for sale (s.16, s.17).
+- **Core principle:** Certificate holders ceasing or transferring business must notify both the Chief Executive Officer (s.13).
+- **Core principle:** Director-General and return their certificate within 15 days (s.13).
+- **Regime:** Freeport developers are accountable for zone activities, annual audited stocktakings, missing-goods taxes, warehouse management systems (s.13).
+- **Core principle:** CCTV with online Director-General access, while authorised officers may control access and stop (s.13).
 {% endstreetRule %}
 
 {% why %}
-- **Section 15(1)(c):** Section 15(1)(c) states the purpose of CCTV, electronic systems, and online Director-General access: for control purposes.
-- **Section 16(2):** Section 16(2) states that it applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone".
-- **Section 17(1):** Section 17(1) states that it applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone shall be entered on payment of duty, excise duty and value added tax".
-- **Purpose:** For s.13 and s.14, the Act does not state their purpose.
+- **s.15(1)(c), statutory duty:** Section 15(1)(c) states the purpose of CCTV, electronic systems, and online Director-General access: for control purposes.
+- **s.16(2), statutory duty:** Section 16(2) states that it applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone".
+- **s.17(1), statutory duty:** Section 17(1) states that it applies "for the purpose of holding exhibitions, trade fairs and other events in a freeport zone shall be entered on payment of duty, excise duty and value added tax".
+- **Statutory aim:** For s.13 and s.14, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.13", "freeport-act.txt" %}
@@ -50,7 +52,11 @@ Executive Officer and Director-General and return its certificate .
 
 ### What s.13 means
 
-- If a certificate holder intends to cease or ceases its freeport activities, or transfers its business in the freeport zone, it must notify both the Chief Executive Officer and the Director-General in writing within 15 days of the cessation or transfer.
+- Search any person or vehicle (s.14, s.15).
+- Goods enter duty-free for export or freeport use but pay full duties (s.13).
+- VAT when removed outside unless exported or displayed not for sale (s.16, s.17).
+- If a certificate holder intends to cease or ceases its freeport activities, or transfers its business in the freeport zone, it must notify both the Chief Executive Officer.
+- The Director-General in writing within 15 days of the cessation or transfer.
 - It must also return its freeport certificate within that same 15-day period.
 
 Officer can:
@@ -105,8 +111,11 @@ years.
 
 ### What s.14 means
 
-- Every freeport developer must control and manage all activities and goods entering or leaving its allocated zone, is accountable to the Director-General for both its own activities and those of freeport operators in its zone, and must immediately report any operator breach in writing to the Director-General and Chief Executive Officer.
-- The developer must ensure taxes are paid on goods leaving for local consumption, is liable for duty, excise duty, and VAT on missing or unaccounted goods, and must conduct an annual physical stocktaking within 1 month of each 12-month period, submit an independent licensed auditor's certified stock statement within 1 month after the stocktaking month, and pay taxes on any missing goods at the same time.
+- Every freeport developer must control and manage all activities and goods entering or leaving its allocated zone, is accountable to the Director-General for both its own activities and those of freeport operators in its zone.
+- Must immediately report any operator breach in writing to the Director-General and Chief Executive Officer.
+- The developer must ensure taxes are paid on goods leaving for local consumption, is liable for duty, excise duty, and VAT on missing or unaccounted goods.
+- Must conduct an annual physical stocktaking within 1 month of each 12-month period, submit an independent licensed auditor's certified stock statement within 1 month after the stocktaking month.
+- Pay taxes on any missing goods at the same time.
 - Non-compliance is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment.
 
 Officer can:
@@ -207,8 +216,10 @@ General.
 
 ### What s.16 means
 
-- Machinery, equipment, instruments, apparatus, and materials imported for the exclusive use of a certificate holder's freeport activities, and goods imported or moved from a bonded warehouse into a freeport zone for export or re-export, enter free of duty, excise duty, and VAT.
-- Local supplies of goods or services by a VAT-registered person to a certificate holder with premises in a freeport zone are zero-rated for VAT if meant wholly and exclusively for freeport activities (excluding items in s.21(2) and the First Schedule of the VAT Act), whereas supplies for exhibitions, trade fairs, events, or under s.7(3)(a) authorisations carry standard VAT under the Fourth Schedule, and all such supplies must follow Director-General procedures.
+- Machinery, equipment, instruments, apparatus, and materials imported for the exclusive use of a certificate holder's freeport activities.
+- Goods imported or moved from a bonded warehouse into a freeport zone for export or re-export, enter free of duty, excise duty, and VAT.
+- Local supplies of goods or services by a VAT-registered person to a certificate holder with premises in a freeport zone are zero-rated for VAT if meant wholly and exclusively for freeport activities (excluding items in s.21(2).
+- The First Schedule of the VAT Act), whereas supplies for exhibitions, trade fairs, events, or under s.7(3)(a) authorisations carry standard VAT under the Fourth Schedule, and all such supplies must follow Director-General procedures.
 
 Officer can:
 - Enter qualifying freeport machinery, equipment, materials, and export/re-export goods free of duty, excise duty, and VAT (s.16(1)).
@@ -234,7 +245,8 @@ excise duty and value added tax.
 
 ### What s.17 means
 
-- Unless goods are exported or re-exported, any goods removed from a freeport zone—either to another place outside the zone or by a certificate holder for holding exhibitions, trade fairs, or other events—must be entered on payment of duty, excise duty, and VAT.
+- Unless goods are exported or re-exported, any goods removed from a freeport zone—either to another place outside the zone or by a certificate holder for holding exhibitions, trade fairs, or other events—must be entered on payment.
+- Of duty, excise duty, and VAT.
 - However, goods removed strictly for display at exhibitions and not intended for sale are entered free of duty, excise duty, and VAT.
 
 Officer can:
@@ -245,11 +257,11 @@ Officer cannot:
 - Cannot charge duty, excise duty, and VAT on goods removed for display at exhibitions that are not intended for sale (s.17(2)).
 
 {% limits %}
-- Under s.13, written notice and return of the freeport certificate must be completed within 15 days of cessation or transfer.
-- Under s.14(5), annual physical stocktaking must occur within 1 month after each 12-month period, and the auditor-certified statement must be submitted within 1 month after the stocktaking month.
-- Under s.14(6), the maximum penalty for failing to comply with s.14 is a fine of 200,000 rupees and imprisonment for 3 years.
-- Under s.15(2), stop-and-search and access-control powers belong to the Director-General or an officer duly authorised in writing by the Director-General.
-- Under s.17(2), duty-free removal for exhibitions applies only where the goods are for display and not intended for sale.
+- **Time limit:** Under s.13, written notice and return of the freeport certificate must be completed within 15 days of cessation or transfer.
+- **Time limit:** Under s.14(5), annual physical stocktaking must occur within 1 month after each 12-month period, and the auditor-certified statement must be submitted within 1 month after the stocktaking month.
+- **Time limit:** Under s.14(6), the maximum penalty for failing to comply with s.14 is a fine of 200,000 rupees and imprisonment for 3 years.
+- **Authority required:** Under s.15(2), stop-and-search and access-control powers belong to the Director-General or an officer duly authorised in writing by the Director-General.
+- **Boundary:** Under s.17(2), duty-free removal for exhibitions applies only where the goods are for display and not intended for sale.
 {% endlimits %}
 
 {% recall %}

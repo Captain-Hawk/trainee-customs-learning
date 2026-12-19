@@ -13,25 +13,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** A family lands from Paris.
-- **Detail:** The father, 35, travels on a Mauritian passport and carries a new tablet and gifts worth Rs 28,000 in total.
-- **Detail:** The mother, 34, travels on a French passport and carries gifts worth Rs 20,000.
-- **Detail:** Their daughter, 8, on a Mauritian passport, carries a toy worth Rs 5,000.
-- **Detail:** All three carry their own clothes and toiletries.
+- **Key facts:** The father, 35, travels on a Mauritian passport and carries a new tablet and gifts worth Rs 28,000 in total.
+- **Key facts:** The mother, 34, travels on a French passport and carries gifts worth Rs 20,000.
+- **Amounts involved:** Their daughter, 8, on a Mauritian passport, carries a toy worth Rs 5,000.
+- **Key facts:** All three carry their own clothes and toiletries.
 - **Question:** Which goods are within the allowance?
 ---answer---
-- **Answer:** A passenger aged 12 or over on a Mauritian passport may bring other goods up to a total value of Rs 30,000 for duty purposes, so the father's Rs 28,000 is within it (item E10).
-- **Basis:** A passenger on a non-Mauritian passport, or under 12, has Rs 15,000 (item E10): the daughter's Rs 5,000 is within it, but the mother's Rs 20,000 is above it, so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
-- **Basis:** Their own clothes and personal effects for their own use are a separate exemption under item E8(1).
+- **Applying the law:** A passenger aged 12 or over on a Mauritian passport may bring other goods up to a total value of Rs 30,000 for duty purposes, so the father's Rs 28,000 is within it (item E10).
+- **Time limit:** A passenger on a non-Mauritian passport, or under 12, has Rs 15,000 (item E10): the daughter's Rs 5,000 is within it, but the mother's Rs 20,000 is above it, so she has dutiable goods and the green channel is not for her (reg.80(2) CR).
+- **Legal outcome:** Their own clothes and personal effects for their own use are a separate exemption under item E8(1).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Other goods are duty-free up to a total value of Rs 30,000 for a passenger aged 12 or over on a Mauritian passport, and Rs 15,000 for anyone under 12 or on a non-Mauritian passport.
-- **Key point:** Tobacco, wines and spirits, arms and ammunition, and goods for sale are never in this allowance (item E10).
-- **Key point:** Clothes, personal effects and work tools for the passenger's own use are a separate exemption (item E8(1)).
+- **Duty and value:** Other goods are duty-free up to a total value of Rs 30,000 for a passenger aged 12 or (item E10).
+- **Core principle:** Over on a Mauritian passport, and Rs 15,000 for anyone under 12 or on a non-Mauritian passport (item E10).
+- **Allowances:** Tobacco, wines and spirits, arms and ammunition, and goods for sale are never in this allowance (item E10).
+- **Allowances:** Clothes, personal effects and work tools for the passenger's own use are a separate exemption (item E8(1)) (item E10).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** The Customs Tariff Act does not state the purpose of item E10.
+- **Statutory aim:** The Customs Tariff Act does not state the purpose of item E10.
 {% endwhy %}
 
 {% law "Customs Tariff Act", "item E10", "customs-tariff-act-part-ii.txt" %}
@@ -73,10 +74,10 @@ Officer cannot:
 Necessary wearing apparel and personal effects for the passenger's own use, and tools or instruments for the passenger's own profession, belonging to and accompanying the passenger, are duty-free (item E8(1)). The Director-General may allow baggage arriving up to 6 months after the passenger to be included (item E8). A tourist may bring one sporting firearm with up to 50 cartridges; duty becomes payable if it is not re-exported within 6 months or the further period the Director-General allows (item E8). Item E8 does not cover furniture, carpets, bicycles, motor vehicles, provisions, merchandise for sale, or arms and ammunition apart from the tourist's sporting firearm.
 
 {% limits %}
-- Under item E10, the limit is on the total value for duty purposes of all the passenger's other goods.
-- Under item E10, the passport decides the amount for a passenger aged 12 or over: Rs 30,000 for a Mauritian passport, Rs 15,000 for any other.
-- Item E10 does not say whether, above the limit, duty is charged on the excess only or on the whole value; the item is silent on this.
-- Under item E8, personal effects must belong to and accompany the passenger, and be for the passenger's own use.
+- **Boundary:** Under item E10, the limit is on the total value for duty purposes of all the passenger's other goods.
+- **Boundary:** Under item E10, the passport decides the amount for a passenger aged 12 or over: Rs 30,000 for a Mauritian passport, Rs 15,000 for any other.
+- **Where the law is silent:** Item E10 does not say whether, above the limit, duty is charged on the excess only or on the whole value; the item is silent on this.
+- **Boundary:** Under item E8, personal effects must belong to and accompany the passenger, and be for the passenger's own use.
 {% endlimits %}
 
 {% recall %}

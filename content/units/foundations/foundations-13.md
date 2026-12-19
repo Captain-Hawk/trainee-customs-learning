@@ -17,14 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A defendant charged with an offence under the Excise Regulations argues before a District Magistrate that the Magistrate lacks jurisdiction to impose the full statutory penalty.
-- **Detail:** In a separate matter, an importer clears a vehicle on 25 June 2025 that had been shipped on 1 June 2025 and asks whether the pre-6 June 2025 excise duty rates still apply.
+- **Amounts involved:** In a separate matter, an importer clears a vehicle on 25 June 2025 that had been shipped on 1 June 2025 and asks whether the pre-6 June 2025 excise duty rates still apply.
 ---answer---
-- **Answer:** Under Excise Act s.55(1), notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try an offence under the Excise Act or any regulations made under it and may impose any penalty provided by the Act.
-- **Basis:** Under s.57A(3B), the pre-6 June 2025 rates in Part I of the First Schedule continue to apply to specified vehicles if shipped before 6 June 2025 (s.57A(3B)(b)) and cleared from Customs on or before 30 June 2025 (s.57A(3B)(d)), so the pre-6 June 2025 rate applies.
+- **Applying the law:** Under Excise Act s.55(1), notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try an offence under the Excise Act or any regulations made under it and may impose any penalty provided by the Act.
+- **Legal outcome:** Under s.57A(3B), the pre-6 June 2025 rates in Part I of the First Schedule continue to apply to specified vehicles if shipped before 6 June 2025 (s.57A(3B)(b)) and cleared from Customs on or before 30 June 2025 (s.57A(3B)(d)), so the pre-6 June 2025 rate applies.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Magistrates may try Excise Act and Excise Regulations offences and impose any penalty under the Act (s.55), the Act applies to the Island of Mauritius unless extended by regulations (s.56), the Minister may make regulations with penalties up to 50,000 rupees and 2 years' imprisonment (s.57), and s.57A preserves specific licence and vehicle-rate transitions.
+- **Duty and value:** Magistrates may try Excise Act and Excise Regulations offences (s.55).
+- **Enforcement:** Impose any penalty under the Act (s.55), the Act applies to the Island of Mauritius unless extended by (s.55).
+- **Core principle:** Regulations (s.56), the Minister may make regulations with penalties up to 50,000 rupees and 2 years' imprisonment (s.57).
+- **Core principle:** S.57A preserves specific licence and vehicle-rate transitions (s.55).
 {% endstreetRule %}
 
 {% why %}
@@ -48,7 +51,8 @@ Court or a District Court.
 
 ### What s.55 means
 
-- A Magistrate has full jurisdiction to try any offence under the Excise Act or its regulations and to impose any penalty provided by the Act, overriding the ordinary sentencing limits in the Courts Act and District and Intermediate Courts (Criminal Jurisdiction) Act.
+- A Magistrate has full jurisdiction to try any offence under the Excise Act or its regulations.
+- To impose any penalty provided by the Act, overriding the ordinary sentencing limits in the Courts Act and District and Intermediate Courts (Criminal Jurisdiction) Act.
 - For offences listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether to prosecute before a Judge without a jury, the Intermediate Court, or a District Court.
 
 Officer can:
@@ -140,7 +144,8 @@ section 5(g) of the Finance (Miscellaneous Provisions) Act 2010.
 ### What s.57A means
 
 - Section 57A contains transitional provisions converting pre-2011 excise licences on renewal, extending 2020 plastic-container licences to 14 January 2021, and preserving pre-6 June 2025 excise duty rates for specified vehicles.
-- To qualify for the pre-6 June 2025 vehicle rates under s.57A(3B), the vehicle must have had an import permit, been shipped, or been placed in a bonded warehouse before 6 June 2025, AND be cleared from Customs on or before 30 June 2025.
+- To qualify for the pre-6 June 2025 vehicle rates under s.57A(3B), the vehicle must have had an import permit, been shipped, or been placed in a bonded warehouse before 6 June 2025, AND be cleared from.
+- Customs on or before 30 June 2025.
 
 Officer can:
 - Verify both the pre-6 June 2025 trigger (import permit, shipment, or bonded warehousing) and clearance on or before 30 June 2025 before applying pre-6 June 2025 vehicle excise rates under s.57A(3B) (s.57A(3B)).
@@ -164,10 +169,11 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- Under s.55(2), choosing whether to prosecute Fourth Schedule MRA Act 2004 offences before a Judge without a jury, the Intermediate Court, or a District Court is at the discretion of the Director of Public Prosecutions.
-- Under s.56(1)–(2), the Excise Act applies to the Island of Mauritius unless extended to another island of the State of Mauritius by Ministerial regulations.
-- Under s.57(3), offences created by Excise Regulations are capped at a 50,000-rupee fine, 2 years' imprisonment, and forfeiture of the excisable goods.
-- Under s.57A(3B), pre-6 June 2025 vehicle excise rates apply only if cleared from Customs on or before 30 June 2025.
+- **Boundary:** Under s.55(2), choosing whether to prosecute Fourth Schedule MRA Act 2004 offences before a Judge without a jury, the Intermediate Court, or a District Court is at the discretion of the Director of Public Prosecutions.
+- **Boundary:** Under s.56(1)–(2), the Excise Act applies to the Island of Mauritius unless extended to another island of the State of Mauritius by Ministerial regulations.
+- **Time limit:** Under s.57(3), offences created by Excise Regulations are capped at a 50,000-rupee fine, 2 years' imprisonment, and forfeiture of the excisable goods.
+- **Boundary:** Under s.57A(3B), pre-6 June 2025 vehicle excise rates apply only if cleared from Customs on or before 30 June 2025.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

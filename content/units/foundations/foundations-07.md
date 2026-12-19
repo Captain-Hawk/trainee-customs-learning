@@ -19,14 +19,15 @@ sources:
 
 {% floorCase %}
 - **Situation:** In May 2026, an importer submits a bill of entry 7 working days after the vessel berthed at the wharf, and a trainee officer proposes charging a late-submission penalty.
-- **Detail:** Separately, a freight forwarder asks what "house manifest" means in the Customs Regulations 1989.
+- **Documents:** Separately, a freight forwarder asks what "house manifest" means in the Customs Regulations 1989.
 ---answer---
-- **Answer:** Under Customs Act s.168(3A), an importer who does not submit a bill of entry between submission of the inward manifest under s.49 and 5 working days after the vessel is berthed or the aircraft has landed is not liable to pay any penalty to the Director-General for the period starting on 10 March 2021 and ending on 30 June 2028, so no penalty applies in May 2026.
-- **Basis:** Under Customs Regulations reg.2, "house manifest" means a list of information treated as a cargo manifest for the house waybills associated with the freight forwarder's consolidation.
+- **Applying the law:** Under Customs Act s.168(3A), an importer who does not submit a bill of entry between submission of the inward manifest under s.49 and 5 working days after the vessel is berthed or the aircraft has landed is not liable to pay any penalty to the Director-General for the period starting on 10 March 2021 and ending on 30 June 2028, so no penalty applies in May 2026.
+- **Legal outcome:** Under Customs Regulations reg.2, "house manifest" means a list of information treated as a cargo manifest for the house waybills associated with the freight forwarder's consolidation.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Check the active transitional relief in s.168(3A)—no late bill-of-entry penalty applies from 10 March 2021 to 30 June 2028—and apply the Customs Regulations 1989 definitions in reg.2 whenever reading the regulations.
+- **Enforcement:** Check the active transitional relief in s.168(3A)—no late bill-of-entry penalty applies from 10 March 2021 to 30 June (s.168).
+- **Core principle:** 2028—and apply the Customs Regulations 1989 definitions in reg.2 whenever reading the regulations (s.168).
 {% endstreetRule %}
 
 {% why %}
@@ -178,9 +179,9 @@ Officer cannot:
 - Cannot treat an airport not specified in the Third Schedule as an "airport" under the Customs Regulations 1989 (reg.2).
 
 {% limits %}
-- Under Customs Act s.168(3A), the exemption from late bill-of-entry penalty applies specifically to the period starting on 10 March 2021 and ending on 30 June 2028.
-- Under Customs Act s.168(3)(b), an off-port duty-free shop that did not elect to join the Deferred Duty and Tax Scheme by 30 September 2006 is authorised to sell goods to visitors only.
-- Under Customs Regulations reg.2, "airport" is limited to the airport specified in the Third Schedule.
+- **Boundary:** Under Customs Act s.168(3A), the exemption from late bill-of-entry penalty applies specifically to the period starting on 10 March 2021 and ending on 30 June 2028.
+- **Boundary:** Under Customs Act s.168(3)(b), an off-port duty-free shop that did not elect to join the Deferred Duty and Tax Scheme by 30 September 2006 is authorised to sell goods to visitors only.
+- **Boundary:** Under Customs Regulations reg.2, "airport" is limited to the airport specified in the Third Schedule.
 {% endlimits %}
 
 {% recall %}

@@ -15,19 +15,21 @@ sources:
 - **Situation:** A local manufacturer removes an ad valorem excisable beverage from its factory under section 4(2) and asks whether it can deduct a 10% trade discount from the selling price before calculating excise duty, while a second importer brings in bulk spirits for local bottling and asks whether excise duty is payable at importation or after bottling.
 - **Question:** How does the First Schedule answer both questions?
 ---answer---
-- **Answer:** Under paragraph (5)(b)(iii) of the First Schedule, when determining the ad valorem selling price of locally manufactured excisable goods, it is assumed that no discount, rebate, or allowance is granted, so the 10% trade discount cannot be deducted (First Schedule, para (5)(b)(iii)).
-- **Basis:** For the bulk spirits imported for bottling, paragraph (5)(c) provides that excise duty is payable after bottling at the time the goods are removed from the factory for home consumption, at the rate applicable to the goods imported in bulk (First Schedule, para (5)(c)).
+- **Applying the law:** Under paragraph (5)(b)(iii) of the First Schedule, when determining the ad valorem selling price of locally manufactured excisable goods, it is assumed that no discount, rebate, or allowance is granted, so the 10% trade discount cannot be deducted (First Schedule, para (5)(b)(iii)).
+- **Calculation:** For the bulk spirits imported for bottling, paragraph (5)(c) provides that excise duty is payable after bottling at the time the goods are removed from the factory for home consumption, at the rate applicable to the goods imported in bulk (First Schedule, para (5)(c)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Read every First Schedule rate row from left to right—Column 1 links the product to its Customs Tariff Act heading and H.S.
-- **Key point:** code, Column 2 describes the goods, Column 3 gives the statistical unit, Column 4 sets the taxable base, and Column 5 gives the rate—and always look up the current rate directly in `sources/pdf/ExciseAct1994.pdf`.
+- **Duty and value:** Read every First Schedule rate row from left to right—Column 1 links the product to its Customs Tariff (FIRST SCHEDULE).
+- **Core principle:** Act heading and H.S (FIRST SCHEDULE).
+- **Core principle:** code, Column 2 describes the goods, Column 3 gives the statistical unit, Column 4 sets the taxable base (FIRST SCHEDULE).
+- **Core principle:** Column 5 gives the rate—and always look up the current rate directly in `sources/pdf/ExciseAct1994.pdf` (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** The First Schedule opens with the phrase "For the purposes of this Schedule –" to define how heading numbers, H.S.
-- **Purpose:** codes, value at importation, absolute alcohol, and ad valorem taxable bases are interpreted across the rate tables.
-- **Purpose:** The Act does not otherwise state a separate policy purpose for the Schedule.
+- **Statutory aim:** The First Schedule opens with the phrase "For the purposes of this Schedule –" to define how heading numbers, H.S.
+- **Statutory aim:** codes, value at importation, absolute alcohol, and ad valorem taxable bases are interpreted across the rate tables.
+- **Statutory aim:** The Act does not otherwise state a separate policy purpose for the Schedule.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}
@@ -75,10 +77,14 @@ gram
 
 ### What FIRST SCHEDULE means
 
-- The First Schedule is organised into five Parts: - **PART I – EXCISABLE GOODS IMPORTED INTO OR MANUFACTURED IN MAURITIUS** (the main excise duty tariff table) - **PART IA - CONCESSIONS ON EXCISABLE GOODS IMPORTED INTO OR MANUFACTURED IN MAURITIUS** (Sub-Part A and Sub-Part B concessions) - **PART II – MID LEVY** (MID levy rates on coal, petroleum oils, and petroleum gases) - **PART III – CO2 LEVY OR CO2 REBATE** (Sub-Part A motor cars, Sub-Part B formula, Sub-Part C levy rates, and Sub-Part D rebate rates) - **PART IV – LEVY ON ENERGY CONSUMPTION** (levy rates on specified electrical appliances)
+- The First Schedule is organised into five Parts: - **PART I – EXCISABLE GOODS IMPORTED INTO OR MANUFACTURED IN MAURITIUS** (the main excise duty tariff table) - **PART IA - CONCESSIONS ON EXCISABLE GOODS IMPORTED INTO.
+- OR MANUFACTURED IN MAURITIUS** (Sub-Part A and Sub-Part B concessions) - **PART II – MID LEVY** (MID levy rates on coal, petroleum oils.
+- Petroleum gases) - **PART III – CO2 LEVY OR CO2 REBATE** (Sub-Part A motor cars, Sub-Part B formula, Sub-Part C levy rates.
+- Sub-Part D rebate rates) - **PART IV – LEVY ON ENERGY CONSUMPTION** (levy rates on specified electrical appliances)
 
 - To read a row in Part I, start at Column 1 to match the heading number and H.S.
-- code against Part I of the First Schedule to the Customs Tariff Act (paragraph (2)), confirm the goods description in Column 2 (paragraph (1)), note the statistical unit in Column 3, check the taxable base in Column 4 (such as value at importation under the Customs Act 1988, an ad valorem manufacturer's price under paragraph (5), or a specific unit), and apply the rate of excise duty in Column 5.
+- code against Part I of the First Schedule to the Customs Tariff Act (paragraph (2)), confirm the goods description in Column 2 (paragraph (1)), note the statistical unit in Column 3, check the taxable base in.
+- Column 4 (such as value at importation under the Customs Act 1988, an ad valorem manufacturer's price under paragraph (5), or a specific unit), and apply the rate of excise duty in Column 5.
 - For example, in the quoted row `0402.99.10`, Column 1 gives heading `04.02` and H.S.
 - code `0402.99.10`, Column 2 describes `--- In liquid form containing sugar`, Column 3 gives `Kg`, Column 4 sets the taxable base as `Specific duty per gram`, and Column 5 sets the rate at `15 cents per gram of sugar`.
 - Because Part I spans thousands of tariff lines and is frequently amended, the current rate for any specific product must be read directly from the Schedule itself in `sources/pdf/ExciseAct1994.pdf`.
@@ -93,9 +99,9 @@ Officer cannot:
 - Cannot rely on a summary table or memory for a product's current excise rate instead of verifying the exact tariff line in `sources/pdf/ExciseAct1994.pdf`.
 
 {% limits %}
-- Paragraphs (1) to (6) govern interpretation across the First Schedule; they do not themselves set product-specific duty rates.
-- Part I carries a note that all information in red is being implemented pending the gazetting of the relevant legislations, so officers must check the PDF colour before relying on an entry.
-- The ad valorem manufacturer's price rule in paragraph (5)(a)–(b) applies where Part I specifies the taxable base as "ad valorem"; "value at importation" in Column 4 is determined under the Customs Act 1988 (para (3)).
+- **Boundary:** Paragraphs (1) to (6) govern interpretation across the First Schedule; they do not themselves set product-specific duty rates.
+- **Boundary:** Part I carries a note that all information in red is being implemented pending the gazetting of the relevant legislations, so officers must check the PDF colour before relying on an entry.
+- **Boundary:** The ad valorem manufacturer's price rule in paragraph (5)(a)–(b) applies where Part I specifies the taxable base as "ad valorem"; "value at importation" in Column 4 is determined under the Customs Act 1988 (para (3)).
 {% endlimits %}
 
 {% recall %}

@@ -17,17 +17,19 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed courier operator brings in parcels from abroad, and at the same time a 35-ton net tonnage vessel arrives carrying commercial cargo without written permission from the Director-General.
-- **Detail:** When an officer directs that the courier parcels be opened and weighed for examination, a parcel is accidentally damaged during unpacking by the importer's handler, and the importer claims Customs must pay for both the unpacking labour and the damage.
+- **Parties:** When an officer directs that the courier parcels be opened and weighed for examination, a parcel is accidentally damaged during unpacking by the importer's handler, and the importer claims Customs must pay for both the unpacking labour and the damage.
 ---answer---
-- **Answer:** Under Customs Act s.29, goods imported through a person holding a courier service licence under the Postal Services Act are subject to Customs control, which includes the right to examine them under s.27(1).
-- **Basis:** Under s.27(2), bringing goods to the place of examination, weighing, unpacking, repacking, and opening and closing packages must be performed by and at the expense and risk of the importer or exporter.
-- **Basis:** Under s.28, Customs is not liable for loss of or damage to goods under its control unless caused by the wilful act or negligence of an officer.
-- **Basis:** Separately, under s.26, no goods may be imported in a ship of less than 50 tons net tonnage without the Director-General's written permission.
+- **Applying the law:** Under Customs Act s.29, goods imported through a person holding a courier service licence under the Postal Services Act are subject to Customs control, which includes the right to examine them under s.27(1).
+- **Legal outcome:** Under s.27(2), bringing goods to the place of examination, weighing, unpacking, repacking, and opening and closing packages must be performed by and at the expense and risk of the importer or exporter.
+- **Legal limit:** Under s.28, Customs is not liable for loss of or damage to goods under its control unless caused by the wilful act or negligence of an officer.
+- **Legal outcome:** Separately, under s.26, no goods may be imported in a ship of less than 50 tons net tonnage without the Director-General's written permission.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Derelict and wrecked goods brought ashore carry normal import duty (s.12), ships under 50 tons net tonnage need written permission to carry imports or exports (s.26), and postal or courier goods are under Customs control (s.29).
-- **Key point:** Customs can examine all controlled goods at the importer's or exporter's risk and expense (s.27), and is only liable for loss or damage caused by an officer's wilful act or negligence (s.28).
+- **Duty and value:** Derelict and wrecked goods brought ashore carry normal import duty (s.12), ships under 50 tons net tonnage need (s.12).
+- **Core principle:** Written permission to carry imports or exports (s.26), and postal or courier goods are under Customs control (s.29).
+- **Officer powers:** Customs can examine all controlled goods at the importer's or exporter's risk and expense (s.27).
+- **Core principle:** Is only liable for loss or damage caused by an officer's wilful act or negligence (s.28).
 {% endstreetRule %}
 
 {% why %}
@@ -85,7 +87,8 @@ importer or exporter.
 ### What s.27 means
 
 - Whenever goods are under Customs control, Customs has the right to examine them.
-- All physical handling needed for that examination—loading, unloading, carrying, landing, bringing goods to the examination place, measuring, weighing, counting, unpacking, repacking, and opening and closing packages, including passengers' baggage—must be done by and at the expense and risk of the importer or exporter.
+- All physical handling needed for that examination—loading, unloading, carrying, landing, bringing goods to the examination place, measuring, weighing, counting, unpacking, repacking.
+- Opening and closing packages, including passengers' baggage—must be done by and at the expense and risk of the importer or exporter.
 
 Officer can:
 - Examine all goods that are subject to the control of Customs (s.27(1)).
@@ -130,10 +133,10 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- Under s.26, importing or exporting goods in a ship of less than 50 tons net tonnage is prohibited unless the Director-General grants permission in writing.
-- Under s.27(1), the right to examine applies to goods subject to the control of Customs.
-- Under s.28, Customs immunity from liability does not apply where loss or damage is caused by the wilful act or negligence of any officer.
-- Under s.29, Customs control applies to goods imported or exported through persons holding a postal service licence or courier service licence under the Postal Services Act.
+- **Authority required:** Under s.26, importing or exporting goods in a ship of less than 50 tons net tonnage is prohibited unless the Director-General grants permission in writing.
+- **Boundary:** Under s.27(1), the right to examine applies to goods subject to the control of Customs.
+- **Boundary:** Under s.28, Customs immunity from liability does not apply where loss or damage is caused by the wilful act or negligence of any officer.
+- **Boundary:** Under s.29, Customs control applies to goods imported or exported through persons holding a postal service licence or courier service licence under the Postal Services Act.
 {% endlimits %}
 
 {% recall %}

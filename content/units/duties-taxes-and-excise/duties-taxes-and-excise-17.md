@@ -17,28 +17,29 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed beverage manufacturer wants to keep its factory open on a weekday until 7 p.m.
-- **Detail:** to complete a bottling run and gives written notice to the Director-General the afternoon before.
-- **Detail:** The Director-General has also stationed two officers at the factory and requires alcohol mixing to be done in their presence.
-- **Detail:** The manufacturer asks whether it can provide transport for the officers instead of paying the Eighth Schedule travelling fee.
+- **Parties:** to complete a bottling run and gives written notice to the Director-General the afternoon before.
+- **Parties:** The Director-General has also stationed two officers at the factory and requires alcohol mixing to be done in their presence.
+- **Key facts:** The manufacturer asks whether it can provide transport for the officers instead of paying the Eighth Schedule travelling fee.
 ---answer---
-- **Answer:** Under Excise Regulations reg.17(1)–(2), standard weekday operating hours are 8 a.m.
-- **Basis:** to 4 p.m.
-- **Basis:** (and 8 a.m.
-- **Basis:** to 1 p.m.
-- **Basis:** on Saturdays), and operating outside those hours requires written notification to the Director-General not less than 2 days before the day—so giving notice the afternoon before is too late.
-- **Basis:** Under reg.18(1)–(2), the Director-General may station officers at a factory and require alcohol mixing in their presence, and the licensee must pay the Eighth Schedule fee for each officer required for mixing or stationed outside reg.17(1) hours (or on public holidays or during meal breaks).
-- **Basis:** For travelling expenses, reg.19(1)–(2) requires paying the Eighth Schedule fee, but the Director-General may authorise the manufacturer to provide transport at its own expense and exempt it from that fee.
+- **Applying the law:** Under Excise Regulations reg.17(1)–(2), standard weekday operating hours are 8 a.m.
+- **Legal outcome:** to 4 p.m (reg.17).
+- **Legal outcome:** (and 8 a.m (reg.17).
+- **Legal outcome:** to 1 p.m (reg.17).
+- **Time limit:** on Saturdays), and operating outside those hours requires written notification to the Director-General not less than 2 days before the day—so giving notice the afternoon before is too late (reg.17).
+- **Time limit:** Under reg.18(1)–(2), the Director-General may station officers at a factory and require alcohol mixing in their presence, and the licensee must pay the Eighth Schedule fee for each officer required for mixing or stationed outside reg.17(1) hours (or on public holidays or during meal breaks).
+- **Legal outcome:** For travelling expenses, reg.19(1)–(2) requires paying the Eighth Schedule fee, but the Director-General may authorise the manufacturer to provide transport at its own expense and exempt it from that fee.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Factories operate 8 a.m.–4 p.m.
-- **Key point:** weekdays and 8 a.m.–1 p.m.
-- **Key point:** Saturdays, with out-of-hours operation requiring at least 2 days' prior written notice (reg.17); the Director-General may station officers, supervise alcohol mixing, or escort distillery alcohol removals with Eighth Schedule fees payable for supervision and out-of-hours/holiday/meal-break attendance (reg.18); and manufacturers pay Eighth Schedule officer travelling fees unless authorised to provide transport at their own expense (reg.19).
+- **Core principle:** Factories operate 8 a.m.–4 p.m (reg.17).
+- **Core principle:** weekdays and 8 a.m.–1 p.m (reg.17).
+- **Core principle:** Saturdays, with out-of-hours operation requiring at least 2 days' prior written notice (reg.17).
+- **Core principle:** The Director-General may station officers, supervise alcohol mixing, or escort distillery alcohol removals with Eighth Schedule fees payable for supervision (reg.17).
 {% endstreetRule %}
 
 {% why %}
-- **Regulation 18(1):** Regulation 18(1) states that it applies "for the purpose of exercising control over excisable goods — (a) station one or more officers at a factory".
-- For reg.17 and reg.19, the Regulations do not state their purpose.
+- **reg.18, statutory duty:** Regulation 18 does not state its purpose.
+- **Statutory silence:** For reg.17 and reg.19, the Regulations do not state their purpose.
 {% endwhy %}
 
 ### reg.15
@@ -64,6 +65,8 @@ open outside those hours.
 
 ### What reg.17 means
 
+- Out-of-hours/holiday/meal-break attendance (reg.18); and manufacturers pay Eighth Schedule officer travelling fees unless authorised to provide transport at their (reg.17).
+- Own expense (reg.19).
 - Standard factory hours for opening, manufacturing, delivering, or moving excisable goods are 8 a.m.
 - to 4 p.m.
 - on weekdays (Monday to Friday) and 8 a.m.
@@ -99,7 +102,8 @@ Schedule.
 
 ### What reg.18 means
 
-- To exercise control over excisable goods, the Director-General may station officers at a factory, require alcohol mixing to be performed in the presence of officers, or require an officer to accompany alcohol removed from a distillery to another place in Mauritius.
+- To exercise control over excisable goods, the Director-General may station officers at a factory, require alcohol mixing to be performed in the presence of officers, or require an officer to accompany alcohol removed from a distillery.
+- To another place in Mauritius.
 - The licensee must pay the Eighth Schedule fee for every officer required for mixing or escorting, or stationed at a factory authorised to remain open on a public holiday, outside reg.17(1) hours, or during the meal-break hour.
 
 Officer can:
@@ -128,9 +132,10 @@ Officer cannot:
 - Cannot exempt a manufacturer from the reg.19(1) travelling fee without the Director-General's authorisation for the manufacturer to provide transport at its own expense (reg.19(2)).
 
 {% limits %}
-- Under reg.17(1)–(2), standard hours are 8 a.m.–4 p.m. (weekdays) and 8 a.m.–1 p.m. (Saturdays), and out-of-hours operation requires written notification not less than 2 days in advance.
-- Under reg.18(2), Eighth Schedule officer attendance fees apply to reg.18(1)(b)–(c) supervision/escort and to stationed officers during public holidays, outside reg.17(1) hours, or during the meal-break hour.
-- Under reg.19(2), exemption from officer travelling fees requires the Director-General's authorisation to provide transport at the manufacturer's expense.
+- **Time limit:** Under reg.17(1)–(2), standard hours are 8 a.m.–4 p.m. (weekdays) and 8 a.m.–1 p.m. (Saturdays), and out-of-hours operation requires written notification not less than 2 days in advance.
+- **Time limit:** Under reg.18(2), Eighth Schedule officer attendance fees apply to reg.18(1)(b)–(c) supervision/escort and to stationed officers during public holidays, outside reg.17(1) hours, or during the meal-break hour.
+- **Authority required:** Under reg.19(2), exemption from officer travelling fees requires the Director-General's authorisation to provide transport at the manufacturer's expense.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

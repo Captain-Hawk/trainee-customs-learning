@@ -17,20 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer's duly authorised broker files an under-declared entry that causes an offence, and the importer claims that only the broker can be prosecuted and that the importer cannot be imprisoned.
-- **Detail:** Meanwhile, a new employee of the broker tries to transact clearance business at Customs before being registered as a customs clerk.
+- **Parties:** Meanwhile, a new employee of the broker tries to transact clearance business at Customs before being registered as a customs clerk.
 ---answer---
-- **Answer:** Under Customs Act s.120(3), no person may act as a customs clerk unless registered with the Director-General, so the unregistered employee cannot transact clearance business.
-- **Basis:** Under s.124(1), unless established otherwise to the Director-General's satisfaction, the owner is liable for the acts and declarations of a duly authorised agent and may be prosecuted as if the owner committed the offence; however, under s.124(2), the owner cannot be sentenced to imprisonment unless the owner actually consented to the commission of the offence.
-- **Basis:** Under s.124(3), the agent remains liable to prosecution too.
+- **Applying the law:** Under Customs Act s.120(3), no person may act as a customs clerk unless registered with the Director-General, so the unregistered employee cannot transact clearance business.
+- **Legal limit:** Under s.124(1), unless established otherwise to the Director-General's satisfaction, the owner is liable for the acts and declarations of a duly authorised agent and may be prosecuted as if the owner committed the offence; however, under s.124(2), the owner cannot be sentenced to imprisonment unless the owner actually consented to the commission of the offence.
+- **Legal outcome:** Under s.124(3), the agent remains liable to prosecution too.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Nobody may act as a customs clerk without registration (s.120) or enter goods without the owner's authority (s.121); the Director-General may demand written authority (s.122); agents and brokers are personally liable for duties and acts while acting (s.123); and owners remain liable for their agent's or clerk's offences, though not to imprisonment without actual consent (s.124).
+- **Core principle:** Nobody may act as a customs clerk without registration (s.120) or enter goods without the owner's authority (s.121).
+- **Core principle:** The Director-General may demand written authority (s.122); agents and brokers are personally liable for duties and acts while acting (s.123).
+- **Core principle:** And owners remain liable for their agent's or clerk's offences, though not to imprisonment without actual consent (s.124).
 {% endstreetRule %}
 
 {% why %}
-- **Section 120(1):** Section 120(1) states that exporter shall "apply to the Director-General for such person as may be designated by him to assist him in transacting his business at Customs, to be registered as cu".
-- **Purpose:** For s.121, s.122, s.123 and s.124, the Act does not state their purpose.
+- **s.120(1), statutory duty:** Section 120(1) states that exporter shall "apply to the Director-General for such person as may be designated by him to assist him in transacting his business at Customs, to be registered as customs clerk".
+- **Statutory aim:** For s.121, s.122, s.123 and s.124, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.120", "customs-act.txt" %}
@@ -57,7 +59,8 @@ subsection (4) is given.
 ### What s.120 means
 
 - An agent, broker, importer, or exporter must apply in the approved form to register any designated assistant as a customs clerk, and no one may act as a customs clerk without registration.
-- If the Director-General considers that a clerk committed misconduct, dishonesty, or fraud in the discharge of duties, the Director-General must suspend or cancel the registration by written notice, but only after giving the clerk an opportunity to answer the charge in writing.
+- If the Director-General considers that a clerk committed misconduct, dishonesty, or fraud in the discharge of duties, the Director-General must suspend or cancel the registration by written notice, but only after giving the clerk an opportunity.
+- To answer the charge in writing.
 
 Officer can:
 - Refuse to transact Customs business with a person acting as a customs clerk who is not registered with the Director-General (s.120(3)).
@@ -136,7 +139,8 @@ such liability.
 
 ### What s.123 means
 
-- An agent, broker, or other person acting on behalf of a goods owner is deemed to be the owner for the purposes of the Act and is personally liable for all duties, excise duty, taxes, and statutory acts required of the owner.
+- An agent, broker, or other person acting on behalf of a goods owner is deemed to be the owner for the purposes of the Act and is personally liable for all duties, excise duty, taxes.
+- Statutory acts required of the owner.
 - That personal liability stops for duties or acts falling due after the person ceases to be the owner's agent unless they undertook personal liability, and the actual owner is never relieved of liability.
 
 Officer can:
@@ -172,10 +176,10 @@ Officer cannot:
 - Cannot seek imprisonment of an owner for an offence committed by their duly authorised agent or designated clerk unless the owner actually consented to the offence (s.124(2)).
 
 {% limits %}
-- Under s.120(5), the Director-General must give a customs clerk an opportunity to answer in writing any charge of misconduct, dishonesty, or fraud before issuing a suspension or cancellation notice.
-- Under s.123(2), an agent's or broker's personal liability does not extend to duties becoming payable or acts falling to be performed after ceasing to be the owner's agent, unless personal liability was undertaken.
-- Under s.124(1), an owner is not liable for an agent's or designated clerk's acts if otherwise established to the satisfaction of the Director-General.
-- Under s.124(2), an owner cannot be sentenced to imprisonment for an offence committed by a duly authorised agent or designated clerk without actual consent.
+- **Authority required:** Under s.120(5), the Director-General must give a customs clerk an opportunity to answer in writing any charge of misconduct, dishonesty, or fraud before issuing a suspension or cancellation notice.
+- **Boundary:** Under s.123(2), an agent's or broker's personal liability does not extend to duties becoming payable or acts falling to be performed after ceasing to be the owner's agent, unless personal liability was undertaken.
+- **Authority required:** Under s.124(1), an owner is not liable for an agent's or designated clerk's acts if otherwise established to the satisfaction of the Director-General.
+- **Authority required:** Under s.124(2), an owner cannot be sentenced to imprisonment for an offence committed by a duly authorised agent or designated clerk without actual consent.
 {% endlimits %}
 
 {% recall %}

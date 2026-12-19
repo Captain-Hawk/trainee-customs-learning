@@ -1298,4 +1298,54 @@ $alc-chapter-colours: (
   .alc-fold-details > .govuk-details__summary {
     display: none !important;
   }
+
+  .alc-verified-badge,
+  .alc-under-review-badge {
+    background-color: transparent !important;
+    color: #0b0c0c !important;
+    border: 1px solid #0b0c0c;
+    padding: 1px 6px;
+    font-size: 12px;
+  }
+}
+
+// Verified and Under review badges
+.alc-verified-badge {
+  display: inline-block;
+  background-color: #00703c;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  padding: 2px 8px;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-left: 8px;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.alc-verified-badge__tick {
+  margin-right: 2px;
+}
+
+.alc-under-review-badge {
+  display: inline-block;
+  background-color: #ffdd00;
+  color: #0b0c0c;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  padding: 2px 8px;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-left: 8px;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.alc-verified-legend {
+  color: govuk-colour("dark-grey");
+  margin-top: 0;
+  margin-bottom: govuk-spacing(3);
 }

@@ -120,7 +120,7 @@ permalink: "/quick-reference/index.html"
   </div>
 
   <section class="alc-qr-group" id="time-limits" data-qr-group="time-limits" hidden>
-    <h2 class="govuk-heading-l" data-qr-group-heading="Time limits">Time limits ({{ quickReference.timeLimits.length }})</h2>
+    <h2 class="govuk-heading-l" data-qr-group-heading="Time limits">Time limits ({{ quickReference.timeLimits.length }}) {{ verifyResults.checks["verify-quick-reference"].passed | verifiedBadge("Checked against " + quickReference.checkedAgainst, false) | safe }}</h2>
     <div class="alc-table-wrap">
       <table class="govuk-table">
         <thead class="govuk-table__head">
@@ -156,7 +156,7 @@ permalink: "/quick-reference/index.html"
   </section>
 
   <section class="alc-qr-group" id="penalties" data-qr-group="penalties" hidden>
-    <h2 class="govuk-heading-l" data-qr-group-heading="Fines, penalties and interest">Fines, penalties and interest ({{ quickReference.penalties.length }})</h2>
+    <h2 class="govuk-heading-l" data-qr-group-heading="Fines, penalties and interest">Fines, penalties and interest ({{ quickReference.penalties.length }}) {{ verifyResults.checks["verify-quick-reference"].passed | verifiedBadge("Checked against " + quickReference.checkedAgainst, false) | safe }}</h2>
     <div class="alc-table-wrap">
       <table class="govuk-table">
         <thead class="govuk-table__head">
@@ -192,7 +192,7 @@ permalink: "/quick-reference/index.html"
   </section>
 
   <section class="alc-qr-group" id="seizures" data-qr-group="seizures" hidden>
-    <h2 class="govuk-heading-l" data-qr-group-heading="Seizure and forfeiture">Seizure and forfeiture ({{ quickReference.seizures.length }})</h2>
+    <h2 class="govuk-heading-l" data-qr-group-heading="Seizure and forfeiture">Seizure and forfeiture ({{ quickReference.seizures.length }}) {{ verifyResults.checks["verify-quick-reference"].passed | verifiedBadge("Checked against " + quickReference.checkedAgainst, false) | safe }}</h2>
     <div class="alc-table-wrap">
       <table class="govuk-table">
         <thead class="govuk-table__head">
@@ -232,7 +232,7 @@ permalink: "/quick-reference/index.html"
   </section>
 
   <section class="alc-qr-group" id="allowances" data-qr-group="allowances" hidden>
-    <h2 class="govuk-heading-l" data-qr-group-heading="Passenger and crew allowances">Passenger and crew allowances ({{ allowances.rows.length }})</h2>
+    <h2 class="govuk-heading-l" data-qr-group-heading="Passenger and crew allowances">Passenger and crew allowances ({{ allowances.rows.length }}) {{ verifyResults.checks["verify-passenger-guide"].passed | verifiedBadge("Checked against Customs Tariff Act / Customs Act, MRA copy dated 1 October 2026", false) | safe }}</h2>
     <div class="alc-table-wrap">
       <table class="govuk-table">
         <thead class="govuk-table__head">

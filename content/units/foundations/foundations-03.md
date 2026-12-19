@@ -17,15 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed customs house broker whose authorisation was suspended in writing by the Director-General for failing to renew their 250,000-rupee bond arrives at the port clearance counter to lodge a bill of entry for a client.
-- **Detail:** The broker argues that they are only finishing an existing shipment and that no written exception is needed.
+- **Parties:** The broker argues that they are only finishing an existing shipment and that no written exception is needed.
 ---answer---
-- **Answer:** Under Customs Act s.118(2) and s.119(4)(d), a broker must maintain a bond of 250,000 rupees, and failure to execute or renew the bond is a ground for the Director-General to suspend or revoke their authority in writing.
-- **Basis:** Under s.119(5A), while an authorisation is suspended, the agent or broker must not carry out their duties during the suspension period.
-- **Basis:** Only the Director-General may authorise them to continue carrying out any duty on determined terms and conditions under s.119(5B).
+- **Applying the law:** Under Customs Act s.118(2) and s.119(4)(d), a broker must maintain a bond of 250,000 rupees, and failure to execute or renew the bond is a ground for the Director-General to suspend or revoke their authority in writing.
+- **Legal limit:** Under s.119(5A), while an authorisation is suspended, the agent or broker must not carry out their duties during the suspension period.
+- **Calculation:** Only the Director-General may authorise them to continue carrying out any duty on determined terms and conditions under s.119(5B).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Agents and brokers need written Director-General authorisation (s.117), adequate bonds—250,000 rupees for brokers and at least 1 million rupees for freight forwarding agents (s.118)—and must not operate during suspension or after revocation unless the Director-General specifically authorises them to continue (s.119).
+- **Core principle:** Agents and brokers need written Director-General authorisation (s.117), adequate bonds—250,000 rupees for brokers (s.117).
+- **Core principle:** At least 1 million rupees for freight forwarding agents (s.118)—and must not operate during suspension or after revocation (s.117).
+- **Core principle:** Unless the Director-General specifically authorises them to continue (s.119).
 {% endstreetRule %}
 
 {% why %}
@@ -140,8 +142,10 @@ discharge of their duties as agents or proxies.
 
 ### What s.119 means
 
-- Before authorising an agent or broker, the Director-General must be satisfied they have the necessary ability or the equipment and storage facilities for safe cargo custody, and those storage facilities count as part of a quay, wharf, or airport for section 55 purposes.
-- The Director-General can suspend or revoke authority in writing for fraud, dishonesty, misconduct, incapacity, failing to maintain the required bond or licence, or not practising continuously for one year; revocation takes effect once written notice with reasons is served, and suspended persons cannot act unless the Director-General grants conditional permission to continue.
+- Before authorising an agent or broker, the Director-General must be satisfied they have the necessary ability or the equipment and storage facilities for safe cargo custody.
+- Those storage facilities count as part of a quay, wharf, or airport for section 55 purposes.
+- The Director-General can suspend or revoke authority in writing for fraud, dishonesty, misconduct, incapacity, failing to maintain the required bond or licence, or not practising continuously for one year.
+- Revocation takes effect once written notice with reasons is served, and suspended persons cannot act unless the Director-General grants conditional permission to continue.
 
 Officer can:
 - Refuse to let a suspended or revoked agent or broker transact customs business unless they hold a specific authorisation from the Director-General under s.119(5B) (s.119(5)–(5B)).
@@ -189,10 +193,10 @@ Officer cannot:
 - Cannot approve or levy agent fee rates for consolidated cargo other than the prescribed rates (s.119B).
 
 {% limits %}
-- Under s.117, agent or broker authorisation does not extend to accompanied non-manifested personal baggage of air or sea travellers.
-- Under s.119(5), revocation takes effect only where a written notice specifying the reason or reasons is given to the person, to their clerk, or at their usual place of abode or business.
-- Under s.119(5A) and (5B), a suspended agent or broker cannot carry out duties during suspension unless the Director-General authorises continuation on determined terms and conditions.
-- Under s.119(6), Part XIV "agents or brokers" excludes shipping or aircraft agents entering or clearing the aircraft or ship, or their principals, in discharging their duties as agents or proxies.
+- **Boundary:** Under s.117, agent or broker authorisation does not extend to accompanied non-manifested personal baggage of air or sea travellers.
+- **Boundary:** Under s.119(5), revocation takes effect only where a written notice specifying the reason or reasons is given to the person, to their clerk, or at their usual place of abode or business.
+- **Authority required:** Under s.119(5A) and (5B), a suspended agent or broker cannot carry out duties during suspension unless the Director-General authorises continuation on determined terms and conditions.
+- **Boundary:** Under s.119(6), Part XIV "agents or brokers" excludes shipping or aircraft agents entering or clearing the aircraft or ship, or their principals, in discharging their duties as agents or proxies.
 {% endlimits %}
 
 {% recall %}

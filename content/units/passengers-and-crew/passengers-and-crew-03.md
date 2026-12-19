@@ -13,23 +13,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A Mauritian citizen comes home after 3 years working in Canada.
-- **Detail:** Four months after she lands, her container arrives with her furniture, fridge, television and kitchenware, all bought and used in Canada.
-- **Detail:** She plans to keep them.
+- **Timing:** Four months after she lands, her container arrives with her furniture, fridge, television and kitchenware, all bought and used in Canada.
+- **Key facts:** She plans to keep them.
 - **Question:** Are they duty-free?
 ---answer---
-- **Answer:** A citizen returning after living abroad for at least 1 year is one of the passengers item E9 covers.
-- **Basis:** Household and personal effects such as furniture, refrigerators, television sets and crockery are covered when they are not for sale and are imported within 6 months of her last arrival (item E9).
-- **Basis:** Her container arrived after 4 months, within the 6 months.
-- **Basis:** If she wants to sell, transfer or otherwise dispose of the effects within 4 years, she gives written notice to the Director-General first (item E9).
+- **Applying the law:** A citizen returning after living abroad for at least 1 year is one of the passengers item E9 covers.
+- **Time limit:** Household and personal effects such as furniture, refrigerators, television sets and crockery are covered when they are not for sale and are imported within 6 months of her last arrival (item E9).
+- **Time limit:** Her container arrived after 4 months, within the 6 months (item E9).
+- **Time limit:** If she wants to sell, transfer or otherwise dispose of the effects within 4 years, she gives written notice to the Director-General first (item E9).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** New residents, citizens returning after at least 1 year abroad, non-citizens coming to work and citizens back from an official government tour may bring their household and personal effects duty-free, if not for sale and imported within 6 months of their last arrival.
-- **Key point:** Selling or transferring them within 4 years needs written notice to the Director-General first (item E9).
+- **Core principle:** New residents, citizens returning after at least 1 year abroad, non-citizens coming to work (item E9).
+- **Core principle:** Citizens back from an official government tour may bring their household (item E9).
+- **Duty and value:** Personal effects duty-free, if not for sale and imported within 6 months of their last arrival (item E9).
+- **Core principle:** Selling or transferring them within 4 years needs written notice to the Director-General first (item E9).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** The Customs Tariff Act does not state the purpose of item E9.
+- **Statutory aim:** The Customs Tariff Act does not state the purpose of item E9.
 {% endwhy %}
 
 {% law "Customs Tariff Act", "item E9", "customs-tariff-act-part-ii.txt" %}
@@ -79,7 +81,8 @@ period.
 
 ### What item E9 means
 
-- Four kinds of passenger may import household and personal effects duty-free: a person taking up residence in Mauritius, a citizen returning after living abroad for at least 1 year, a non-citizen coming to work in Mauritius, and a citizen returning from an official government tour.
+- Four kinds of passenger may import household and personal effects duty-free: a person taking up residence in Mauritius, a citizen returning after living abroad for at least 1 year, a non-citizen coming to work in Mauritius.
+- A citizen returning from an official government tour.
 - The effects are household and domestic items such as furniture, bedding, cutlery, crockery, refrigerators, cookers and television sets.
 - They must not be for sale and must be imported within 6 months of the passenger's last arrival, or a longer period the Director-General allows for just cause.
 - Before selling, transferring or otherwise disposing of them within 4 years, the person gives written notice to the Director-General.
@@ -92,10 +95,10 @@ Officer cannot:
 - Cannot apply item E9 to effects imported after 6 months from the passenger's last arrival, unless the Director-General allows a longer period for just cause (item E9).
 
 {% limits %}
-- Under item E9, a returning citizen must have lived abroad for at least 1 year.
-- Under item E9, the 6 months run from the passenger's last arrival.
-- Under item E9, written notice to the Director-General comes before any sale, transfer or other disposal within 4 years.
-- This unit covers household and personal effects only; motor vehicles are not in item E9's list.
+- **Time limit:** Under item E9, a returning citizen must have lived abroad for at least 1 year.
+- **Time limit:** Under item E9, the 6 months run from the passenger's last arrival.
+- **Authority required:** Under item E9, written notice to the Director-General comes before any sale, transfer or other disposal within 4 years.
+- **Boundary:** This unit covers household and personal effects only; motor vehicles are not in item E9's list.
 {% endlimits %}
 
 {% recall %}

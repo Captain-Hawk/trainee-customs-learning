@@ -17,21 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** Intelligence indicates that an imported consignment of excisable goods is linked to an excise offence, so the Director-General authorises seizing the goods and replacing them with dummy goods for entry and clearance to identify the recipients.
-- **Detail:** After a separate seizure of an illicit still and wash, the claimant files a court action asking for release of the goods on security equal to their value, while the accused argues that replacing goods in a controlled delivery is a defence to prosecution.
+- **Amounts involved:** After a separate seizure of an illicit still and wash, the claimant files a court action asking for release of the goods on security equal to their value, while the accused argues that replacing goods in a controlled delivery is a defence to prosecution.
 ---answer---
-- **Answer:** Under Excise Act s.34A(1)(b), the Director-General may authorise seizing the goods and replacing them with other goods for entry and clearance to identify the persons involved, and under s.34A(2) that exercise of power is not a defence to any person charged with an offence under customs laws.
-- **Basis:** For the claimant seeking release of seized goods pending court action, s.35 requires security furnished to the Director-General for 2 times the value of the goods inclusive of any excise duty payable—not merely their single value.
-- **Basis:** Upon conviction, s.36(1) makes forfeiture mandatory for any still, molasses, sugar cane juice, wash, or residue of wash produced to the Court, while other seized items may be forfeited under s.36(2).
+- **Applying the law:** Under Excise Act s.34A(1)(b), the Director-General may authorise seizing the goods and replacing them with other goods for entry and clearance to identify the persons involved, and under s.34A(2) that exercise of power is not a defence to any person charged with an offence under customs laws.
+- **Calculation:** For the claimant seeking release of seized goods pending court action, s.35 requires security furnished to the Director-General for 2 times the value of the goods inclusive of any excise duty payable—not merely their single value.
+- **Legal outcome:** Upon conviction, s.36(1) makes forfeiture mandatory for any still, molasses, sugar cane juice, wash, or residue of wash produced to the Court, while other seized items may be forfeited under s.36(2).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Director-General may authorise controlled delivery (in the same state or after replacement, which gives no defence) to identify offenders (s.34A); courts may release seized goods on security equal to twice their duty-inclusive value (s.35); conviction triggers mandatory forfeiture of stills, molasses, sugar cane juice, and wash (s.36); seized goods go into the Director-General's custody for public auction/tender unless the Minister directs destruction or public use (s.37); and police officers may exercise key excise enforcement powers to detect offences (s.37A).
+- **Core principle:** The Director-General may authorise controlled delivery (in the same state or after replacement, which gives no defence) to (s.34A).
+- **Duty and value:** Identify offenders (s.34A); courts may release seized goods on security equal to twice their duty-inclusive value (s.35).
+- **Core principle:** Conviction triggers mandatory forfeiture of stills, molasses, sugar cane juice, and wash (s.36).
+- **Core principle:** Seized goods go into the Director-General's custody for public auction/tender unless the Minister directs destruction or public use (s.37).
 {% endstreetRule %}
 
 {% why %}
-- **Section 34A(1):** Section 34A(1) states that it applies "for the purpose of identifying the persons involved in the commission of the offence, authorise the – (a) entry and clearance of the goods in the same state".
-- **Section 37A:** Section 37A states that it applies "for the purpose of detecting the commission of an offence, exercise all or any of the powers under sections 20".
-- **Purpose:** For s.35, s.36 and s.37, the Act does not state their purpose.
+- **s.34A(1), statutory duty:** Section 34A(1) states that it applies "for the purpose of identifying the persons involved in the commission of the offence, authorise the – (a) entry and clearance of the goods in the same state; or (b) seizure of the goods and their replacement by other goods for the purpose of entry and clearance".
+- **s.37A, statutory duty:** Section 37A does not state its purpose.
+- **Statutory aim:** For s.35, s.36 and s.37, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.34A", "excise-act.txt" %}
@@ -49,6 +52,7 @@ defence to any person charged with an offence under customs laws.
 
 ### What s.34A means
 
+- And police officers may exercise key excise enforcement powers to detect offences (s.37A).
 - Where the Director-General suspects that imported or home-consumption excisable goods may result in a customs-law offence, the Director-General may authorise controlled delivery—either clearing the goods in their original state or seizing and replacing them with other goods—to identify those involved.
 - Replacing the goods under s.34A(1)(b) cannot be used as a defence by anyone charged with a customs-law offence.
 
@@ -142,11 +146,12 @@ Officer cannot:
 - Cannot grant police officers Excise Act powers outside ss.20(1), 29, 32, 33, 34, and s.49 support (s.37A).
 
 {% limits %}
-- Under s.34A(1), controlled delivery requires the Director-General's authorisation and must be for identifying persons involved in a suspected offence.
-- Under s.35, Court-ordered release of seized goods requires security of 2 times the duty-inclusive value furnished to the Director-General.
-- Under s.36(1)–(2), forfeiture requires a Court conviction; it is mandatory for stills, molasses, sugar cane juice, wash, and residue of wash, and discretionary for other s.34 items.
-- Under s.37(1)–(2), sale by public auction or tender and Ministerial directions to destroy or reserve for public use are subject to any Court order.
-- Under s.37A, police officers' Excise Act powers are limited to detecting offences under ss.20(1), 29, 32, 33, 34 and supporting s.49.
+- **Authority required:** Under s.34A(1), controlled delivery requires the Director-General's authorisation and must be for identifying persons involved in a suspected offence.
+- **Authority required:** Under s.35, Court-ordered release of seized goods requires security of 2 times the duty-inclusive value furnished to the Director-General.
+- **Boundary:** Under s.36(1)–(2), forfeiture requires a Court conviction; it is mandatory for stills, molasses, sugar cane juice, wash, and residue of wash, and discretionary for other s.34 items.
+- **Boundary:** Under s.37(1)–(2), sale by public auction or tender and Ministerial directions to destroy or reserve for public use are subject to any Court order.
+- **Boundary:** Under s.37A, police officers' Excise Act powers are limited to detecting offences under ss.20(1), 29, 32, 33, 34 and supporting s.49.
+- **Other law that applies:** Dangerous Drugs Act. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA). Where the Customs Act is silent, apply the Dangerous Drugs Act.
 {% endlimits %}
 
 {% recall %}

@@ -14,16 +14,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A freeport operator holds a permit granted under the Freeport Act 2001 that was still in force the day before the current Freeport Act came into operation.
-- **Detail:** During a compliance check, a trainee officer questions whether that permit became invalid when the Freeport Act 2001 and Freeport Regulations 2001 were repealed, and asks how the commencement date of the current Act is fixed.
+- **Documents:** During a compliance check, a trainee officer questions whether that permit became invalid when the Freeport Act 2001 and Freeport Regulations 2001 were repealed, and asks how the commencement date of the current Act is fixed.
 - **Question:** What do sections 27 and 28 say?
 ---answer---
-- **Answer:** Although the Freeport Act 2001 and the Freeport Regulations 2001 are repealed (s.27(1)), any licence issued or permit or authorisation granted under those repealed enactments and in force immediately before the coming into operation of the current Act is deemed to have been issued or granted under the current Act and remains valid for the period specified in it (s.27(2)(a)).
-- **Basis:** Similarly, any act or thing done under the repealed enactments is deemed to have been done under the current Act (s.27(2)(b)).
-- **Basis:** As for commencement, the Act comes into operation on a date fixed by Proclamation, and different dates may be fixed for different provisions (s.28(1)–(2)).
+- **Applying the law:** Although the Freeport Act 2001 and the Freeport Regulations 2001 are repealed (s.27(1)), any licence issued or permit or authorisation granted under those repealed enactments and in force immediately before the coming into operation of the current Act is deemed to have been issued or granted under the current Act and remains valid for the period specified in it (s.27(2)(a)).
+- **Legal outcome:** Similarly, any act or thing done under the repealed enactments is deemed to have been done under the current Act (s.27(2)(b)).
+- **Legal outcome:** As for commencement, the Act comes into operation on a date fixed by Proclamation, and different dates may be fixed for different provisions (s.28(1)–(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Freeport Act repeals the Freeport Act 2001 and Freeport Regulations 2001 while preserving existing licences, permits, authorisations, and prior acts as if done under the current Act (s.27), and comes into operation on dates fixed by Proclamation (s.28).
+- **Regime:** The Freeport Act repeals the Freeport Act 2001 and Freeport Regulations 2001 while preserving existing licences, permits, authorisations (s.27).
+- **Core principle:** Prior acts as if done under the current Act (s.27), and comes into operation on dates fixed by Proclamation (s.28).
 {% endstreetRule %}
 
 {% why %}
@@ -49,7 +50,8 @@ into operation of this Act, be deemed to have been done under this Act.
 ### What s.27 means
 
 - Section 27 repeals both the Freeport Act 2001 and the Freeport Regulations 2001.
-- However, to prevent disruption, any licence, permit, or authorisation that was in force immediately before the current Act commenced is deemed to have been issued or granted under the current Act and remains valid for its specified period, and any act done under the repealed enactments is deemed done under the current Act.
+- However, to prevent disruption, any licence, permit, or authorisation that was in force immediately before the current Act commenced is deemed to have been issued or granted under the current Act and remains valid for its specified period.
+- Any act done under the repealed enactments is deemed done under the current Act.
 
 Officer can:
 - Recognise a licence, permit, or authorisation granted under the repealed Freeport Act 2001 or Freeport Regulations 2001 as valid for its specified period if it was in force immediately before the current Act came into operation (s.27(2)(a)).
@@ -78,8 +80,9 @@ Officer cannot:
 - Cannot enforce a provision of the Freeport Act before the commencement date fixed for it by Proclamation (s.28(1)–(2)).
 
 {% limits %}
-- Under s.27(2)(a), saved licences, permits, and authorisations remain valid only for the period specified in them and only if they were in force immediately before the coming into operation of the Act.
-- Under s.28(1)–(2), provisions of the Act take effect only on the date or dates fixed by Proclamation.
+- **Boundary:** Under s.27(2)(a), saved licences, permits, and authorisations remain valid only for the period specified in them and only if they were in force immediately before the coming into operation of the Act.
+- **Boundary:** Under s.28(1)–(2), provisions of the Act take effect only on the date or dates fixed by Proclamation.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

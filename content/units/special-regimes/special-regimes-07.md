@@ -17,17 +17,19 @@ sources:
 
 {% floorCase %}
 - **Situation:** A newly formed company applies for a freeport certificate to operate manufacturing activities in a freeport zone while also running a retail shop in Port Louis outside the zone.
-- **Detail:** Another company that already holds a freeport certificate transfers its certificate to a sister company without approval and carries out an unauthorised activity.
+- **Key facts:** Another company that already holds a freeport certificate transfers its certificate to a sister company without approval and carries out an unauthorised activity.
 - **Question:** What rules apply to both companies?
 ---answer---
-- **Answer:** Except for a Global Business Corporation, no person may apply for a freeport certificate unless it is a company or cooperative society and is not engaged in any business activity outside the freeport zone (s.9(3)), so the first company is ineligible while running a retail shop outside the zone.
-- **Basis:** For the second company, no person may carry out any freeport activity without an appropriate freeport certificate (s.8(1)), and no freeport certificate is transferable except with the approval of the Economic Development Board (s.10(2)).
-- **Basis:** Carrying out an unauthorised activity or contravening the Act is grounds for a written notice requiring the holder to show cause within 30 days why the certificate should not be suspended or revoked, after which the licence may be suspended or revoked after consultation with the Director-General, requiring immediate cessation of freeport activities from the effective date (s.12(1)–(2)).
+- **Applying the law:** Except for a Global Business Corporation, no person may apply for a freeport certificate unless it is a company or cooperative society and is not engaged in any business activity outside the freeport zone (s.9(3)), so the first company is ineligible while running a retail shop outside the zone.
+- **Legal limit:** For the second company, no person may carry out any freeport activity without an appropriate freeport certificate (s.8(1)), and no freeport certificate is transferable except with the approval of the Economic Development Board (s.10(2)).
+- **Time limit:** Carrying out an unauthorised activity or contravening the Act is grounds for a written notice requiring the holder to show cause within 30 days why the certificate should not be suspended or revoked, after which the licence may be suspended or revoked after consultation with the Director-General, requiring immediate cessation of freeport activities from the effective date (s.12(1)–(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** No person may carry out a freeport activity without an appropriate freeport certificate (s.8), which only eligible companies, cooperative societies, or Global Business Corporations may apply for through the Economic Development Board (s.9) and which is non-transferable without Board approval and must be displayed conspicuously (s.10).
-- **Key point:** Annual fees are payable on issue and every 12 months (s.11), and certificates or licences may be suspended or revoked after a 30-day show-cause notice and consultation with the Director-General (s.12).
+- **Regime:** No person may carry out a freeport activity without an appropriate freeport certificate (s.8), which only eligible companies (s.8).
+- **Officer powers:** Cooperative societies, or Global Business Corporations may apply for through the Economic Development Board (s.9).
+- **Officer powers:** Which is non-transferable without Board approval and must be displayed conspicuously (s.10).
+- **Core principle:** Annual fees are payable on issue and every 12 months (s.11).
 {% endstreetRule %}
 
 {% why %}
@@ -50,6 +52,7 @@ the holder of an appropriate freeport certificate under this Act.
 
 ### What s.8 means
 
+- Certificates or licences may be suspended or revoked after a 30-day show-cause notice and consultation with the Director-General (s.12).
 - Carrying out any freeport activity inside a freeport zone is prohibited unless the person holds an appropriate freeport certificate issued under the Freeport Act.
 - Subsections (2) to (4) have been repealed.
 
@@ -111,7 +114,8 @@ the further information sought under subsection (5) are submitted.
 
 - Applications for a freeport certificate are made under the Economic Development Board Act 2017 in the form approved by the Chief Executive Officer.
 - Except for a Global Business Corporation, an applicant must be a company or cooperative society and must not be engaged in any business activity outside the freeport zone.
-- The Chief Executive Officer refers the application to the Board, which may reject it, seek further information, or approve it with conditions, and the applicant must be notified within 30 days of the effective date (for developers or manufacturing/processing operators) or within 15 days in any other case.
+- The Chief Executive Officer refers the application to the Board, which may reject it, seek further information, or approve it with conditions.
+- The applicant must be notified within 30 days of the effective date (for developers or manufacturing/processing operators) or within 15 days in any other case.
 
 Officer can:
 - Check that a freeport certificate applicant (other than a Global Business Corporation) is a company or cooperative society not engaged in business outside the freeport zone (s.9(3)).
@@ -219,7 +223,8 @@ of the suspension or revocation of the licence, as the case may be.
 
 ### What s.12 means
 
-- If a certificate holder carries out an unauthorised activity, contravenes the Act or regulations, breaches licence conditions or section 7, or acts in a way that tarnishes Mauritius's good repute as a freeport base, a written notice may require it to show cause within 30 days why its certificate should not be suspended or revoked.
+- If a certificate holder carries out an unauthorised activity, contravenes the Act or regulations, breaches licence conditions or section 7, or acts in a way that tarnishes Mauritius's good repute as a freeport base, a written.
+- Notice may require it to show cause within 30 days why its certificate should not be suspended or revoked.
 - After consultation with the Director-General, the licence may be suspended or revoked, and the holder must cease all freeport activities from the effective date.
 
 Officer can:
@@ -230,10 +235,11 @@ Officer cannot:
 - Cannot suspend or revoke a freeport certificate without completing the 30-day written show-cause notice procedure and consultation with the Director-General (s.12(1)).
 
 {% limits %}
-- Under s.9(3), except for a Global Business Corporation, an applicant for a freeport certificate must be a company or cooperative society not engaged in any business activity outside the freeport zone.
-- Under s.9(7), notification of approval or rejection must be given within 30 days of the effective date for developers or manufacturing/processing operators, and within 15 days in any other case.
-- Under s.10(2), a freeport certificate is not transferable except with the approval of the Economic Development Board.
-- Under s.12(1), a certificate holder must be given 30 days from service of written notice to show cause before suspension or revocation, which requires consultation with the Director-General.
+- **Boundary:** Under s.9(3), except for a Global Business Corporation, an applicant for a freeport certificate must be a company or cooperative society not engaged in any business activity outside the freeport zone.
+- **Time limit:** Under s.9(7), notification of approval or rejection must be given within 30 days of the effective date for developers or manufacturing/processing operators, and within 15 days in any other case.
+- **Boundary:** Under s.10(2), a freeport certificate is not transferable except with the approval of the Economic Development Board.
+- **Authority required:** Under s.12(1), a certificate holder must be given 30 days from service of written notice to show cause before suspension or revocation, which requires consultation with the Director-General.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

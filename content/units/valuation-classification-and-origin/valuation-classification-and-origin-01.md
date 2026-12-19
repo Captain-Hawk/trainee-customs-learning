@@ -17,16 +17,18 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer brings in a consignment of industrial valves subject to ad valorem duty, but the transaction value under section 18A cannot be determined because the prescribed conditions are not met.
-- **Detail:** No identical goods have been exported to Mauritius at or substantially at the same time, though similar valves from the same country of production were exported by a different producer.
-- **Detail:** The importer also asks whether the computed method can be used before the deductive method if similar-goods valuation fails.
+- **Timing:** No identical goods have been exported to Mauritius at or substantially at the same time, though similar valves from the same country of production were exported by a different producer.
+- **Parties:** The importer also asks whether the computed method can be used before the deductive method if similar-goods valuation fails.
 ---answer---
-- **Answer:** Under Customs Act s.18(2), valuation methods must be applied in sequential order: identical goods (s.18B), then similar goods (s.18C), then deductive (s.18D), then computed (s.18E).
-- **Basis:** Because no identical goods are available, the officer moves to similar goods under s.18C(1); under s.18C(3), goods produced by a different person in the same country must be taken into consideration where no similar goods are produced by the same producer.
-- **Basis:** If similar-goods valuation also fails, the importer may by notice in writing to the Director-General opt to reverse the sequence of the deductive method (s.18D) and the computed method (s.18E) under s.18(3).
+- **Applying the law:** Under Customs Act s.18(2), valuation methods must be applied in sequential order: identical goods (s.18B), then similar goods (s.18C), then deductive (s.18D), then computed (s.18E).
+- **Legal outcome:** Because no identical goods are available, the officer moves to similar goods under s.18C(1); under s.18C(3), goods produced by a different person in the same country must be taken into consideration where no similar goods are produced by the same producer.
+- **Legal outcome:** If similar-goods valuation also fails, the importer may by notice in writing to the Director-General opt to reverse the sequence of the deductive method (s.18D) and the computed method (s.18E) under s.18(3).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Ad valorem customs value starts with the transaction value (s.18A) and moves strictly in sequence through identical goods (s.18B), similar goods (s.18C), deductive (s.18D), computed (s.18E), and fall back (s.18F), with only the deductive and computed order reversible by the importer's written notice (s.18(3)).
+- **Duty and value:** Ad valorem customs value starts with the transaction value (s.18A).
+- **Core principle:** Moves strictly in sequence through identical goods (s.18B), similar goods (s.18C), deductive (s.18D), computed (s.18E).
+- **Core principle:** Fall back (s.18F), with only the deductive and computed order reversible by the importer's written notice (s.18(3)) (s.18).
 {% endstreetRule %}
 
 {% why %}
@@ -168,7 +170,8 @@ for the purposes of subsection (2).
 
 - If value cannot be determined under section 18B, the officer uses the transaction value of similar goods sold for export to Mauritius and exported at the same or substantially the same time, provided prescribed conditions are satisfied.
 - Similar goods closely resemble the imported goods in component materials, parts, and characteristics and are functionally and commercially interchangeable with them, taking quality and reputation into account.
-- Unlike identical goods, if no similar goods are produced by the same producer, goods produced by a different person in the same country must be considered, though the same exclusion for Mauritius-undertaken design or engineering work supplied free or at reduced cost applies.
+- Unlike identical goods, if no similar goods are produced by the same producer, goods produced by a different person in the same country must be considered, though the same exclusion for Mauritius-undertaken design or engineering work.
+- Supplied free or at reduced cost applies.
 
 Officer can:
 - Determine value using the transaction value of similar goods sold for export to Mauritius and exported at the same or substantially the same time when s.18B cannot be used and prescribed conditions are satisfied (s.18C(1)).
@@ -200,9 +203,9 @@ Officer cannot:
 - Cannot apply the deductive method when value can be determined under s.18C, or before s.18E where the importer has given written notice under s.18(3) to reverse the order (s.18D(1)).
 
 {% limits %}
-- Under s.18(2)–(4), valuation methods must be applied in strict sequential order (s.18A, s.18B, s.18C, s.18D, s.18E, s.18F); only the sequence of s.18D and s.18E may be reversed, and only by written notice from the importer to the Director-General.
-- Under s.18A, s.18B(1), and s.18C(1), each transaction-value method applies only if the prescribed conditions are satisfied.
-- Under s.18B(2)(b) and s.18C(2)(b), neither identical goods nor similar goods include goods incorporating engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius and supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export.
+- **Authority required:** Under s.18(2)–(4), valuation methods must be applied in strict sequential order (s.18A, s.18B, s.18C, s.18D, s.18E, s.18F); only the sequence of s.18D and s.18E may be reversed, and only by written notice from the importer to the Director-General.
+- **Boundary:** Under s.18A, s.18B(1), and s.18C(1), each transaction-value method applies only if the prescribed conditions are satisfied.
+- **Boundary:** Under s.18B(2)(b) and s.18C(2)(b), neither identical goods nor similar goods include goods incorporating engineering, development work, artwork, design work, plans, or sketches undertaken in Mauritius and supplied directly or indirectly by the importer free of charge or at reduced cost for production and sale for export.
 {% endlimits %}
 
 {% recall %}

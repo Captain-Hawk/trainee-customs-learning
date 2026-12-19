@@ -17,20 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A batch of warehoused goods has deteriorated so much that the Director-General is satisfied it is no longer worth the duty, excise duty, and taxes payable.
-- **Detail:** The owner asks whether destroying the goods will also cancel the outstanding warehouse rent, and separately an officer asks what categories of goods are deposited in a customs warehouse.
+- **Parties:** The owner asks whether destroying the goods will also cancel the outstanding warehouse rent, and separately an officer asks what categories of goods are deposited in a customs warehouse.
 ---answer---
-- **Answer:** Under Customs Act s.83(1), the Director-General may cause warehoused goods not worth the duty, excise duty, and taxes to be destroyed after giving the owner one month's written notice, and may remit the duty, excise duty, and taxes.
-- **Basis:** However, under s.83(2), destruction does not affect the owner's liability to pay any rent or other charges due on the goods.
-- **Basis:** Under s.86, a customs warehouse holds abandoned goods (other than those under Mauritius Ports Authority control), seized goods pending investigation or decision, forfeited goods until disposal, passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General.
+- **Applying the law:** Under Customs Act s.83(1), the Director-General may cause warehoused goods not worth the duty, excise duty, and taxes to be destroyed after giving the owner one month's written notice, and may remit the duty, excise duty, and taxes.
+- **Legal outcome:** However, under s.83(2), destruction does not affect the owner's liability to pay any rent or other charges due on the goods.
+- **Legal outcome:** Under s.86, a customs warehouse holds abandoned goods (other than those under Mauritius Ports Authority control), seized goods pending investigation or decision, forfeited goods until disposal, passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Director-General may destroy warehoused goods not worth the duty after one month's written notice without cancelling rent liability (s.83), goods entered for warehousing then entered for clearance before physical storage are constructively warehoused (s.84), and customs warehouses appointed by Gazette notice hold abandoned, seized, forfeited, and passengers' dutiable goods subject to prescribed rent (s.85–s.87).
+- **Duty and value:** The Director-General may destroy warehoused goods not worth the duty after one month's written notice without cancelling rent (s.83).
+- **Core principle:** Liability (s.83), goods entered for warehousing then entered for clearance before physical storage are constructively warehoused (s.84).
+- **Core principle:** Customs warehouses appointed by Gazette notice hold abandoned, seized, forfeited, and passengers' dutiable goods subject to prescribed rent (s.85–s.87).
 {% endstreetRule %}
 
 {% why %}
-- **Section 87:** Section 87 states that rent may be charged where goods are deposited in a customs warehouse or other approved place for the security of the duty, excise duty, and taxes thereon, or until regulations relating to the import have been complied with.
-- **Purpose:** For sections 83, 84, 85, and 86, the Act does not state their purpose.
+- **s.87, statutory duty:** Section 87 states that rent may be charged where goods are deposited in a customs warehouse or other approved place for the security of the duty, excise duty, and taxes thereon, or until regulations relating to the import have been complied with.
+- For sections 83, 84, 85, and 86, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.83", "customs-act.txt" %}
@@ -125,7 +127,8 @@ taxes or pending reshipment; and
 ### What s.86 means
 
 - Section 86 sets out the five categories of goods that must be deposited in the customs warehouse.
-- These are abandoned goods not under Mauritius Ports Authority control, seized goods awaiting investigation or a decision by the Director-General or court, forfeited goods awaiting disposal, passengers' dutiable goods awaiting payment or reshipment, and any other goods authorised by the Director-General.
+- These are abandoned goods not under Mauritius Ports Authority control, seized goods awaiting investigation or a decision by the Director-General or court, forfeited goods awaiting disposal, passengers' dutiable goods awaiting payment or reshipment.
+- Any other goods authorised by the Director-General.
 
 Officer can:
 - Deposit in the customs warehouse abandoned goods (outside Mauritius Ports Authority control), seized goods, forfeited goods pending disposal, passengers' dutiable goods pending payment or reshipment, and other goods authorised by the Director-General (s.86(a)–(e)).
@@ -155,11 +158,11 @@ Officer cannot:
 - Cannot charge warehouse rent except at the prescribed rates and subject to the prescribed conditions (s.87).
 
 {% limits %}
-- Under s.83(1), one month's written notice to the owner is required before destroying warehoused goods not worth the duty, excise duty, and taxes.
-- Under s.83(2), destruction does not affect the owner's liability to pay rent or other charges.
-- Under s.85, appointment of a customs warehouse must be published in the Gazette.
-- Under s.86(a), abandoned goods under the control of the Mauritius Ports Authority are excluded from deposit in the customs warehouse under that paragraph.
-- Under s.87, warehouse rent is charged at prescribed rates and subject to prescribed conditions.
+- **Time limit:** Under s.83(1), one month's written notice to the owner is required before destroying warehoused goods not worth the duty, excise duty, and taxes.
+- **Boundary:** Under s.83(2), destruction does not affect the owner's liability to pay rent or other charges.
+- **Boundary:** Under s.85, appointment of a customs warehouse must be published in the Gazette.
+- **Authority required:** Under s.86(a), abandoned goods under the control of the Mauritius Ports Authority are excluded from deposit in the customs warehouse under that paragraph.
+- **Boundary:** Under s.87, warehouse rent is charged at prescribed rates and subject to prescribed conditions.
 {% endlimits %}
 
 {% recall %}

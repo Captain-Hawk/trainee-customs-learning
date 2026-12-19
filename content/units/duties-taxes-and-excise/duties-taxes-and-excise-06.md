@@ -17,15 +17,18 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed beverage manufacturer pays its monthly excise duty three weeks late and also exports a batch of excisable drinks under Customs control as ship's stores.
-- **Detail:** Meanwhile, a company applies for a composite licence covering two activities in Part I and Part II of the Second Schedule without submitting a certificate of character for its principal officer.
+- **Documents:** Meanwhile, a company applies for a composite licence covering two activities in Part I and Part II of the Second Schedule without submitting a certificate of character for its principal officer.
 ---answer---
-- **Answer:** For the late excise duty payment, Excise Act s.7(1)–(2) imposes a 5% late payment penalty on the unpaid excise duty, and s.7A(1)–(2) charges interest at 0.5% of the unpaid excise duty for each month or part of a month it remains unpaid.
-- **Basis:** For the exported drinks, s.8 provides that no excise duty is paid on excisable goods exported under Customs control or exported as ship's stores.
-- **Basis:** For the composite licence, s.9(2)(a)–(b) allows applying for a composite licence at the sum total of the individual fees, but under s.10(1)(c)(ii) a body corporate applying for a Part I or Part II Second Schedule licence must submit a certificate of character issued by the Director of Public Prosecutions in the name of its Director or principal officer.
+- **Applying the law:** For the late excise duty payment, Excise Act s.7(1)–(2) imposes a 5% late payment penalty on the unpaid excise duty, and s.7A(1)–(2) charges interest at 0.5% of the unpaid excise duty for each month or part of a month it remains unpaid.
+- **Calculation:** For the exported drinks, s.8 provides that no excise duty is paid on excisable goods exported under Customs control or exported as ship's stores.
+- **Legal outcome:** For the composite licence, s.9(2)(a)–(b) allows applying for a composite licence at the sum total of the individual fees, but under s.10(1)(c)(ii) a body corporate applying for a Part I or Part II Second Schedule licence must submit a certificate of character issued by the Director of Public Prosecutions in the name of its Director or principal officer.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Late excise duty triggers a 5% penalty (s.7) plus 0.5% monthly interest (s.7A), while excisable goods exported under Customs control or as ship's stores pay no excise duty (s.8); carrying on any Second Schedule column 3 business requires a licence (or composite licence) (s.9) issued upon prescribed conditions, fee payment, and DPP certificate of character for Parts I–II or Police clearance for Part III (s.10).
+- **Enforcement:** Late excise duty triggers a 5% penalty (s.7) plus 0.5% monthly interest (s.7A), while excisable goods exported under (s.7).
+- **Duty and value:** Customs control or as ship's stores pay no excise duty (s.8).
+- **Core principle:** Carrying on any Second Schedule column 3 business requires a licence (or composite licence) (s.9) issued upon prescribed (s.7).
+- **Core principle:** Conditions, fee payment, and DPP certificate of character for Parts I–II or Police clearance for Part III (s.10).
 {% endstreetRule %}
 
 {% why %}
@@ -142,7 +145,8 @@ for such period as may be specified in the order.
 
 ### What s.10 means
 
-- The licensing authority may issue an excise licence on determined terms once prescribed conditions are met, the licence fee is paid to the Director-General, and the applicant submits either a DPP certificate of character (for Part I or Part II Second Schedule licences, in the name of the applicant or corporate Director/principal officer) or Commissioner of Police clearance (for Part III licences).
+- The licensing authority may issue an excise licence on determined terms once prescribed conditions are met, the licence fee is paid to the Director-General.
+- The applicant submits either a DPP certificate of character (for Part I or Part II Second Schedule licences, in the name of the applicant or corporate Director/principal officer) or Commissioner of Police clearance (for Part III licences).
 - The licensing authority may refuse on any prescribed ground, and the Minister may by public-interest order direct the Director-General to cap retail alcoholic-product licences in a specified area and period.
 
 Officer can:
@@ -153,10 +157,10 @@ Officer cannot:
 - Cannot issue a Part I or Part II licence without a DPP certificate of character, or a Part III licence without Commissioner of Police clearance (s.10(1)(c)–(d)).
 
 {% limits %}
-- Under s.7(2) and s.7A(2), late excise payment penalty is fixed at 5% and interest is fixed at 0.5% per month or part of a month.
-- Under s.8, the export exemption applies only to excisable goods exported under Customs control or exported as ship's stores.
-- Under s.10(1)(c)–(d), Parts I and II licences require a DPP certificate of character and Part III licences require Commissioner of Police clearance.
-- Under s.10(4)–(5), a Ministerial limit on retail alcoholic-product licences binds only for the district, town, village, or area and period specified in the order.
+- **Time limit:** Under s.7(2) and s.7A(2), late excise payment penalty is fixed at 5% and interest is fixed at 0.5% per month or part of a month.
+- **Boundary:** Under s.8, the export exemption applies only to excisable goods exported under Customs control or exported as ship's stores.
+- **Boundary:** Under s.10(1)(c)–(d), Parts I and II licences require a DPP certificate of character and Part III licences require Commissioner of Police clearance.
+- **Boundary:** Under s.10(4)–(5), a Ministerial limit on retail alcoholic-product licences binds only for the district, town, village, or area and period specified in the order.
 {% endlimits %}
 
 {% recall %}

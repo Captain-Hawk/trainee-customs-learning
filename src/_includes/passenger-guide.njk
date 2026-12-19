@@ -95,7 +95,7 @@
 
   {% for topic in allowances.topics %}
   <div class="alc-guide-topic" id="topic-{{ topic.id }}" data-guide-topic="{{ topic.id }}">
-    <h3 class="govuk-heading-m govuk-!-margin-top-6">{{ topic.heading }}</h3>
+    <h3 class="govuk-heading-m govuk-!-margin-top-6">{{ topic.heading }} {{ verifyResults.checks["verify-passenger-guide"].passed | verifiedBadge("Checked against Customs Tariff Act / Customs Act, MRA copy dated 1 October 2026", false) | safe }}</h3>
     <div class="alc-brief-card" data-guide-brief="{{ topic.id }}">
       <ul class="govuk-list govuk-!-margin-bottom-0">
         {% for row in topic.rows %}

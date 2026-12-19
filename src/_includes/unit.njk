@@ -21,7 +21,7 @@
 {% endblock %}
 
 {% block main %}
-<article id="top" class="alc-unit{% if groupObj %} alc-chapter--{{ groupObj.letter }}{% endif %}" data-unit-page="{{ id }}" data-unit-group="{{ group }}">
+<article id="top" class="alc-unit{% if groupObj %} alc-chapter--{{ groupObj.letter }}{% endif %}" data-unit-page="{{ id }}" data-unit-group="{{ group }}" data-unit-status="{{ status }}">
   {% if groupObj and groupObj.letter != "m" %}
   <div class="alc-unit-chapter-band alc-unit-chapter-band--{{ groupObj.letter }}">
     <a class="alc-unit-chapter-band__link" href="/chapters/{{ groupObj.slug }}/">
@@ -45,15 +45,16 @@
 
   <div class="alc-unit-top-bar">
     <div>
-      <h1 class="govuk-heading-xl alc-unit-heading govuk-!-margin-bottom-2">{{ title }}</h1>
+      <h1 class="govuk-heading-xl alc-unit-heading govuk-!-margin-bottom-2">{{ title }}{% if status == "verified" %} {{ verifyResults.checks["verify-law-quotes"].passed | verifiedBadge("Checked against the law text and MRA copy dated 1 October 2026", false) | safe }}{% elif status == "under-review" %} {{ false | verifiedBadge("The law in this unit has changed and is under review.", true) | safe }}{% endif %}</h1>
       {% if sections and sections.length %}
       <p class="govuk-body-s govuk-!-margin-bottom-1">
         <strong>Sections covered:</strong> {{ sections | join(", ") }}
       </p>
       {% endif %}
-      <p class="govuk-body-s govuk-!-margin-bottom-3">
+      <p class="govuk-body-s govuk-!-margin-bottom-2">
         Law checked against MRA copy dated 1 October 2026
       </p>
+      <p class="govuk-body-s alc-verified-legend"><strong>Verified:</strong> checked against the law text and source shown. <strong>Under review:</strong> the law changed or a check is pending.</p>
     </div>
     <div class="alc-unit-top-actions alc-no-print">
       <button type="button" class="govuk-button govuk-button--secondary alc-toggle-all-btn" data-unit-toggle-all>
@@ -77,7 +78,7 @@
         <p class="govuk-body-s govuk-!-font-weight-bold govuk-!-margin-bottom-1">On this page</p>
         <ul class="govuk-list alc-toc-list">
           <li><a class="govuk-link" href="#in-short">In short</a></li>
-          <li><a class="govuk-link" href="#floor-case">Floor case</a></li>
+          <li><a class="govuk-link" href="#floor-case">Worked example</a></li>
           <li><a class="govuk-link" href="#why-this-law-exists">Why this law exists</a></li>
           {% for sec in sections %}
             {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") %}
@@ -139,7 +140,7 @@
         <h2 class="govuk-heading-s govuk-!-margin-bottom-2">On this page</h2>
         <ul class="govuk-list alc-toc-list" data-alc-toc>
           <li><a class="govuk-link alc-toc-link" href="#in-short">In short</a></li>
-          <li><a class="govuk-link alc-toc-link" href="#floor-case">Floor case</a></li>
+          <li><a class="govuk-link alc-toc-link" href="#floor-case">Worked example</a></li>
           <li><a class="govuk-link alc-toc-link" href="#why-this-law-exists">Why this law exists</a></li>
           {% for sec in sections %}
             {% set secShort = sec | replace("Customs Act ", "") | replace("Customs Regulations ", "") | replace("Excise Act ", "") | replace("Excise Regulations ", "") | replace("Freeport Act ", "") | replace("Customs Tariff Act ", "") %}

@@ -17,25 +17,27 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer validates a bill of entry for commercial goods that require a Ministry clearance.
-- **Detail:** The clearance has not yet arrived, and a customs officer also has reasonable suspicion about the consignment's contents.
-- **Detail:** Meanwhile, the Director-General receives information that the same importer under-declared an earlier shipment 2 years ago and demands all invoices and bank drafts for the past 3 years.
-- **Detail:** The importer asks whether the goods can be inspected before clearance, whether Customs can hand them over to the Ministry without clearance, and whether the 2-year-old records must be produced.
+- **Parties:** The clearance has not yet arrived, and a customs officer also has reasonable suspicion about the consignment's contents.
+- **Timing:** Meanwhile, the Director-General receives information that the same importer under-declared an earlier shipment 2 years ago and demands all invoices and bank drafts for the past 3 years.
+- **Timing:** The importer asks whether the goods can be inspected before clearance, whether Customs can hand them over to the Ministry without clearance, and whether the 2-year-old records must be produced.
 ---answer---
-- **Answer:** Under Customs Act s.25B(6), any officer may, upon reasonable suspicion, carry out an inspection prior to clearance or release of the goods from customs control.
-- **Basis:** Under s.25B(3)(a)(i) and (b), where a Government agency clearance has not been received, the Director-General may release the goods by handing them over in the customs area to the relevant Government agency under that agency's seal for onward clearance (or hand over samples under s.25B(3)(a)(ii) if they cannot be sealed).
-- **Basis:** Under s.17(1)(a) and (b), because the Director-General received information of under-declaration, the importer must immediately produce and hand over all books, invoices, and documents—and permit inspection and copying of bank drafts and related records—for any goods imported within the immediately preceding 3 years.
+- **Applying the law:** Under Customs Act s.25B(6), any officer may, upon reasonable suspicion, carry out an inspection prior to clearance or release of the goods from customs control.
+- **Legal limit:** Under s.25B(3)(a)(i) and (b), where a Government agency clearance has not been received, the Director-General may release the goods by handing them over in the customs area to the relevant Government agency under that agency's seal for onward clearance (or hand over samples under s.25B(3)(a)(ii) if they cannot be sealed).
+- **Time limit:** Under s.17(1)(a) and (b), because the Director-General received information of under-declaration, the importer must immediately produce and hand over all books, invoices, and documents—and permit inspection and copying of bank drafts and related records—for any goods imported within the immediately preceding 3 years.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Manifested dutiable goods are chargeable unless proved not landed (s.13), entry documents are retained by the trader except permits and Third Schedule documents sent electronically (s.16), the Director-General can demand 3 years of records on suspicion of irregularity (s.17), and clearance runs through the Customs Management System on a risk-management basis with 3-year post-control audit (s.25B).
+- **Records and entries:** Manifested dutiable goods are chargeable unless proved not landed (s.13), entry documents are retained by the trader except permits (s.11).
+- **Core principle:** Third Schedule documents sent electronically (s.16), the Director-General can demand 3 years of records on suspicion of irregularity (s.17).
+- **Core principle:** Clearance runs through the Customs Management System on a risk-management basis with 3-year post-control audit (s.25B).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** Their direct effect is to govern tare allowances, duty liability on manifested goods, document submission and retention at entry, compulsory document production when smuggling or under-declaration is suspected, and the clearance, agency handover, inspection, and post-control audit of goods.
-- **Section 16(1):** Section 16(1) states that The Director-General shall "save the scanned or electronic document in the Customs Management System operated by the Customs Department of the Authority".
-- **Section 17(1):** Section 17(1) states that exporter shall "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from, all books or documents of any kind i".
-- **Section 25B(3):** Section 25B(3) states that it applies "for the purpose of verification, testing or analysis and the goods may, on submission of the clearance from the relevant Government agency, be cleared from customs control".
-- **Purpose:** For s.11 and s.13, the Act does not state their purpose.
+- **Statutory aim:** Their direct effect is to govern tare allowances, duty liability on manifested goods, document submission and retention at entry, compulsory document production when smuggling or under-declaration is suspected, and the clearance, agency handover, inspection, and post-control audit of goods.
+- **s.16(1), statutory duty:** Section 16(1) states that The Director-General shall "save the scanned or electronic document in the Customs Management System operated by the Customs Department of the Authority".
+- **s.17(1), statutory duty:** Section 17(1) states that exporter shall "also produce for the inspection of the Director-General, and permit him to make copies of, or take extracts from, all books or documents of any kind including price lists, bank drafts, orders, letters of credit, invoices, wherein any entry or memorandum appears, in any way, to relate to any such goods".
+- **s.25B(3), statutory duty:** Section 25B(3) states that it applies "for the purpose of verification, testing or analysis and the goods may, on submission of the clearance from the relevant Government agency, be cleared from customs control".
+- **Statutory aim:** For s.11 and s.13, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.11", "customs-act.txt" %}
@@ -161,7 +163,8 @@ in the name of a person other than the specified importer of the goods shall be
 
 ### What s.17 means
 
-- When the Director-General receives information or has reason to believe that goods have been or are intended to be smuggled, under-declared, unlawfully entered, or illegally dealt with—or when goods have been seized or detained—the importer or exporter must immediately hand over all books, invoices, and documents for those goods and any other goods imported or exported in the preceding 3 years, and allow inspection and copying of financial and commercial records.
+- When the Director-General receives information or has reason to believe that goods have been or are intended to be smuggled, under-declared, unlawfully entered, or illegally dealt with—or when goods have been seized or detained—the importer or.
+- Exporter must immediately hand over all books, invoices, and documents for those goods and any other goods imported or exported in the preceding 3 years, and allow inspection and copying of financial and commercial records.
 - Third parties holding those documents, including brokers, commission agents, commercial enterprises, and parastatal bodies, must also produce them on demand.
 - Refusing to comply, producing false documents (including an invoice in a fictitious name or another person's name), or making false origin representations is an offence carrying a fine up to 200,000 rupees and up to 4 years' imprisonment.
 
@@ -222,7 +225,8 @@ body required to give clearance in respect of goods for home consumption.
 
 - The Director-General clears or releases goods on a validated bill of entry through the Customs Management System on a risk-management basis once customs formalities and required Government agency permits or clearances are submitted.
 - If a Government agency clearance is still pending, the Director-General may hand over the goods in the customs area under that agency's seal for onward clearance, or hand over samples if the goods cannot be sealed.
-- Any officer may inspect goods prior to clearance or release upon reasonable suspicion, and after clearance the Director-General may conduct a post-control audit within 3 years of bill-of-entry validation (and must forthwith notify the relevant Government agency when goods are cleared under a trusted trader certificate).
+- Any officer may inspect goods prior to clearance or release upon reasonable suspicion.
+- After clearance the Director-General may conduct a post-control audit within 3 years of bill-of-entry validation (and must forthwith notify the relevant Government agency when goods are cleared under a trusted trader certificate).
 
 Officer can:
 - Clear or release goods through the Customs Management System on a risk-management basis once formalities and required documents are submitted (s.25B(1)–(2)).
@@ -235,11 +239,11 @@ Officer cannot:
 - Cannot carry out a post-control audit more than 3 years after the date of validation of the bill of entry (s.25B(7)(a)).
 
 {% limits %}
-- Under s.17(1)(a), the look-back period for demanding documents on other goods imported or exported is 3 years immediately preceding the date of the request.
-- Under s.17(4), conviction carries a fine not exceeding 200,000 rupees and imprisonment not exceeding 4 years.
-- Under s.25B(6), pre-clearance inspection by any officer requires reasonable suspicion.
-- Under s.25B(7)(a), post-control audit is limited to within 3 years from the date of validation of the bill of entry.
-- The law is silent on this: how long a Government agency may hold goods handed over under seal under s.25B(3)(a)(i) before granting or refusing onward clearance.
+- **Time limit:** Under s.17(1)(a), the look-back period for demanding documents on other goods imported or exported is 3 years immediately preceding the date of the request.
+- **Time limit:** Under s.17(4), conviction carries a fine not exceeding 200,000 rupees and imprisonment not exceeding 4 years.
+- **Boundary:** Under s.25B(6), pre-clearance inspection by any officer requires reasonable suspicion.
+- **Time limit:** Under s.25B(7)(a), post-control audit is limited to within 3 years from the date of validation of the bill of entry.
+- **Where the law is silent:** The law is silent on this: how long a Government agency may hold goods handed over under seal under s.25B(3)(a)(i) before granting or refusing onward clearance.
 {% endlimits %}
 
 {% recall %}

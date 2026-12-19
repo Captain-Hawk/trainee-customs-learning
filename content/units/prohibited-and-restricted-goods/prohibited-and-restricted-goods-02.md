@@ -17,24 +17,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** A trademark owner submits a written application to the Director-General requesting suspension of clearance for incoming goods suspected of infringing its registered mark, along with ownership evidence, prima facie infringement grounds, and a description of the goods.
-- **Detail:** However, the applicant refuses to furnish any security to cover potential loss or expenses.
-- **Detail:** Meanwhile, a cargo ship calling at Port Louis carries manifested prohibited goods consigned to a foreign port that are neither landed nor transhipped.
+- **Key facts:** However, the applicant refuses to furnish any security to cover potential loss or expenses.
+- **Key facts:** Meanwhile, a cargo ship calling at Port Louis carries manifested prohibited goods consigned to a foreign port that are neither landed nor transhipped.
 ---answer---
-- **Answer:** Under Customs Act s.66B(1), the Director-General must grant or reject the IP application within 7 days of receipt and notify the applicant in writing.
-- **Basis:** Because the applicant failed to furnish adequate security as required by s.66A(4), the Director-General must reject the application under s.66B(2).
-- **Basis:** Separately, under s.65, the prohibited goods on board the calling ship are not deemed unlawfully imported into Mauritius because they are consigned to a place outside Mauritius, specified on the manifest, and not landed or transhipped without authority.
+- **Applying the law:** Under Customs Act s.66B(1), the Director-General must grant or reject the IP application within 7 days of receipt and notify the applicant in writing.
+- **Legal outcome:** Because the applicant failed to furnish adequate security as required by s.66A(4), the Director-General must reject the application under s.66B(2).
+- **Legal limit:** Separately, under s.65, the prohibited goods on board the calling ship are not deemed unlawfully imported into Mauritius because they are consigned to a place outside Mauritius, specified on the manifest, and not landed or transhipped without authority.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Prohibited goods on a calling ship or aircraft consigned abroad are not unlawfully imported if manifested and not landed or transhipped without authority (s.65), while restricted imports brought in contrary to conditions are deemed prohibited imports (s.66).
-- **Key point:** For IP infringement, the Director-General may act on a right holder's application (decided within 7 days) or on own initiative for 21 working days, and must give public notice of either decision (s.66A–s.66BA).
+- **Movement:** Prohibited goods on a calling ship or aircraft consigned abroad are not unlawfully imported if manifested (s.65).
+- **Core principle:** Not landed or transhipped without authority (s.65), while restricted imports brought in contrary to conditions are deemed prohibited imports (s.66).
+- **Core principle:** For IP infringement, the Director-General may act on a right holder's application (decided within 7 days) or on (s.65).
+- **Core principle:** Own initiative for 21 working days, and must give public notice of either decision (s.66A–s.66BA).
 {% endstreetRule %}
 
 {% why %}
-- **Section 66A(1):** Section 66A(1) states that the Director-General shall "immediately waive the suspension and clear the goods imported or being exported or release the goods being detained under subparagraph (ia)".
-- **Section 66B(1):** Section 66B(1) states that the Director-General shall "within 7 days of the date of receipt of the application – (a) grant or reject the application".
-- **Section 66BA:** Section 66BA states that The Director-General shall "give public notice of – (a) his decision to grant an application under section 66B".
-- **Purpose:** For s.65 and s.66, the Act does not state their purpose.
+- **s.66A, statutory duty:** Section 66A does not state its purpose.
+- **s.66B(1), statutory duty:** Section 66B(1) states that the Director-General shall "within 7 days of the date of receipt of the application – (a) grant or reject the application; and (b) notify the applicant in writing of his decision".
+- **s.66BA, statutory duty:** Section 66BA does not state its purpose.
+- **Statutory aim:** For s.65 and s.66, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.65", "customs-act.txt" %}
@@ -137,9 +139,12 @@ suspension.
 
 ### What s.66A means
 
-- An owner or authorised user of listed intellectual property rights may apply in writing to the Director-General to suspend clearance of imported or exported goods and detain goods on the local market, for a specified period not exceeding 2 years, supported by proof of ownership, prima facie evidence of infringement, identifiable particulars of the goods, and adequate security.
-- Even without an application, if the Director-General has reason to believe an IP right is or is likely to be infringed, the Director-General may act ex officio to suspend clearance for 21 working days, detain local-market goods, and invite the right holder to lodge an application within 21 working days.
-- If no application is lodged within 21 working days, the goods must be immediately cleared or released; if the right holder fails to lodge an application in 2 consecutive cases within 6 months, the Director-General must not act ex officio again until an application is lodged.
+- An owner or authorised user of listed intellectual property rights may apply in writing to the Director-General to suspend clearance of imported or exported goods.
+- Detain goods on the local market, for a specified period not exceeding 2 years, supported by proof of ownership, prima facie evidence of infringement, identifiable particulars of the goods, and adequate security.
+- Even without an application, if the Director-General has reason to believe an IP right is or is likely to be infringed, the Director-General may act ex officio to suspend clearance for 21 working days, detain local-market goods.
+- Invite the right holder to lodge an application within 21 working days.
+- If no application is lodged within 21 working days, the goods must be immediately cleared or released.
+- If the right holder fails to lodge an application in 2 consecutive cases within 6 months, the Director-General must not act ex officio again until an application is lodged.
 
 Officer can:
 - Receive written IP suspension and local-market detention applications specifying a period up to 2 years with supporting evidence, goods particulars, and adequate security (s.66A(1)–(4)).
@@ -196,12 +201,13 @@ Officer cannot:
 - Cannot omit giving public notice after granting an application under s.66B(3) or deciding to act under s.66A(1A)(a) (s.66BA).
 
 {% limits %}
-- Under s.65, prohibited goods consigned to a foreign place are exempt from being deemed unlawfully imported only if specified on the manifest and not landed or transhipped without authority.
-- Under s.66A(1A)(a)(i) and (b)(i), an own-initiative suspension lasts 21 working days; if no application is lodged within that period, the Director-General must immediately waive the suspension and clear or release the goods.
-- Under s.66A(1A)(b)(ii), if an owner or authorised user fails to lodge an application for 2 consecutive cases within 6 months, the Director-General must not act under s.66A(1A) until an application under s.66A(1) is lodged.
-- Under s.66A(2), an IP suspension application cannot specify a period exceeding 2 years.
-- Under s.66B(1) and (2), the Director-General must decide within 7 days of receipt and must reject the application if adequate security under s.66A(4) is not furnished.
-- The law is silent on this: what specific amount or form of security counts as "adequate security" under s.66A(4).
+- **Authority required:** Under s.65, prohibited goods consigned to a foreign place are exempt from being deemed unlawfully imported only if specified on the manifest and not landed or transhipped without authority.
+- **Authority required:** Under s.66A(1A)(a)(i) and (b)(i), an own-initiative suspension lasts 21 working days; if no application is lodged within that period, the Director-General must immediately waive the suspension and clear or release the goods.
+- **Authority required:** Under s.66A(1A)(b)(ii), if an owner or authorised user fails to lodge an application for 2 consecutive cases within 6 months, the Director-General must not act under s.66A(1A) until an application under s.66A(1) is lodged.
+- **Time limit:** Under s.66A(2), an IP suspension application cannot specify a period exceeding 2 years.
+- **Authority required:** Under s.66B(1) and (2), the Director-General must decide within 7 days of receipt and must reject the application if adequate security under s.66A(4) is not furnished.
+- **Where the law is silent:** The law is silent on this: what specific amount or form of security counts as "adequate security" under s.66A(4).
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

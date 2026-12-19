@@ -14,22 +14,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** A musician imports a guitar together with a hard case shaped to fit it, sold with the guitar.
-- **Detail:** In the same shipment, a trader imports shoes in ordinary cardboard boxes, and a gas supplier imports gas in steel cylinders that are sent back and refilled many times.
+- **Key facts:** In the same shipment, a trader imports shoes in ordinary cardboard boxes, and a gas supplier imports gas in steel cylinders that are sent back and refilled many times.
 - **Question:** Do the case, the boxes and the cylinders take their own headings, or go with the goods?
 ---answer---
-- **Answer:** The guitar case is specially shaped to contain a specific article, suitable for long-term use, presented with the guitar and of a kind normally sold with it, so it is classified with the guitar (GIR 5(a)).
-- **Basis:** The cardboard boxes are packing of a kind normally used for shoes, so they go with the shoes (GIR 5(b)).
-- **Basis:** GIR 5(b) is not binding for the cylinders if they are clearly suitable for repetitive use (GIR 5(b)).
+- **Applying the law:** The guitar case is specially shaped to contain a specific article, suitable for long-term use, presented with the guitar and of a kind normally sold with it, so it is classified with the guitar (GIR 5(a)).
+- **Legal outcome:** The cardboard boxes are packing of a kind normally used for shoes, so they go with the shoes (GIR 5(b)).
+- **Legal outcome:** GIR 5(b) is not binding for the cylinders if they are clearly suitable for repetitive use (GIR 5(b)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** A fitted case sold with its article goes with the article; ordinary packing goes with the goods, unless it is clearly made to be used again and again.
-- **Key point:** GIR 4 is the last resort, for goods no other rule can place.
+- **Core principle:** A fitted case sold with its article goes with the article (General Interpretative Rules 4 and 5 (HS 2022)).
+- **Core principle:** Ordinary packing goes with the goods, unless it is clearly made to be used again and again (General Interpretative Rules 4 and 5 (HS 2022)).
+- **Core principle:** GIR 4 is the last resort, for goods no other rule can place (General Interpretative Rules 4 and 5 (HS 2022)).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** GIR 5 settles how containers and packing presented with goods are classified.
-- **Purpose:** GIR 4 gives a heading to goods that cannot be classified under Rules 1 to 3.
+- **Statutory aim:** GIR 5 settles how containers and packing presented with goods are classified.
+- **Statutory aim:** GIR 4 gives a heading to goods that cannot be classified under Rules 1 to 3.
 {% endwhy %}
 
 {% official "MRA Integrated Tariff (HS 2022), General Rules for the Interpretation of the Harmonized System", "Rule 4", "mra-tariff" %}
@@ -86,9 +87,9 @@ flowchart TD
 {% endflowchart %}
 
 {% limits %}
-- GIR 5(a) does not apply to containers that give the whole its essential character.
-- GIR 5(b) is subject to GIR 5(a), and is not binding for packing clearly suitable for repetitive use.
-- GIR 4 is used only for goods that cannot be classified under Rules 1 to 3.
+- **Boundary:** GIR 5(a) does not apply to containers that give the whole its essential character.
+- **Boundary:** GIR 5(b) is subject to GIR 5(a), and is not binding for packing clearly suitable for repetitive use.
+- **Boundary:** GIR 4 is used only for goods that cannot be classified under Rules 1 to 3.
 {% endlimits %}
 
 {% recall %}

@@ -17,21 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A restaurant owner applies for a Part III Restaurant (Extension) liquor licence for 5 hours, while another applicant whose Part II licence was refused 3 months ago submits a fresh application for the same licence.
-- **Detail:** Meanwhile, a Part II licensee whose licence expired 3 months ago applies for renewal without returning the expired licence, and a third licensee whose licence was destroyed in a fire asks for a duplicate.
+- **Timing:** Meanwhile, a Part II licensee whose licence expired 3 months ago applies for renewal without returning the expired licence, and a third licensee whose licence was destroyed in a fire asks for a duplicate.
 ---answer---
-- **Answer:** Under Excise Regulations reg.5(2)(b), a Retailer of liquor and alcoholic products (Restaurant) (Extension) licence cannot be issued for more than 3 hours (and an Occasional licence cannot exceed 12 hours under reg.5(2)(a)).
-- **Basis:** Under reg.7(1), where a Part I or Part II licence application was refused or a licence was cancelled, no fresh application may be entertained for 6 months from the date of refusal or cancellation.
-- **Basis:** Under reg.6, a Part II renewal application cannot be entertained unless the expired licence is returned and the application is made not more than 2 months after expiry.
-- **Basis:** For the destroyed licence, reg.8 allows the licensing authority, if satisfied it was destroyed, lost, or defaced, to issue a duplicate licence on payment of a 200-rupee fee.
+- **Applying the law:** Under Excise Regulations reg.5(2)(b), a Retailer of liquor and alcoholic products (Restaurant) (Extension) licence cannot be issued for more than 3 hours (and an Occasional licence cannot exceed 12 hours under reg.5(2)(a)).
+- **Time limit:** Under reg.7(1), where a Part I or Part II licence application was refused or a licence was cancelled, no fresh application may be entertained for 6 months from the date of refusal or cancellation.
+- **Legal limit:** Under reg.6, a Part II renewal application cannot be entertained unless the expired licence is returned and the application is made not more than 2 months after expiry.
+- **Legal outcome:** For the destroyed licence, reg.8 allows the licensing authority, if satisfied it was destroyed, lost, or defaced, to issue a duplicate licence on payment of a 200-rupee fee.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Part III licences follow the Seventh Schedule form with Commissioner consultation and cap Occasional licences at 12 hours and Restaurant (Extension) licences at 3 hours (reg.5); Part II renewals require returning the expired licence within 2 months of expiry (reg.6); refused/cancelled Part I–II applicants face a 6-month bar and pending offence proceedings block transfers (reg.7); duplicate licences cost 200 rupees (reg.8); and the Director-General keeps a register and publishes an annual public notice of Part I–II licences (reg.9).
+- **Core principle:** Part III licences follow the Seventh Schedule form with Commissioner consultation and cap Occasional licences at 12 hours (reg.5).
+- **Core principle:** Restaurant (Extension) licences at 3 hours (reg.5).
+- **Core principle:** Part II renewals require returning the expired licence within 2 months of expiry (reg.6).
+- **Enforcement:** Refused/cancelled Part I–II applicants face a 6-month bar and pending offence proceedings block transfers (reg.7).
 {% endstreetRule %}
 
 {% why %}
-- **Regulation 9(2):** Regulation 9(2) states that The Director-General shall "— (a) cause a register of all Part I and Part II licences to be kept in such manner as he may determine".
-- For reg.5, reg.6, reg.7 and reg.8, the Regulations do not state their purpose.
+- **reg.9(2), statutory duty:** Regulation 9(2) states that The Director-General shall "cause a register of all Part I and Part II licences to be kept in such manner as he may determine".
+- **Statutory silence:** For reg.5, reg.6, reg.7 and reg.8, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.5", "excise-regulations.txt" %}
@@ -49,6 +52,8 @@ be issued for a period of more than 12 hours.
 
 ### What reg.5 means
 
+- Duplicate licences cost 200 rupees (reg.8).
+- And the Director-General keeps a register and publishes an annual public notice of Part I–II licences (reg.9).
 - Applications for a Part III licence must be submitted on the Seventh Schedule form, and the licensing authority may issue the licence after consulting the Commissioner.
 - An Occasional retailer licence for liquor and alcoholic products cannot exceed 12 hours, and a Restaurant (Extension) licence cannot exceed 3 hours.
 
@@ -137,10 +142,10 @@ Officer cannot:
 - Cannot omit the annual year-end public notice of Part I and Part II licence actions required by reg.9(2)(b) (reg.9(2)(b)).
 
 {% limits %}
-- Under reg.5(2), Occasional liquor licences cannot exceed 12 hours and Restaurant (Extension) licences cannot exceed 3 hours.
-- Under reg.6, Part II renewal applications cannot be entertained without returning the expired licence and within 2 months of expiry.
-- Under reg.7(1)–(2), a 6-month bar applies after refusal or cancellation of a Part I or Part II licence, and transfer applications are frozen until pending offence proceedings are finally determined.
-- Under reg.8, a duplicate licence requires satisfaction of destruction, loss, or defacement and a 200-rupee fee.
+- **Time limit:** Under reg.5(2), Occasional liquor licences cannot exceed 12 hours and Restaurant (Extension) licences cannot exceed 3 hours.
+- **Time limit:** Under reg.6, Part II renewal applications cannot be entertained without returning the expired licence and within 2 months of expiry.
+- **Time limit:** Under reg.7(1)–(2), a 6-month bar applies after refusal or cancellation of a Part I or Part II licence, and transfer applications are frozen until pending offence proceedings are finally determined.
+- **Boundary:** Under reg.8, a duplicate licence requires satisfaction of destruction, loss, or defacement and a 200-rupee fee.
 {% endlimits %}
 
 {% recall %}

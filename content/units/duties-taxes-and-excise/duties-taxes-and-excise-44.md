@@ -18,18 +18,21 @@ sources:
 - **Situation:** During a Sunday inspection, an officer finds a Retailer of liquor and alcoholic products (off) still selling at 7 p.m., while on the same public holiday another officer spends 2 hours supervising excisable goods at a factory and accompanies excisable goods.
 - **Question:** What trading hours apply to the off-licence retailer, and what overtime and attendance rates apply to the officer?
 ---answer---
-- **Answer:** Under the Second Schedule (item 1(c)), a Retailer of liquor and alcoholic products – off may trade on Sundays and public holidays only between 8 a.m.
-- **Basis:** and 6 p.m., so selling at 7 p.m.
-- **Basis:** is outside prescribed hours.
-- **Basis:** Under the Eighth Schedule (item 1(a) and item 2), attendance on a public holiday is Rs 550.00 per hour or part thereof (so Rs 1,100.00 for 2 hours), and accompanying excisable goods or supervising manufacture is Rs 450.00 per day or part thereof.
+- **Applying the law:** Under the Second Schedule (item 1(c)), a Retailer of liquor and alcoholic products – off may trade on Sundays and public holidays only between 8 a.m.
+- **Legal outcome:** and 6 p.m., so selling at 7 p.m (FIRST SCHEDULE).
+- **Time limit:** is outside prescribed hours (FIRST SCHEDULE).
+- **Time limit:** Under the Eighth Schedule (item 1(a) and item 2), attendance on a public holiday is Rs 550.00 per hour or part thereof (so Rs 1,100.00 for 2 hours), and accompanying excisable goods or supervising manufacture is Rs 450.00 per day or part thereof.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The First Schedule lists 8 approved testing/inspection institutions (reg.2 & 99E); the Second Schedule fixes permitted trading days and hours for 9 liquor licence categories (reg.2, 27 & 28); the Fourth Schedule lists 19 Part I licence categories (reg.3); and the Eighth Schedule sets officer attendance, supervision, and travelling expense rates (reg.18 & 19).
+- **Core principle:** The First Schedule lists 8 approved testing/inspection institutions (reg.2 & 99E).
+- **Core principle:** The Second Schedule fixes permitted trading days and hours for 9 liquor licence categories (reg.2, 27 & 28).
+- **Core principle:** The Fourth Schedule lists 19 Part I licence categories (reg.3).
+- **Core principle:** And the Eighth Schedule sets officer attendance, supervision, and travelling expense rates (reg.18 & 19).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** These four Schedules operationalise regulations 2, 3, 18, 19, 27, 28, and 99E of the Excise Regulations by naming recognised testing institutions, setting enforceable retail/wholesale liquor trading hours, listing licences covered by regulation 3, and fixing officer overtime and travel charges.
+- **Statutory aim:** These four Schedules operationalise regulations 2, 3, 18, 19, 27, 28, and 99E of the Excise Regulations by naming recognised testing institutions, setting enforceable retail/wholesale liquor trading hours, listing licences covered by regulation 3, and fixing officer overtime and travel charges.
 {% endwhy %}
 
 {% law "Excise Regulations", "FIRST SCHEDULE", "excise-regulations.txt" %}
@@ -217,9 +220,9 @@ Officer cannot:
 - Cannot charge a pro-rata fraction of an hour or day where the Schedule specifies "per hour or part thereof" or "per day or part thereof" (EIGHTH SCHEDULE, items 1–2).
 
 {% limits %}
-- The Third Schedule (Regulation 3) is revoked in the Excise Regulations text.
-- Under the Second Schedule, wholesale liquor licences (item 9) are restricted to Mondays to Saturdays (other than public holidays) between 8 a.m. and 5 p.m.
-- The Eighth Schedule rates shown above reflect the replacement Eighth Schedule effective 1 October 2025 (GN 86 of 2025, reg. 7).
+- **Boundary:** The Third Schedule (Regulation 3) is revoked in the Excise Regulations text.
+- **Boundary:** Under the Second Schedule, wholesale liquor licences (item 9) are restricted to Mondays to Saturdays (other than public holidays) between 8 a.m. and 5 p.m.
+- **Boundary:** The Eighth Schedule rates shown above reflect the replacement Eighth Schedule effective 1 October 2025 (GN 86 of 2025, reg. 7).
 {% endlimits %}
 
 {% recall %}

@@ -17,21 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** A freeport operator's stored goods suffer water damage from a roof leak, and the operator applies for revaluation to reduce the duties payable.
-- **Detail:** When an authorised Customs officer visits the operator's premises during business hours to examine the goods and inspect the hard-copy TradeNet declarations and supporting documents from 4 years ago, the operator says it threw the paper copies away after filing electronically and blocks the officer from entering the warehouse.
+- **Timing:** When an authorised Customs officer visits the operator's premises during business hours to examine the goods and inspect the hard-copy TradeNet declarations and supporting documents from 4 years ago, the operator says it threw the paper copies away after filing electronically and blocks the officer from entering the warehouse.
 - **Question:** What rules apply?
 ---answer---
-- **Answer:** For the damaged goods, the Director-General may, on application and at the certificate holder's expense, reassess the value of deteriorated, lost, or destroyed goods, and if satisfied the owner is not responsible, duty, excise duty, and VAT are reassessed accordingly (s.18(1)–(2)).
-- **Basis:** For the discarded paper records, although a TradeNet user does not submit hard copies to Customs when filing electronically, it must keep a hard copy of the electronic declaration in an approved form together with the specified documents at its business premises and make them available on demand (s.19(2)(b)); moreover, all records and specified documents must be kept for at least 5 years after transaction completion or until export or home-consumption removal, whichever is later (s.20(4)), and failing to keep or make them available is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment (s.20(5)).
-- **Basis:** Finally, the holder must permit inspection of records and access to premises at all reasonable times (s.21), and obstructing a duly authorised Customs officer is an offence carrying a fine up to 500,000 rupees and up to 5 years' imprisonment (s.22(1)(d), (2)).
+- **Applying the law:** For the damaged goods, the Director-General may, on application and at the certificate holder's expense, reassess the value of deteriorated, lost, or destroyed goods, and if satisfied the owner is not responsible, duty, excise duty, and VAT are reassessed accordingly (s.18(1)–(2)).
+- **Consequence:** For the discarded paper records, although a TradeNet user does not submit hard copies to Customs when filing electronically, it must keep a hard copy of the electronic declaration in an approved form together with the specified documents at its business premises and make them available on demand (s.19(2)(b)); moreover, all records and specified documents must be kept for at least 5 years after transaction completion or until export or home-consumption removal, whichever is later (s.20(4)), and failing to keep or make them available is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment (s.20(5)).
+- **Consequence:** Finally, the holder must permit inspection of records and access to premises at all reasonable times (s.21), and obstructing a duly authorised Customs officer is an offence carrying a fine up to 500,000 rupees and up to 5 years' imprisonment (s.22(1)(d), (2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Director-General may reassess damaged or lost freeport goods at the holder's expense if the owner is not at fault (s.18), and freeport entries go electronically through TradeNet while hard copies and specified documents must be kept on-site for at least 5 years or until export/home consumption (s.19, s.20).
-- **Key point:** Certificate holders must permit reasonable-time inspection of records and premises (s.21), and obstruction, false documents, or unauthorised activities carry up to 500,000 rupees in fines and 5 years' imprisonment (s.22).
+- **Regime:** The Director-General may reassess damaged or lost freeport goods at the holder's expense if the owner is not (s.18).
+- **Regime:** At fault (s.18), and freeport entries go electronically through TradeNet while hard copies (s.18).
+- **Movement:** Specified documents must be kept on-site for at least 5 years or until export/home consumption (s.19, s.20).
+- **Core principle:** Certificate holders must permit reasonable-time inspection of records and premises (s.21).
 {% endstreetRule %}
 
 {% why %}
-- **Section 21:** Section 21 states the purpose of access to the premises of a certificate holder: for the purpose of examining any goods.
+- **s.21, statutory duty:** Section 21 states the purpose of access to the premises of a certificate holder: for the purpose of examining any goods.
 - For sections 18, 19, 20, and 22, the Act does not state its purpose.
 {% endwhy %}
 
@@ -48,6 +50,7 @@ reassessed accordingly.
 
 ### What s.18 means
 
+- Obstruction, false documents, or unauthorised activities carry up to 500,000 rupees in fines and 5 years' imprisonment (s.22).
 - When goods in a freeport zone have deteriorated, been lost, or been destroyed, the certificate holder may apply to have their value reassessed by the Director-General at the holder's expense.
 - If the Director-General is satisfied that the owner is not responsible for the deterioration, loss, or destruction, the duty, excise duty, and VAT are reassessed accordingly.
 
@@ -85,7 +88,8 @@ subsection (1).
 ### What s.19 means
 
 - Goods entering or leaving a freeport zone under section 16(1) or 17 must be entered like imports or exports under customs laws, made through TradeNet unless otherwise authorised, with duties and taxes paid electronically.
-- Although TradeNet users do not submit hard copies of the electronic declaration or specified documents to Customs, they must keep an approved hard copy and the specified documents at their business premises and produce them on demand by a proper officer.
+- Although TradeNet users do not submit hard copies of the electronic declaration or specified documents to Customs, they must keep an approved hard copy.
+- The specified documents at their business premises and produce them on demand by a proper officer.
 
 Officer can:
 - Require freeport entries to be made through TradeNet and duties and taxes to be paid electronically unless otherwise authorised (s.19(1)).
@@ -127,8 +131,10 @@ imprisonment for a term not exceeding 3 years.
 
 ### What s.20 means
 
-- Every certificate holder must keep a full and true written record (electronic or paper) in English or French of every freeport transaction, in any manner specified in writing by the Director-General, plus a chronological file of entries and section 19(2)(b) documents for goods entering or leaving its premises.
-- These records and documents must be retained for at least 5 years after completion of the transaction or until the goods are exported or removed for home consumption, whichever is later, and made available on demand; failing to keep or produce them is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment.
+- Every certificate holder must keep a full and true written record (electronic or paper) in English or French of every freeport transaction, in any manner specified in writing by the Director-General, plus a chronological file of entries.
+- Section 19(2)(b) documents for goods entering or leaving its premises.
+- These records and documents must be retained for at least 5 years after completion of the transaction or until the goods are exported or removed for home consumption, whichever is later, and made available on demand.
+- Failing to keep or produce them is an offence punishable by a fine up to 200,000 rupees and up to 3 years' imprisonment.
 
 Officer can:
 - Specify in writing the manner in which a certificate holder must keep transaction records (through the Director-General) (s.20(2)).
@@ -183,7 +189,8 @@ exceeding 5 years.
 
 ### What s.22 means
 
-- A certificate-holding company or cooperative society commits an offence if it carries out an activity not specified in its certificate, breaches certificate conditions, fails to furnish information or produces false or misleading information or documents, obstructs the Director-General, an authorised Customs officer, the Chief Executive Officer, or an Economic Development Board employee, or otherwise contravenes the Act or regulations.
+- A certificate-holding company or cooperative society commits an offence if it carries out an activity not specified in its certificate, breaches certificate conditions, fails to furnish information or produces false or misleading information or documents, obstructs.
+- The Director-General, an authorised Customs officer, the Chief Executive Officer, or an Economic Development Board employee, or otherwise contravenes the Act or regulations.
 - On conviction, any person committing an offence under the Act is liable to a fine not exceeding 500,000 rupees and imprisonment for up to 5 years.
 
 Officer can:
@@ -193,11 +200,12 @@ Officer cannot:
 - Cannot impose the fine or imprisonment under s.22(2) administratively, as those penalties apply on conviction (s.22(2)).
 
 {% limits %}
-- Under s.18(1)–(2), revaluation is at the certificate holder's expense and tax reassessment requires the Director-General to be satisfied that the owner is not responsible for the deterioration, loss, or destruction.
-- Under s.20(4), records and specified documents must be kept for at least 5 years after transaction completion or until export or home-consumption removal, whichever is later.
-- Under s.20(5), the maximum penalty for record-keeping failures is a fine of 200,000 rupees and 3 years' imprisonment.
-- Under s.21, inspection of records and access to premises to examine goods must take place at all reasonable times.
-- Under s.22(2), the general maximum penalty on conviction for an offence under the Act is a fine of 500,000 rupees and imprisonment for 5 years.
+- **Authority required:** Under s.18(1)–(2), revaluation is at the certificate holder's expense and tax reassessment requires the Director-General to be satisfied that the owner is not responsible for the deterioration, loss, or destruction.
+- **Time limit:** Under s.20(4), records and specified documents must be kept for at least 5 years after transaction completion or until export or home-consumption removal, whichever is later.
+- **Time limit:** Under s.20(5), the maximum penalty for record-keeping failures is a fine of 200,000 rupees and 3 years' imprisonment.
+- **Boundary:** Under s.21, inspection of records and access to premises to examine goods must take place at all reasonable times.
+- **Time limit:** Under s.22(2), the general maximum penalty on conviction for an offence under the Act is a fine of 500,000 rupees and imprisonment for 5 years.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

@@ -17,23 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A regular importer operates under a general bond covering all customs transactions for the year.
-- **Detail:** Six months later, the Director-General considers the bond no longer sufficient and asks for a fresh security.
-- **Detail:** During a compliance check, a proper officer demands to see the importer's entry records from 4 years ago; the importer claims those records were discarded after 3 years and that the bond should already be cancelled.
+- **Timing:** Six months later, the Director-General considers the bond no longer sufficient and asks for a fresh security.
+- **Timing:** During a compliance check, a proper officer demands to see the importer's entry records from 4 years ago; the importer claims those records were discarded after 3 years and that the bond should already be cancelled.
 - **Question:** Can Customs require fresh security, when can a security be cancelled, and did the importer commit an offence by discarding 4-year-old records?
 ---answer---
-- **Answer:** Under Customs Act s.41, whenever the Director-General is dissatisfied with the sufficiency of any security previously given, the Director-General may require a fresh security.
-- **Basis:** Under s.43, securities may be cancelled by the Director-General only after the expiration of 3 years from their date or from the time specified for performance of their conditions, whichever is later.
-- **Basis:** Under s.43A(1)–(3) and (5), every business importer or exporter must keep a full and true written record in English or French and chronological copies of entries and supporting documents at their business premises for at least 5 years after completion of the transaction and make them available on demand; failing to do so is an offence carrying a fine up to 200,000 rupees and up to 3 years' imprisonment.
+- **Applying the law:** Under Customs Act s.41, whenever the Director-General is dissatisfied with the sufficiency of any security previously given, the Director-General may require a fresh security.
+- **Time limit:** Under s.43, securities may be cancelled by the Director-General only after the expiration of 3 years from their date or from the time specified for performance of their conditions, whichever is later.
+- **Consequence:** Under s.43A(1)–(3) and (5), every business importer or exporter must keep a full and true written record in English or French and chronological copies of entries and supporting documents at their business premises for at least 5 years after completion of the transaction and make them available on demand; failing to do so is an offence carrying a fine up to 200,000 rupees and up to 3 years' imprisonment.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Director-General may require fresh security if dissatisfied with existing security (s.41), accept general bonds covering multiple transactions (s.42), and cancel securities 3 years after their date or performance deadline (s.43), while both business traders and the Director-General must keep customs records and documents for at least 5 years (ss.43A–43B).
+- **Core principle:** The Director-General may require fresh security if dissatisfied with existing security (s.41), accept general bonds covering multiple transactions (s.42).
+- **Core principle:** Cancel securities 3 years after their date or performance deadline (s.43), while both business traders (s.41).
+- **Core principle:** The Director-General must keep customs records and documents for at least 5 years (ss.43A–43B).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** Their direct effect is to allow replacement of insufficient securities, authorise general bonds, set the 3-year cancellation threshold for securities, and mandate 5-year record retention by business importers, exporters, and the Director-General.
-- **Section 43B(1):** Section 43B(1) states that The Director-General shall "keep all documents for at least 5 years, whether electronically or in such form and manner as he may determine".
-- **Purpose:** For s.41, s.42, s.43 and s.43A, the Act does not state their purpose.
+- **Statutory aim:** Their direct effect is to allow replacement of insufficient securities, authorise general bonds, set the 3-year cancellation threshold for securities, and mandate 5-year record retention by business importers, exporters, and the Director-General.
+- **s.43B(1), statutory duty:** Section 43B(1) states that The Director-General shall "keep all documents for at least 5 years, whether electronically or in such form and manner as he may determine".
+- **Statutory aim:** For s.41, s.42, s.43 and s.43A, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.41", "customs-act.txt" %}
@@ -120,8 +122,10 @@ for a term not exceeding 3 years.
 
 ### What s.43A means
 
-- Every person who imports or exports goods in the course of business must keep a full and true written record (on computer or otherwise, in English or French) at their business premises of every transaction, along with chronological copies of entries and either the originals of scanned/forwarded documents or copies of delivered documents.
-- These records must be kept for at least 5 years after the transaction is completed and produced on demand to a proper officer; failure to keep or produce them is an offence carrying a fine up to 200,000 rupees and up to 3 years' imprisonment.
+- Every person who imports or exports goods in the course of business must keep a full.
+- True written record (on computer or otherwise, in English or French) at their business premises of every transaction, along with chronological copies of entries and either the originals of scanned/forwarded documents or copies of delivered documents.
+- These records must be kept for at least 5 years after the transaction is completed and produced on demand to a proper officer.
+- Failure to keep or produce them is an offence carrying a fine up to 200,000 rupees and up to 3 years' imprisonment.
 
 Officer can:
 - Demand that a business importer or exporter make available any transaction record, chronological entry copy, and supporting original or copy documents within the 5-year retention period (s.43A(1)–(3)).
@@ -149,11 +153,11 @@ Officer cannot:
 - Cannot dispose of documents before 5 years have elapsed, and disposal is subject to any legal proceedings (s.43B(1)–(2)).
 
 {% limits %}
-- Under s.43, cancellation of a security is permitted only after 3 years from the date of the security or the time specified for performance of its conditions, whichever is later.
-- Under s.43A(1), record-keeping obligations apply to persons who import or export goods in the course of their business, in English or French, at their business premises.
-- Under s.43A(3) and s.43B(1), both business traders and the Director-General must retain records/documents for at least 5 years.
-- Under s.43A(5), failure to keep or make available required records carries a maximum fine of 200,000 rupees and imprisonment up to 3 years.
-- The law is silent on this: the notice period an importer has to furnish a fresh security when required under s.41.
+- **Time limit:** Under s.43, cancellation of a security is permitted only after 3 years from the date of the security or the time specified for performance of its conditions, whichever is later.
+- **Boundary:** Under s.43A(1), record-keeping obligations apply to persons who import or export goods in the course of their business, in English or French, at their business premises.
+- **Authority required:** Under s.43A(3) and s.43B(1), both business traders and the Director-General must retain records/documents for at least 5 years.
+- **Time limit:** Under s.43A(5), failure to keep or make available required records carries a maximum fine of 200,000 rupees and imprisonment up to 3 years.
+- **Where the law is silent:** The law is silent on this: the notice period an importer has to furnish a fresh security when required under s.41.
 {% endlimits %}
 
 {% recall %}

@@ -17,14 +17,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** Inside the airport customs area, an officer stops a departing passenger suspected of carrying undeclared gold and high-value currency linked to money laundering, and requests police assistance when the passenger becomes uncooperative.
-- **Detail:** Later, an importer whose warehouse rent accrued during a documented system outage asks the officer at the counter to waive the rent verbally on the spot.
+- **Parties:** Later, an importer whose warehouse rent accrued during a documented system outage asks the officer at the counter to waive the rent verbally on the spot.
 ---answer---
-- **Answer:** Under Customs Act s.125(1) and (4), the Director-General has exclusive power within the customs area and airport to enforce customs laws, including security checks and questioning, detaining, and searching persons and their luggage and goods, and this expressly applies to currency, gold, precious metals, or high-value goods that may involve money laundering; police assistance may be requested under s.125(3).
-- **Basis:** Under s.125A(1) and (2), only the Director-General may waive penalty, interest, surcharge, or rent for just or reasonable cause, and must record the reason in writing, so the counter officer cannot grant a verbal waiver.
+- **Applying the law:** Under Customs Act s.125(1) and (4), the Director-General has exclusive power within the customs area and airport to enforce customs laws, including security checks and questioning, detaining, and searching persons and their luggage and goods, and this expressly applies to currency, gold, precious metals, or high-value goods that may involve money laundering; police assistance may be requested under s.125(3).
+- **Legal limit:** Under s.125A(1) and (2), only the Director-General may waive penalty, interest, surcharge, or rent for just or reasonable cause, and must record the reason in writing, so the counter officer cannot grant a verbal waiver.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Customs holds exclusive import/export enforcement power inside customs areas, ports, airports, and freeport zones and nationwide enforcement power across Mauritius (s.125, s.126), while only the Director-General may waive penalties, interest, surcharges, or rent with written reasons (s.125A) and publish Statements of Practice (s.125B).
+- **Movement:** Customs holds exclusive import/export enforcement power inside customs areas, ports, airports (s.125).
+- **Regime:** Freeport zones and nationwide enforcement power across Mauritius (s.125, s.126), while only the Director-General may waive penalties, interest (s.125).
+- **Core principle:** Surcharges, or rent with written reasons (s.125A) and publish Statements of Practice (s.125B).
 {% endstreetRule %}
 
 {% why %}
@@ -140,9 +142,9 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- Under s.125(1), exclusive enforcement power is geographically bounded to the customs area, port premises, airport, or freeport zone, and applies to customs laws and other enactments only so far as import or export of goods is concerned.
-- Under s.125A(1)–(2), waivers apply only to penalty, interest, surcharge, or rent, require satisfaction of just or reasonable cause, and require the Director-General to record the reason in writing.
-- Under s.126, an officer's enforcement power over other enactments is limited to import or export matters where Customs assistance is required.
+- **Boundary:** Under s.125(1), exclusive enforcement power is geographically bounded to the customs area, port premises, airport, or freeport zone, and applies to customs laws and other enactments only so far as import or export of goods is concerned.
+- **Authority required:** Under s.125A(1)–(2), waivers apply only to penalty, interest, surcharge, or rent, require satisfaction of just or reasonable cause, and require the Director-General to record the reason in writing.
+- **Boundary:** Under s.126, an officer's enforcement power over other enactments is limited to import or export matters where Customs assistance is required.
 {% endlimits %}
 
 {% recall %}

@@ -22,12 +22,12 @@ function main() {
 
   // 1. Check index.html welcome text
   const indexHtml = fs.readFileSync(path.join(DIST, "index.html"), "utf8");
-  const posTitle = indexHtml.indexOf("Aditee's Learning Corner");
+  const posTitle = indexHtml.indexOf("Customs Legislation Repository");
   const posH1 = indexHtml.indexOf("What do you want to learn today?");
   if (posTitle === -1 || posH1 === -1 || posTitle > posH1) {
-    fail("index.html must contain \"Aditee's Learning Corner\" before \"What do you want to learn today?\"");
+    fail("index.html must contain \"Customs Legislation Repository\" before \"What do you want to learn today?\"");
   }
-  const p1 = "This course is built on how the brain learns best. Each unit is a small step, so it doesn't overload you (cognitive load). Real cases are worked through (worked examples), words come with flowcharts (dual coding), and short questions help you recall what you learned (retrieval practice).";
+  const p1 = "This reference is built on how the brain learns best. Each unit is a small step, so it doesn't overload you (cognitive load). Worked examples apply the law to everyday situations, words come with flowcharts (dual coding), and short questions help you recall what you learned (retrieval practice).";
   const p2 = "It follows the goods, from the moment they arrive in Mauritius through every procedure that applies, and everything that can happen in between, such as warehousing, drawback, seizure and appeal.";
   if (!indexHtml.includes(p1)) fail("index.html missing first welcome paragraph verbatim");
   if (!indexHtml.includes(p2)) fail("index.html missing second welcome paragraph verbatim");

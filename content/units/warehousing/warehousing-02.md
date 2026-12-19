@@ -17,22 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** During a stock check at a private approved bonded warehouse, a proper officer demands production of 40 cartons of imported liquor shown in the Customs Management System.
-- **Detail:** The proprietor cannot produce the cartons, has not recorded any release in the warehouse computer system, and says the cartons were moved out by staff without Director-General authority.
+- **Parties:** The proprietor cannot produce the cartons, has not recorded any release in the warehouse computer system, and says the cartons were moved out by staff without Director-General authority.
 - **Question:** Who must pay the duty, excise duty, and taxes, and what record-keeping duties were breached?
 ---answer---
-- **Answer:** Under Customs Act s.72(d), the proprietor or occupier must pay the duty, excise duty, and taxes due on all warehoused goods removed without authority of the Director-General and on all warehoused goods not produced to the officer on demand, unless otherwise accounted for to the Director-General's satisfaction.
-- **Basis:** Under s.71A(1) and (2), upon release of goods by the Director-General the proprietor must forthwith record the release in the computer system and reconcile the warehouse computer records of removals and balances with the Customs Management System; under s.71A(3), any proper officer must have online access to those computerised records at all times.
+- **Applying the law:** Under Customs Act s.72(d), the proprietor or occupier must pay the duty, excise duty, and taxes due on all warehoused goods removed without authority of the Director-General and on all warehoused goods not produced to the officer on demand, unless otherwise accounted for to the Director-General's satisfaction.
+- **Legal outcome:** Under s.71A(1) and (2), upon release of goods by the Director-General the proprietor must forthwith record the release in the computer system and reconcile the warehouse computer records of removals and balances with the Customs Management System; under s.71A(3), any proper officer must have online access to those computerised records at all times.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Every approved warehouse proprietor (except the Mauritius Ports Authority and the State Trading Corporation) must give a bond before warehousing goods (s.70), keep computerised accounts of receipts and releases reconciled with the Customs Management System with continuous online officer access (s.71, s.71A), and stack goods for examination, supply scales/labour, and pay duty on unauthorised removals or missing stock (s.72).
+- **Regime:** Every approved warehouse proprietor (except the Mauritius Ports Authority (s.70).
+- **Core principle:** The State Trading Corporation) must give a bond before warehousing goods (s.70), keep computerised accounts of receipts (s.70).
+- **Core principle:** Releases reconciled with the Customs Management System with continuous online officer access (s.71, s.71A).
+- **Duty and value:** Stack goods for examination, supply scales/labour, and pay duty on unauthorised removals or missing stock (s.72).
 {% endstreetRule %}
 
 {% why %}
-- **Section 70:** Section 70 states that the bond is given for the payment of the full duty, excise duty, and taxes due on any goods warehoused therein or for export.
-- **Section 72(a):** Section 72(a) states that stacking and arrangement must provide reasonable access for the purpose of examination of the packages.
-- **Section 71(1):** Section 71(1) states that the proper officer shall "enter the outcome of the verification in the Customs Management System operated by the Customs Department of the Authority".
-- **Section 71A(3):** Section 71A(3) states that proper officer shall "at all times have online access to the computerised records of the goods in the bonded warehouse, kept and maintained by the proprietor or occupier".
+- **s.70, statutory duty:** Section 70 states that the bond is given for the payment of the full duty, excise duty, and taxes due on any goods warehoused therein or for export.
+- **s.72(a), statutory duty:** Section 72(a) states that stacking and arrangement must provide reasonable access for the purpose of examination of the packages.
+- **s.71(1), statutory duty:** Section 71(1) states that the proper officer shall "enter the outcome of the verification in the Customs Management System operated by the Customs Department of the Authority".
+- **s.71A(3), statutory duty:** Section 71A(3) states that proper officer shall "at all times have online access to the computerised records of the goods in the bonded warehouse, kept and maintained by the proprietor or occupier".
 {% endwhy %}
 
 {% law "Customs Act", "s.70", "customs-act.txt" %}
@@ -136,7 +139,8 @@ the Director-General.
 
 ### What s.72 means
 
-- Every warehouse proprietor or occupier must keep goods stacked so officers have reasonable access to examine packages at all times, provide sufficient lighting and accurate scales and weights for Customs use, and supply all labour and materials for storing, examining, packing, marking, coopering, weighing, and stocktaking whenever the Director-General desires.
+- Every warehouse proprietor or occupier must keep goods stacked so officers have reasonable access to examine packages at all times, provide sufficient lighting and accurate scales and weights for Customs use.
+- Supply all labour and materials for storing, examining, packing, marking, coopering, weighing, and stocktaking whenever the Director-General desires.
 - They are also liable to pay duty, excise duty, and taxes on any warehoused goods removed without the Director-General's authority and on any goods not produced to an officer on demand unless accounted for to the Director-General's satisfaction.
 
 Officer can:
@@ -152,10 +156,10 @@ Officer cannot:
 Repealed by Finance Act 2015.
 
 {% limits %}
-- Under s.70, the bond requirement does not apply to the Mauritius Ports Authority or the State Trading Corporation.
-- Under s.71(2), the warehouse account is the basis for ascertaining and paying duty, excise duty, and taxes except where otherwise provided.
-- Under s.72(d), the proprietor or occupier is not liable under that paragraph for goods removed by authority of the Director-General or goods otherwise accounted for to the Director-General's satisfaction.
-- Section 73 is repealed by Finance Act 2015.
+- **Authority required:** Under s.70, the bond requirement does not apply to the Mauritius Ports Authority or the State Trading Corporation.
+- **Boundary:** Under s.71(2), the warehouse account is the basis for ascertaining and paying duty, excise duty, and taxes except where otherwise provided.
+- **Authority required:** Under s.72(d), the proprietor or occupier is not liable under that paragraph for goods removed by authority of the Director-General or goods otherwise accounted for to the Director-General's satisfaction.
+- **Boundary:** Section 73 is repealed by Finance Act 2015.
 {% endlimits %}
 
 {% recall %}

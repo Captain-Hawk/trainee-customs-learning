@@ -13,7 +13,7 @@ const GROUPS_PATH = path.join(ROOT, "src/_data/groups.json");
 const CHAPTER_PAGES_JSON = path.join(ROOT, "src/_data/chapterPdfPages.json");
 const UNITS_DIR = path.join(ROOT, "content/units");
 const PRINT_DIR = path.join(ROOT, "dist/print");
-const OUTPUT_PATH = path.join(PRINT_DIR, "aditees-learning-corner.pdf");
+const OUTPUT_PATH = path.join(PRINT_DIR, "customs-legislation-repository.pdf");
 const SITE_URL = (process.env.SITE_URL || "https://captain-hawk.github.io/trainee-customs-learning").replace(/\/$/, "");
 
 function escapeHtml(str) {
@@ -194,8 +194,8 @@ async function main() {
   const coverBuf = await renderPdfBuffer(
     page,
     `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>
-      <h1>Aditee's Learning Corner</h1>
-      <p class="meta">Customs curriculum for Trainee Customs Officers, Batch 2026 &middot; Printable edition</p>
+      <h1>Customs Legislation Repository</h1>
+      <p class="meta">Mauritius customs law, explained &middot; Printable edition</p>
       <p>Online edition: ${escapeHtml(SITE_URL)}</p>
       <div class="design-panel">
         <h2>How each unit works</h2>
@@ -210,7 +210,7 @@ async function main() {
       <h2>Chapters</h2>
       <ol style="list-style:none;padding-left:0;">${tocItems}</ol>
     </body></html>`,
-    "Aditee's Learning Corner — Printable Edition"
+    "Customs Legislation Repository — Printable Edition"
   );
   await appendBuf(fullPdf, coverBuf);
 
@@ -414,7 +414,7 @@ async function main() {
       <p>Units are short, each block holds one idea, and each chapter has its own colour, so working memory is not overloaded.</p>
       <p class="meta">Sweller, J., van Merrienboer, J. J. G., and Paas, F. (1998). Cognitive architecture and instructional design. Educational Psychology Review, 10(3), 251-296.</p>
     </body></html>`,
-    "How this was designed — Aditee's Learning Corner"
+    "How this was designed — Customs Legislation Repository"
   );
   await appendBuf(fullPdf, designBuf);
 
@@ -424,12 +424,12 @@ async function main() {
     page,
     `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>
       <div class="opener-band" style="background:#1d70b8;color:#ffffff;">
-        <p class="opener-label">Aditee's Learning Corner</p>
-        <h1 class="opener-title">Chapter summaries &middot; Aditee's Learning Corner</h1>
+        <p class="opener-label">Customs Legislation Repository</p>
+        <h1 class="opener-title">Chapter summaries &middot; Customs Legislation Repository</h1>
         <p class="opener-lead">Key points of every chapter, checked against the law as at 1 October 2026.</p>
       </div>
     </body></html>`,
-    "Chapter summaries — Aditee's Learning Corner"
+    "Chapter summaries — Customs Legislation Repository"
   );
   await appendBuf(summariesPdf, sumCoverBuf);
   for (const group of groups) {
@@ -452,7 +452,7 @@ async function main() {
   const qrBuf = await renderPdfBuffer(
     page,
     `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>${PRINT_STYLES}</style></head><body>${quickRefPdfHtml()}</body></html>`,
-    "Quick reference — Aditee's Learning Corner"
+    "Quick reference — Customs Legislation Repository"
   );
   await appendBuf(qrPdf, qrBuf);
   const qrPdfPath = path.join(PRINT_DIR, "quick-reference.pdf");
@@ -475,7 +475,7 @@ async function main() {
         <p class="meta">Statutory definitions checked against MRA copies dated 1 October 2026.</p>
         ${fullGlossHtml}
       </body></html>`,
-      "Glossary Appendix — Aditee's Learning Corner"
+      "Glossary Appendix — Customs Legislation Repository"
     );
     await appendBuf(fullPdf, fullGlossBuf);
   }

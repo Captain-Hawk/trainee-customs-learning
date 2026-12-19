@@ -20,19 +20,22 @@ sources:
 - **Situation:** During an inspection, officers find a still together with wash on unlicensed premises, and a licensed operator who had his licence revoked with immediate effect refuses to surrender the licence within 7 days and tears down the revocation notice posted on the premises.
 - **Question:** What evidentiary rules, offences, and penalties apply?
 ---answer---
-- **Answer:** Under Excise Act s.47(c), the presence of a still together with wash on any premises is evidence of unlawful distillation of excisable goods unless the contrary is proved.
-- **Basis:** Tearing down a revocation notice affixed under s.49(2)(c) is an offence under s.45(2)(g), and failing to surrender a revoked licence within 7 days of notification is an offence under s.49(7)–(8).
-- **Basis:** Where no specific penalty is provided, s.48(1) imposes a fine up to 50,000 rupees and up to 2 years' imprisonment, plus payment of any excise duty, customs duty, VAT, and licence fee due (s.48(2)).
-- **Basis:** If the licensee wishes to contest an immediate revocation, he has 14 days to submit written reasons for reinstatement (s.49(4)).
+- **Applying the law:** Under Excise Act s.47(c), the presence of a still together with wash on any premises is evidence of unlawful distillation of excisable goods unless the contrary is proved.
+- **Consequence:** Tearing down a revocation notice affixed under s.49(2)(c) is an offence under s.45(2)(g), and failing to surrender a revoked licence within 7 days of notification is an offence under s.49(7)–(8).
+- **Consequence:** Where no specific penalty is provided, s.48(1) imposes a fine up to 50,000 rupees and up to 2 years' imprisonment, plus payment of any excise duty, customs duty, VAT, and licence fee due (s.48(2)).
+- **Time limit:** If the licensee wishes to contest an immediate revocation, he has 14 days to submit written reasons for reinstatement (s.49(4)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Excise Act s.45 covers unauthorized entry to locked factories, false declarations, non-payment, and notice removal; claimants must prove a seizure was illegal (s.46); s.47 sets evidentiary rules for alcoholometers, factory goods, stills with wash, and Director-General certificates; default penalties are up to 50,000 rupees and 2 years plus unpaid duties/fees (s.48); the licensing authority may suspend, revoke, or cancel licences with 14-day representation rights (s.49); and Customs Act s.162 compounding applies to excise duty and MID levy (s.50).
+- **Duty and value:** Excise Act s.45 covers unauthorized entry to locked factories, false declarations, non-payment, and notice removal (s.45).
+- **Core principle:** Claimants must prove a seizure was illegal (s.46).
+- **Core principle:** S.47 sets evidentiary rules for alcoholometers, factory goods, stills with wash, and Director-General certificates (s.45).
+- **Core principle:** Default penalties are up to 50,000 rupees and 2 years plus unpaid duties/fees (s.48).
 {% endstreetRule %}
 
 {% why %}
-- **Section 49(2):** Section 49(2) states that authority shall "affix a notice of the revocation or cancellation in a conspicuous place of the licensed premises during a period of 14 days as from the date of the re".
-- **Purpose:** For s.45, s.46, s.47, s.48 and s.50, the Act does not state their purpose.
+- **s.49(2), statutory duty:** Section 49(2) states that authority shall "affix a notice of the revocation or cancellation in a conspicuous place of the licensed premises during a period of 14 days as from the date of the revocation or cancellation".
+- **Statutory aim:** For s.45, s.46, s.47, s.48 and s.50, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Excise Act", "s.45", "excise-act.txt" %}
@@ -65,8 +68,11 @@ shall commit an offence.
 
 ### What s.45 means
 
+- The licensing authority may suspend, revoke, or cancel licences with 14-day representation rights (s.49).
+- And Customs Act s.162 compounding applies to excise duty and MID levy (s.50).
 - Anyone other than an officer or police officer on duty who opens or enters a locked or sealed factory without lawful authority commits an offence.
-- Subsection (2) also makes it an offence to submit a materially false declaration or certificate, refuse to produce permits or s.24 records, fail to pay excise duty, unlawfully obtain a refund, mislead an officer, disobey a Director-General direction, remove or damage a s.49 suspension/revocation notice, or contravene any other provision of the Act.
+- Subsection (2) also makes it an offence to submit a materially false declaration or certificate, refuse to produce permits or s.24 records, fail to pay excise duty, unlawfully obtain a refund, mislead an officer, disobey a.
+- Director-General direction, remove or damage a s.49 suspension/revocation notice, or contravene any other provision of the Act.
 
 Officer can:
 - Refer for prosecution any person committing an offence under s.45(1) or s.45(2)(a)–(h) (s.45(1)–(2)).
@@ -222,7 +228,9 @@ authority.
 ### What s.49 means
 
 - The licensing authority can refuse to renew, suspend, revoke, or cancel an excise licence on any of 17 listed grounds—ranging from false application information and unpaid duties or licence fees to public-safety risks or unfit directors.
-- Normally, the authority must give written notice of reasons and allow 14 days for written representations, though it may act with immediate effect and give 14 days to seek reinstatement; it must affix a conspicuous notice on the premises (for 14 days on revocation/cancellation), no fee refund or compensation is payable, a suspended licence can only be reinstated once the reason ceases to exist, and a revoked or cancelled licence must be surrendered within 7 days (failure to surrender is an offence).
+- Normally, the authority must give written notice of reasons and allow 14 days for written representations, though it may act with immediate effect and give 14 days to seek reinstatement.
+- It must affix a conspicuous notice on the premises (for 14 days on revocation/cancellation), no fee refund or compensation is payable, a suspended licence can only be reinstated once the reason ceases to exist.
+- A revoked or cancelled licence must be surrendered within 7 days (failure to surrender is an offence).
 
 Officer can:
 - Affix (for the licensing authority) a conspicuous notice of suspension or a 14-day notice of revocation/cancellation on the licensed premises, and refer non-surrender after 7 days as an offence (s.49(2)(b)–(c), (7)–(8)).
@@ -249,11 +257,12 @@ Officer cannot:
 - Cannot compound excise duty or MID levy offences outside the requirements of Customs Act s.162 (s.50).
 
 {% limits %}
-- Under s.47(a), an alcoholometer reading is not accepted in evidence unless it agrees with the standard alcoholometer kept at the Director-General's Office.
-- Under s.49(3)–(4), the licensee must be given written reasons and 14 days to submit written reasons against the proposed action (or for reinstatement where action takes immediate effect).
-- Under s.49(5), a suspended licence shall not be reinstated unless the reason for suspension has ceased to exist.
-- Under s.49(6), no refund of licence fee or compensation is payable on suspension, revocation, or cancellation.
-- Under s.49(7), a revoked or cancelled licence must be surrendered within 7 days of notification.
+- **Authority required:** Under s.47(a), an alcoholometer reading is not accepted in evidence unless it agrees with the standard alcoholometer kept at the Director-General's Office.
+- **Time limit:** Under s.49(3)–(4), the licensee must be given written reasons and 14 days to submit written reasons against the proposed action (or for reinstatement where action takes immediate effect).
+- **Boundary:** Under s.49(5), a suspended licence shall not be reinstated unless the reason for suspension has ceased to exist.
+- **Boundary:** Under s.49(6), no refund of licence fee or compensation is payable on suspension, revocation, or cancellation.
+- **Time limit:** Under s.49(7), a revoked or cancelled licence must be surrendered within 7 days of notification.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

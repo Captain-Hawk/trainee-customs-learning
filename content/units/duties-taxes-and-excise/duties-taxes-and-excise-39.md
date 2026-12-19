@@ -13,21 +13,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A civil service officer holding a substantive appointment in a grade listed in Annex II of Volume 1 of the PRB Report 2026—who has not opted for the monthly car allowance—applies for a first-time concession on a 2-year-old 1,350 c.c.
-- **Detail:** motor car under Part IA Sub-Part B item 5(a)(1)(a).
+- **Key facts:** motor car under Part IA Sub-Part B item 5(a)(1)(a).
 - **Question:** What amount of concession applies, and how often may it be granted?
 ---answer---
-- **Answer:** Under Part IA, Sub-Part B, item 5(a)(1)(a), the officer qualifies for a concession of 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher, on a motor car not more than 4 years old with an engine capacity not exceeding 1,400 c.c.
-- **Basis:** or 150 kW (First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a)).
-- **Basis:** This concession is granted not more than once in every 7 years, with replacement permitted where the Director-General is satisfied that the car is damaged in an accident and is a total loss (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
+- **Applying the law:** Under Part IA, Sub-Part B, item 5(a)(1)(a), the officer qualifies for a concession of 70 per cent of the excise duty payable on the motor car or 175,000 rupees, whichever is higher, on a motor car not more than 4 years old with an engine capacity not exceeding 1,400 c.c (FIRST SCHEDULE).
+- **Legal outcome:** or 150 kW (First Schedule, Part IA, Sub-Part B, item 5(a)(1)(a)).
+- **Time limit:** This concession is granted not more than once in every 7 years, with replacement permitted where the Director-General is satisfied that the car is damaged in an accident and is a total loss (First Schedule, Part IA, Sub-Part B, item 5(a)(1)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Part IA Sub-Part B expresses concessions as an "AMOUNT OF CONCESSION" (a percentage or rupee cap off the excise duty payable) rather than a net rate; verify PRB Report 2026 eligibility, non-election of the monthly car allowance, vehicle age, engine cap, and renewal interval before approving clearance.
+- **Core principle:** Part IA Sub-Part B expresses concessions as an "AMOUNT OF CONCESSION" (a percentage or rupee cap off the (FIRST SCHEDULE).
+- **Duty and value:** Excise duty payable) rather than a net rate (FIRST SCHEDULE).
+- **Movement:** Verify PRB Report 2026 eligibility, non-election of the monthly car allowance, vehicle age, engine cap (FIRST SCHEDULE).
+- **Core principle:** Renewal interval before approving clearance (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** Sub-Part B opens by defining "PRB Report 2003", "PRB Report 2008", "PRB Report 2013", and "PRB Report 2026" so that public-sector motor-vehicle concessions can be tied directly to Pay Research Bureau salary and grading structures.
-- **Purpose:** No other statutory purpose is stated in the Schedule.
+- **Statutory aim:** Sub-Part B opens by defining "PRB Report 2003", "PRB Report 2008", "PRB Report 2013", and "PRB Report 2026" so that public-sector motor-vehicle concessions can be tied directly to Pay Research Bureau salary and grading structures.
+- **Statutory aim:** No other statutory purpose is stated in the Schedule.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}
@@ -38,7 +41,9 @@ Note: All information in red is being implemented as administrative measures pen
 
 ### What FIRST SCHEDULE means
 
-- Items 1 to 15 of Part IA, Sub-Part B set out two groups of amount-based concessions (labelled "AMOUNT OF CONCESSION" in the Schedule's final column): first, time-bound bonded-warehouse and clearance concessions for motor vehicles (items 1 to 4); and second, PRB Report 2026 motor-car and double-cab concessions for employees of the civil service, parastatal and statutory bodies, local authorities, the Rodrigues Regional Assembly, private secondary schools, judges, Permanent Secretaries, and retiring or university-degree officers (items 5 to 15).
+- Items 1 to 15 of Part IA, Sub-Part B set out two groups of amount-based concessions (labelled "AMOUNT OF CONCESSION" in the Schedule's final column): first, time-bound bonded-warehouse and clearance concessions for motor vehicles (items 1 to 4).
+- And second, PRB Report 2026 motor-car and double-cab concessions for employees of the civil service, parastatal and statutory bodies, local authorities, the Rodrigues Regional Assembly, private secondary schools, judges, Permanent Secretaries.
+- Retiring or university-degree officers (items 5 to 15).
 
 | Item No. | Body, organisation or person | Rate of excise duty |
 |---|---|---|
@@ -69,9 +74,9 @@ Officer cannot:
 - Cannot grant a PRB Report 2026 car concession under items 5, 6, 13, 14, or 15 to an officer who has opted for the monthly car allowance in lieu of duty concession or exemption (First Schedule, Part IA, Sub-Part B, items 5, 6, 13–15).
 
 {% limits %}
-- Items 1 to 4 were tied to historical clearance windows (before 30 June 2021 for items 1–2; 1 July 2023 to 30 June 2024 for items 3–4) and cannot be applied outside those dates.
-- Under items 9 and 10, both the initial private-use car exemption and any accident total-loss replacement require approval of the High-Powered Committee.
-- Under item 12, the once-only concession requires the approval of the Ministry of Public Service and Administrative Reforms (MPSAR).
+- **Boundary:** Items 1 to 4 were tied to historical clearance windows (before 30 June 2021 for items 1–2; 1 July 2023 to 30 June 2024 for items 3–4) and cannot be applied outside those dates.
+- **Boundary:** Under items 9 and 10, both the initial private-use car exemption and any accident total-loss replacement require approval of the High-Powered Committee.
+- **Boundary:** Under item 12, the once-only concession requires the approval of the Ministry of Public Service and Administrative Reforms (MPSAR).
 {% endlimits %}
 
 {% recall %}

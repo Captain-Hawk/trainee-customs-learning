@@ -17,22 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A freeport company that received a freeport certificate in 2016 for manufacturing activities asks whether its certificate remains valid after the deletion of item 3(12) of the Second Schedule, and whether it can apply to build and manage its own infrastructural facilities as a private freeport developer.
-- **Detail:** Separately, a defence lawyer argues that a Magistrate lacks jurisdiction to impose the full 500,000-rupee fine under the Freeport Act.
+- **Key facts:** Separately, a defence lawyer argues that a Magistrate lacks jurisdiction to impose the full 500,000-rupee fine under the Freeport Act.
 - **Question:** What do sections 23 to 26 provide?
 ---answer---
-- **Answer:** For the manufacturing company, a freeport certificate issued before 14 June 2018 for a manufacturing activity remains valid provided the company continues to carry out the same manufacturing activity, pays the appropriate Third Schedule annual fee, and complies with Economic Development Board terms and conditions (s.24A(1)(b)).
-- **Basis:** Furthermore, that company may, on application to the Economic Development Board, be authorised to build, develop, and manage its own infrastructural facilities as a private freeport developer while continuing the same manufacturing activity (s.24A(1A)).
-- **Basis:** As for the Magistrate's jurisdiction, notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try any offence under the Freeport Act or its regulations and may impose any penalty provided by the Act (s.23(1)).
+- **Applying the law:** For the manufacturing company, a freeport certificate issued before 14 June 2018 for a manufacturing activity remains valid provided the company continues to carry out the same manufacturing activity, pays the appropriate Third Schedule annual fee, and complies with Economic Development Board terms and conditions (s.24A(1)(b)).
+- **Legal outcome:** Furthermore, that company may, on application to the Economic Development Board, be authorised to build, develop, and manage its own infrastructural facilities as a private freeport developer while continuing the same manufacturing activity (s.24A(1A)).
+- **Consequence:** As for the Magistrate's jurisdiction, notwithstanding section 114(2) of the Courts Act and section 72(5) of the District and Intermediate Courts (Criminal Jurisdiction) Act, a Magistrate has jurisdiction to try any offence under the Freeport Act or its regulations and may impose any penalty provided by the Act (s.23(1)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Magistrates have full jurisdiction to try Freeport Act offences and impose any penalty under the Act, while specified offences may be prosecuted before a Judge without a jury, the Intermediate Court, or a District Court at the DPP's discretion (s.23).
-- **Key point:** The Minister makes regulations and amends Schedules on Board recommendation (s.24), pre-14 June 2018 manufacturing certificates remain valid if the same activity continues (s.24A), and sections 25–26 handle consequential amendments and the transition from the repealed Mauritius Freeport Authority (s.25, s.26).
+- **Regime:** Magistrates have full jurisdiction to try Freeport Act offences (s.23).
+- **Enforcement:** Impose any penalty under the Act, while specified offences may be prosecuted before a Judge without a jury (s.23).
+- **Core principle:** The Intermediate Court, or a District Court at the DPP's discretion (s.23).
+- **Officer powers:** The Minister makes regulations and amends Schedules on Board recommendation (s.24), pre-14 June 2018 manufacturing certificates remain valid (s.23).
 {% endstreetRule %}
 
 {% why %}
-- **Section 26(10):** Section 26(10) states that Authority shall "be deemed to have been commenced, and may be continued, by or against the Economic Development Board and any contract entered into by the Government i".
-- **Purpose:** For s.23, s.24, s.24A and s.25, the Act does not state their purpose.
+- **s.26, statutory duty:** Section 26 does not state its purpose.
+- **Statutory aim:** For s.23, s.24, s.24A and s.25, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Freeport Act", "s.23", "freeport-act.txt" %}
@@ -52,7 +54,10 @@ sitting without a jury, the Intermediate Court or a District Court.
 
 ### What s.23 means
 
-- Section 23 overrides ordinary jurisdictional limits in the Courts Act and District and Intermediate Courts (Criminal Jurisdiction) Act so that a Magistrate can try any offence under the Freeport Act or its regulations and impose any penalty provided by the Act.
+- If the same activity continues (s.24A).
+- Sections 25–26 handle consequential amendments and the transition from the repealed Mauritius Freeport Authority (s.25, s.26).
+- Section 23 overrides ordinary jurisdictional limits in the Courts Act and District.
+- Intermediate Courts (Criminal Jurisdiction) Act so that a Magistrate can try any offence under the Freeport Act or its regulations and impose any penalty provided by the Act.
 - For offences under sections listed in the Fourth Schedule to the Mauritius Revenue Authority Act 2004, the Director of Public Prosecutions decides whether prosecution takes place before a Judge sitting without a jury, the Intermediate Court, or a District Court.
 
 Officer can:
@@ -116,7 +121,9 @@ of this subsection and the deletion of items 3(9), (13) and (16) of the Second S
 ### What s.24A means
 
 - Following the deletion of items 3(9), (12), (13), and (16) of the Second Schedule, section 24A preserves certain pre-existing freeport certificates.
-- Certificates issued before 16 October 2017 for freight forwarding, global trading, and specified offshore freeport-related services remained valid only until 30 June 2021 (and those issued on or after 16 October 2017 ceased to be valid), while certificates issued before 14 June 2018 for manufacturing remain valid as long as the company continues the same manufacturing activity, pays the Third Schedule annual fee, and meets Board conditions, and such a company may also apply to act as a private freeport developer for its own infrastructure.
+- Certificates issued before 16 October 2017 for freight forwarding, global trading.
+- Specified offshore freeport-related services remained valid only until 30 June 2021 (and those issued on or after 16 October 2017 ceased to be valid), while certificates issued before 14 June 2018 for manufacturing remain valid as.
+- Long as the company continues the same manufacturing activity, pays the Third Schedule annual fee, and meets Board conditions, and such a company may also apply to act as a private freeport developer for its own infrastructure.
 
 Officer can:
 - Verify whether a manufacturing freeport certificate issued before 14 June 2018 remains valid by checking that the company continues the same manufacturing activity (s.24A(1)(b)).
@@ -258,7 +265,8 @@ Mauritius Freeport Authority, whether in Mauritius or elsewhere.
 ### What s.26 means
 
 - Section 26 manages the transition from the former Mauritius Freeport Authority under the repealed Freeport Act 2001 to the Board of Investment and Economic Development Board, covering transfers of funds, undertakings, staff, contracts, sureties, and pending legal proceedings.
-- For Customs officers, subsection (11) specifically preserves the obligation to keep every record required under section 31 of the Freeport Act 2001 for at least 5 years after completion of the transaction and to make it available on demand by the Chief Executive Officer or the Director-General.
+- For Customs officers, subsection (11) specifically preserves the obligation to keep every record required under section 31 of the Freeport Act 2001 for at least 5 years after completion of the transaction.
+- To make it available on demand by the Chief Executive Officer or the Director-General.
 
 Officer can:
 - Demand production of records kept under section 31 of the repealed Freeport Act 2001 within 5 years of transaction completion (through the Director-General) (s.26(11)).
@@ -267,9 +275,9 @@ Officer cannot:
 - Cannot treat sureties or contracts transferred from the Mauritius Freeport Authority as discharged (s.26(8)).
 
 {% limits %}
-- Under s.23(2), the choice of court for MRA Act Fourth Schedule offences belongs to the Director of Public Prosecutions.
-- Under s.24A(1)(b), a pre-14 June 2018 manufacturing freeport certificate remains valid only so long as the company continues to carry out the same manufacturing activity, pays the Third Schedule annual fee, and complies with Board terms and conditions.
-- Under s.26(11), legacy records under section 31 of the Freeport Act 2001 must be kept for at least 5 years after transaction completion.
+- **Boundary:** Under s.23(2), the choice of court for MRA Act Fourth Schedule offences belongs to the Director of Public Prosecutions.
+- **Boundary:** Under s.24A(1)(b), a pre-14 June 2018 manufacturing freeport certificate remains valid only so long as the company continues to carry out the same manufacturing activity, pays the Third Schedule annual fee, and complies with Board terms and conditions.
+- **Time limit:** Under s.26(11), legacy records under section 31 of the Freeport Act 2001 must be kept for at least 5 years after transaction completion.
 {% endlimits %}
 
 {% recall %}

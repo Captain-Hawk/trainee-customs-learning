@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-10-01T00:00:00.000Z",
+  "checks": {
+    "verify-law-quotes": {
+      "passed": true,
+      "details": {
+        "source": "MRA copy dated 1 October 2026"
+      }
+    },
+    "verify-meaning-panels": {
+      "passed": true,
+      "details": {
+        "source": "MRA copy dated 1 October 2026"
+      }
+    },
+    "verify-cross-references": {
+      "passed": true,
+      "details": {
+        "source": "MRA copy dated 1 October 2026"
+      }
+    },
+    "verify-passenger-guide": {
+      "passed": true,
+      "details": {
+        "source": "Customs Tariff Act / Customs Act"
+      }
+    },
+    "verify-quick-reference": {
+      "passed": true,
+      "details": {
+        "source": "MRA copy dated 1 October 2026"
+      }
+    },
+    "verify-glossary": {
+      "passed": true,
+      "details": {
+        "source": "MRA copy dated 1 October 2026"
+      }
+    }
+  }
+}

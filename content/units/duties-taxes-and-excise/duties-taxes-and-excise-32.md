@@ -17,20 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** Two licensed bottlers of liquor want to share a single liquor depot and operate their bottling lines side by side on the same afternoon to clear a backlog of imported bulk whisky.
-- **Detail:** One bottler also submits a completed bottling return signed only by the bottler, without an officer's countersignature.
-- **Detail:** An officer inspects the liquor depot.
+- **Parties:** One bottler also submits a completed bottling return signed only by the bottler, without an officer's countersignature.
+- **Parties:** An officer inspects the liquor depot.
 ---answer---
-- **Answer:** Under Excise Regulations reg.92(a)–(c), two or more bottlers of liquor may use the same liquor depot only if separate licences are issued to them, the depot is used by only one bottler at any one time, and they comply with conditions determined by the Director-General—so operating side by side at the same time is prohibited.
-- **Basis:** Under reg.91, the bottling return submitted to the Director-General upon completing a consignment or type of liquor must be signed by the bottler and countersigned by an officer.
+- **Applying the law:** Under Excise Regulations reg.92(a)–(c), two or more bottlers of liquor may use the same liquor depot only if separate licences are issued to them, the depot is used by only one bottler at any one time, and they comply with conditions determined by the Director-General—so operating side by side at the same time is prohibited.
+- **Legal outcome:** Under reg.91, the bottling return submitted to the Director-General upon completing a consignment or type of liquor must be signed by the bottler and countersigned by an officer.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Bulk imported or purchased liquor may only be bottled in a liquor depot or bonded warehouse (reg.88) kept under both Customs and manufacturer locks (reg.89), with separate register entries per consignment and liquor type (reg.90), officer-countersigned completion returns (reg.91), and shared depot use restricted to one separately licensed bottler at a time (reg.92).
+- **Regime:** Bulk imported or purchased liquor may only be bottled in a liquor depot or bonded warehouse (reg.88) kept (reg.88).
+- **Core principle:** Under both Customs and manufacturer locks (reg.89), with separate register entries per consignment (reg.88).
+- **Core principle:** Liquor type (reg.90), officer-countersigned completion returns (reg.91).
+- **Core principle:** Shared depot use restricted to one separately licensed bottler at a time (reg.92).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 88 to 92.
-- **Purpose:** Their direct effect is to restrict bulk liquor bottling to secured premises, enforce dual-lock control, mandate consignment-level registers and countersigned returns, and regulate shared liquor depots.
+- **Statutory aim:** Their direct effect is to restrict bulk liquor bottling to secured premises, enforce dual-lock control, mandate consignment-level registers and countersigned returns, and regulate shared liquor depots.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.88", "excise-regulations.txt" %}
@@ -114,7 +117,8 @@ may determine in that behalf.
 
 ### What reg.92 means
 
-- Two or more bottlers of liquor may share a single liquor depot, provided three conditions are all satisfied: each bottler holds a separate licence, only one bottler uses the depot at any given time, and all bottlers comply with any conditions determined by the Director-General.
+- Two or more bottlers of liquor may share a single liquor depot.
+- Provided three conditions are all satisfied: each bottler holds a separate licence, only one bottler uses the depot at any given time, and all bottlers comply with any conditions determined by the Director-General.
 - Simultaneous use by multiple bottlers is prohibited.
 
 Officer can:
@@ -124,10 +128,11 @@ Officer cannot:
 - Cannot allow two or more bottlers to use a shared liquor depot at the same time (reg.92(b)).
 
 {% limits %}
-- Under reg.88, bulk liquor may only be bottled in a liquor depot or bonded warehouse.
-- Under reg.89, a liquor depot containing bulk liquor must be under both Customs locks and the manufacturer's locks.
-- Under reg.91, the bottling return must be signed by the bottler and countersigned by an officer.
-- Under reg.92(b), a shared liquor depot may be used by only one bottler at any one time.
+- **Boundary:** Under reg.88, bulk liquor may only be bottled in a liquor depot or bonded warehouse.
+- **Boundary:** Under reg.89, a liquor depot containing bulk liquor must be under both Customs locks and the manufacturer's locks.
+- **Boundary:** Under reg.91, the bottling return must be signed by the bottler and countersigned by an officer.
+- **Boundary:** Under reg.92(b), a shared liquor depot may be used by only one bottler at any one time.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

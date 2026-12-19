@@ -17,23 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A cargo handler stacks transhipment crates mixed together with local Mauritius cargo, while an importer sends a written notice abandoning a consignment of spoiled goods and asks Customs to pay for disposal.
-- **Detail:** Meanwhile, a contracted auction company removes unclaimed goods under section 61 for a first-time public auction and wants to accept a bid equal to 40% of the goods' value plus duty, excise duty, and taxes without asking the Comptroller, and plans to remit the net proceeds 10 days after the sale.
+- **Amounts involved:** Meanwhile, a contracted auction company removes unclaimed goods under section 61 for a first-time public auction and wants to accept a bid equal to 40% of the goods' value plus duty, excise duty, and taxes without asking the Comptroller, and plans to remit the net proceeds 10 days after the sale.
 - **Question:** What rules apply?
 ---answer---
-- **Answer:** Under Customs Regulations reg.34(3), transhipment cargo or cargo marked for another port must be stacked separate from any cargo for Mauritius.
-- **Basis:** Under reg.35(1)–(2), once the importer informs the Comptroller in writing without delay with full particulars, the goods are deemed abandoned and must be destroyed or disposed of in the presence of an officer at the expense of the owner.
-- **Basis:** Under reg.35A(8)(a) and (9), the lowest selling price at a first-time auction cannot be less than 50% of the value of the goods together with duty, excise duty, and taxes (plus administrative charges) unless the Comptroller approves a lower price.
-- **Basis:** Under reg.35A(12)(a), the contracted company must pay the net proceeds to the Comptroller not later than 7 days after the sale.
+- **Applying the law:** Under Customs Regulations reg.34(3), transhipment cargo or cargo marked for another port must be stacked separate from any cargo for Mauritius.
+- **Legal outcome:** Under reg.35(1)–(2), once the importer informs the Comptroller in writing without delay with full particulars, the goods are deemed abandoned and must be destroyed or disposed of in the presence of an officer at the expense of the owner.
+- **Legal limit:** Under reg.35A(8)(a) and (9), the lowest selling price at a first-time auction cannot be less than 50% of the value of the goods together with duty, excise duty, and taxes (plus administrative charges) unless the Comptroller approves a lower price.
+- **Time limit:** Under reg.35A(12)(a), the contracted company must pay the net proceeds to the Comptroller not later than 7 days after the sale.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Human remains may be landed and removed without entry or examination on production of a Ministry of Health permit (reg.32), landed cargo must be stacked by marks with transhipment cargo kept separate (reg.34), and abandoned goods are destroyed or disposed of before an officer at the owner's expense (reg.35).
-- **Key point:** Contracted auction companies selling goods under s.61, s.77, or s.144 must follow joint survey, security, minimum reserve-price (50%/25%/2%), and 7-day remittance rules (reg.35A), while s.70 warehouse bonds require at least one adequate surety (reg.35B).
+- **Core principle:** Human remains may be landed (reg.32).
+- **Records and entries:** Removed without entry or examination on production of a Ministry of Health permit (reg.32), landed cargo must be (reg.32).
+- **Core principle:** Stacked by marks with transhipment cargo kept separate (reg.34).
+- **Core principle:** Abandoned goods are destroyed or disposed of before an officer at the owner's expense (reg.35).
 {% endstreetRule %}
 
 {% why %}
-- **Regulation 35A(1):** Regulation 35A(1) states that the Comptroller shall "have due regard to the bid which presents the best prospects for maximum return from the sale".
-- For reg.32, reg.34, reg.35 and reg.35B, the Regulations do not state their purpose.
+- **reg.35A(1), statutory duty:** Regulation 35A(1) states that the Comptroller shall "have due regard to the bid which presents the best prospects for maximum return from the sale".
+- **Statutory silence:** For reg.32, reg.34, reg.35 and reg.35B, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.32", "customs-regulations.txt" %}
@@ -45,6 +47,8 @@ Permanent Secretary of the Ministry of Health.
 
 ### What reg.32 means
 
+- Contracted auction companies selling goods under s.61, s.77, or s.144 must follow joint survey, security, minimum reserve-price (50%/25%/2%) (reg.32).
+- 7-day remittance rules (reg.35A), while s.70 warehouse bonds require at least one adequate surety (reg.35B).
 - Packages containing corpses, human remains, or cremated remains do not require a Customs entry or physical examination to be landed and removed.
 - The only requirement is producing a permit from the Permanent Secretary of the Ministry of Health.
 
@@ -162,8 +166,10 @@ the award of contracts for the sale of goods.
 ### What reg.35A means
 
 - To sell goods under section 61, 77, or 144 of the Act, the Comptroller may invite public tenders from Mauritius-registered companies and award a contract to the bid offering the best prospects for maximum return.
-- The contracted company removes and warehouses the goods under Customs control after a joint signed survey in 2 originals with the proper officer, furnishes security, appoints a sworn auctioneer, and must remit net proceeds and a certified sales summary within 7 days after the sale.
-- Minimum reserve prices for public auction or public tender are 50% (first time), 25% (second time), and 2% (third time) of value plus duty, excise duty, taxes, and administrative charges, and no sale below those minimums is allowed without the Comptroller's approval; for public tenders, the Director-General must set up a tender committee.
+- The contracted company removes and warehouses the goods under Customs control after a joint signed survey in 2 originals with the proper officer, furnishes security, appoints a sworn auctioneer.
+- Must remit net proceeds and a certified sales summary within 7 days after the sale.
+- Minimum reserve prices for public auction or public tender are 50% (first time), 25% (second time), and 2% (third time) of value plus duty, excise duty, taxes.
+- Administrative charges, and no sale below those minimums is allowed without the Comptroller's approval; for public tenders, the Director-General must set up a tender committee.
 
 Officer can:
 - Conduct a joint survey with the contracted company on removal of goods and retain one signed and dated original list (reg.35A(5)).
@@ -192,10 +198,11 @@ Officer cannot:
 - Cannot accept a section 70 bond lacking at least one adequate surety or in a form not approved by the Director-General (reg.35B(1)–(2)).
 
 {% limits %}
-- Under reg.32, landing and removal of corpses or human remains without entry or examination requires production of a permit from the Permanent Secretary of the Ministry of Health.
-- Under reg.35(2), abandoned goods must be destroyed or disposed of in the presence of an officer and at the owner's expense.
-- Under reg.35A(8)–(9), minimum selling prices are 50% (first), 25% (second), and 2% (third) of value plus duty, excise duty, taxes, and administrative charges, and lower sales require the Comptroller's approval.
-- Under reg.35A(11)–(12), physical stocktaking is at reasonable times at the company's expense, and net proceeds plus the certified sales list are due not later than 7 days after the sale.
+- **Boundary:** Under reg.32, landing and removal of corpses or human remains without entry or examination requires production of a permit from the Permanent Secretary of the Ministry of Health.
+- **Boundary:** Under reg.35(2), abandoned goods must be destroyed or disposed of in the presence of an officer and at the owner's expense.
+- **Boundary:** Under reg.35A(8)–(9), minimum selling prices are 50% (first), 25% (second), and 2% (third) of value plus duty, excise duty, taxes, and administrative charges, and lower sales require the Comptroller's approval.
+- **Time limit:** Under reg.35A(11)–(12), physical stocktaking is at reasonable times at the company's expense, and net proceeds plus the certified sales list are due not later than 7 days after the sale.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

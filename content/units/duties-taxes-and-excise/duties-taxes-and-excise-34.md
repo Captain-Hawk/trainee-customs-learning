@@ -17,21 +17,23 @@ sources:
 
 {% floorCase %}
 - **Situation:** During an inspection of a retail supermarket, an officer finds bottles of spirits listed in the Twelfth Schedule on sale without excise stamps.
-- **Detail:** The store owner claims they were bought from a local supplier and should not be seized.
-- **Detail:** Meanwhile, a local brewer applies for excise stamps 30 days before manufacturing and fails to return 500 stamps accounted as spoiled during the last four calendar quarters.
-- **Detail:** An officer checks the rules.
+- **Key facts:** The store owner claims they were bought from a local supplier and should not be seized.
+- **Amounts involved:** Meanwhile, a local brewer applies for excise stamps 30 days before manufacturing and fails to return 500 stamps accounted as spoiled during the last four calendar quarters.
+- **Parties:** An officer checks the rules.
 ---answer---
-- **Answer:** Under Excise Regulations reg.99B(1), no person may in the course of business sell or transfer Twelfth Schedule excisable goods unless affixed with an excise stamp issued under reg.99C(3), and under reg.99B(3), unstamped Twelfth Schedule goods (outside reg.99A(3) exemptions) are presumed manufactured or imported without payment of duty, excise duty, and taxes unless the contrary is proved, and are liable to seizure and forfeiture.
-- **Basis:** For the brewer, reg.99C(1) requires applying for excise stamps not later than 60 days prior to manufacture or importation, and under reg.99C(5)(b), spoiled or damaged stamps not returned to the Director-General are deemed used and attract duty, excise duty, and taxes at the highest rate over the last 4 calendar quarters (subject to a possible up to 1 per cent allowance under reg.99C(5)(d)).
+- **Applying the law:** Under Excise Regulations reg.99B(1), no person may in the course of business sell or transfer Twelfth Schedule excisable goods unless affixed with an excise stamp issued under reg.99C(3), and under reg.99B(3), unstamped Twelfth Schedule goods (outside reg.99A(3) exemptions) are presumed manufactured or imported without payment of duty, excise duty, and taxes unless the contrary is proved, and are liable to seizure and forfeiture.
+- **Time limit:** For the brewer, reg.99C(1) requires applying for excise stamps not later than 60 days prior to manufacture or importation, and under reg.99C(5)(b), spoiled or damaged stamps not returned to the Director-General are deemed used and attract duty, excise duty, and taxes at the highest rate over the last 4 calendar quarters (subject to a possible up to 1 per cent allowance under reg.99C(5)(d)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Consumers may only buy rum or compounded spirits from licensed retailers (reg.98), retailers face strict age-18, disorderly-person, adjoining-room, and health bans (reg.99), Twelfth Schedule goods must bear MRA excise stamps unless exempt or else face seizure and forfeiture (reg.99A–99B), and manufacturers or importers must apply 60 days ahead and return spoiled stamps or pay highest-rate duty at quarterly stocktaking (reg.99C).
+- **Core principle:** Consumers may only buy rum or compounded spirits from licensed retailers (reg.98), retailers face strict age-18, disorderly-person, adjoining-room (reg.98).
+- **Duty and value:** Health bans (reg.99), Twelfth Schedule goods must bear MRA excise stamps unless exempt or else face seizure and forfeiture (reg.99A–99B).
+- **Duty and value:** Manufacturers or importers must apply 60 days ahead and return spoiled stamps or pay highest-rate duty at quarterly stocktaking (reg.99C).
 {% endstreetRule %}
 
 {% why %}
-- **Regulation 99C(5):** Regulation 99C(5) states that it applies "For the purpose of sub subparagraph (i), the allowance shall be applied on product basis referred to in subparagraph (b)".
-- For reg.98, reg.99, reg.99A and reg.99B, the Regulations do not state their purpose.
+- **reg.99C, statutory duty:** Regulation 99C does not state its purpose.
+- **Statutory silence:** For reg.98, reg.99, reg.99A and reg.99B, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.98", "excise-regulations.txt" %}
@@ -76,7 +78,8 @@ disease.
 ### What reg.99 means
 
 - Licensed retailers cannot sell liquor, rum, local rum, or compounded spirits to anyone under 18, and on-premises licensees cannot admit anyone under 18 unless they hold a Hotel, Boarding House, Restaurant, or Restaurant (Extension) licence.
-- Retailers also must not admit or keep drunk, violent, quarrelsome, disorderly, or unauthorised persons, must not sell, store, or allow consumption of spirits in any room giving direct or indirect access to licensed premises, and must not employ anyone suffering from an infectious or communicable disease.
+- Retailers also must not admit or keep drunk, violent, quarrelsome, disorderly, or unauthorised persons, must not sell, store, or allow consumption of spirits in any room giving direct or indirect access to licensed premises.
+- Must not employ anyone suffering from an infectious or communicable disease.
 
 Officer can:
 - Enforce the under-18 sale ban, the under-18 admission ban (outside the four hospitality licence exceptions), the ban on drunk or disorderly persons, the adjoining access-room ban, and the infectious-disease employment ban (reg.99(1)–(5)).
@@ -120,7 +123,8 @@ and a serial number by which it can be identified;
 ### What reg.99A means
 
 - For section 25(2)(d) of the Excise Act, excisable goods listed in the Twelfth Schedule cannot be manufactured in or imported into Mauritius unless affixed with an excise stamp in the manner specified in Column 2 of that Schedule.
-- Seven exemptions apply under paragraph (3)—including exports, ship's stores, freeport entries, duty-free shops, Deferred Duty and Tax Scheme shops, diplomatic imports/deliveries, and non-sale passenger imports under items E8 and E9—and paragraph (4) sets out the mandatory security features every stamp must carry.
+- Seven exemptions apply under paragraph (3)—including exports, ship's stores, freeport entries, duty-free shops, Deferred Duty and Tax Scheme shops, diplomatic imports/deliveries.
+- Non-sale passenger imports under items E8 and E9—and paragraph (4) sets out the mandatory security features every stamp must carry.
 
 Officer can:
 - Require Twelfth Schedule excisable goods manufactured in or imported into Mauritius to bear properly affixed, compliant MRA excise stamps unless one of the seven reg.99A(3) exemptions applies (reg.99A(1)–(4)).
@@ -154,7 +158,8 @@ and forfeiture.
 
 ### What reg.99B means
 
-- Nobody may sell or otherwise transfer Twelfth Schedule excisable goods in the course of business unless they bear an excise stamp issued under regulation 99C(3) (paragraph (2) provided a transitional period ending 30 June 2021 for specified stock held on 2 February 2020).
+- Nobody may sell or otherwise transfer Twelfth Schedule excisable goods in the course of business unless they bear an excise stamp issued under regulation 99C(3) (paragraph (2) provided a transitional period ending 30 June 2021 for.
+- Specified stock held on 2 February 2020).
 - Subject to the exemptions in regulation 99A(3), any unstamped Twelfth Schedule goods are legally presumed to have been manufactured or imported without payment of duty, excise duty, and taxes—unless the contrary is proved—and are liable to seizure and forfeiture.
 
 Officer can:
@@ -219,7 +224,10 @@ product basis referred to in subparagraph (b).
 ### What reg.99C means
 
 - Manufacturers and importers of Twelfth Schedule goods must apply to buy excise stamps at least 60 days before manufacture or importation, pay the Twelfth Schedule Column 3 fee within the approval letter's deadline, and receive the stamps upon payment.
-- Any spoiled or damaged stamps must be returned; the Director-General conducts a quarterly stocktaking, and any spoiled or damaged stamps not returned are deemed used and charged duty, excise duty, and taxes at the highest rate over the last 4 calendar quarters (computed within 15 days after every fourth calendar quarter), though the Director-General may grant a product-basis allowance of up to 1 per cent of stamps used over those 4 quarters.
+- Any spoiled or damaged stamps must be returned.
+- The Director-General conducts a quarterly stocktaking, and any spoiled or damaged stamps not returned are deemed used and charged duty, excise duty.
+- Taxes at the highest rate over the last 4 calendar quarters (computed within 15 days after every fourth calendar quarter), though the Director-General may grant a product-basis allowance of up to 1 per cent of stamps.
+- Used over those 4 quarters.
 
 Officer can:
 - Conduct quarterly stocktakings of used, returned spoiled/damaged, and unreturned spoiled/damaged excise stamps (reg.99C(5)(a)).
@@ -229,10 +237,10 @@ Officer cannot:
 - Cannot grant an allowance above 1 per cent of the quantity of excise stamps used over the last 4 calendar quarters (reg.99C(5)(d)(i)).
 
 {% limits %}
-- Under reg.99(2)(b), the under-18 admission ban does not apply to Hotel, Boarding House, Restaurant, or Restaurant (Extension) licensees.
-- Under reg.99B(3), the presumption of non-payment for unstamped Twelfth Schedule goods is rebuttable ("unless the contrary is proved") and subject to reg.99A(3) exemptions.
-- Under reg.99C(1), excise stamp applications must be made not later than 60 days prior to manufacture or importation.
-- Under reg.99C(5)(c)–(d), duty on unreturned spoiled stamps is computed not later than 15 days after every fourth calendar quarter, with a maximum allowance of 1% on a product basis.
+- **Boundary:** Under reg.99(2)(b), the under-18 admission ban does not apply to Hotel, Boarding House, Restaurant, or Restaurant (Extension) licensees.
+- **Boundary:** Under reg.99B(3), the presumption of non-payment for unstamped Twelfth Schedule goods is rebuttable ("unless the contrary is proved") and subject to reg.99A(3) exemptions.
+- **Time limit:** Under reg.99C(1), excise stamp applications must be made not later than 60 days prior to manufacture or importation.
+- **Time limit:** Under reg.99C(5)(c)–(d), duty on unreturned spoiled stamps is computed not later than 15 days after every fourth calendar quarter, with a maximum allowance of 1% on a product basis.
 {% endlimits %}
 
 {% recall %}

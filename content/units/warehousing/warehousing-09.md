@@ -17,20 +17,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A bonded warehouse proprietor wants to repack spirits from casks into smaller packages for home consumption and also blend two casks of wine in the warehouse.
-- **Detail:** After repacking, a small balance remains unpacked in the original cask, and the repacked cartons will stay in the warehouse for another week.
+- **Key facts:** After repacking, a small balance remains unpacked in the original cask, and the repacked cartons will stay in the warehouse for another week.
 - **Question:** What application form is required, how must the repacked cartons be stored, and what happens to the unpacked balance?
 ---answer---
-- **Answer:** Under Customs Regulations reg.52, an application for authorisation to carry on operations under section 82 of the Act must be made on Form No. 17 of the First Schedule.
-- **Basis:** Under reg.53(1) and (3)(a), spirits and wines in cask or drum may be repacked into packages allowed by the Director-General, and under reg.53(2), unless removed at once, repacked goods must be stored in the warehouse separate from other packages.
-- **Basis:** Under reg.53(4) (and reg.54(2) for reduced or blended wines or spirits not packed immediately into authorised containers), duty, excise duty, and taxes must be paid at once on any balance not repacked or packed.
+- **Applying the law:** Under Customs Regulations reg.52, an application for authorisation to carry on operations under section 82 of the Act must be made on Form No. 17 of the First Schedule.
+- **Legal limit:** Under reg.53(1) and (3)(a), spirits and wines in cask or drum may be repacked into packages allowed by the Director-General, and under reg.53(2), unless removed at once, repacked goods must be stored in the warehouse separate from other packages.
+- **Calculation:** Under reg.53(4) (and reg.54(2) for reduced or blended wines or spirits not packed immediately into authorised containers), duty, excise duty, and taxes must be paid at once on any balance not repacked or packed.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Applications for section 82 warehouse operations use Form No. 17 (reg.52); repacked goods must be stored separately unless removed immediately, and duty, excise duty, and taxes are payable at once on any unpacked balance of repacked goods or reduced/blended wines and spirits (reg.53–reg.54).
+- **Regime:** Applications for section 82 warehouse operations use Form No. 17 (reg.52).
+- **Duty and value:** Repacked goods must be stored separately unless removed immediately, and duty, excise duty (reg.52).
+- **Core principle:** Taxes are payable at once on any unpacked balance of repacked goods or reduced/blended wines and spirits (reg.53–reg.54).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** The Regulations do not state the purpose of regulations 52, 53, or 54.
+- **Statutory aim:** The Regulations do not state the purpose of regulations 52, 53, or 54.
 {% endwhy %}
 
 ### reg.49
@@ -80,7 +82,8 @@ package not repacked.
 
 ### What reg.53 means
 
-- Spirits and wines in cask or drum, manufactured tobacco, cigars, cigarettes, and any other goods in a quantity and manner considered reasonable may be repacked in a bonded warehouse for home consumption, exportation, or aircraft's or ship's stores into packages allowed by the Director-General.
+- Spirits and wines in cask or drum, manufactured tobacco, cigars, cigarettes.
+- Any other goods in a quantity and manner considered reasonable may be repacked in a bonded warehouse for home consumption, exportation, or aircraft's or ship's stores into packages allowed by the Director-General.
 - Unless removed immediately, repacked goods must be stored separately from other packages, and duty, excise duty, and taxes must be paid at once on any remaining balance of the original package that is not repacked.
 
 Officer can:
@@ -111,10 +114,10 @@ Officer cannot:
 - Cannot allow reduced or blended wines or spirits to remain unpacked in the bonded warehouse without duty, excise duty, and taxes being paid at once on the unpacked quantity (reg.54(1)–(2)).
 
 {% limits %}
-- Regulations 49 and 50 are revoked by GN 184/2016.
-- Under reg.52, applications for section 82 operations must use Form No. 17 of the First Schedule.
-- Under reg.53(2), repacked goods not removed at once must be stored separate from other packages.
-- Under reg.53(4) and reg.54(2), duty, excise duty, and taxes must be paid at once on any unpacked balance.
+- **Boundary:** Regulations 49 and 50 are revoked by GN 184/2016.
+- **Boundary:** Under reg.52, applications for section 82 operations must use Form No. 17 of the First Schedule.
+- **Boundary:** Under reg.53(2), repacked goods not removed at once must be stored separate from other packages.
+- **Boundary:** Under reg.53(4) and reg.54(2), duty, excise duty, and taxes must be paid at once on any unpacked balance.
 {% endlimits %}
 
 {% recall %}

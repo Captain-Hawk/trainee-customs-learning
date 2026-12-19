@@ -17,23 +17,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** Officers seize 500 identical cartons of suspected undeclared goods.
-- **Detail:** A proper officer opens and tests a proportion of the cartons and sends a sample to the Forensic Science Laboratory.
-- **Detail:** The importer receives written notice of the seizure 10 days later and wants to challenge both the laboratory report and the seizure itself.
+- **Parties:** A proper officer opens and tests a proportion of the cartons and sends a sample to the Forensic Science Laboratory.
+- **Timing:** The importer receives written notice of the seizure 10 days later and wants to challenge both the laboratory report and the seizure itself.
 - **Question:** What deadlines and rules govern the testing, claim, and valuation?
 ---answer---
-- **Answer:** Under s.141A(1)–(3), testing a proportion of seized cartons creates a presumption for unopened packages of the same consignment, and the proper officer must request analysis by the Forensic Science Laboratory or an accredited body as soon as possible.
-- **Basis:** The importer may request a second analysis in writing within 14 days of being informed of the report, must cause it to be analysed under the proper officer's supervision within 30 days of the request at the importer's cost (s.141A(4)).
-- **Basis:** To avoid deemed condemnation and sale under s.144, the importer must give written notice claiming the goods within one month of seizure or service of the notice (served within 21 days under s.143(1)) and enter a court action within 3 months of that notice (s.143(2)).
-- **Basis:** Value is the value at the time of seizure (s.145(1)).
+- **Applying the law:** Under s.141A(1)–(3), testing a proportion of seized cartons creates a presumption for unopened packages of the same consignment, and the proper officer must request analysis by the Forensic Science Laboratory or an accredited body as soon as possible.
+- **Time limit:** The importer may request a second analysis in writing within 14 days of being informed of the report, must cause it to be analysed under the proper officer's supervision within 30 days of the request at the importer's cost (s.141A(4)).
+- **Time limit:** To avoid deemed condemnation and sale under s.144, the importer must give written notice claiming the goods within one month of seizure or service of the notice (served within 21 days under s.143(1)) and enter a court action within 3 months of that notice (s.143(2)).
+- **Calculation:** Value is the value at the time of seizure (s.145(1)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Proportional testing of seized consignments creates a rebuttable presumption with a 14-day/30-day counter-analysis right (s.141A); hovering ships failing to depart within 24 hours may be boarded and brought into port (s.142); seizure notices must be served within 21 days and claims made within 1 month plus court action within 3 months (s.143); condemned goods are sold by auction or tender unless the Minister directs destruction or reservation (s.144); and seized goods are valued at the time of seizure regardless of damage during attempts to destroy them (s.145).
+- **Core principle:** Proportional testing of seized consignments creates a rebuttable presumption with a 14-day/30-day counter-analysis right (s.141A).
+- **Core principle:** Hovering ships failing to depart within 24 hours may be boarded and brought into port (s.142).
+- **Core principle:** Seizure notices must be served within 21 days (s.141A).
+- **Core principle:** Claims made within 1 month plus court action within 3 months (s.143).
 {% endstreetRule %}
 
 {% why %}
-- **Section 141A(3):** Section 141A(3) states that it applies "for the purpose of determining the nature, identity, quantity, quality and weight of the goods".
-- **Purpose:** For s.142, s.143, s.144 and s.145, the Act does not state their purpose.
+- **s.141A(3), statutory duty:** Section 141A(3) states that it applies "for the purpose of determining the nature, identity, quantity, quality and weight of the goods".
+- **Statutory aim:** For s.142, s.143, s.144 and s.145, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.141A", "customs-act.txt" %}
@@ -81,9 +84,12 @@ Act.
 
 ### What s.141A means
 
+- Condemned goods are sold by auction or tender unless the Minister directs destruction or reservation (s.144).
+- And seized goods are valued at the time of seizure regardless of damage during attempts to destroy them (s.145).
 - When goods are seized as suspected breaches of customs laws, a proper officer does not have to open every package: opening and testing a chosen proportion is enough, and unopened packages in the same consignment are presumed to match.
 - The proper officer must promptly send a sample to the Forensic Science Laboratory or an accredited body and inform the importer in writing of the report.
-- The importer has 14 days to request a second analysis in writing (and 30 days after that request to have it done under the officer's supervision at the importer's expense); if the two results differ materially, the proper officer may request a third analysis, which is final and conclusive.
+- The importer has 14 days to request a second analysis in writing (and 30 days after that request to have it done under the officer's supervision at the importer's expense).
+- If the two results differ materially, the proper officer may request a third analysis, which is final and conclusive.
 
 Officer can:
 - Open and test a determined proportion of seized goods and send a sample as soon as possible to the Forensic Science Laboratory or an accredited body (s.141A(1), (3)).
@@ -109,7 +115,8 @@ the National Coast Guard.
 ### What s.142 means
 
 - An officer on duty can order the master of a ship hovering within Mauritius's territorial waters to depart.
-- If the ship does not leave within 24 hours, an officer can board it, have it brought into port and searched, examine everyone on board (who must answer questions and produce ship and cargo documents), and request assistance from the National Coast Guard.
+- If the ship does not leave within 24 hours, an officer can board it, have it brought into port and searched, examine everyone on board (who must answer questions and produce ship and cargo documents).
+- Request assistance from the National Coast Guard.
 
 Officer can:
 - Require a ship hovering in Mauritius's territorial waters to depart, and if it fails to depart within 24 hours, board it, bring it into port, search it, and examine all persons on board with National Coast Guard assistance if requested (s.142(1)–(3)).
@@ -149,7 +156,8 @@ General may determine; and
 ### What s.143 means
 
 - Within 21 days of seizing goods, the Director-General must serve a written notice of seizure stating the reasons on the person or agent from whom the goods were seized.
-- The goods are automatically deemed condemned and may be sold under s.144 unless the owner or person from whom they were seized gives written notice of claim within 1 month and files a court action within 3 months of that claim notice.
+- The goods are automatically deemed condemned and may be sold under s.144 unless the owner or person from whom they were seized gives written notice of claim within 1 month.
+- Files a court action within 3 months of that claim notice.
 - Perishable goods, living animals, or wasting/high-storage-cost goods may be sold immediately with the owner's or agent's consent, with the proceeds held in escrow on the same conditions as the seized goods.
 
 Officer can:
@@ -181,7 +189,8 @@ Regional Assembly, a foreign government or a charitable institution.
 ### What s.144 means
 
 - All seized goods must be delivered into the Director-General's custody.
-- Subject to the claim procedure in s.143(2) or a Court order, the Director-General causes them to be sold by public auction or public tender, unless the Minister directs instead that they be destroyed or reserved for a Ministry, Government department, local authority, statutory body, the Rodrigues Regional Assembly, a foreign government, or a charitable institution.
+- Subject to the claim procedure in s.143(2) or a Court order, the Director-General causes them to be sold by public auction or public tender.
+- Unless the Minister directs instead that they be destroyed or reserved for a Ministry, Government department, local authority, statutory body, the Rodrigues Regional Assembly, a foreign government, or a charitable institution.
 
 Officer can:
 - Deliver seized goods into the Director-General's custody for sale by public auction or public tender (subject to s.143(2) or a Court order), or for destruction or reservation as directed by the Minister (s.144(1)–(2)).
@@ -211,11 +220,12 @@ Officer cannot:
 - Cannot deem seized goods to be of less value for penalty purposes by reason of damage or injury sustained during an attempt to destroy or make away with them (s.145(2)).
 
 {% limits %}
-- Under s.141A(4)(b)–(d), an importer's counter-analysis request must be made in writing within 14 days of being informed of the report, carried out within 30 days under the proper officer's supervision, and paid for by the importer.
-- Under s.142(1), boarding and bringing a hovering ship into port requires first requiring the master to depart and waiting 24 hours.
-- Under s.143(1)–(2), the Director-General must serve written notice of seizure within 21 days, and the claimant has 1 month to give written claim notice and 3 months from that notice to file a court action.
-- Under s.143(3)(a), immediate sale of perishable or wasting seized goods requires the consent of the owner or agent.
-- Under s.144(2), only the Minister may direct destruction or reservation of seized goods in lieu of sale.
+- **Time limit:** Under s.141A(4)(b)–(d), an importer's counter-analysis request must be made in writing within 14 days of being informed of the report, carried out within 30 days under the proper officer's supervision, and paid for by the importer.
+- **Time limit:** Under s.142(1), boarding and bringing a hovering ship into port requires first requiring the master to depart and waiting 24 hours.
+- **Authority required:** Under s.143(1)–(2), the Director-General must serve written notice of seizure within 21 days, and the claimant has 1 month to give written claim notice and 3 months from that notice to file a court action.
+- **Authority required:** Under s.143(3)(a), immediate sale of perishable or wasting seized goods requires the consent of the owner or agent.
+- **Authority required:** Under s.144(2), only the Minister may direct destruction or reservation of seized goods in lieu of sale.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

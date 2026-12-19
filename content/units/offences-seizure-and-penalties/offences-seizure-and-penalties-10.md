@@ -13,18 +13,20 @@ sources:
 
 {% floorCase %}
 - **Situation:** An investigation team is preparing a search warrant under Customs Act s.135 to enter commercial premises suspected of holding uncustomed goods and falsified invoices.
-- **Detail:** Before submitting the warrant to the Director-General, the team leader asks what details must be filled in on the statutory Search Warrant form and what actions the warrant authorises once signed.
+- **Documents:** Before submitting the warrant to the Director-General, the team leader asks what details must be filled in on the statutory Search Warrant form and what actions the warrant authorises once signed.
 ---answer---
-- **Answer:** Under the Customs Act SECOND SCHEDULE (required by s.135), the Search Warrant form must record: the name of the occupier of the premises, the location where the premises are situated, the names of the authorised officers, and the signature of the Director-General [SECOND SCHEDULE].
-- **Basis:** Once issued, it authorises the named officers to enter the premises, search and inspect any goods and documents found therein, and seize such of those goods and documents as they may reasonably require for any examination, investigation, or trial under the Customs Act [SECOND SCHEDULE].
+- **Applying the law:** Under the Customs Act SECOND SCHEDULE (required by s.135), the Search Warrant form must record: the name of the occupier of the premises, the location where the premises are situated, the names of the authorised officers, and the signature of the Director-General [SECOND SCHEDULE].
+- **Legal outcome:** Once issued, it authorises the named officers to enter the premises, search and inspect any goods and documents found therein, and seize such of those goods and documents as they may reasonably require for any examination, investigation, or trial under the Customs Act [SECOND SCHEDULE].
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Second Schedule sets out the statutory Search Warrant form required by Customs Act s.135, recording the occupier, premises location, named officers, and Director-General's authorisation to enter, search, inspect, and seize goods and documents reasonably required for examination, investigation, or trial under the Act.
+- **Officer powers:** The Second Schedule sets out the statutory Search Warrant form required by Customs Act s.135, recording the occupier (SECOND SCHEDULE).
+- **Officer powers:** Premises location, named officers, and Director-General's authorisation to enter, search, inspect (SECOND SCHEDULE).
+- **Core principle:** Seize goods and documents reasonably required for examination, investigation, or trial under the Act (SECOND SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** The Search Warrant form states that officers are authorised to seize goods and documents as they may reasonably require for any examination, investigation, or trial under the Customs Act.
+- **Statutory aim:** The Search Warrant form states that officers are authorised to seize goods and documents as they may reasonably require for any examination, investigation, or trial under the Customs Act.
 {% endwhy %}
 
 {% law "Customs Act", "SECOND SCHEDULE", "customs-act.txt" %}
@@ -51,7 +53,8 @@ Director-General
 
 - **Issuing authority**: The Director-General acts in the discharge of functions under the Customs Act and signs at the bottom (`Director-General`).
 - **Premises identified**: Blank lines record the person occupying the premises (`occupied by ...`) and the address or location of the premises (`situated at ...`).
-- **Scope of authorisation**: The warrant authorises the named officers to enter the specified premises, search and inspect any goods and documents found therein, and seize such of those goods and documents as they may reasonably require for any examination, investigation, or trial under the Customs Act.
+- **Scope of authorisation**: The warrant authorises the named officers to enter the specified premises, search and inspect any goods and documents found therein.
+- Seize such of those goods and documents as they may reasonably require for any examination, investigation, or trial under the Customs Act.
 - **Authorised officers**: Blank lines under `Name of officers` record the specific officers authorised to execute the warrant.
 
 Officer can:
@@ -61,8 +64,9 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- The Second Schedule form applies to Search Warrants issued by the Director-General under Customs Act s.135 and names the specific officers, the occupier, and the location of the premises.
-- Seizure under the form is of such goods and documents found in the premises as the named officers may reasonably require for any examination, investigation, or trial under the Customs Act.
+- **Authority required:** The Second Schedule form applies to Search Warrants issued by the Director-General under Customs Act s.135 and names the specific officers, the occupier, and the location of the premises.
+- **Boundary:** Seizure under the form is of such goods and documents found in the premises as the named officers may reasonably require for any examination, investigation, or trial under the Customs Act.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

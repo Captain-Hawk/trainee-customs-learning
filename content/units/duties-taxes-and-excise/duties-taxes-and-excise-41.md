@@ -15,16 +15,18 @@ sources:
 - **Situation:** A distiller-bottler holding a Part I licence asks whether its Rs 120,000 yearly licence authorises it to sell 150 litres of matured alcohol at its factory to another distiller-bottler, while a restaurant operator asks what fee applies to extend its liquor sales outside prescribed hours for a private banquet.
 - **Question:** What does the Second Schedule authorise in each case?
 ---answer---
-- **Answer:** Under the Second Schedule, Part I (Distiller-bottler, Column 3, item (4)(a)), a distiller-bottler may sell alcohol and liquor at its factory to another distiller-bottler only in containers of not less than 200 litres, so a 150-litre container is not authorised.
-- **Basis:** For the restaurant operator, under the Second Schedule, Part III (Retailer of liquor and alcoholic products (Restaurant) (Extension) (on)), the licence fee is Rs 2,000 to sell by retail outside prescribed hours for consumption on the premises.
+- **Applying the law:** Under the Second Schedule, Part I (Distiller-bottler, Column 3, item (4)(a)), a distiller-bottler may sell alcohol and liquor at its factory to another distiller-bottler only in containers of not less than 200 litres, so a 150-litre container is not authorised.
+- **Time limit:** For the restaurant operator, under the Second Schedule, Part III (Retailer of liquor and alcoholic products (Restaurant) (Extension) (on)), the licence fee is Rs 2,000 to sell by retail outside prescribed hours for consumption on the premises.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Second Schedule fixes the yearly or event-based licence fee and the exact scope of business authorised for every Part I manufacturing/importing/shipchandler licence, Part II wholesale and retail licence, and Part III occasional or restaurant extension licence.
+- **Core principle:** The Second Schedule fixes the yearly or event-based licence fee (SECOND SCHEDULE).
+- **Core principle:** The exact scope of business authorised for every Part I manufacturing/importing/shipchandler licence, Part II wholesale and retail licence (SECOND SCHEDULE).
+- **Core principle:** Part III occasional or restaurant extension licence (SECOND SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** The Second Schedule gives effect to sections 2, 9, 10, 11, 12, 13, 14, and 51 of the Excise Act by setting out the statutory licence types, fees, and authorised activities.
+- **Statutory aim:** The Second Schedule gives effect to sections 2, 9, 10, 11, 12, 13, 14, and 51 of the Excise Act by setting out the statutory licence types, fees, and authorised activities.
 {% endwhy %}
 
 {% law "Excise Act", "SECOND SCHEDULE", "excise-act.txt" %}
@@ -216,7 +218,8 @@ Retailer of liquor and alcoholic products (Restaurant) 2,000 To sell by retail, 
 
 ### What SECOND SCHEDULE means
 
-- The Second Schedule divides excise licences into three parts: Part I covers manufacturers, bottlers, importers of plastic-bottled or sugar-sweetened products, storage-and-maturation operators, and shipchandlers; Part II covers wholesale dealers and permanent retail establishments; and Part III covers occasional licences and restaurant hour extensions.
+- The Second Schedule divides excise licences into three parts: Part I covers manufacturers, bottlers, importers of plastic-bottled or sugar-sweetened products, storage-and-maturation operators, and shipchandlers.
+- Part II covers wholesale dealers and permanent retail establishments; and Part III covers occasional licences and restaurant hour extensions.
 - Each row pairs a specific licence title with its statutory fee in rupees and the exact commercial activities permitted under that licence.
 
 Officer can:
@@ -227,9 +230,9 @@ Officer cannot:
 - Cannot permit a Part I, Part II, or Part III licensee to conduct activities outside Column 3 for its licence—for example, a manufacturer of medicinal tinctures and drugs selling to non-pharmacists, or a wholesale dealer selling by retail (SECOND SCHEDULE, Parts I–II).
 
 {% limits %}
-- The entry for "Importer or manufacturer of plastic containers, plates, bowls, cups and trays" in Part I was repealed by GN 24 of 2021 with effect from 15.01.2021.
-- Under Part I, a Manufacturer of alcoholic products and liquor (Storage and Maturation) (Rs 25,000) is authorised only to store alcohol for maturation and to export or transfer the matured excisable goods to another excise licensee.
-- Under Part II, a Hotel and Guest House (on and off) licence authorises retail sales to residents only, and a Private Club (on) licence authorises retail sales to the club's members only.
+- **Boundary:** The entry for "Importer or manufacturer of plastic containers, plates, bowls, cups and trays" in Part I was repealed by GN 24 of 2021 with effect from 15.01.2021.
+- **Boundary:** Under Part I, a Manufacturer of alcoholic products and liquor (Storage and Maturation) (Rs 25,000) is authorised only to store alcohol for maturation and to export or transfer the matured excisable goods to another excise licensee.
+- **Boundary:** Under Part II, a Hotel and Guest House (on and off) licence authorises retail sales to residents only, and a Private Club (on) licence authorises retail sales to the club's members only.
 {% endlimits %}
 
 {% recall %}

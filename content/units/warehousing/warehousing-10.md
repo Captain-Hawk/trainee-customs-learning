@@ -17,12 +17,15 @@ sources:
 - **Situation:** A bonded warehouse enters casks of imported spirits for home consumption showing a 1.5% diminution since first warehousing, and an airline caterer wants to operate a Customs-Approved Storeroom to hold goods pending transfer to aircraft.
 - **Question:** What maximum natural loss allowance applies to the casks of spirits, and what registration, bond, and monthly return obligations apply to the caterer?
 ---answer---
-- **Answer:** Under Customs Regulations reg.55(1) and (2), the natural loss allowance on spirits in casks or drums entered for home consumption cannot exceed the actual diminution or 1%, whichever is less, calculated on the proof quantity from the day the goods were first warehoused—so the allowance is capped at 1%.
-- **Basis:** For the caterer, under reg.61A(1) and (2), it must be registered with the Director-General and have an agreement with the aircraft company; under reg.61A(4)(b) and (d), it must subscribe a security by bond with at least one adequate surety and submit a monthly return not later than 20 days after the end of every month specifying receipts, deliveries, and month-end balances.
+- **Applying the law:** Under Customs Regulations reg.55(1) and (2), the natural loss allowance on spirits in casks or drums entered for home consumption cannot exceed the actual diminution or 1%, whichever is less, calculated on the proof quantity from the day the goods were first warehoused—so the allowance is capped at 1%.
+- **Time limit:** For the caterer, under reg.61A(1) and (2), it must be registered with the Director-General and have an agreement with the aircraft company; under reg.61A(4)(b) and (d), it must subscribe a security by bond with at least one adequate surety and submit a monthly return not later than 20 days after the end of every month specifying receipts, deliveries, and month-end balances.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Natural loss on casked wines or spirits entered for home consumption is capped at the lesser of actual diminution or 1% (reg.55), bottling deficits on imported alcoholic beverages may be disregarded up to the lesser of actual deficit or 1% or another Director-General percentage (reg.55A), and Customs-Approved Storerooms require registration by an airline or contracted operator, bond security, transaction records, and monthly returns within 20 days after month-end (reg.61A).
+- **Core principle:** Natural loss on casked wines or spirits entered for home consumption is capped at the lesser of actual (reg.55).
+- **Core principle:** Diminution or 1% (reg.55), bottling deficits on imported alcoholic beverages may be disregarded up to the lesser of (reg.55).
+- **Core principle:** Actual deficit or 1% or another Director-General percentage (reg.55A).
+- **Core principle:** Customs-Approved Storerooms require registration by an airline or contracted operator, bond security, transaction records (reg.55).
 {% endstreetRule %}
 
 {% why %}
@@ -41,6 +44,7 @@ which the goods were first warehoused.
 
 ### What reg.55 means
 
+- Monthly returns within 20 days after month-end (reg.61A).
 - When wines or spirits stored in casks or drums in a bonded warehouse are entered for home consumption, the natural loss allowance cannot exceed the actual diminution of the original warehoused quantity or 1%, whichever is less.
 - The allowance is calculated on liquid quantity for wines and on proof quantity for spirits, counted from the day the goods were first warehoused.
 
@@ -112,7 +116,8 @@ under paragraph (1).
 
 - To operate a Customs-Approved Storeroom under section 97A of the Act, a person must be registered with the Director-General and must be an aircraft company, its representative, or a concessionaire or caterer with an agreement with the aircraft company.
 - Goods for warehousing in the storeroom pending transfer to an aircraft must be entered for export and accompanied by the relevant import and export entries.
-- Registered operators must allow removal for transfer to an aircraft or sale to a duty-free shop, give a security bond with at least one adequate surety covering all transactions until transfer or accounting, keep records of all storeroom transactions, and submit an approved monthly return within 20 days after month-end showing receipts, deliveries, and month-end balances; regulation 90(11) and (12) also apply.
+- Registered operators must allow removal for transfer to an aircraft or sale to a duty-free shop, give a security bond with at least one adequate surety covering all transactions until transfer or accounting, keep records of.
+- All storeroom transactions, and submit an approved monthly return within 20 days after month-end showing receipts, deliveries, and month-end balances; regulation 90(11) and (12) also apply.
 
 Officer can:
 - Register eligible applicants (aircraft companies, their representatives, or contracted concessionaires/caterers) on determined conditions and require a security bond with at least one adequate surety (reg.61A(1)–(2), (4)(b)).
@@ -122,10 +127,10 @@ Officer cannot:
 - Cannot register a person to operate a Customs-Approved Storeroom unless the person is an aircraft company, its representative, or a concessionaire or caterer having an agreement with the aircraft company (reg.61A(2)).
 
 {% limits %}
-- Under reg.55(1)–(2), natural loss allowance applies only to wines or spirits in casks or drums entered for home consumption, capped at actual diminution or 1% (whichever is less), calculated on liquid quantity (wines) or proof quantity (spirits).
-- Under reg.55A(1), bottling deficit disregard is capped at actual deficit or 1% (whichever is lesser) unless the Director-General determines another percentage.
-- Under reg.61A(2), only an aircraft company, its representatives, or a person such as a concessionaire or caterer with an agreement with the aircraft company may be registered to operate a Customs-Approved Storeroom.
-- Under reg.61A(4)(d), the monthly return must be submitted not later than 20 days after the end of every month.
+- **Boundary:** Under reg.55(1)–(2), natural loss allowance applies only to wines or spirits in casks or drums entered for home consumption, capped at actual diminution or 1% (whichever is less), calculated on liquid quantity (wines) or proof quantity (spirits).
+- **Authority required:** Under reg.55A(1), bottling deficit disregard is capped at actual deficit or 1% (whichever is lesser) unless the Director-General determines another percentage.
+- **Boundary:** Under reg.61A(2), only an aircraft company, its representatives, or a person such as a concessionaire or caterer with an agreement with the aircraft company may be registered to operate a Customs-Approved Storeroom.
+- **Time limit:** Under reg.61A(4)(d), the monthly return must be submitted not later than 20 days after the end of every month.
 {% endlimits %}
 
 {% recall %}

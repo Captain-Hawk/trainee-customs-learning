@@ -1,4 +1,4 @@
-# Contributing to Aditee's Learning Corner
+# Contributing to Customs Legislation Repository
 
 ## Unit file location
 
@@ -8,7 +8,7 @@ Place each unit Markdown file at:
 content/units/<group-slug>/<unit-id>.md
 ```
 
-Valid `<group-slug>` values (in curriculum order):
+Valid `<group-slug>` values (in chapter order):
 - `foundations`
 - `before-arrival`
 - `arrival-and-reporting`

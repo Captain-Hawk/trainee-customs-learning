@@ -4,6 +4,9 @@ const matter = require("gray-matter");
 
 const ROOT = process.cwd();
 const UNITS_DIR = path.join(ROOT, "content/units");
+const SOURCES_TEXT_DIR = path.join(ROOT, "sources/text");
+
+const sourceCache = new Map();
 
 function walk(dir) {
   const out = [];
@@ -27,6 +30,27 @@ function norm(s) {
     .trim();
 }
 
+function getSourceNorm(sourceFile) {
+  if (!sourceFile) return null;
+  if (sourceCache.has(sourceFile)) return sourceCache.get(sourceFile);
+  const full = path.join(SOURCES_TEXT_DIR, sourceFile);
+  if (!fs.existsSync(full)) {
+    sourceCache.set(sourceFile, null);
+    return null;
+  }
+  const n = norm(fs.readFileSync(full, "utf8"));
+  sourceCache.set(sourceFile, n);
+  return n;
+}
+
+function stripWhyLinePrefix(line) {
+  return String(line || "")
+    .trim()
+    .replace(/^[-*]\s+/, "")
+    .replace(/^\*\*[^*]+:\*\*\s*/, "")
+    .trim();
+}
+
 function main() {
   let failures = 0;
   let unitsChecked = 0;
@@ -46,39 +70,90 @@ function main() {
 
     const wm = parsed.content.match(/\{%\s*why\s*%\}([\s\S]*?)\{%\s*endwhy\s*%\}/i);
     if (!wm) continue;
-    const whyText = wm[1].trim();
 
-    // Map section key (e.g. "16d", "s.16d", "reg.10") -> normalised law text
+    // Strip leading markdown list markers (`- `) and bold labels (`**...:** `) from each line
+    const whyLines = wm[1]
+      .split(/\r?\n/)
+      .map(stripWhyLinePrefix)
+      .filter(Boolean);
+
+    // Map section key (e.g. "16d", "s.16d", "reg.10") -> { sourceFile, lawNorm }
     const lawByNum = new Map();
+    const unitSourceFiles = new Set();
+    const allLawNorms = [];
     const lawRe = /\{%\s*law\s+"([^"]*)"\s*,\s*"([^"]*)"\s*,\s*"([^"]*)"\s*%\}([\s\S]*?)\{%\s*endlaw\s*%\}/gi;
     let lm;
     while ((lm = lawRe.exec(parsed.content)) !== null) {
       const sec = lm[2].trim();
+      const sourceFile = lm[3].trim();
       const n = norm(lm[4]);
-      lawByNum.set(sec.toLowerCase(), n);
-      lawByNum.set(sec.replace(/^(?:s\.|reg\.)/i, "").toLowerCase(), n);
+      const entry = { sec, sourceFile, lawNorm: n };
+      lawByNum.set(sec.toLowerCase(), entry);
+      lawByNum.set(sec.replace(/^(?:s\.|reg\.)/i, "").toLowerCase(), entry);
+      if (sourceFile) unitSourceFiles.add(sourceFile);
+      allLawNorms.push(n);
     }
 
-    const sentences = whyText.split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
-    for (const sent of sentences) {
-      // 1. Check quoted string after "states that"
-      const qm = sent.match(/^(Section|Regulation)\s+(\d+[A-Z]*)(?:\([^)]*\))*\s+states that[^"]*"([^"]+)"/i);
-      if (qm) {
-        quotesChecked++;
-        const prefix = qm[1].toLowerCase() === "regulation" ? "reg." : "s.";
-        const num = qm[2].toLowerCase();
-        const quote = norm(qm[3]);
-        const src = lawByNum.get(`${prefix}${num}`) || lawByNum.get(num);
-        if (!src) {
-          fail(`${unitId}: "${qm[1]} ${qm[2]}" in {% why %} not found in unit's {% law %} blocks`);
-        } else if (!src.includes(quote)) {
-          fail(`${unitId}: quoted string "${quote.slice(0, 60)}" not found verbatim in ${prefix}${num}`);
+    let unitQuotesFound = 0;
+    let unitQuotesVerified = 0;
+
+    for (const line of whyLines) {
+      // Extract all quoted phrases in this line (straight or curly double quotes)
+      const quotes = [...line.matchAll(/["“]([^"”]+)["”]/g)].map((m) => m[1]);
+      unitQuotesFound += quotes.length;
+
+      if (quotes.length > 0) {
+        // Check if the line cites a specific Section or Regulation
+        const citeMatch = line.match(/\b(Section|Regulation|s\.|reg\.)\s*(\d+[A-Z]*)\b/i);
+        if (citeMatch) {
+          const rawPrefix = citeMatch[1].toLowerCase();
+          const prefix = rawPrefix.startsWith("reg") ? "reg." : "s.";
+          const num = citeMatch[2].toLowerCase();
+          const entry = lawByNum.get(`${prefix}${num}`) || lawByNum.get(num);
+
+          for (const rawQuote of quotes) {
+            const quote = norm(rawQuote);
+            if (!entry) {
+              fail(`${unitId}: "${citeMatch[1]} ${citeMatch[2]}" in {% why %} not found in unit's {% law %} blocks`);
+              continue;
+            }
+            const srcNorm = getSourceNorm(entry.sourceFile);
+            if (!srcNorm) {
+              fail(`${unitId}: source file "sources/text/${entry.sourceFile}" not found for ${prefix}${num}`);
+              continue;
+            }
+            if (!entry.lawNorm.includes(quote) || !srcNorm.includes(quote)) {
+              fail(`${unitId}: quoted string "${quote.slice(0, 70)}" not found verbatim in ${prefix}${num} (sources/text/${entry.sourceFile})`);
+              continue;
+            }
+            unitQuotesVerified++;
+            quotesChecked++;
+          }
+        } else {
+          // No specific section/regulation cited (e.g. Schedule-level quote): verify against unit's sources/text/*.txt
+          for (const rawQuote of quotes) {
+            const quote = norm(rawQuote);
+            let matched = false;
+            for (const sf of unitSourceFiles) {
+              const srcNorm = getSourceNorm(sf);
+              if (srcNorm && srcNorm.includes(quote)) {
+                matched = true;
+                break;
+              }
+            }
+            if (!matched) {
+              fail(`${unitId}: uncited quoted string "${quote.slice(0, 70)}" not found verbatim in unit's sources/text/*.txt`);
+              continue;
+            }
+            unitQuotesVerified++;
+            quotesChecked++;
+          }
         }
       }
 
-      // 2. Check every section named in a "does not state" sentence exists in the unit's {% law %} blocks
-      if (/do(?:es)? not state (?:its|their|the) purpose/i.test(sent)) {
-        const refs = [...sent.matchAll(/\b((?:s\.|reg\.)\d+[A-Z]*)\b/gi)].map((x) => x[1].toLowerCase());
+      // Check every section named in a "does not state" sentence exists in the unit's {% law %} blocks
+      if (/do(?:es)? not state (?:its|their|the) purpose/i.test(line)) {
+        const refs = [...line.matchAll(/\b((?:s\.|reg\.)\d+[A-Z]*)\b/gi)].map((x) => x[1].toLowerCase());
         for (const r of refs) {
           if (!lawByNum.has(r)) {
             fail(`${unitId}: "${r}" named in "does not state" sentence is not in unit's {% law %} blocks`);
@@ -86,13 +161,17 @@ function main() {
         }
       }
     }
+
+    if (unitQuotesVerified !== unitQuotesFound) {
+      fail(`${unitId}: {% why %} box has ${unitQuotesFound - unitQuotesVerified} unchecked quote(s)`);
+    }
   }
 
   if (failures > 0) {
     console.error(`verify-why failed with ${failures} error(s).`);
     process.exit(1);
   }
-  console.log(`verify-why passed (${unitsChecked} units checked, ${quotesChecked} quoted purpose/duty statements verified verbatim).`);
+  console.log(`verify-why passed: ${quotesChecked} quoted purpose/duty statements verified (${unitsChecked} units checked).`);
 }
 
 main();

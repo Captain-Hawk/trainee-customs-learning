@@ -17,14 +17,17 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed rum manufacturer ceases to hold a licence on 1 March and still has bottled rum in its factory 14 days later without having paid excise duty or obtained approval to transfer the stock.
-- **Detail:** Separately, an audit discovers that a recycler received an erroneous waste-plastic claim under s.52A two years ago, and the officer asks how long the Director-General has to demand repayment and how long the recipient has to pay once ordered.
+- **Timing:** Separately, an audit discovers that a recycler received an erroneous waste-plastic claim under s.52A two years ago, and the officer asks how long the Director-General has to demand repayment and how long the recipient has to pay once ordered.
 ---answer---
-- **Answer:** Under Excise Act s.51(2)(a) and (b), a manufacturer who ceases to hold a licence must, not later than 10 days after ceasing to hold the licence, submit all entries and pay the excise duty due on all excisable goods remaining in the factory, or transfer them to another factory with the Director-General's approval; after 6 months, no excisable goods labelled by that manufacturer may be sold, stored, exposed, or offered for sale without written authorisation under s.51(4).
-- **Basis:** Under s.54(1) and (2), the Director-General may demand repayment of an erroneous claim under s.52A within 3 years from the date it was erroneously paid, and by written notice order payment within 28 days of the notice.
+- **Applying the law:** Under Excise Act s.51(2)(a) and (b), a manufacturer who ceases to hold a licence must, not later than 10 days after ceasing to hold the licence, submit all entries and pay the excise duty due on all excisable goods remaining in the factory, or transfer them to another factory with the Director-General's approval; after 6 months, no excisable goods labelled by that manufacturer may be sold, stored, exposed, or offered for sale without written authorisation under s.51(4).
+- **Time limit:** Under s.54(1) and (2), the Director-General may demand repayment of an erroneous claim under s.52A within 3 years from the date it was erroneously paid, and by written notice order payment within 28 days of the notice.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Apply the Excise Act s.2 definitions to every excisable product, require outgoing manufacturers to clear or transfer remaining factory stock within 10 days (s.51(2)), and recover erroneous excise refunds, remissions, exemptions, reductions, or s.52A–52C claims by written notice within 3 years, payable in 28 days (s.53–s.54).
+- **Duty and value:** Apply the Excise Act s.2 definitions to every excisable product, require outgoing manufacturers to clear or transfer remaining (s.1).
+- **Core principle:** Factory stock within 10 days (s.51(2)) (s.1).
+- **Duty and value:** Recover erroneous excise refunds, remissions, exemptions, reductions, or s.52A–52C claims by written notice within 3 years, payable in (s.1).
+- **Core principle:** 28 days (s.53–s.54).
 {% endstreetRule %}
 
 {% why %}
@@ -566,7 +569,8 @@ licence.
 ### What s.51 means
 
 - A Part I or Part II licensee intending to cease business must give written notice to the Licensing Authority and publish notice in the Gazette and two daily newspapers.
-- Once a manufacturer ceases to hold a licence, they have 10 days to submit all entries and pay excise duty on remaining factory goods (or transfer them to another factory with Director-General approval), and after 6 months no excisable goods bearing their label may be sold, stored, exposed, or offered for sale without the Director-General's written authorisation.
+- Once a manufacturer ceases to hold a licence, they have 10 days to submit all entries and pay excise duty on remaining factory goods (or transfer them to another factory with Director-General approval).
+- After 6 months no excisable goods bearing their label may be sold, stored, exposed, or offered for sale without the Director-General's written authorisation.
 
 Officer can:
 - Verify that a manufacturer who ceased holding a licence submits entries and pays excise duty within 10 days or holds Director-General approval to transfer remaining stock to another factory (s.51(2)).
@@ -627,9 +631,10 @@ Officer cannot:
 - Cannot demand repayment of an erroneous s.52A, s.52B, or s.52C claim after 3 years from the date it was erroneously paid (s.54(1)).
 
 {% limits %}
-- Under s.51(2)(a), a former manufacturer has 10 days after ceasing to hold a licence to submit entries and pay excise duty on remaining factory goods.
-- Under s.51(4), the ban on selling, storing, exposing, or offering for sale goods labelled by a former manufacturer applies after 6 months unless the Director-General gives written authorisation.
-- Under s.53(1) and s.54(1), demands for erroneous excise duty benefits or erroneous s.52A–52C claims must be made within 3 years of the erroneous event, and written notices allow 28 days for payment.
+- **Time limit:** Under s.51(2)(a), a former manufacturer has 10 days after ceasing to hold a licence to submit entries and pay excise duty on remaining factory goods.
+- **Authority required:** Under s.51(4), the ban on selling, storing, exposing, or offering for sale goods labelled by a former manufacturer applies after 6 months unless the Director-General gives written authorisation.
+- **Time limit:** Under s.53(1) and s.54(1), demands for erroneous excise duty benefits or erroneous s.52A–52C claims must be made within 3 years of the erroneous event, and written notices allow 28 days for payment.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

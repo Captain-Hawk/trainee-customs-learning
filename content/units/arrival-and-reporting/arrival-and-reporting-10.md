@@ -17,23 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** A departing air passenger carries cash worth 650,000 rupees in foreign currency without filing a declaration, while an arriving passenger brings commercial watches intended for sale inside his personal suitcase and asks to clear half of his dutiable baggage now and leave the rest in the Customs Warehouse for five days without paying rent.
-- **Detail:** Meanwhile, a courier agent collects processing fees on non-commercial trade samples and asks when those fees must be remitted.
+- **Parties:** Meanwhile, a courier agent collects processing fees on non-commercial trade samples and asks when those fees must be remitted.
 - **Question:** What rules apply?
 ---answer---
-- **Answer:** Under Customs Regulations reg.81(a), a departing person carrying currency exceeding 500,000 rupees or its equivalent in foreign currency must make a declaration in a form approved by the Director-General for the purposes of section 131A.
-- **Basis:** Under reg.82(2), merchandise intended for sale arriving in a person's baggage must be specifically declared as cargo on the appropriate bill of entry.
-- **Basis:** Under reg.83, part clearance of dutiable baggage is allowed, but uncleared goods left in the Customs Warehouse become liable to prescribed rent (in addition to duty, excise duty, and taxes) if not removed within 3 days.
-- **Basis:** Under reg.82(1A)–(1B)(c), courier parcels and non-sale trade samples require an electronic or determined declaration and the Fifteenth Schedule non-refundable processing fee, which the agent must remit not later than 30 working days after the end of every month.
+- **Applying the law:** Under Customs Regulations reg.81(a), a departing person carrying currency exceeding 500,000 rupees or its equivalent in foreign currency must make a declaration in a form approved by the Director-General for the purposes of section 131A.
+- **Legal outcome:** Under reg.82(2), merchandise intended for sale arriving in a person's baggage must be specifically declared as cargo on the appropriate bill of entry.
+- **Time limit:** Under reg.83, part clearance of dutiable baggage is allowed, but uncleared goods left in the Customs Warehouse become liable to prescribed rent (in addition to duty, excise duty, and taxes) if not removed within 3 days.
+- **Time limit:** Under reg.82(1A)–(1B)(c), courier parcels and non-sale trade samples require an electronic or determined declaration and the Fifteenth Schedule non-refundable processing fee, which the agent must remit not later than 30 working days after the end of every month.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Departing travellers carrying over 500,000 rupees in currency, bearer negotiable instruments, precious stones/metals, or high-value goods must declare on an approved form (reg.81).
-- **Key point:** Bona fide baggage and non-sale postal/courier parcels need no formal entry—though postal/courier parcels require a declaration and Fifteenth Schedule fee remitted within 30 working days of month-end—while merchandise for sale in baggage must be entered as cargo (reg.82); part-cleared baggage left over 3 days incurs warehouse rent (reg.83), unaccompanied declared baggage is examined like accompanied baggage (reg.84), and vehicles and pedestrians must obey gate notice-board instructions (reg.85).
+- **Duty and value:** Departing travellers carrying over 500,000 rupees in currency, bearer negotiable instruments, precious stones/metals, or high-value goods must declare (reg.81).
+- **Core principle:** On an approved form (reg.81).
+- **Allowances:** Bona fide baggage and non-sale postal/courier parcels need no formal entry—though postal/courier parcels require a declaration (reg.81).
+- **Allowances:** Fifteenth Schedule fee remitted within 30 working days of month-end—while merchandise for sale in baggage must be entered (reg.81).
 {% endstreetRule %}
 
 {% why %}
-- **Regulation 84:** Regulation 84 states that it applies "for the purpose of examination, be dealt with in the same manner as baggage accompanying a person".
-- For reg.81, reg.82, reg.83 and reg.85, the Regulations do not state their purpose.
+- **reg.84, statutory duty:** Regulation 84 states that it applies "for the purpose of examination, be dealt with in the same manner as baggage accompanying a person".
+- **Statutory silence:** For reg.81, reg.82, reg.83 and reg.85, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.81", "customs-regulations.txt" %}
@@ -52,7 +54,10 @@ in a form approved by the Director-General.
 
 ### What reg.81 means
 
-- For section 131A of the Act, anyone leaving an airport, port, or other designated place to embark on an aircraft or ship must make a declaration on a Director-General-approved form if they carry more than 500,000 rupees (or foreign-currency equivalent) in currency, bearer negotiable instruments, precious stones or metals (including gold, diamond, and jewellery), or high-value goods (including works of art).
+- As cargo (reg.82); part-cleared baggage left over 3 days incurs warehouse rent (reg.83), unaccompanied declared baggage is examined (reg.81).
+- Like accompanied baggage (reg.84), and vehicles and pedestrians must obey gate notice-board instructions (reg.85).
+- For section 131A of the Act, anyone leaving an airport, port, or other designated place to embark on an aircraft or ship must make a declaration on a Director-General-approved form if they carry more than 500,000.
+- Rupees (or foreign-currency equivalent) in currency, bearer negotiable instruments, precious stones or metals (including gold, diamond, and jewellery), or high-value goods (including works of art).
 - They must also make that declaration whenever required to do so.
 
 Officer can:
@@ -97,8 +102,10 @@ Comptroller.
 ### What reg.82 means
 
 - No formal bill of entry is required for bona fide personal baggage or for non-sale parcels, packets, and bona fide trade samples imported or exported by post or courier.
-- However, non-sale postal or courier parcels and trade samples still require an electronic or otherwise determined declaration and payment of the non-refundable Fifteenth Schedule processing fee, collected by the importing agent and remitted to the Director-General within 30 working days after the end of each month.
-- By contrast, merchandise intended for sale carried in a person's baggage must be specifically declared as cargo on the appropriate bill of entry, except that newspapers and magazines intended for sale imported by air may be entered as specified by the Comptroller.
+- However, non-sale postal or courier parcels and trade samples still require an electronic or otherwise determined declaration.
+- Payment of the non-refundable Fifteenth Schedule processing fee, collected by the importing agent and remitted to the Director-General within 30 working days after the end of each month.
+- By contrast, merchandise intended for sale carried in a person's baggage must be specifically declared as cargo on the appropriate bill of entry.
+- Except that newspapers and magazines intended for sale imported by air may be entered as specified by the Comptroller.
 
 Officer can:
 - Require a declaration and the non-refundable Fifteenth Schedule processing fee for non-sale postal/courier parcels and trade samples, with agents remitting collected fees within 30 working days after each month-end (reg.82(1A)–(1B)).
@@ -168,10 +175,10 @@ Officer cannot:
 - Cannot enforce gate instructions under this regulation unless they are displayed on a notice board at the gate of the Customs Area, port premises, airport, or Freeport zone (reg.85).
 
 {% limits %}
-- Under reg.81(a), mandatory departure declaration applies to currency, bearer negotiable instruments, precious stones/metals, or high-value goods exceeding 500,000 rupees or its foreign-currency equivalent.
-- Under reg.82(1B)(c), agents must remit collected Fifteenth Schedule processing fees not later than 30 working days after the end of every month.
-- Under reg.83, uncleared baggage left in the Customs Warehouse after part clearance becomes liable to prescribed rent if not removed within 3 days.
-- Under reg.84, treating unaccompanied unmanifested baggage like accompanied baggage is limited to examination purposes and requires a declaration of package contents.
+- **Boundary:** Under reg.81(a), mandatory departure declaration applies to currency, bearer negotiable instruments, precious stones/metals, or high-value goods exceeding 500,000 rupees or its foreign-currency equivalent.
+- **Time limit:** Under reg.82(1B)(c), agents must remit collected Fifteenth Schedule processing fees not later than 30 working days after the end of every month.
+- **Time limit:** Under reg.83, uncleared baggage left in the Customs Warehouse after part clearance becomes liable to prescribed rent if not removed within 3 days.
+- **Boundary:** Under reg.84, treating unaccompanied unmanifested baggage like accompanied baggage is limited to examination purposes and requires a declaration of package contents.
 {% endlimits %}
 
 {% recall %}

@@ -16,19 +16,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A recycler claims a quarterly refund under s.52A(1) after recycling 1,000 kg of waste plastic bottles into reusable goods in Q2, having already recycled 500 kg in Q1 and received Rs 15,000 in Q1 refunds.
-- **Detail:** Separately, a tyre retreader claims a refund under s.52B(1) for 40 locally retreaded tyres.
+- **Key facts:** Separately, a tyre retreader claims a refund under s.52B(1) for 40 locally retreaded tyres.
 - **Question:** What rates and formula apply to each claim?
 ---answer---
-- **Answer:** Under the Fourth Schedule [Section 52A(1)], the formula is `A = (R x Q) - P` with `R = Rs 30 per kg` for waste plastic bottles recycled into reusable goods, `Q = 1,500 kg` (cumulative Q1 + Q2), and `P = Rs 15,000` already refunded, giving `A = (30 x 1,500) - 15,000 = Rs 30,000`.
-- **Basis:** Under the Sixth Schedule [Section 52B(1)], the rate `R` for any tyre retreaded locally is `Rs 25` per tyre under item (B).
+- **Applying the law:** Under the Fourth Schedule [Section 52A(1)], the formula is `A = (R x Q) - P` with `R = Rs 30 per kg` for waste plastic bottles recycled into reusable goods, `Q = 1,500 kg` (cumulative Q1 + Q2), and `P = Rs 15,000` already refunded, giving `A = (30 x 1,500) - 15,000 = Rs 30,000`.
+- **Legal outcome:** Under the Sixth Schedule [Section 52B(1)], the rate `R` for any tyre retreaded locally is `Rs 25` per tyre under item (B).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** The Fourth and Sixth Schedules set the cumulative quarterly refund formula `A = (R x Q) - P` for waste plastic bottles/flakes (Rs 15/kg exported, Rs 30/kg recycled) and waste tyres (Rs 2,000/tonne exported or recycled, Rs 25/tyre retreaded locally); the Fifth Schedule sets the Rs 250 excise duty refund amount; and the Seventh Schedule lists eligible electric motor car and goods vehicle HS codes.
+- **Core principle:** The Fourth and Sixth Schedules set the cumulative quarterly refund formula `A = (R x Q) - P` (FOURTH SCHEDULE).
+- **Core principle:** For waste plastic bottles/flakes (Rs 15/kg exported, Rs 30/kg recycled) (FOURTH SCHEDULE).
+- **Core principle:** Waste tyres (Rs 2,000/tonne exported or recycled, Rs 25/tyre retreaded locally) (FOURTH SCHEDULE).
+- **Duty and value:** The Fifth Schedule sets the Rs 250 excise duty refund amount (FOURTH SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** These four Schedules supply the exact mathematical formulas, statutory refund rates, monetary threshold, and HS code classifications required to administer refunds and electric vehicle schemes under sections 52(3), 52A(1), 52B(1), and 52C(1) of the Excise Act.
+- **Statutory aim:** These four Schedules supply the exact mathematical formulas, statutory refund rates, monetary threshold, and HS code classifications required to administer refunds and electric vehicle schemes under sections 52(3), 52A(1), 52B(1), and 52C(1) of the Excise Act.
 {% endwhy %}
 
 {% law "Excise Act", "FOURTH SCHEDULE", "excise-act.txt" %}
@@ -64,6 +67,7 @@ P is the amount already refunded by the Director-General in that calendar year.
 
 ### What FOURTH SCHEDULE means
 
+- And the Seventh Schedule lists eligible electric motor car and goods vehicle HS codes (FOURTH SCHEDULE).
 - The Fourth Schedule prescribes the quarterly refund calculation `A = (R x Q) - P` for waste plastic bottles and plastic flakes under s.52A(1).
 - Because `Q` aggregates the current quarter's quantity with all previous quarters in the same calendar year and `P` subtracts amounts already refunded by the Director-General in that year, the formula reconciles cumulative annual quantities automatically.
 
@@ -179,8 +183,8 @@ Officer cannot:
 - Cannot treat an electric vehicle under Part II as eligible if its power rating exceeds 180 kW or its H.S. code is omitted from Part II (SEVENTH SCHEDULE, Part II).
 
 {% limits %}
-- Both the Fourth Schedule and Sixth Schedule calculate `Q` cumulatively across quarters within the same calendar year and deduct `P` (amounts already refunded in that calendar year).
-- Part II of the Seventh Schedule applies only to vehicles with a power rating not exceeding 180 kW and omits H.S. codes such as 8703.80.12, 8703.80.92, and even-numbered 8704.60.12–8704.60.44 that appear in Part I.
+- **Time limit:** Both the Fourth Schedule and Sixth Schedule calculate `Q` cumulatively across quarters within the same calendar year and deduct `P` (amounts already refunded in that calendar year).
+- **Boundary:** Part II of the Seventh Schedule applies only to vehicles with a power rating not exceeding 180 kW and omits H.S. codes such as 8703.80.12, 8703.80.92, and even-numbered 8704.60.12–8704.60.44 that appear in Part I.
 {% endlimits %}
 
 {% recall %}

@@ -18,24 +18,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** An outgoing passenger at the airport makes no currency declaration, but a proper officer reasonably suspects that the passenger is carrying more than 500,000 rupees in foreign banknotes linked to money laundering.
-- **Detail:** The passenger refuses to make a declaration when required by the officer.
-- **Detail:** On the same shift, an importer asks whether a small personal consignment of non-commercial goods in a passenger's luggage can be suspended under Part VIA for alleged trademark infringement.
+- **Documents:** The passenger refuses to make a declaration when required by the officer.
+- **Parties:** On the same shift, an importer asks whether a small personal consignment of non-commercial goods in a passenger's luggage can be suspended under Part VIA for alleged trademark infringement.
 ---answer---
-- **Answer:** Under Customs Act s.131A(1A)(b), where a person does not declare and the proper officer reasonably suspects the amount exceeds 500,000 rupees or may involve money laundering, the officer must require a declaration.
-- **Basis:** Because the passenger refuses, the officer may question the passenger and inspect travel documents (s.131A(2)) and detain and search the passenger under s.132 (s.131A(3)(a)); if money laundering is reasonably suspected, the officer must forthwith inform the FIU, Police, Financial Crimes Commission, or Counterterrorism Unit and detain the currency for investigation (s.131A(4)(a)–(b)).
-- **Basis:** For the passenger's luggage, Part VIA does not apply to small quantities of non-commercial goods intended for personal use in a passenger's luggage (s.66DA(1)(a)).
+- **Applying the law:** Under Customs Act s.131A(1A)(b), where a person does not declare and the proper officer reasonably suspects the amount exceeds 500,000 rupees or may involve money laundering, the officer must require a declaration.
+- **Legal outcome:** Because the passenger refuses, the officer may question the passenger and inspect travel documents (s.131A(2)) and detain and search the passenger under s.132 (s.131A(3)(a)); if money laundering is reasonably suspected, the officer must forthwith inform the FIU, Police, Financial Crimes Commission, or Counterterrorism Unit and detain the currency for investigation (s.131A(4)(a)–(b)).
+- **Legal outcome:** For the passenger's luggage, Part VIA does not apply to small quantities of non-commercial goods intended for personal use in a passenger's luggage (s.66DA(1)(a)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** IP suspensions expire after 10 working days (3 working days for refrigerated goods) unless legal proceedings are notified, with exemptions for personal luggage and pre-notice authentic goods (s.66C–s.66E).
-- **Key point:** Cross-border movements of currency, bearer instruments, precious stones/metals, or high-value goods over 500,000 rupees require declaration and trigger detention powers (s.131A), while selected prohibited goods carry an administrative penalty up to 100,000 rupees and possible re-export (s.156A).
+- **Core principle:** IP suspensions expire after 10 working days (3 working days for refrigerated goods) unless legal proceedings are notified (s.66C).
+- **Core principle:** With exemptions for personal luggage and pre-notice authentic goods (s.66C–s.66E).
+- **Duty and value:** Cross-border movements of currency, bearer instruments, precious stones/metals, or high-value goods over 500,000 rupees require declaration (s.66C).
+- **Enforcement:** Trigger detention powers (s.131A), while selected prohibited goods carry an administrative penalty up to 100,000 rupees and possible re-export (s.156A).
 {% endstreetRule %}
 
 {% why %}
-- **Section 66C(3):** Section 66C(3) states that The Director-General shall "release the goods forthwith where he is informed by the registered owner or authorised user referred to in section 66A that the patent, industrial des".
-- **Section 131A(3):** Section 131A(3) states that it applies "so as to allow for an investigation to be carried out by the Director-General".
-- **Section 156A(2):** Section 156A(2) states that The Director-General shall "issue to the person a written notice claiming the amount of penalty referred to in subsection".
-- **Purpose:** For s.66D, s.66DA and s.66E, the Act does not state their purpose.
+- **s.66C, statutory duty:** Section 66C does not state its purpose.
+- **s.131A(3), statutory duty:** Section 131A(3) states that it applies "so as to allow for an investigation to be carried out by the Director-General".
+- **s.156A, statutory duty:** Section 156A does not state its purpose.
+- **Statutory aim:** For s.66D, s.66DA and s.66E, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.66C", "customs-act.txt" %}
@@ -77,7 +79,8 @@ destruction of the goods and produces the settlement agreement; and
 
 ### What s.66C means
 
-- Suspended goods must be released if the Director-General is not informed in writing within 10 working days of notice under section 66B(3) that the applicant has initiated legal proceedings, provided all other import or export conditions are met; for refrigerated goods, this period is 3 working days.
+- Suspended goods must be released if the Director-General is not informed in writing within 10 working days of notice under section 66B(3) that the applicant has initiated legal proceedings, provided all other import or export conditions are met.
+- For refrigerated goods, this period is 3 working days.
 - The Director-General may extend the 10-working-day limit by up to another 10 working days on the applicant's request in appropriate cases, and must release goods forthwith if informed that the IP right has ceased to be valid.
 - Within the statutory period, the Director-General may also dispose of suspended or detained goods under section 61(8) if both the goods owner and the right holder confirm a written settlement for destruction at the right holder's expense without legal action.
 
@@ -149,8 +152,10 @@ within 5 working days from the date of the request under subparagraph
 ### What s.66DA means
 
 - Part VIA does not apply to small quantities of non-commercial goods for personal use in small consignments or passenger, master, or crew luggage.
-- It also excludes goods ordered or shipped before a section 66BA public notice (if imported and cleared within 3 months of the notice), goods already imported and under customs control before the notice, and goods already manufactured in Mauritius before the notice, provided they are authentic and genuine.
-- The economic operator must justify authenticity to the Director-General's satisfaction; if unable to do so, the Director-General may ask the IP right holder to verify authenticity, and must clear the goods if the right holder does not respond within 5 working days.
+- It also excludes goods ordered or shipped before a section 66BA public notice (if imported and cleared within 3 months of the notice), goods already imported and under customs control before the notice.
+- Goods already manufactured in Mauritius before the notice, provided they are authentic and genuine.
+- The economic operator must justify authenticity to the Director-General's satisfaction.
+- If unable to do so, the Director-General may ask the IP right holder to verify authenticity, and must clear the goods if the right holder does not respond within 5 working days.
 
 Officer can:
 - Require the economic operator to justify the authenticity and genuineness of goods claimed under s.66DA(1)(b)–(d), and if not satisfied, request the IP owner or authorised user to provide justification (s.66DA(2)(b)–(c)(i)).
@@ -365,9 +370,14 @@ Money Laundering Act.
 
 ### What s.131A means
 
-- Any person physically transporting currency, bearer negotiable instruments, precious stones and metals (including gold, diamond, and jewellery), or high-value goods (including works of art) across the border—inbound, outbound, or in transit—worth more than 500,000 rupees (or prescribed equivalent in foreign currency using section 7 of the Customs Tariff Act) must declare the amount, origin, and intended use to the proper officer, who must forthwith forward a copy to the FIU.
-- If no declaration is made and the officer reasonably suspects the threshold is exceeded or that money laundering, terrorism financing, or another criminal offence is involved, the officer must require a declaration, may question the person and inspect travel documents, and may detain and search the person under section 132 if they refuse or make a materially false declaration.
-- Where criminal involvement is reasonably suspected, the officer must notify the relevant authorities, detain the assets for investigation (with the burden of proving the source resting on the alleged offender), and remit evidence and detained assets to the Financial Crimes Commission, Police, Counterterrorism Unit, or relevant body after investigation; offences carry a minimum fine of 20% of the whole amount up to 5 million rupees and up to 5 years' imprisonment, mandatory detention if not compounded, and possible confiscation on conviction.
+- Any person physically transporting currency, bearer negotiable instruments, precious stones and metals (including gold, diamond.
+- Jewellery), or high-value goods (including works of art) across the border—inbound, outbound, or in transit—worth more than 500,000 rupees (or prescribed equivalent in foreign currency using section 7 of the Customs Tariff Act) must declare the amount, origin.
+- Intended use to the proper officer, who must forthwith forward a copy to the FIU.
+- If no declaration is made and the officer reasonably suspects the threshold is exceeded or that money laundering, terrorism financing, or another criminal offence is involved, the officer must require a declaration, may question the person.
+- Inspect travel documents, and may detain and search the person under section 132 if they refuse or make a materially false declaration.
+- Where criminal involvement is reasonably suspected, the officer must notify the relevant authorities, detain the assets for investigation (with the burden of proving the source resting on the alleged offender).
+- Remit evidence and detained assets to the Financial Crimes Commission, Police, Counterterrorism Unit, or relevant body after investigation.
+- Offences carry a minimum fine of 20% of the whole amount up to 5 million rupees and up to 5 years' imprisonment, mandatory detention if not compounded, and possible confiscation on conviction.
 
 Officer can:
 - Forward a copy of any declaration under s.131A(1) forthwith to the FIU, and require a declaration where no declaration was made and the officer reasonably suspects the amount exceeds the threshold or involves money laundering, financing of terrorism, or another criminal offence (s.131A(1A)).
@@ -418,7 +428,8 @@ may determine and listed as such on the website of the Authority.
 ### What s.156A means
 
 - Without prejudice to section 156(1)(b), anyone who imports "selected prohibited goods"—prohibited goods determined by the Director-General and listed on the Authority's website—is liable to a penalty of up to 100,000 rupees claimed by written notice.
-- Subject to payment of that penalty, the Director-General may allow the importer to export the goods under determined conditions and refund any duty, excise duty, and taxes paid upon exportation; the Director-General may also require a relevant Government agency to certify that the goods are fit for export.
+- Subject to payment of that penalty, the Director-General may allow the importer to export the goods under determined conditions and refund any duty, excise duty, and taxes paid upon exportation.
+- The Director-General may also require a relevant Government agency to certify that the goods are fit for export.
 - A person dissatisfied with the penalty notice may object under section 24A(3) and appeal a determination to the Tribunal under the Revenue Tribunal Act 2025.
 
 Officer can:
@@ -430,12 +441,13 @@ Officer cannot:
 - Cannot impose a penalty exceeding 100,000 rupees under s.156A(1) (s.156A(1)).
 
 {% limits %}
-- Under s.66C(1)–(2), suspended goods must be released after 10 working days (3 working days for refrigerated goods) if no written notice of legal proceedings is received, subject to a single extension of up to 10 working days in appropriate cases.
-- Under s.66DA(1)–(2), Part VIA does not apply to small non-commercial personal quantities in luggage or small consignments, or to pre-notice authentic goods; if the right holder does not respond to an authenticity request within 5 working days, the goods must be cleared.
-- Under s.131A(1), the mandatory cross-border declaration threshold is more than 500,000 rupees (or prescribed amount/foreign currency equivalent under s.7 of the Customs Tariff Act).
-- Under s.131A(5), the fine on conviction is at least 20% of the whole amount subject matter of the offence, not exceeding 5 million rupees, plus imprisonment up to 5 years.
-- Under s.156A(1) and (4), the penalty for selected prohibited goods cannot exceed 100,000 rupees, and the importer may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
-- The law is silent on this: how long the Director-General's investigation under s.131A(4)(b) may last before remitting detained assets to the relevant investigatory body.
+- **Time limit:** Under s.66C(1)–(2), suspended goods must be released after 10 working days (3 working days for refrigerated goods) if no written notice of legal proceedings is received, subject to a single extension of up to 10 working days in appropriate cases.
+- **Time limit:** Under s.66DA(1)–(2), Part VIA does not apply to small non-commercial personal quantities in luggage or small consignments, or to pre-notice authentic goods; if the right holder does not respond to an authenticity request within 5 working days, the goods must be cleared.
+- **Boundary:** Under s.131A(1), the mandatory cross-border declaration threshold is more than 500,000 rupees (or prescribed amount/foreign currency equivalent under s.7 of the Customs Tariff Act).
+- **Time limit:** Under s.131A(5), the fine on conviction is at least 20% of the whole amount subject matter of the offence, not exceeding 5 million rupees, plus imprisonment up to 5 years.
+- **Boundary:** Under s.156A(1) and (4), the penalty for selected prohibited goods cannot exceed 100,000 rupees, and the importer may object under s.24A(3) and appeal to the Tribunal under the Revenue Tribunal Act 2025.
+- **Where the law is silent:** The law is silent on this: how long the Director-General's investigation under s.131A(4)(b) may last before remitting detained assets to the relevant investigatory body.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

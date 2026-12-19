@@ -1,6 +1,15 @@
 const fs = require("fs");
 const path = require("path");
 const { EleventyHtmlBasePlugin } = require("@11ty/eleventy");
+const { readVerifyResults } = require("./scripts/lib/verify-results");
+
+function renderVerifiedBadge(passed, tooltipText, isUnderReview) {
+  const tip = tooltipText || (passed && !isUnderReview ? "Checked against the law text and source shown" : "Under review");
+  if (passed && !isUnderReview) {
+    return `<span class="alc-verified-badge" title="${escapeHtml(tip)}" aria-label="Verified against the law"><span class="alc-verified-badge__tick" aria-hidden="true">&#10003;</span> Verified</span>`;
+  }
+  return `<span class="alc-under-review-badge" title="${escapeHtml(tip)}" aria-label="Under review">Under review</span>`;
+}
 
 function escapeHtml(str) {
   return String(str || "")
@@ -393,6 +402,21 @@ ${s.rows.map(renderRow).join("\n")}
 module.exports = function (eleventyConfig) {
   const pathPrefix = process.env.ELEVENTY_PATH_PREFIX || "/";
   const sectionToUnit = loadSectionToUnitMap();
+  const verifyResults = readVerifyResults();
+  const isCheckPassed = (checkName) => {
+    const c = verifyResults.checks && verifyResults.checks[checkName];
+    return Boolean(c && c.passed === true);
+  };
+  const allCoreChecksPassed = () => {
+    const checks = verifyResults.checks || {};
+    const keys = Object.keys(checks);
+    return keys.length > 0 && keys.every((k) => checks[k] && checks[k].passed === true);
+  };
+
+  eleventyConfig.addGlobalData("verifyResults", verifyResults);
+  eleventyConfig.addFilter("verifiedBadge", function (passed, tooltip, isUnderReview) {
+    return renderVerifiedBadge(Boolean(passed), tooltip, Boolean(isUnderReview));
+  });
 
   eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
 
@@ -453,11 +477,15 @@ module.exports = function (eleventyConfig) {
     const scenario = (parts[0] || "").trim();
     const answer = (parts[1] || "[PLACEHOLDER: Model answer]").trim();
     const unitId = (this.ctx && this.ctx.id) || "unit";
+    const status = (this.ctx && this.ctx.status) || "";
     const panelId = `floor-answer-${unitId}`;
+    const badge = status === "verified"
+      ? " " + renderVerifiedBadge(isCheckPassed("verify-law-quotes"), "Checked against the law text and MRA copy dated 1 October 2026", false)
+      : "";
 
     return `
 <section class="alc-block alc-block--floor-case" id="floor-case" aria-labelledby="heading-floor-case">
-  <h2 id="heading-floor-case" class="govuk-heading-m alc-block__heading">Floor case</h2>
+  <h2 id="heading-floor-case" class="govuk-heading-m alc-block__heading">Worked example${badge}</h2>
   <div class="alc-floor-scenario">
     ${paragraphs(scenario)}
     <p class="govuk-body govuk-!-font-weight-bold">What would you do?</p>
@@ -472,7 +500,7 @@ module.exports = function (eleventyConfig) {
     </div>
   </div>
   <div class="alc-print-only alc-floor-answer-print">
-    <h3 class="govuk-heading-s">Floor case — Suggested response</h3>
+    <h3 class="govuk-heading-s">Worked example — Suggested response</h3>
     ${paragraphs(answer)}
   </div>
 </section>`;
@@ -491,9 +519,13 @@ module.exports = function (eleventyConfig) {
 
   // 3. why
   eleventyConfig.addPairedShortcode("why", function (content) {
+    const status = (this.ctx && this.ctx.status) || "";
+    const badge = status === "verified"
+      ? " " + renderVerifiedBadge(isCheckPassed("verify-law-quotes"), "Checked against the law text and MRA copy dated 1 October 2026", false)
+      : "";
     return `
 <section class="alc-block alc-block--why" id="why-this-law-exists" aria-labelledby="heading-why">
-  <h2 id="heading-why" class="govuk-heading-m alc-block__heading">Why this law exists</h2>
+  <h2 id="heading-why" class="govuk-heading-m alc-block__heading">Why this law exists${badge}</h2>
   ${paragraphs(content)}
 </section>`;
   });
@@ -515,9 +547,13 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPairedShortcode("law", function (content, act, section, sourceFile) {
     const secSlug = slugifyId(section);
     const { azHtml, innerHtml } = renderStructuredLaw(content, act, section);
+    const status = (this.ctx && this.ctx.status) || "";
+    const badge = status === "verified"
+      ? " " + renderVerifiedBadge(isCheckPassed("verify-law-quotes"), `Checked against ${act}, ${section}, MRA copy dated 1 October 2026`, false)
+      : "";
     return `
 <section class="alc-block alc-block--law" id="law-${escapeHtml(secSlug)}" aria-labelledby="heading-law-${escapeHtml(secSlug)}">
-  <h2 id="heading-law-${escapeHtml(secSlug)}" class="govuk-heading-m alc-block__heading">Exact legal text: ${escapeHtml(section)}</h2>
+  <h2 id="heading-law-${escapeHtml(secSlug)}" class="govuk-heading-m alc-block__heading">Exact legal text: ${escapeHtml(section)}${badge}</h2>
   <details class="govuk-details alc-law-details">
     <summary class="govuk-details__summary"><span class="govuk-details__summary-text">Read the law as it is</span></summary>
     <div class="govuk-details__text">
@@ -683,6 +719,15 @@ module.exports = function (eleventyConfig) {
     if (!/[\\/]units[\\/]/.test(this.page.outputPath)) return content;
 
     const prefix = pathPrefix.replace(/\/?$/, "/");
+    const statusMatch = content.match(/data-unit-status="([^"]*)"/i);
+    const unitStatus = statusMatch ? statusMatch[1] : "";
+    const isVerifiedUnit = unitStatus === "verified";
+    const meaningBadge = isVerifiedUnit
+      ? " " + renderVerifiedBadge(isCheckPassed("verify-meaning-panels"), "Checked against the law text and MRA copy dated 1 October 2026", false)
+      : "";
+    const otherLawBadge = isVerifiedUnit
+      ? " " + renderVerifiedBadge(isCheckPassed("verify-cross-references"), "Checked against the law text and MRA copy dated 1 October 2026", false)
+      : "";
     const meaningRe = /(<h3>What\s+((?:s\.|reg\.|item\s+)[^\s<]+)\s+means<\/h3>[\s\S]*?)(?=<section\s+class="alc-block|<\/div>\s*<nav\s+class="govuk-pagination")/gi;
     const allMatches = content.match(meaningRe) || [];
     const totalSections = allMatches.length;
@@ -699,7 +744,11 @@ module.exports = function (eleventyConfig) {
         let inner = block
           .replace(
             /^<h3>(What\s+[^<]+means)<\/h3>/i,
-            `${progressHtml}<h3 class="alc-meaning__heading">$1</h3>`
+            `${progressHtml}<h3 class="alc-meaning__heading">$1${meaningBadge}</h3>`
+          )
+          .replace(
+            /(<p>(?:<strong>)?Other law that applies:(?:<\/strong>)?)/gi,
+            `$1${otherLawBadge}`
           )
           .replace(
             /<p>Officer can:<\/p>/gi,

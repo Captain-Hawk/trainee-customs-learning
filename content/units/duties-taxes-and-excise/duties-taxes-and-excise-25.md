@@ -17,21 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A tobacco manufacturer wants to dispose of leftover tobacco dust by selling it as garden compost without seeking written authorisation from the Director-General, and also removes leaf tobacco from a tobacco warehouse without attaching a copy of the removal application.
-- **Detail:** Elsewhere, a craft brewer imports flat uncarbonated beer in bulk, carbonates it, and removes a 30-litre keg from the factory.
-- **Detail:** An officer checks both operations.
+- **Key facts:** Elsewhere, a craft brewer imports flat uncarbonated beer in bulk, carbonates it, and removes a 30-litre keg from the factory.
+- **Parties:** An officer checks both operations.
 ---answer---
-- **Answer:** Under Excise Regulations reg.55, no person may dispose of tobacco waste or dust left over after manufacture except with the Director-General's written authorisation and subject to any conditions imposed.
-- **Basis:** Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco unless authorised by the Director-General, and a copy of the removal application must accompany the leaf tobacco when removed.
-- **Basis:** For the brewer, adding carbon dioxide to flat uncarbonated beer imported in bulk is deemed manufacturing beer under reg.57(e), and removing 30 litres violates reg.58, which prohibits removing beer or shandy from a factory in any quantity less than 45 litres.
+- **Applying the law:** Under Excise Regulations reg.55, no person may dispose of tobacco waste or dust left over after manufacture except with the Director-General's written authorisation and subject to any conditions imposed.
+- **Legal limit:** Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco unless authorised by the Director-General, and a copy of the removal application must accompany the leaf tobacco when removed.
+- **Legal outcome:** For the brewer, adding carbon dioxide to flat uncarbonated beer imported in bulk is deemed manufacturing beer under reg.57(e), and removing 30 litres violates reg.58, which prohibits removing beer or shandy from a factory in any quantity less than 45 litres.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Removing leaf tobacco from a warehouse requires an approved application, Director-General authorisation, and an accompanying copy (reg.54), disposing of tobacco waste requires written authorisation (reg.55), tobacco packets must show Mauritius manufacture (reg.56), beer manufacture covers steeping, fermenting, and carbonating bulk flat beer (reg.57), and beer or shandy cannot leave a factory in quantities under 45 litres (reg.58).
+- **Regime:** Removing leaf tobacco from a warehouse requires an approved application, Director-General authorisation (reg.54).
+- **Core principle:** An accompanying copy (reg.54), disposing of tobacco waste requires written authorisation (reg.55), tobacco packets must show Mauritius manufacture (reg.54).
+- **Core principle:** (reg.56), beer manufacture covers steeping, fermenting, and carbonating bulk flat beer (reg.57).
+- **Core principle:** Beer or shandy cannot leave a factory in quantities under 45 litres (reg.58).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 54 to 58.
-- **Purpose:** Their direct effect is to control leaf tobacco removals and waste disposal, mandate Mauritius origin marking on tobacco packets, define beer manufacture, and set a 45-litre minimum removal volume for beer and shandy.
+- **Statutory aim:** Their direct effect is to control leaf tobacco removals and waste disposal, mandate Mauritius origin marking on tobacco packets, define beer manufacture, and set a 45-litre minimum removal volume for beer and shandy.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.54", "excise-regulations.txt" %}
@@ -105,7 +108,8 @@ shall be deemed to be manufacturing beer.
 
 ### What reg.57 means
 
-- A person is legally deemed to be manufacturing beer if they steep malt grains or hops in hot water, ferment hops, malt liquor, other agricultural products or their derivatives (or a combination), carry out alcoholic fermentation of an aqueous extract of germinated cereals with hops or wholesome bitter, or add carbon dioxide to flat uncarbonated beer imported in bulk.
+- A person is legally deemed to be manufacturing beer if they steep malt grains or hops in hot water, ferment hops, malt liquor, other agricultural products or their derivatives (or a combination), carry out alcoholic fermentation.
+- Of an aqueous extract of germinated cereals with hops or wholesome bitter, or add carbon dioxide to flat uncarbonated beer imported in bulk.
 - Performing any single one of these listed operations is enough to constitute beer manufacture.
 
 Officer can:
@@ -130,9 +134,10 @@ Officer cannot:
 - Cannot allow removal of beer or shandy from a factory in any quantity less than 45 litres (reg.58).
 
 {% limits %}
-- Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco without Director-General authorisation, and a copy of the removal application must accompany the tobacco.
-- Under reg.55, tobacco waste or dust cannot be disposed of without written Director-General authorisation and compliance with imposed conditions.
-- Under reg.58, beer or shandy cannot be removed from a factory in any quantity less than 45 litres.
+- **Authority required:** Under reg.54(2)–(3), NAPRO cannot deliver leaf tobacco without Director-General authorisation, and a copy of the removal application must accompany the tobacco.
+- **Authority required:** Under reg.55, tobacco waste or dust cannot be disposed of without written Director-General authorisation and compliance with imposed conditions.
+- **Boundary:** Under reg.58, beer or shandy cannot be removed from a factory in any quantity less than 45 litres.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

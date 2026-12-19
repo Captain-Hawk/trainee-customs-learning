@@ -17,23 +17,26 @@ sources:
 
 {% floorCase %}
 - **Situation:** On examination of an imported consignment of canned food and bottled whisky, an officer suspects the canned food is unfit for consumption.
-- **Detail:** The importer also discovers 4 working days after clearing a separate shipment of electronic parts that the parts do not match the order specifications, and asks for a duty refund.
-- **Detail:** Separately, the importer's TradeNet bill of entry omits a buying commission paid to an overseas agent.
+- **Amounts involved:** The importer also discovers 4 working days after clearing a separate shipment of electronic parts that the parts do not match the order specifications, and asks for a duty refund.
+- **Documents:** Separately, the importer's TradeNet bill of entry omits a buying commission paid to an overseas agent.
 - **Question:** What can the officer do with the canned food, what conditions apply to the defective-goods refund, and was the commission required on the bill of entry?
 ---answer---
-- **Answer:** Under Customs Regulations reg.18(1), any officer may refuse to allow the removal of food items under Customs control on the ground that they are unfit for consumption pending inspection by an officer of the Ministry of Health, who may order their destruction or seizure.
-- **Basis:** Under reg.17A, a refund for goods not according to specifications requires the importer to notify the Director-General in writing within 5 working days of clearance (reg.17A(a)), obtain the seller's agreement to return the goods (reg.17A(b)), and return the goods to the seller within 6 months of that notification (reg.17A(c)).
-- **Basis:** Under reg.27(2), any person entering goods must show on the bill of entry any commission paid or payable to any person in or outside Mauritius, the beneficiary's name, and the place and mode of payment.
+- **Applying the law:** Under Customs Regulations reg.18(1), any officer may refuse to allow the removal of food items under Customs control on the ground that they are unfit for consumption pending inspection by an officer of the Ministry of Health, who may order their destruction or seizure.
+- **Time limit:** Under reg.17A, a refund for goods not according to specifications requires the importer to notify the Director-General in writing within 5 working days of clearance (reg.17A(a)), obtain the seller's agreement to return the goods (reg.17A(b)), and return the goods to the seller within 6 months of that notification (reg.17A(c)).
+- **Legal outcome:** Under reg.27(2), any person entering goods must show on the bill of entry any commission paid or payable to any person in or outside Mauritius, the beneficiary's name, and the place and mode of payment.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Pre-landing damage may qualify for proportional duty abatement unless caused wilfully or by neglect after landing (reg.17), defective-goods refunds require written notice within 5 working days of clearance and return to the seller within 6 months (reg.17A), officers can block removal of suspected unsound food pending Ministry of Health inspection (reg.18), and electronic entries must use Single Goods Declaration Form No. 36 with full description, value, and commission details (regs.27–28).
+- **Duty and value:** Pre-landing damage may qualify for proportional duty abatement unless caused wilfully or by neglect after landing (reg.17), defective-goods (reg.17).
+- **Core principle:** Refunds require written notice within 5 working days of clearance (reg.17).
+- **Core principle:** Return to the seller within 6 months (reg.17A), officers can block removal of suspected unsound food pending Ministry (reg.17).
+- **Records and entries:** Of Health inspection (reg.18), and electronic entries must use Single Goods Declaration Form No. 36 with full description (reg.17).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** Their direct effect is to govern duty abatement or refund for damaged or defective goods, control removal of unsound food and potable spirits, require complete statistical and commission disclosures on entries, and prescribe Single Goods Declaration Form No. 36.
-- **Regulation 27(1):** Regulation 27(1) states that it applies "for the purpose of compiling the trade statistics of Mauritius".
-- For reg.17, reg.17A, reg.18 and reg.28, the Regulations do not state their purpose.
+- **Statutory aim:** Their direct effect is to govern duty abatement or refund for damaged or defective goods, control removal of unsound food and potable spirits, require complete statistical and commission disclosures on entries, and prescribe Single Goods Declaration Form No. 36.
+- **reg.27(1), statutory duty:** Regulation 27(1) states that it applies "for the purpose of compiling the trade statistics of Mauritius".
+- **Statutory silence:** For reg.17, reg.17A, reg.18 and reg.28, the Regulations do not state their purpose.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.17", "customs-regulations.txt" %}
@@ -52,7 +55,10 @@ for consumption after landing from the importing aircraft or ship.
 
 ### What reg.17 means
 
-- When goods subject to ad valorem duty or excise duty are examined and the importer states in writing that pre-landing damage reduced their value below the declared value, the Comptroller may grant a proportional abatement of duty or excise duty, or waive/refund the whole duty if the goods are totally damaged or ordered destroyed as unfit for consumption.
+- Value, and commission details (regs.27–28).
+- When goods subject to ad valorem duty or excise duty are examined.
+- The importer states in writing that pre-landing damage reduced their value below the declared value, the Comptroller may grant a proportional abatement of duty or excise duty, or waive/refund the whole duty if the goods are.
+- Totally damaged or ordered destroyed as unfit for consumption.
 - However, no waiver or refund is permitted if there is sufficient evidence that the goods were damaged wilfully or by neglect, or allowed to become unfit after landing.
 
 Officer can:
@@ -103,7 +109,9 @@ matured rum, gin and vodka.
 ### What reg.18 means
 
 - Any customs officer can block the removal of food items under Customs control if they appear unfit for consumption, pending inspection by a Ministry of Health officer who may order their destruction or seizure.
-- Importers of specified potable spirits (whisky, brandy, cognac, rum—matured or unmatured—gin, and vodka) must produce a written warranty or certificate of analysis from a competent person in the exporting country confirming Food and Drugs Act s.4A compliance, or face detention under s.14 of that Act, unless the Comptroller exempts well-known proprietary brands.
+- Importers of specified potable spirits (whisky, brandy, cognac, rum—matured or unmatured—gin.
+- Vodka) must produce a written warranty or certificate of analysis from a competent person in the exporting country confirming Food and Drugs Act s.4A compliance, or face detention under s.14 of that Act.
+- Unless the Comptroller exempts well-known proprietary brands.
 
 Officer can:
 - Refuse to allow removal of food items under Customs control on the ground that they are unfit for consumption pending Ministry of Health inspection (reg.18(1)).
@@ -155,10 +163,10 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- Under reg.17(2), no duty waiver or refund is allowed where goods were damaged wilfully or by neglect or allowed to become unfit after landing.
-- Under reg.17A, refunds for defective, obsolete, or off-spec goods require written notice within 5 working days of clearance, seller's agreement, and return within 6 months of notification.
-- Under reg.18(3), the spirits warranty/certificate requirement applies only to whisky, matured whisky, brandy, matured brandy, cognac, matured cognac, rum, matured rum, gin, and vodka.
-- The law is silent on this: how long a Ministry of Health officer has to inspect food items held under reg.18(1).
+- **Boundary:** Under reg.17(2), no duty waiver or refund is allowed where goods were damaged wilfully or by neglect or allowed to become unfit after landing.
+- **Time limit:** Under reg.17A, refunds for defective, obsolete, or off-spec goods require written notice within 5 working days of clearance, seller's agreement, and return within 6 months of notification.
+- **Boundary:** Under reg.18(3), the spirits warranty/certificate requirement applies only to whisky, matured whisky, brandy, matured brandy, cognac, matured cognac, rum, matured rum, gin, and vodka.
+- **Where the law is silent:** The law is silent on this: how long a Ministry of Health officer has to inspect food items held under reg.18(1).
 {% endlimits %}
 
 {% recall %}

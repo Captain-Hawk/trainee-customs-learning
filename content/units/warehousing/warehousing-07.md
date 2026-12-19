@@ -17,21 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** An officer inspects a proposed bonded warehouse for wines and spirits.
-- **Detail:** Its doors open onto a private yard shared with a wine retailer's shop, its windows have 10 mm iron bars spaced 12 cm apart, and the applicant asks whether Customs will supply the warehouse locks.
+- **Key facts:** Its doors open onto a private yard shared with a wine retailer's shop, its windows have 10 mm iron bars spaced 12 cm apart, and the applicant asks whether Customs will supply the warehouse locks.
 - **Question:** What defects prevent approval, and whose locks must secure the warehouse?
 ---answer---
-- **Answer:** Under Customs Regulations reg.42, no bonded warehouse for wines and spirits may be contiguous to or communicate (even through a private yard) with the premises of a dealer or retailer of wines or spirits.
-- **Basis:** Under reg.40(2), warehouse doors must open onto a street or public thoroughfare unless otherwise allowed.
-- **Basis:** Under reg.41(1), window iron bars must be at least 12 mm in diameter or thickness and not more than 10 cm apart (deeply fixed in brick or stonework, with shutters, strong hinges, and a cross-bar).
-- **Basis:** Under reg.44, every approved bonded warehouse must be under the locks of the warehouse proprietor or occupier.
+- **Applying the law:** Under Customs Regulations reg.42, no bonded warehouse for wines and spirits may be contiguous to or communicate (even through a private yard) with the premises of a dealer or retailer of wines or spirits.
+- **Legal limit:** Under reg.40(2), warehouse doors must open onto a street or public thoroughfare unless otherwise allowed.
+- **Legal outcome:** Under reg.41(1), window iron bars must be at least 12 mm in diameter or thickness and not more than 10 cm apart (deeply fixed in brick or stonework, with shutters, strong hinges, and a cross-bar).
+- **Legal outcome:** Under reg.44, every approved bonded warehouse must be under the locks of the warehouse proprietor or occupier.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Bonded warehouse appointments may carry conditions and be limited in number (reg.40), premises must meet strict physical construction standards for windows, doors, and vaults (reg.41), wines and spirits warehouses cannot adjoin or communicate with wine or spirit dealers' premises (reg.42), adjoining places need a permanent partition (reg.43), and approved warehouses are kept under the proprietor's or occupier's locks (reg.44).
+- **Regime:** Bonded warehouse appointments may carry conditions (reg.40).
+- **Core principle:** Be limited in number (reg.40), premises must meet strict physical construction standards for windows, doors (reg.40).
+- **Core principle:** Vaults (reg.41), wines and spirits warehouses cannot adjoin or communicate with wine or spirit dealers' premises (reg.42), adjoining (reg.40).
+- **Core principle:** Places need a permanent partition (reg.43), and approved warehouses are kept under the proprietor's or occupier's locks (reg.44).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** The Regulations do not state the purpose of regulations 40, 41, 42, 43, or 44.
+- **Statutory aim:** The Regulations do not state the purpose of regulations 40, 41, 42, 43, or 44.
 {% endwhy %}
 
 {% law "Customs Regulations", "reg.40", "customs-regulations.txt" %}
@@ -76,8 +79,10 @@ least 18mm in diameter deeply fixed in the stone work or concrete.
 
 ### What reg.41 means
 
-- Regulation 41 sets physical security specifications for bonded warehouses: every window must have iron bars at least 12 mm thick and no more than 10 cm apart deeply fixed in brick or stonework, plus shutters with strong hinges and a cross-bar; ventilation windows must have wire netting or perforated metal sheet with apertures not exceeding 6 mm riveted inside the frames; superfluous windows must be solidly bricked up.
-- Entrances need strong, solidly constructed doors with proper devices for the proprietor's or occupier's locks, and any vault must be stone or reinforced concrete with ventilation holes not exceeding 20 cm in diameter secured by two iron bars at least 18 mm in diameter.
+- Regulation 41 sets physical security specifications for bonded warehouses: every window must have iron bars at least 12 mm thick and no more than 10 cm apart deeply fixed in brick or stonework, plus shutters with strong hinges.
+- A cross-bar; ventilation windows must have wire netting or perforated metal sheet with apertures not exceeding 6 mm riveted inside the frames; superfluous windows must be solidly bricked up.
+- Entrances need strong, solidly constructed doors with proper devices for the proprietor's or occupier's locks.
+- Any vault must be stone or reinforced concrete with ventilation holes not exceeding 20 cm in diameter secured by two iron bars at least 18 mm in diameter.
 
 Officer can:
 - Require all windows, ventilation openings, doors, and vaults of a bonded warehouse to meet the exact dimensions and security fittings in reg.41(1)–(5), and require superfluous windows to be solidly bricked up (reg.41(3)).
@@ -139,10 +144,10 @@ Officer cannot:
 - Cannot require Customs locks on an approved bonded warehouse (reg.44).
 
 {% limits %}
-- Under reg.40(2), bonded warehouse doors must open onto a street or public thoroughfare unless otherwise allowed.
-- Under reg.41, exact physical minimums apply: window iron bars at least 12 mm diameter/thickness and max 10 cm apart (reg.41(1)); ventilation mesh/sheet apertures max 6 mm (reg.41(2)); vault ventilation holes max 20 cm diameter with two iron bars at least 18 mm diameter (reg.41(5)).
-- Under reg.42, the non-contiguity and non-communication bar applies specifically to bonded warehouses storing wines and spirits next to wine or spirit dealers or retailers.
-- Under reg.43, separation from adjoining places must be by a permanent partition of directed materials.
+- **Boundary:** Under reg.40(2), bonded warehouse doors must open onto a street or public thoroughfare unless otherwise allowed.
+- **Boundary:** Under reg.41, exact physical minimums apply: window iron bars at least 12 mm diameter/thickness and max 10 cm apart (reg.41(1)); ventilation mesh/sheet apertures max 6 mm (reg.41(2)); vault ventilation holes max 20 cm diameter with two iron bars at least 18 mm diameter (reg.41(5)).
+- **Boundary:** Under reg.42, the non-contiguity and non-communication bar applies specifically to bonded warehouses storing wines and spirits next to wine or spirit dealers or retailers.
+- **Boundary:** Under reg.43, separation from adjoining places must be by a permanent partition of directed materials.
 {% endlimits %}
 
 {% recall %}

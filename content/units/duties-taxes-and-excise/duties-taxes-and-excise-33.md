@@ -17,21 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A licensed liquor retailer buys local rum directly from a distillery instead of a wholesale dealer, and stores bottles of compounded spirits measured at 35 per cent ABV in a back room adjoining the licensed shop.
-- **Detail:** Separately, a food-flavouring company applies to the Director-General for non-denatured alcohol without explaining why denatured alcohol cannot be used.
-- **Detail:** An officer reviews both matters.
+- **Parties:** Separately, a food-flavouring company applies to the Director-General for non-denatured alcohol without explaining why denatured alcohol cannot be used.
+- **Parties:** An officer reviews both matters.
 ---answer---
-- **Answer:** Under Excise Regulations reg.96, a licensed retailer of liquor, rum, local rum, and compounded spirits may only obtain those products from a wholesale dealer.
-- **Basis:** Under reg.97, no person licensed to sell rum, local rum, or compounded spirits may sell, store, or have on licensed premises or in any adjoining room any rum, local rum, or compounded spirits of less than 37 per cent ABV, so 35 per cent ABV in an adjoining room is prohibited.
-- **Basis:** For the food-flavouring company, reg.95(1)(d) and (2)(a) require the application to state why denatured alcohol cannot be used and require the Director-General to be satisfied that denatured alcohol cannot be used before granting the application.
+- **Applying the law:** Under Excise Regulations reg.96, a licensed retailer of liquor, rum, local rum, and compounded spirits may only obtain those products from a wholesale dealer.
+- **Legal limit:** Under reg.97, no person licensed to sell rum, local rum, or compounded spirits may sell, store, or have on licensed premises or in any adjoining room any rum, local rum, or compounded spirits of less than 37 per cent ABV, so 35 per cent ABV in an adjoining room is prohibited.
+- **Legal limit:** For the food-flavouring company, reg.95(1)(d) and (2)(a) require the application to state why denatured alcohol cannot be used and require the Director-General to be satisfied that denatured alcohol cannot be used before granting the application.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Imported-liquor bottlers may bottle for others if labels name the importer/purchaser and may blend different types under Director-General conditions (reg.93–94), special-purpose alcohol requires an application proving denatured alcohol cannot be used and the product cannot substitute for rum (reg.95), and retailers must source only from wholesalers and never hold rum or compounded spirits under 37% ABV (reg.96–97).
+- **Core principle:** Imported-liquor bottlers may bottle for others if labels name the importer/purchaser (reg.93).
+- **Core principle:** May blend different types under Director-General conditions (reg.93–94), special-purpose alcohol requires an application proving denatured alcohol cannot be used (reg.93).
+- **Core principle:** The product cannot substitute for rum (reg.95).
+- **Core principle:** Retailers must source only from wholesalers and never hold rum or compounded spirits under 37% ABV (reg.96–97).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 93 to 97.
-- **Purpose:** Their direct effect is to regulate contract bottling and blending of imported liquor, control non-standard alcohol applications, and enforce retail supply-chain and minimum alcoholic strength rules.
+- **Statutory aim:** Their direct effect is to regulate contract bottling and blending of imported liquor, control non-standard alcohol applications, and enforce retail supply-chain and minimum alcoholic strength rules.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.93", "excise-regulations.txt" %}
@@ -44,7 +47,8 @@ liquor; and
 
 ### What reg.93 means
 
-- A bottler of imported liquor is permitted to bottle liquor that was imported or purchased by another person at the bottler's liquor depot, provided two conditions are met: the labels must mention the name of the importer or purchaser, and the bottler must comply with any conditions determined by the Director-General.
+- A bottler of imported liquor is permitted to bottle liquor that was imported or purchased by another person at the bottler's liquor depot.
+- Provided two conditions are met: the labels must mention the name of the importer or purchaser, and the bottler must comply with any conditions determined by the Director-General.
 - Both labelling and Director-General conditions are mandatory.
 
 Officer can:
@@ -91,7 +95,8 @@ he may grant the application subject to such conditions as he may determine.
 ### What reg.95 means
 
 - Anyone needing alcohol for a purpose not otherwise covered by the Excise Regulations must apply to the Director-General stating the quantity, purpose, manufacturing process, why denatured alcohol cannot be used, and the premises.
-- The Director-General may grant the application on determined conditions only if satisfied of five things: denatured alcohol cannot be used, the premises are suitable, proper records are kept, the finished product cannot substitute for rum or local rum, and any appropriate excise duty has been paid.
+- The Director-General may grant the application on determined conditions only if satisfied of five things: denatured alcohol cannot be used, the premises are suitable, proper records are kept, the finished product cannot substitute for rum or local rum.
+- Any appropriate excise duty has been paid.
 
 Officer can:
 - Review applications for special-purpose alcohol against all five mandatory criteria in reg.95(2) before the Director-General grants the application on determined conditions (reg.95(1)–(2)).
@@ -124,7 +129,8 @@ compounded spirits of less than 37 per cent of alcohol by volume.
 
 ### What reg.97 means
 
-- A person licensed to sell rum, local rum, or compounded spirits must not sell, store, or even keep on the licensed premises—or in any room adjoining the licensed premises—any rum, local rum, or compounded spirits with an alcoholic strength below 37 per cent alcohol by volume.
+- A person licensed to sell rum, local rum, or compounded spirits must not sell, store, or even keep on the licensed premises—or in any room adjoining the licensed premises—any rum, local rum, or compounded spirits with.
+- An alcoholic strength below 37 per cent alcohol by volume.
 - The minimum strength rule applies equally to storage and adjoining rooms.
 
 Officer can:
@@ -134,10 +140,11 @@ Officer cannot:
 - Cannot allow rum, local rum, or compounded spirits of less than 37 per cent ABV to be sold, stored, or kept on licensed premises or in any adjoining room (reg.97).
 
 {% limits %}
-- Under reg.93(a), contract-bottled liquor labels must mention the name of the importer or purchaser.
-- Under reg.95(2), all five statutory criteria must be satisfied before the Director-General may grant special-purpose alcohol.
-- Under reg.96, licensed retailers may only obtain liquor, rum, local rum, or compounded spirits from a wholesale dealer.
-- Under reg.97, the minimum alcoholic strength for rum, local rum, or compounded spirits on licensed premises or in any adjoining room is 37% ABV.
+- **Boundary:** Under reg.93(a), contract-bottled liquor labels must mention the name of the importer or purchaser.
+- **Authority required:** Under reg.95(2), all five statutory criteria must be satisfied before the Director-General may grant special-purpose alcohol.
+- **Boundary:** Under reg.96, licensed retailers may only obtain liquor, rum, local rum, or compounded spirits from a wholesale dealer.
+- **Boundary:** Under reg.97, the minimum alcoholic strength for rum, local rum, or compounded spirits on licensed premises or in any adjoining room is 37% ABV.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

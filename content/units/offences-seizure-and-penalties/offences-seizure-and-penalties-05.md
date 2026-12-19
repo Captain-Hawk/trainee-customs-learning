@@ -17,22 +17,25 @@ sources:
 
 {% floorCase %}
 - **Situation:** Officers discover dutiable goods concealed inside a false compartment welded into a commercial van whose owner knowingly permitted the van to be used for conveying the smuggled consignment.
-- **Detail:** The owner challenges the seizure as illegal and asks a judge to release the goods on bond.
+- **Key facts:** The owner challenges the seizure as illegal and asks a judge to release the goods on bond.
 - **Question:** Who bears the burden of proof, what can be seized, and what security is required?
 ---answer---
-- **Answer:** An officer may seize the concealed dutiable goods and smuggled goods (s.151(1)(b), (g)), which are liable to forfeiture (s.151(2)), together with the packages containing them (s.153(1)).
-- **Basis:** Because the owner knowingly permitted the van to be used in conveying the goods, the van may be seized under s.152; and because the van was specially adapted to conceal goods, it may also be seized and is liable to forfeiture under s.153(2).
-- **Basis:** In any proceedings alleging the seizure was illegal, the burden of proof lies on the person making that allegation (s.147).
-- **Basis:** A judge may order delivery of seized goods only if the Director-General does not object, on a bond with at least one adequate surety for double the value of the goods (s.146(1)–(2)).
+- **Applying the law:** An officer may seize the concealed dutiable goods and smuggled goods (s.151(1)(b), (g)), which are liable to forfeiture (s.151(2)), together with the packages containing them (s.153(1)).
+- **Legal outcome:** Because the owner knowingly permitted the van to be used in conveying the goods, the van may be seized under s.152; and because the van was specially adapted to conceal goods, it may also be seized and is liable to forfeiture under s.153(2).
+- **Legal outcome:** In any proceedings alleging the seizure was illegal, the burden of proof lies on the person making that allegation (s.147).
+- **Calculation:** A judge may order delivery of seized goods only if the Director-General does not object, on a bond with at least one adequate surety for double the value of the goods (s.146(1)–(2)).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** A judge may release seized goods only if the Director-General does not object and security is given for double their value (s.146); the person challenging a seizure bears the burden of proving it illegal (s.147); and officers may seize goods across 18 statutory grounds (s.151), any knowingly used conveyance (s.152), packages, and any transport or container adapted for concealment (s.153).
+- **Core principle:** A judge may release seized goods only if the Director-General does not object (s.146).
+- **Duty and value:** Security is given for double their value (s.146).
+- **Core principle:** The person challenging a seizure bears the burden of proving it illegal (s.147).
+- **Core principle:** And officers may seize goods across 18 statutory grounds (s.151), any knowingly used conveyance (s.152), packages (s.146).
 {% endstreetRule %}
 
 {% why %}
-- **Section 153(2):** Section 153(2) states that it applies "for the purpose of concealing goods, that ship, aircraft, vehicle or container may be seized and shall be liable to forfeiture".
-- **Purpose:** For s.146, s.147, s.151 and s.152, the Act does not state their purpose.
+- **s.153(2), statutory duty:** Section 153(2) states that it applies "for the purpose of concealing goods, that ship, aircraft, vehicle or container may be seized and shall be liable to forfeiture".
+- **Statutory aim:** For s.146, s.147, s.151 and s.152, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.146", "customs-act.txt" %}
@@ -50,6 +53,7 @@ goods and delivered to the Director-General.
 
 ### What s.146 means
 
+- Any transport or container adapted for concealment (s.153).
 - When goods have been seized under the Customs Act, a judge can order their release only if the Director-General does not object.
 - Release requires a security bond for double the value of the goods, backed by at least one surety that the Director-General considers adequate, delivered to the Director-General.
 
@@ -135,7 +139,8 @@ with section 142 of this Act.
 
 ### What s.151 means
 
-- Section 151 lists 18 categories of goods that an officer may seize, including goods linked to a reasonably suspected customs offence, smuggled, unclaimed, prohibited, restricted, concealed dutiable goods, dangerous drugs, wilfully misclassified goods, goods imported under fictitious names or addresses, unmanifested cargo, undisclosed passenger dutiable goods, and cargo of hovering vessels.
+- Section 151 lists 18 categories of goods that an officer may seize, including goods linked to a reasonably suspected customs offence, smuggled, unclaimed, prohibited, restricted, concealed dutiable goods, dangerous drugs, wilfully misclassified goods, goods imported under.
+- Fictitious names or addresses, unmanifested cargo, undisclosed passenger dutiable goods, and cargo of hovering vessels.
 - All goods seized by an officer under subsection (1) are liable to forfeiture.
 
 Officer can:
@@ -186,10 +191,11 @@ Officer cannot:
 - Cannot seize a ship, aircraft, vehicle, or container that has not been specially constructed, adapted, altered, or fitted for concealing goods (s.153(2)).
 
 {% limits %}
-- Under s.146(1)–(2), judicial release of seized goods is barred if the Director-General objects and requires a bond with at least one adequate surety for double the value of the goods.
-- Under s.151(1)(i), improper classification or description is not a seizure ground if it does not appear to have been done wilfully or deliberately.
-- Under s.151(1)(n), baggage belonging to crew, master, or passengers is excluded from the unmanifested-goods seizure ground.
-- Under s.152, seizure of a mode of transport requires that the owner knowingly used it or permitted it to be used in conveying seizable goods.
+- **Authority required:** Under s.146(1)–(2), judicial release of seized goods is barred if the Director-General objects and requires a bond with at least one adequate surety for double the value of the goods.
+- **Boundary:** Under s.151(1)(i), improper classification or description is not a seizure ground if it does not appear to have been done wilfully or deliberately.
+- **Boundary:** Under s.151(1)(n), baggage belonging to crew, master, or passengers is excluded from the unmanifested-goods seizure ground.
+- **Boundary:** Under s.152, seizure of a mode of transport requires that the owner knowingly used it or permitted it to be used in conveying seizable goods.
+- **Other law that applies:** Dangerous Drugs Act. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA). Where the Customs Act is silent, apply the Dangerous Drugs Act.
 {% endlimits %}
 
 {% recall %}

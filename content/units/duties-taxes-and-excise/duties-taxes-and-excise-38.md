@@ -13,20 +13,21 @@ sources:
 
 {% floorCase %}
 - **Situation:** A Mauritian company exports an excisable machine without claiming drawback, has it repaired abroad, and re-imports it 14 months later.
-- **Detail:** Separately, a registered importer clears a sugar-sweetened beverage containing 3.5 grammes of sugar per 100 millilitres under item 91.
+- **Parties:** Separately, a registered importer clears a sugar-sweetened beverage containing 3.5 grammes of sugar per 100 millilitres under item 91.
 - **Question:** How is excise duty assessed on each consignment?
 ---answer---
-- **Answer:** Under Part IA, Sub-Part A, item 77, articles re-imported after repairs within 2 years of export on proof they were sent from Mauritius are charged excise duty on the value of the repairs at the rate of excise duty chargeable on the articles (First Schedule, Part IA, Sub-Part A, item 77).
-- **Basis:** Under item 91, a sugar-sweetened product with total sugar content not exceeding 4 grammes per 100 millilitres qualifies for a 0% rate of excise duty when imported by a registered importer (First Schedule, Part IA, Sub-Part A, item 91).
+- **Applying the law:** Under Part IA, Sub-Part A, item 77, articles re-imported after repairs within 2 years of export on proof they were sent from Mauritius are charged excise duty on the value of the repairs at the rate of excise duty chargeable on the articles (First Schedule, Part IA, Sub-Part A, item 77).
+- **Calculation:** Under item 91, a sugar-sweetened product with total sugar content not exceeding 4 grammes per 100 millilitres qualifies for a 0% rate of excise duty when imported by a registered importer (First Schedule, Part IA, Sub-Part A, item 91).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Items 37 to 103 of Part IA Sub-Part A cover sectoral vehicle concessions, re-imported goods, agricultural chemicals, low-sugar products, and plastic-bottle exemptions—check the exact item conditions and any linked Customs Tariff Act item numbers before clearing at 0%.
+- **Core principle:** Items 37 to 103 of Part IA Sub-Part A cover sectoral vehicle concessions, re-imported goods, agricultural chemicals, low-sugar products (FIRST SCHEDULE).
+- **Duty and value:** Plastic-bottle exemptions—check the exact item conditions and any linked Customs Tariff Act item numbers before clearing at 0% (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Purpose:** Part IA of the First Schedule implements section 3(3) of the Excise Act by listing the specific bodies, organisations, and persons entitled to concessional excise duty rates upon satisfying the prescribed conditions.
-- **Purpose:** The Schedule does not state any additional policy rationale.
+- **Statutory aim:** Part IA of the First Schedule implements section 3(3) of the Excise Act by listing the specific bodies, organisations, and persons entitled to concessional excise duty rates upon satisfying the prescribed conditions.
+- **Statutory aim:** The Schedule does not state any additional policy rationale.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}
@@ -40,7 +41,8 @@ DUTY
 
 ### What FIRST SCHEDULE means
 
-- The remaining forty-four active entries in Part IA, Sub-Part A (items 37 to 103, omitting repealed or deleted item numbers) extend concessions to planters, fishers, qualifying SMEs, private hospitals, parents or legal guardians of persons with disability, re-imported goods and repairs, authorised herbicides and insecticides, utility task vehicles, low-sugar products, airport lounges, social housing contractors, NGOs, school-bus operators, and specified plastic bottles containing essential goods.
+- The remaining forty-four active entries in Part IA, Sub-Part A (items 37 to 103, omitting repealed or deleted item numbers) extend concessions to planters, fishers, qualifying SMEs, private hospitals, parents or legal guardians of persons with.
+- Disability, re-imported goods and repairs, authorised herbicides and insecticides, utility task vehicles, low-sugar products, airport lounges, social housing contractors, NGOs, school-bus operators, and specified plastic bottles containing essential goods.
 
 | Item No. | Body, organisation or person | Rate of excise duty |
 |---|---|---|
@@ -100,9 +102,9 @@ Officer cannot:
 - Cannot grant the item 77A herbicide or insecticide exemption without authorisation from the Ministry responsible for agriculture (First Schedule, Part IA, Sub-Part A, item 77A).
 
 {% limits %}
-- Several entries (such as items 55, 56, 57, 65, and 66) are transitional concessions tied to specific historical shipment or bonded-warehouse cut-off dates and only apply if those conditions are met.
-- Item 89 (10% on a utility task vehicle exceeding 550 c.c.) carries the express condition that the vehicle shall not be used on public roads.
-- Item 92 is noted as pending proclamation of the Offshore Petroleum Act 2021 (Act No. 19 of 2021), and item 90 was repealed by GN 24 of 2021.
+- **Boundary:** Several entries (such as items 55, 56, 57, 65, and 66) are transitional concessions tied to specific historical shipment or bonded-warehouse cut-off dates and only apply if those conditions are met.
+- **Boundary:** Item 89 (10% on a utility task vehicle exceeding 550 c.c.) carries the express condition that the vehicle shall not be used on public roads.
+- **Boundary:** Item 92 is noted as pending proclamation of the Offshore Petroleum Act 2021 (Act No. 19 of 2021), and item 90 was repealed by GN 24 of 2021.
 {% endlimits %}
 
 {% recall %}

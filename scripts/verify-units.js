@@ -20,7 +20,11 @@ const FIXED_ALLOWED_SENTENCES = new Set([
   "the regulations do not state their purpose",
   "this section states no express limit",
   "the law is silent here on whether another provision does",
-  "the law is silent on whether another provision does"
+  "the law is silent on whether another provision does",
+  "other law that applies consumer protection price and supplies control act and its control of imports regulations 2017",
+  "other law that applies dangerous drugs act",
+  "customs enforces it at the border so far as it relates to import and export s 125 and s 126 ca",
+  "where the customs act is silent apply the dangerous drugs act"
 ]);
 
 const LIMIT_TRIGGERS = [

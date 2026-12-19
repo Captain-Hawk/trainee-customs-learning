@@ -1,6 +1,6 @@
-# Aditee's Learning Corner
+# Customs Legislation Repository
 
-A static, offline-capable customs curriculum for trainee customs officers (Mauritius law, organised so it works anywhere).
+A static, offline-capable customs reference (Mauritius customs law, explained — organised so it works anywhere).
 
 Built with [Eleventy (11ty)](https://www.11ty.dev/) and the `govuk-frontend` design system (styled with Public Sans from Google Fonts, without any crown logo or GDS Transport font). No server, no accounts, no database, and no tracking.
 
@@ -22,7 +22,7 @@ npm run build
 npm run build:pdf
 ```
 
-The printable PDF is generated at `dist/print/aditees-learning-corner.pdf` using Playwright. If running `build:pdf` locally for the first time, install Chromium:
+The printable PDF is generated at `dist/print/customs-legislation-repository.pdf` using Playwright. If running `build:pdf` locally for the first time, install Chromium:
 
 ```bash
 npx playwright install chromium

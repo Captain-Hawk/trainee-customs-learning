@@ -13,20 +13,22 @@ sources:
 
 {% floorCase %}
 - **Situation:** A returning Mauritian citizen arrives to settle permanently in Mauritius and clears a motor vehicle valued at Rs 2,000,000 under Part IA Sub-Part A item 3.
-- **Detail:** At the same time, an arriving adult passenger aged 22 declares 250 grammes of cigarettes, 1 litre of spirits, and 2 litres of wine for personal use under item 10.
+- **Timing:** At the same time, an arriving adult passenger aged 22 declares 250 grammes of cigarettes, 1 litre of spirits, and 2 litres of wine for personal use under item 10.
 - **Question:** What excise duty applies to each?
 ---answer---
-- **Answer:** Under Part IA, Sub-Part A, item 3, the returning citizen pays 15% on the first Rs 1.5 million of the motor vehicle's value and the Part I rate on the remaining Rs 500,000 difference, provided all declaration, residence, and shipment or clearance conditions are satisfied (First Schedule, Part IA, Sub-Part A, item 3).
-- **Basis:** Under item 10, the passenger pays 0 per cent excise duty on the declared personal-use allowances because the quantities fall within subparagraph (a) (250 grammes tobacco, 1 litre spirits, and 2 litres wine) (First Schedule, Part IA, Sub-Part A, item 10).
+- **Applying the law:** Under Part IA, Sub-Part A, item 3, the returning citizen pays 15% on the first Rs 1.5 million of the motor vehicle's value and the Part I rate on the remaining Rs 500,000 difference, provided all declaration, residence, and shipment or clearance conditions are satisfied (First Schedule, Part IA, Sub-Part A, item 3).
+- **Time limit:** Under item 10, the passenger pays 0 per cent excise duty on the declared personal-use allowances because the quantities fall within subparagraph (a) (250 grammes tobacco, 1 litre spirits, and 2 litres wine) (First Schedule, Part IA, Sub-Part A, item 10).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Part IA Sub-Part A grants conditional excise duty concessions—most at 0%—to specified persons and organisations; verify both the claimant's eligibility and every statutory condition (such as frequency limits, engine caps, or total-loss replacement rules) before applying the concessional rate.
+- **Duty and value:** Part IA Sub-Part A grants conditional excise duty concessions—most at 0%—to specified persons and organisations (FIRST SCHEDULE).
+- **Core principle:** Verify both the claimant's eligibility (FIRST SCHEDULE).
+- **Core principle:** Every statutory condition (such as frequency limits, engine caps, or total-loss replacement rules) before applying the concessional rate (FIRST SCHEDULE).
 {% endstreetRule %}
 
 {% why %}
-- **Section 3(3):** Section 3(3) of the Excise Act provides that the goods described in Part IA of the First Schedule are, on fulfilment of any conditions laid down in that Part, chargeable with excise duty at the concessional rates specified there.
-- **Purpose:** The Schedule itself does not state a separate policy rationale.
+- **s.3(3), statutory duty:** Section 3(3) of the Excise Act provides that the goods described in Part IA of the First Schedule are, on fulfilment of any conditions laid down in that Part, chargeable with excise duty at the concessional rates specified there.
+- **Statutory aim:** The Schedule itself does not state a separate policy rationale.
 {% endwhy %}
 
 {% law "Excise Act", "FIRST SCHEDULE", "excise-act.txt" %}
@@ -41,7 +43,8 @@ DUTY
 ### What FIRST SCHEDULE means
 
 - Part IA, Sub-Part A sets out standing excise duty concessions for named categories of bodies, organisations, and persons when they import or purchase specified excisable goods under the stated conditions.
-- The first twenty active entries (items 1 to 35, skipping deleted or repealed item numbers) cover taxi owner-drivers, returning citizens, commercial vehicle operators, registered manufacturers, passengers, constitutional office-holders, religious and trade union federations, persons with disability in gainful employment, and specified public or charitable bodies.
+- The first twenty active entries (items 1 to 35, skipping deleted or repealed item numbers) cover taxi owner-drivers, returning citizens, commercial vehicle operators, registered manufacturers, passengers, constitutional office-holders, religious.
+- Trade union federations, persons with disability in gainful employment, and specified public or charitable bodies.
 
 | Item No. | Body, organisation or person | Rate of excise duty |
 |---|---|---|
@@ -77,9 +80,9 @@ Officer cannot:
 - Cannot treat deleted item numbers (such as items 2, 10A, 21, 22, 23A, 27, 29–33) as active concessions.
 
 {% limits %}
-- Each item in Sub-Part A is subject to strict goods descriptions and conditions in Column 3 that are not reproduced in the summary table above; officers must verify the full item text in the PDF.
-- For item 8, the extracted text columns for the 10% and 5% rates are misaligned across sub-items (i)–(iii), so the rate cell is left blank (`—`) and must be verified directly in `sources/pdf/ExciseAct1994.pdf`.
-- Under item 10, excise duty and value added tax remain payable on any quantity purchased in a duty-free shop or imported in excess of the passenger allowance.
+- **Boundary:** Each item in Sub-Part A is subject to strict goods descriptions and conditions in Column 3 that are not reproduced in the summary table above; officers must verify the full item text in the PDF.
+- **Boundary:** For item 8, the extracted text columns for the 10% and 5% rates are misaligned across sub-items (i)–(iii), so the rate cell is left blank (`—`) and must be verified directly in `sources/pdf/ExciseAct1994.pdf`.
+- **Boundary:** Under item 10, excise duty and value added tax remain payable on any quantity purchased in a duty-free shop or imported in excess of the passenger allowance.
 {% endlimits %}
 
 {% recall %}

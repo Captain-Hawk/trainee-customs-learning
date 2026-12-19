@@ -17,21 +17,24 @@ sources:
 
 {% floorCase %}
 - **Situation:** A brewery imports a new copper still without giving prior written notice to the Director-General, and waits three days after importation before making any declaration.
-- **Detail:** At the same brewery, the owner wants to dispose of spent grain residue as animal feed without Director-General approval, and asks when excise duty becomes due on a new shandy line.
-- **Detail:** An officer reviews the brewery's obligations.
+- **Amounts involved:** At the same brewery, the owner wants to dispose of spent grain residue as animal feed without Director-General approval, and asks when excise duty becomes due on a new shandy line.
+- **Parties:** An officer reviews the brewery's obligations.
 ---answer---
-- **Answer:** Under Excise Regulations reg.63(1), any person intending to construct or import a still must give prior written notice to the Director-General, and under reg.63(2), must make a declaration in the Director-General's register within 24 hours of construction or importation stating where the still will be kept.
-- **Basis:** Under reg.62, beer residue may only be disposed of as animal food, manure, or for another lawful purpose with the Director-General's approval and subject to any conditions determined.
-- **Basis:** Under reg.61, excise duty on shandy is due at the time the mixture of beer and soft drink is made.
+- **Applying the law:** Under Excise Regulations reg.63(1), any person intending to construct or import a still must give prior written notice to the Director-General, and under reg.63(2), must make a declaration in the Director-General's register within 24 hours of construction or importation stating where the still will be kept.
+- **Legal outcome:** Under reg.62, beer residue may only be disposed of as animal food, manure, or for another lawful purpose with the Director-General's approval and subject to any conditions determined.
+- **Calculation:** Under reg.61, excise duty on shandy is due at the time the mixture of beer and soft drink is made.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Bottled beer and shandy must be properly carbonated, stoppered, and within contaminant caps (reg.59), excise duty is due at wort collection or bulk conditioning for beer and upon mixing for shandy (reg.60–61), beer residue disposal requires approval (reg.62), and constructing, importing, or transferring a still requires written notice and registration within 24 hours (reg.63).
+- **Core principle:** Bottled beer and shandy must be properly carbonated, stoppered (reg.59).
+- **Duty and value:** Within contaminant caps (reg.59), excise duty is due at wort collection or bulk conditioning for beer (reg.59).
+- **Core principle:** Upon mixing for shandy (reg.60–61), beer residue disposal requires approval (reg.62).
+- **Core principle:** Constructing, importing, or transferring a still requires written notice and registration within 24 hours (reg.63).
 {% endstreetRule %}
 
 {% why %}
 - The Regulations do not state their purpose for regulations 59 to 63.
-- **Purpose:** Their direct effect is to regulate bottled beer and shandy quality, fix excise duty due points, control beer residue disposal, and track the construction, importation, and transfer of stills.
+- **Statutory aim:** Their direct effect is to regulate bottled beer and shandy quality, fix excise duty due points, control beer residue disposal, and track the construction, importation, and transfer of stills.
 {% endwhy %}
 
 {% law "Excise Regulations", "reg.59", "excise-regulations.txt" %}
@@ -125,7 +128,8 @@ purpose by the Director-General and stating where the still is to be kept.
 
 ### What reg.63 means
 
-- Anyone intending to construct or import a still (or have one constructed or imported) must notify the Director-General in writing beforehand, and within 24 hours of construction or importation must declare it in the Director-General's register and state where the still will be kept.
+- Anyone intending to construct or import a still (or have one constructed or imported) must notify the Director-General in writing beforehand.
+- Within 24 hours of construction or importation must declare it in the Director-General's register and state where the still will be kept.
 - An owner cannot sell or transfer a still unless the owner gives written notice to the Director-General and the transferee makes a matching declaration in the register stating where the still will be kept.
 
 Officer can:
@@ -136,10 +140,11 @@ Officer cannot:
 - Cannot allow sale or transfer of a still unless the owner has given written notice to the Director-General and the transferee makes the required register declaration (reg.63(3)(a)–(b)).
 
 {% limits %}
-- Under reg.59(c), bottled beer and shandy must not exceed 0.2 ppm arsenic, 7 ppm copper, 1 ppm lead, or 70 ppm sulphur dioxide.
-- Under reg.62, beer residue disposal requires Director-General approval and compliance with any determined conditions.
-- Under reg.63(2), the declaration of a constructed or imported still must be made within 24 hours.
-- Under reg.63(3), a still cannot be sold or transferred without both written notice by the owner and a register declaration by the transferee.
+- **Boundary:** Under reg.59(c), bottled beer and shandy must not exceed 0.2 ppm arsenic, 7 ppm copper, 1 ppm lead, or 70 ppm sulphur dioxide.
+- **Authority required:** Under reg.62, beer residue disposal requires Director-General approval and compliance with any determined conditions.
+- **Time limit:** Under reg.63(2), the declaration of a constructed or imported still must be made within 24 hours.
+- **Boundary:** Under reg.63(3), a still cannot be sold or transferred without both written notice by the owner and a register declaration by the transferee.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}

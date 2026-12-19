@@ -17,24 +17,27 @@ sources:
 
 {% floorCase %}
 - **Situation:** An importer lacks the final commercial invoice for an incoming shipment and makes a declaration before the Director-General to obtain a provisional entry, paying estimated duty and lodging a cash deposit.
-- **Detail:** Two months later, the importer receives all the missing particulars but delays filing the perfect entry for another 3 weeks.
-- **Detail:** Separately, the importer's bank guarantee for another consignment falls due and remains unpaid.
+- **Timing:** Two months later, the importer receives all the missing particulars but delays filing the perfect entry for another 3 weeks.
+- **Parties:** Separately, the importer's bank guarantee for another consignment falls due and remains unpaid.
 - **Question:** What are the consequences of delaying the perfect entry, and how can Customs enforce the overdue security?
 ---answer---
-- **Answer:** Under Customs Act s.38(1), the importer normally has 3 months from the passing of the provisional entry (extendable by up to 3 further months) to make a complete entry, failing which the deposit is forfeited.
-- **Basis:** However, under s.38(3) and (4), once the importer is in possession of all required particulars, the importer must complete the perfect entry immediately; failing to do so is an offence carrying a fine not exceeding 3 times the duty, excise duty, and taxes involved.
-- **Basis:** Under s.40, producing the security on or after its due date—without further proof—entitles the Director-General to judgment for its stated liability against the subscribers unless release or satisfaction is established.
+- **Applying the law:** Under Customs Act s.38(1), the importer normally has 3 months from the passing of the provisional entry (extendable by up to 3 further months) to make a complete entry, failing which the deposit is forfeited.
+- **Consequence:** However, under s.38(3) and (4), once the importer is in possession of all required particulars, the importer must complete the perfect entry immediately; failing to do so is an offence carrying a fine not exceeding 3 times the duty, excise duty, and taxes involved.
+- **Legal limit:** Under s.40, producing the security on or after its due date—without further proof—entitles the Director-General to judgment for its stated liability against the subscribers unless release or satisfaction is established.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Passing an entry is the officer's warrant to deal with the goods (s.36); provisional entries must be perfected within 3 months (extendable by up to 3 months) and immediately once full particulars are held (ss.37–38); and the Director-General may require bond, bank guarantee, or cash security—refusing delivery until given—and obtain judgment simply by producing an overdue security (ss.39–40).
+- **Records and entries:** Passing an entry is the officer's warrant to deal with the goods (s.36).
+- **Core principle:** Provisional entries must be perfected within 3 months (extendable by up to 3 months).
+- **Core principle:** Immediately once full particulars are held (ss.37–38).
+- **Core principle:** And the Director-General may require bond, bank guarantee, or cash security—refusing delivery until given—and obtain judgment simply by (s.36).
 {% endstreetRule %}
 
 {% why %}
-- **Section 39(1):** Section 39(1) states its purpose: for compliance with the Act and generally for the protection of the revenue.
-- **Section 37(1):** Section 37(1) states that importer shall "pay any estimated duty, excise duty, and taxes, and shall make such deposit as may be required by the Director-General".
-- **Section 38(3):** Section 38(3) states that the importer shall "complete such perfect entry immediately".
-- **Purpose:** For s.36 and s.40, the Act does not state their purpose.
+- **s.39(1), statutory duty:** Section 39(1) states its purpose: for compliance with the Act and generally for the protection of the revenue.
+- **s.37(1), statutory duty:** Section 37(1) states that importer shall "pay any estimated duty, excise duty, and taxes, and shall make such deposit as may be required by the Director-General".
+- **s.38(3), statutory duty:** Section 38(3) states that the importer shall "complete such perfect entry immediately".
+- **Statutory aim:** For s.36 and s.40, the Act does not state their purpose.
 {% endwhy %}
 
 {% law "Customs Act", "s.36", "customs-act.txt" %}
@@ -47,6 +50,7 @@ the proper officer for dealing with the goods in accordance with the entry.
 
 ### What s.36 means
 
+- Producing an overdue security (ss.39–40).
 - Entries are passed by the Director-General.
 - Once an entry is passed, the goods are legally deemed to have been entered, and the passed entry serves as the warrant authorising the proper officer to deal with the goods in accordance with that entry.
 
@@ -104,7 +108,8 @@ excise duty and taxes involved.
 
 ### What s.38 means
 
-- An importer must make a complete (perfect) entry—as if no provisional entry had been made—within 3 months of the provisional entry being passed, or within a further extension of up to 3 months allowed by the Director-General, or else the deposit is forfeited.
+- An importer must make a complete (perfect) entry—as if no provisional entry had been made—within 3 months of the provisional entry being passed, or within a further extension of up to 3 months allowed by the.
+- Director-General, or else the deposit is forfeited.
 - Moreover, as soon as the importer possesses all required particulars, the perfect entry must be completed immediately; failing to do so is an offence carrying a fine of up to 3 times the duty, excise duty, and taxes involved.
 
 Officer can:
@@ -140,7 +145,8 @@ guarantee and, subject to section 41, may be reviewed.
 ### What s.39 means
 
 - The Director-General may require security for compliance with the Act and protection of the revenue, and may refuse to deliver goods under Customs control or pass any entry for them until the security is given.
-- Security may take the form of a bond with at least one adequate surety, a bank guarantee, a cash deposit, or a combination, all subject to the Director-General's acceptance; subscribers are bound jointly and severally for the full amount, and company or partnership bonds bind the company or partners absent fraud.
+- Security may take the form of a bond with at least one adequate surety, a bank guarantee, a cash deposit, or a combination, all subject to the Director-General's acceptance.
+- Subscribers are bound jointly and severally for the full amount, and company or partnership bonds bind the company or partners absent fraud.
 
 Officer can:
 - Require security by bond (with at least one adequate surety), bank guarantee, cash deposit, or any combination for compliance and revenue protection (s.39(1), (3)).
@@ -171,11 +177,11 @@ Officer cannot:
 - Cannot obtain judgment on production of a security before its due date or where release or satisfaction of the security is established (s.40).
 
 {% limits %}
-- Under s.38(1), the initial deadline for a perfect entry is 3 months from passing the provisional entry, and any extension by the Director-General must not exceed 3 further months.
-- Under s.38(4), the maximum fine for failing to complete a perfect entry immediately once all particulars are held is 3 times the duty, excise duty, and taxes involved.
-- Under s.39(1), refusal to deliver goods or pass an entry pending security applies to goods subject to the control of Customs.
-- Under s.40, judgment on production of a security is barred if release or satisfaction of the security is established.
-- The law is silent on this: the exact percentage or formula for calculating the deposit required on a provisional entry under s.37(2).
+- **Authority required:** Under s.38(1), the initial deadline for a perfect entry is 3 months from passing the provisional entry, and any extension by the Director-General must not exceed 3 further months.
+- **Boundary:** Under s.38(4), the maximum fine for failing to complete a perfect entry immediately once all particulars are held is 3 times the duty, excise duty, and taxes involved.
+- **Boundary:** Under s.39(1), refusal to deliver goods or pass an entry pending security applies to goods subject to the control of Customs.
+- **Boundary:** Under s.40, judgment on production of a security is barred if release or satisfaction of the security is established.
+- **Where the law is silent:** The law is silent on this: the exact percentage or formula for calculating the deposit required on a provisional entry under s.37(2).
 {% endlimits %}
 
 {% recall %}

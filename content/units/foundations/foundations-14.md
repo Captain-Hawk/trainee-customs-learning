@@ -19,14 +19,16 @@ sources:
 
 {% floorCase %}
 - **Situation:** On the day before a parliamentary election poll conducted under the Representation of the People Act, a licensed bar in a town sells local rum to customers, claiming that the prohibition applies only on polling day itself and not on the preceding day or vote-counting day.
-- **Detail:** The bar has no Ministerial exemption.
+- **Key facts:** The bar has no Ministerial exemption.
 ---answer---
-- **Answer:** Under Excise Regulations reg.101(1)(a)–(c), no liquor, rum, local rum, or compounded spirits may be sold in any constituency, town, or village on polling day, on any day preceding polling day, or on any day on which vote counting takes place in respect of an election conducted under the Representation of the People Act.
-- **Basis:** Only the Minister may exempt determined establishments under reg.101(2), so the bar's sale on the day before polling day contravenes reg.101(1)(b).
+- **Applying the law:** Under Excise Regulations reg.101(1)(a)–(c), no liquor, rum, local rum, or compounded spirits may be sold in any constituency, town, or village on polling day, on any day preceding polling day, or on any day on which vote counting takes place in respect of an election conducted under the Representation of the People Act.
+- **Time limit:** Only the Minister may exempt determined establishments under reg.101(2), so the bar's sale on the day before polling day contravenes reg.101(1)(b).
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Apply the Excise Regulations 1994 definitions in reg.2, ensure every s.30 search warrant uses the Thirteenth Schedule form (reg.100), and enforce the ban on selling liquor, rum, local rum, or compounded spirits on the day before polling, polling day, and vote-counting day unless the Minister exempts the establishment (reg.101).
+- **Duty and value:** Apply the Excise Regulations 1994 definitions in reg.2, ensure every s.30 search warrant uses the Thirteenth Schedule form (reg.100).
+- **Core principle:** Enforce the ban on selling liquor, rum, local rum, or compounded spirits on the day before polling, polling day (s.59).
+- **Core principle:** Vote-counting day unless the Minister exempts the establishment (reg.101).
 {% endstreetRule %}
 
 {% why %}
@@ -180,9 +182,9 @@ Officer cannot:
 - This section states no express limit.
 
 {% limits %}
-- Under reg.2, "preservative" excludes sugar, glycerine, herbs, spices, and essential oils used for flavouring purposes.
-- Under reg.100, a s.30 Excise Act warrant must use the Thirteenth Schedule form.
-- Under reg.101(2), establishments exempted by the Minister are outside the election-period sale prohibition in reg.101(1).
+- **Boundary:** Under reg.2, "preservative" excludes sugar, glycerine, herbs, spices, and essential oils used for flavouring purposes.
+- **Authority required:** Under reg.100, a s.30 Excise Act warrant must use the Thirteenth Schedule form.
+- **Authority required:** Under reg.101(2), establishments exempted by the Minister are outside the election-period sale prohibition in reg.101(1).
 {% endlimits %}
 
 {% recall %}

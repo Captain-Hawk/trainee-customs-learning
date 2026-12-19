@@ -15,7 +15,7 @@ const PRECACHE_URLS = [
   "{{ '/assets/fonts/public-sans-latin-wght-italic.woff2' | url }}",
   "{{ '/search-index.json' | url }}",
   "{{ '/manifest.webmanifest' | url }}",
-  "{{ '/print/aditees-learning-corner.pdf' | url }}"{% for g in groups %}{% if g.letter != "m" %},
+  "{{ '/print/customs-legislation-repository.pdf' | url }}"{% for g in groups %}{% if g.letter != "m" %},
   "{{ ('/chapters/' + g.slug + '/') | url }}",
   "{{ ('/print/chapter-' + g.chapterNumber + '-' + g.slug + '.pdf') | url }}"{% endif %}{% endfor %}
 ];

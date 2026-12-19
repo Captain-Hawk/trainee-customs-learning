@@ -17,18 +17,20 @@ sources:
 
 {% floorCase %}
 - **Situation:** An arriving air passenger walks through the green channel carrying jewellery worth 750,000 rupees and refuses to open his suitcase when stopped by an officer, insisting he has nothing to declare.
-- **Detail:** Elsewhere, a shipping agent submits a written request to unload cargo at a place other than a legal quay but refuses to undertake to pay the expenses of officers attending there.
+- **Parties:** Elsewhere, a shipping agent submits a written request to unload cargo at a place other than a legal quay but refuses to undertake to pay the expenses of officers attending there.
 - **Question:** What rules apply to both situations?
 ---answer---
-- **Answer:** Under Customs Regulations reg.80(2), entering the green channel is a deemed declaration that the person has no restricted, prohibited, or dutiable goods and no currency, bearer negotiable instruments, precious stones or metals (including gold, diamond, and jewellery), or high-value goods exceeding 500,000 rupees or its foreign-currency equivalent.
-- **Basis:** Under reg.80(3), being found in possession of jewellery worth more than 500,000 rupees in the green channel is an offence and makes the goods liable to seizure.
-- **Basis:** Under reg.79, every passenger on arrival is liable to declare all goods in their baggage and to open, unpack, and repack any packages required for Customs examination.
-- **Basis:** For the non-quay unloading request, reg.36 allows the Comptroller to permit loading or unloading away from legal quays only on written request and on the applicant's undertaking to bear any expenses incurred for officers' attendance.
+- **Applying the law:** Under Customs Regulations reg.80(2), entering the green channel is a deemed declaration that the person has no restricted, prohibited, or dutiable goods and no currency, bearer negotiable instruments, precious stones or metals (including gold, diamond, and jewellery), or high-value goods exceeding 500,000 rupees or its foreign-currency equivalent.
+- **Consequence:** Under reg.80(3), being found in possession of jewellery worth more than 500,000 rupees in the green channel is an offence and makes the goods liable to seizure.
+- **Legal outcome:** Under reg.79, every passenger on arrival is liable to declare all goods in their baggage and to open, unpack, and repack any packages required for Customs examination.
+- **Legal outcome:** For the non-quay unloading request, reg.36 allows the Comptroller to permit loading or unloading away from legal quays only on written request and on the applicant's undertaking to bear any expenses incurred for officers' attendance.
 {% endfloorCase %}
 
 {% streetRule %}
-- **Rule:** Loading or unloading away from legal quays requires a written request and an undertaking to pay officer attendance expenses (reg.36), special landing into a non-bonded warehouse leaves the importer liable for charges (reg.37), and the Mauritius Marine Authority must account for goods landed by or for it when required (reg.78).
-- **Key point:** Arriving passengers, masters, and crew must declare all baggage and unpack for examination (reg.79), and entering the green channel is a deemed declaration of no prohibited, restricted, dutiable, or over-500,000-rupee high-value items—violation is an offence with seizure (reg.80).
+- **Core principle:** Loading or unloading away from legal quays requires a written request (reg.36).
+- **Regime:** An undertaking to pay officer attendance expenses (reg.36), special landing into a non-bonded warehouse leaves the importer liable (reg.36).
+- **Core principle:** For charges (reg.37), and the Mauritius Marine Authority must account for goods landed by or for it when required (reg.78).
+- **Allowances:** Arriving passengers, masters, and crew must declare all baggage and unpack for examination (reg.79).
 {% endstreetRule %}
 
 {% why %}
@@ -44,6 +46,8 @@ any expenses incurred for the attendance of officers at such places.
 
 ### What reg.36 means
 
+- Entering the green channel is a deemed declaration of no prohibited, restricted, dutiable, or over-500,000-rupee high-value items—violation is (reg.36).
+- An offence with seizure (reg.80).
 - The Comptroller may permit goods to be loaded or unloaded at a location other than a legal quay.
 - Two conditions must be met: the applicant must make the request in writing, and the applicant must undertake to pay any expenses incurred for Customs officers to attend that place.
 
@@ -163,8 +167,10 @@ rupees or its equivalent in foreign currency.
 ### What reg.80 means
 
 - Arriving air and sea travellers exit through a green or red channel at the airport, port, or other designated place.
-- Entering the green channel is a deemed declaration that the traveller carries no prohibited, restricted, or dutiable goods and no currency, bearer negotiable instruments, precious stones or metals (including gold, diamond, and jewellery), or high-value goods (including works of art) exceeding 500,000 rupees or its foreign-currency equivalent; being found with such items in the green channel is an offence and renders the goods liable to seizure.
-- Declarations under section 131A must be on a Director-General-approved form, and no landed baggage or goods may be removed from the designated place (subject to reg.82(2)) until all chargeable duty, excise duty, and taxes are paid and the proper officer clears them.
+- Entering the green channel is a deemed declaration that the traveller carries no prohibited, restricted, or dutiable goods and no currency, bearer negotiable instruments, precious stones or metals (including gold, diamond.
+- Jewellery), or high-value goods (including works of art) exceeding 500,000 rupees or its foreign-currency equivalent; being found with such items in the green channel is an offence and renders the goods liable to seizure.
+- Declarations under section 131A must be on a Director-General-approved form.
+- No landed baggage or goods may be removed from the designated place (subject to reg.82(2)) until all chargeable duty, excise duty, and taxes are paid and the proper officer clears them.
 
 Officer can:
 - Treat entry into the green channel as a deemed declaration under paragraph (2), and seize goods found in breach of paragraph (3) (reg.80(2)–(3)).
@@ -174,9 +180,10 @@ Officer cannot:
 - Cannot permit landed baggage or goods to be removed from the designated place before chargeable duty, excise duty, and taxes are paid and the proper officer has cleared them, subject to regulation 82(2) (reg.80(3A)).
 
 {% limits %}
-- Under reg.36, loading or unloading outside legal quays requires a written request and an undertaking to bear officer attendance expenses.
-- Under reg.80(3), the offence and seizure power for green-channel currency, bearer negotiable instruments, precious stones/metals, or high-value goods applies to amounts of more than 500,000 rupees or its equivalent in foreign currency.
-- Under reg.80(3A), removal of baggage or goods from the designated place is subject to regulation 82(2) and requires payment of chargeable duty, excise duty, and taxes plus clearance by the proper officer.
+- **Boundary:** Under reg.36, loading or unloading outside legal quays requires a written request and an undertaking to bear officer attendance expenses.
+- **Boundary:** Under reg.80(3), the offence and seizure power for green-channel currency, bearer negotiable instruments, precious stones/metals, or high-value goods applies to amounts of more than 500,000 rupees or its equivalent in foreign currency.
+- **Boundary:** Under reg.80(3A), removal of baggage or goods from the designated place is subject to regulation 82(2) and requires payment of chargeable duty, excise duty, and taxes plus clearance by the proper officer.
+- **Other law that applies:** Consumer Protection (Price and Supplies Control) Act and its Control of Imports Regulations 2017. Customs enforces it at the border so far as it relates to import and export (s.125 and s.126 CA).
 {% endlimits %}
 
 {% recall %}
